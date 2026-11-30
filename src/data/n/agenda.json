@@ -1,5 +1,5 @@
 {
- "fuente": "Eventos de la agenda de noviembre de 2026 en maloka.org (programación y «Agenda cultural y científica»).",
+ "fuente": "Eventos de la agenda de noviembre y diciembre de 2026 en maloka.org (programación y «Agenda cultural y científica»).",
  "hero": {
   "titulo": "Agéndate",
   "texto": "Talleres, charlas, cine, teatro y encuentros en Maloka. Muchos son gratis con inscripción previa: los cupos son limitados."
@@ -44,6 +44,52 @@
  },
  "eventos": [
   {
+   "titulo": "Tiburocksito: canciones y juegos para descubrir el mar",
+   "tipo": "escenicas",
+   "fecha": "2026-12-15",
+   "horario": "4:00 p. m.",
+   "lugar": "Cine Domo",
+   "acceso": "inscripcion",
+   "enlace": "https://forms.gle/WUETFh6UULMvjU5s8",
+   "destacado": true,
+   "resumen": "Concierto inmersivo por el cumpleaños de Maloka: Tu Rockcito, proyecciones fulldome y datos fascinantes sobre los tiburones.",
+   "descripcion": "Para celebrar el cumpleaños de Maloka, la agrupación Tu Rockcito, en formato trío acústico, presenta una puesta en escena llena de energía donde guitarras, cajón peruano y ritmos caribeños se unen con proyecciones fulldome para revelar datos fascinantes sobre los tiburones y su papel esencial en la salud de los océanos. Entre coreografías colectivas, juegos y una champeta rockera creada junto a niños de Cartagena, grandes y chicos conocerán el trabajo de científicas colombianas expertas en el mar y reflexionarán sobre el cuidado de la biodiversidad marina."
+  },
+  {
+   "titulo": "La ciencia del buñuelo y la natilla",
+   "tipo": "charla",
+   "fecha": "2026-12-12",
+   "horario": "2:00 p. m.",
+   "lugar": "Laboratorio BIO",
+   "acceso": "inscripcion",
+   "enlace": "https://forms.gle/NHzevTcaznZmcdbx8",
+   "resumen": "Charla-taller: por qué la natilla es un fluido no newtoniano y qué física de líquidos hay detrás de los buñuelos.",
+   "descripcion": "¿Qué tiene que ver la física con los platos favoritos de diciembre? De la mano de Andrey Nicolai Rodríguez Villa, integrante del Semillero de Investigación EMCC-GMUN de la Universidad Nacional de Colombia, los asistentes descubrirán por qué la natilla se comporta como un fluido no newtoniano y explorarán los principios de la física de líquidos detrás de la preparación de los buñuelos."
+  },
+  {
+   "titulo": "El cine nos late: La Suprema",
+   "tipo": "cine",
+   "fecha": "2026-12-10",
+   "horario": "4:00 p. m.",
+   "lugar": "Sala Digital",
+   "acceso": "inscripcion",
+   "enlace": "https://forms.gle/ai49zHu4rMotPwyP8",
+   "resumen": "Cine y ciencia: proyección de La Suprema (2023) y taller práctico de circuitos eléctricos inspirado en la película.",
+   "descripcion": "La pantalla se enciende con la película colombiana La Suprema (2023), dirigida por Felipe Holguín Caro: una adolescente de un pueblo sin electricidad sueña con ser boxeadora y moviliza a toda su comunidad para ver en vivo la pelea por el título mundial de su tío. Al finalizar la función, los asistentes participan en un taller práctico de circuitos eléctricos inspirado en la historia."
+  },
+  {
+   "titulo": "Misión Secreta Floppy: prueba de audiencia y charla",
+   "tipo": "cine",
+   "fecha": "2026-12-05",
+   "fechaFin": "2026-12-06",
+   "horario": "Sáb. 5 · 4:00 p. m. y dom. 6 · 11:00 a. m.",
+   "lugar": "Cine Digital",
+   "acceso": "inscripcion",
+   "enlace": "https://www.floppytherobot.com/misionsecreta",
+   "resumen": "Sé de los primeros en ver Floppy the Robot, película colombiana de animación y ciencia ficción, antes de su estreno, y conversa con referentes de la industria.",
+   "descripcion": "En el marco de la franja La Ciencia es un Parche, Maloka, Bogotá ACM SIGGRAPH y JackoBot Studio invitan a ver Floppy the Robot antes de su estreno comercial: la historia de un robot que emprende una peligrosa misión para detener a una malvada inteligencia artificial y permitir que la humanidad regrese a la Tierra. Al ingresar recibirás un sticker y una tarjeta con un código QR para evaluar la película. El sábado 5 de diciembre el conferencista invitado es Felipe Fierro (fundador y director creativo de Pigmalion Studios, animador experto en VFX y Autodesk Expert Elite); el domingo 6 participa por videollamada desde España Hernando Bahamón (fundador de Bogotá ACM SIGGRAPH, cofundador de Globizco Studios y director de posgrados en la Universidad U-Tad de Madrid)."
+  },
+  {
    "titulo": "Festival de Animación ACM SIGGRAPH Bogotá",
    "tipo": "cine",
    "fecha": "2026-11-28",
@@ -55,7 +101,6 @@
    "resumen": "Cortometrajes de animación artística, científica y comercial, efectos especiales y técnicas interactivas de todo el mundo.",
    "afiche": "https://maloka.org/wp-content/uploads/elementor/thumbs/Post-28_11-rwlehkz7jcjgk3s4td0z95mgudbn7bq7ipu1woc0n4.jpg",
    "url": "https://maloka.org/noticias/eventos/%f0%9f%8e%a8-muestra-audiovisual-y-muestra-de-tecnologia-grafica-festival-de-animacion-acm-siggraph-bogota/",
-   "destacado": true,
    "descripcion": "El capítulo bogotano de ACM SIGGRAPH presenta una curaduría internacional con lo más destacado del mundo en cortometrajes de animación artística, científica y comercial, así como avances en efectos especiales y técnicas interactivas."
   },
   {
