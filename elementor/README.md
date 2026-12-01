@@ -100,7 +100,7 @@ Compáralo con https://ydelriov.github.io/Maloka/seleccion/:
 |---|---|
 | Visítanos | Horarios y tarifas `/horarios-y-tarifas/` · Cómo llegar `/como-llegar/` · Servicios `/servicios/` · Accesibilidad `/accesibilidad/` · Experiencias `/experiencias/` · Preguntas frecuentes `/preguntas-frecuentes/` |
 | Agéndate | Programación `/programacion/` |
-| Ven en grupo | Colegios y universidades `/colegios-y-universidades/` · Cumpleaños `/cumpleanos/` · Empresas y eventos `/empresas-y-eventos/` · MPA `/mpa/` · recuadro **Cotiza tu evento** (formulario) |
+| Ven en grupo | Colegios y universidades `/ven-en-grupo/#colegios` · Cumpleaños `/ven-en-grupo/#cumpleanos` · Empresas y eventos `/ven-en-grupo/#empresas` · MPA `/ven-en-grupo/#mpa` · recuadro **Cotiza tu evento** (formulario) |
 | Descubre | Programas y proyectos `/programas-y-proyectos/` · Experiencias `/experiencias/` · Conoce Maloka `/conoce-maloka/` · Recursos educativos `/recursos-educativos/` · Noticias `/noticias/` |
 | Crea con Maloka | Patrocinios y alianzas `/patrocinios-y-alianzas/` · Experiencias museográficas `/experiencias-museograficas/` · Acompañamiento pedagógico `/acompanamiento-pedagogico/` · Investigación y consultoría `/investigacion-y-consultoria/` · Maloka viajera `/maloka-viajera/` |
 
