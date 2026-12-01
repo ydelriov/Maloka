@@ -537,3 +537,17 @@ con el texto (`max(80px, (100% - 1280px) / 2)`) y sin el fondo rosado que les po
 tiene **título**, **descripción**, **texto del botón** y **enlace**. Para cambiar una frase o su botón se edita ese
 ítem. El horario de hoy va en su propio contenedor debajo del banner. Slides usa puntos y se pausa al pasar el mouse
 o al tocarlo (no trae botón de pausa).
+
+## Íconos · el set de trazo de la maqueta
+
+Los JSON traen íconos de Font Awesome (los que Elementor tiene de fábrica), pero en el sitio se ven gruesos y
+rellenos, como emojis, al lado de los de la maqueta. En pruebas.maloka.org se cambiaron por **el mismo set de la
+maqueta** (`src/components/ui/IconSprite.astro`): `elementor/iconos/maloka-*.svg`, 42 íconos.
+
+- Son los trazos de la maqueta (1.75 px, puntas redondeadas) convertidos en contorno relleno con
+  `scripts/iconos-svg.py`. Así Elementor los colorea con el color del widget, igual que a Font Awesome.
+- En Elementor se usan con la opción nativa **Ícono › Subir SVG** y quedan en Medios › carpeta `maloka-iconos`.
+- Equivalencias: ticket → `ticket`, marcador → `pin`, reloj → `clock`, estrella (Experiencias) → `dome`,
+  pastel → `cake`, regalo (Souvenirs) → `heart`, celular → `guide`, flechas `angle/chevron` → `down`/`up`, etc.
+  Los íconos de redes sociales siguen siendo los de Font Awesome Brands, como en la maqueta.
+- Antes del cambio se guardó la versión anterior de cada página en el campo `_maloka_data_antes_iconos`.
