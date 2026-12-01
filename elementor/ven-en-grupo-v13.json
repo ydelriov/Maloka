@@ -5531,7 +5531,7 @@
          "settings": {
           "title": "Cotiza tu evento en Maloka ↗",
           "header_size": "#FFE25C",
-          "title_color": "#231B2B",
+          "title_color": "#FFE25C",
           "link": {
            "url": "https://forms.gle/N3pnMAnyiRcSffWN7",
            "is_external": "on",
@@ -5574,7 +5574,8 @@
            "size": 1.2,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "typography_font_family": "Montserrat",
+          "custom_css": "selector a, selector .elementor-heading-title { color: #FFE25C !important; }\n"
          },
          "elements": []
         },
@@ -6562,7 +6563,8 @@
            "size": 1.6,
            "sizes": []
           },
-          "content_typography_font_family": "Montserrat"
+          "content_typography_font_family": "Montserrat",
+          "custom_css": "selector .elementor-accordion { border-top: 2px solid #231B2B; }\nselector .elementor-accordion .elementor-accordion-item { border: 0 !important; border-bottom: 2px solid #231B2B !important; }\nselector .elementor-accordion .elementor-tab-title, selector .elementor-accordion .elementor-tab-content { border: 0 !important; }\nselector .elementor-accordion .elementor-tab-title:hover { background: #FFE25C; }\nselector .elementor-accordion-icon i { font-size: 16px; }\nselector .elementor-accordion-icon svg { width: 16px; height: 16px; }\nselector .elementor-tab-content p { max-width: 62ch; margin: 0; }\n"
          },
          "elements": []
         }

@@ -622,7 +622,7 @@
         "flex_direction_mobile": "row",
         "flex_align_items_mobile": "center",
         "flex_justify_content_mobile": "flex-start",
-        "flex_wrap_mobile": "nowrap",
+        "flex_wrap_mobile": "wrap",
         "flex_direction_tablet": "row",
         "flex_wrap": "nowrap",
         "flex_align_items": "center",
@@ -697,7 +697,8 @@
            "size": "auto",
            "sizes": []
           },
-          "_flex_size": "none"
+          "_flex_size": "none",
+          "flex_wrap_mobile": "wrap"
          },
          "elements": [
           {
