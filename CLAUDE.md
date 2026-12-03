@@ -25,3 +25,8 @@ Antes del commit, corre `npm run build` para no publicar un sitio roto.
 - Textos en español de Colombia; Design System v3 «Noche y pastel» (`src/styles/noche.css`, README).
 - **La última sección de cada página nunca va en noche (#231B2B):** el footer es noche y se unirían. Usa blanco, hueso o
   un pastel (en la maqueta y en el JSON de Elementor).
+- **Autorizaciones de imagen** (`/autorizaciones/`): formulario con la Autorización única v1.1, copia por correo y búsqueda
+  por reconocimiento facial en el navegador. Modo demo (localStorage) mientras `src/data/autorizaciones.json` no tenga
+  `endpoint`; con la URL `/exec` de Google Apps Script guarda en Sheets y Drive. El backend está en `apps-script/` (guía en
+  `apps-script/LEEME.md`); después de tocar `src/lib/autorizacion-texto.js` o `autorizacion-doc.js`, corre
+  `npm run apps-script`.
