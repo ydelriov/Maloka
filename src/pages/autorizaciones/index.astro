@@ -1,0 +1,383 @@
+---
+/* Demo «Autorizaciones de imagen»: registro con firma y selfie, búsqueda por reconocimiento facial y listado.
+   Todo corre en el navegador (face-api.js, MIT, en /public/autorizaciones). Los datos se guardan en localStorage;
+   en la versión real irían a Google Sheets + Drive con Google Apps Script. */
+import Base from '../../layouts/Base.astro';
+import Logo from '../../components/ui/Logo.astro';
+import '../../styles/noche.css';
+---
+<Base title="Autorizaciones de imagen · Demo · Maloka" description="Demo: registrar autorizaciones de uso de imagen y encontrarlas cargando la foto.">
+  <div class="nn au">
+    <header class="au-top n-noche">
+      <div class="au-wrap au-top-in">
+        <span class="au-marca"><Logo size={40} /><span>Autorizaciones de imagen</span></span>
+        <span class="au-demo">Demo</span>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="au-intro n-noche">
+        <div class="au-wrap">
+          <h1 class="au-h1">¿Esta persona autorizó su foto?</h1>
+          <p class="au-lead">Registra la autorización con firma y selfie. Cuando necesites comprobarla, carga la foto y el sistema reconoce a cada persona y te muestra su autorización.</p>
+          <nav class="au-tabs" role="tablist" aria-label="Secciones">
+            <button class="au-tab" role="tab" id="t-registro" aria-controls="p-registro" aria-selected="true">1 · Registrar autorización</button>
+            <button class="au-tab" role="tab" id="t-buscar" aria-controls="p-buscar" aria-selected="false" tabindex="-1">2 · Buscar por foto</button>
+            <button class="au-tab" role="tab" id="t-lista" aria-controls="p-lista" aria-selected="false" tabindex="-1">3 · Autorizaciones <span class="au-cuenta" data-cuenta>0</span></button>
+          </nav>
+        </div>
+      </section>
+
+      <div class="au-aviso">
+        <div class="au-wrap">
+          <b>Es una demo.</b> Los datos se guardan solo en este navegador. En la versión real se guardan en Google Sheets y Google Drive, y el correo sale de verdad.
+        </div>
+      </div>
+
+      <!-- 1 · REGISTRO -->
+      <section class="au-panel" id="p-registro" role="tabpanel" aria-labelledby="t-registro">
+        <div class="au-wrap">
+          <form class="au-form" id="form-registro" novalidate>
+            <fieldset class="au-bloque">
+              <legend class="au-leg"><span class="au-num">1</span>Tus datos</legend>
+              <div class="au-grid">
+                <label class="au-campo au-campo--ancho">Nombre completo *
+                  <input name="nombre" required autocomplete="name" />
+                </label>
+                <label class="au-campo">Tipo de documento
+                  <select name="tipoDoc"><option>CC</option><option>TI</option><option>CE</option><option>Pasaporte</option><option>PPT</option></select>
+                </label>
+                <label class="au-campo">Número de documento *
+                  <input name="documento" required inputmode="numeric" />
+                </label>
+                <label class="au-campo">Correo electrónico *
+                  <input name="correo" type="email" required autocomplete="email" />
+                </label>
+                <label class="au-campo">Celular
+                  <input name="celular" type="tel" autocomplete="tel" />
+                </label>
+                <label class="au-campo au-campo--ancho">Actividad o evento *
+                  <select name="actividad" required>
+                    <option value="">Elige una opción</option>
+                    <option>Visita a salas</option>
+                    <option>Taller o laboratorio</option>
+                    <option>Grupo escolar</option>
+                    <option>Evento especial</option>
+                    <option>Cine Domo</option>
+                  </select>
+                </label>
+              </div>
+              <label class="au-check"><input type="checkbox" name="menor" data-menor /> La persona fotografiada es menor de 18 años</label>
+              <div class="au-grid au-acudiente" data-acudiente hidden>
+                <p class="au-nota au-campo--ancho">Para menores de edad firma la madre, el padre o el acudiente. Los datos de arriba son los del menor.</p>
+                <label class="au-campo au-campo--ancho">Nombre del acudiente *
+                  <input name="acudiente" />
+                </label>
+                <label class="au-campo">Documento del acudiente *
+                  <input name="docAcudiente" inputmode="numeric" />
+                </label>
+                <label class="au-campo">Parentesco
+                  <select name="parentesco"><option>Madre</option><option>Padre</option><option>Acudiente</option><option>Docente responsable</option></select>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="au-bloque">
+              <legend class="au-leg"><span class="au-num">2</span>¿Dónde podemos usar tus fotos?</legend>
+              <div class="au-usos">
+                <label class="au-check"><input type="checkbox" name="usos" value="Redes sociales" checked /> Redes sociales</label>
+                <label class="au-check"><input type="checkbox" name="usos" value="Sitio web" checked /> Sitio web maloka.org</label>
+                <label class="au-check"><input type="checkbox" name="usos" value="Piezas impresas" /> Piezas impresas</label>
+                <label class="au-check"><input type="checkbox" name="usos" value="Prensa y medios" /> Prensa y medios</label>
+                <label class="au-check"><input type="checkbox" name="usos" value="Material educativo" /> Material educativo</label>
+              </div>
+              <label class="au-campo au-campo--corto">Vigencia
+                <select name="vigencia"><option value="1">1 año</option><option value="2" selected>2 años</option><option value="5">5 años</option></select>
+              </label>
+            </fieldset>
+
+            <fieldset class="au-bloque">
+              <legend class="au-leg"><span class="au-num">3</span>Selfie para encontrarte en las fotos <span class="au-opc">opcional</span></legend>
+              <p class="au-nota">Con la selfie guardamos una «huella facial» (128 números, no la foto completa) para encontrar tu autorización cuando aparezcas en una foto. Puedes registrarte sin selfie.</p>
+              <div class="au-selfie">
+                <div class="au-cam" data-cam>
+                  <video data-video playsinline muted hidden></video>
+                  <img data-selfie-img alt="Tu selfie" hidden />
+                  <div class="au-cam-vacio" data-cam-vacio>
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+                    <span>Sin selfie</span>
+                  </div>
+                </div>
+                <div class="au-selfie-acc">
+                  <button type="button" class="btn btn--secundario btn--sm" data-abrir-cam>Abrir cámara</button>
+                  <button type="button" class="btn btn--primario btn--sm" data-tomar hidden>Tomar foto</button>
+                  <label class="btn btn--tonal btn--sm au-subir">Subir una foto<input type="file" accept="image/*" data-selfie-file /></label>
+                  <button type="button" class="btn btn--enlace" data-quitar-selfie hidden>Quitar selfie</button>
+                  <p class="au-estado" data-selfie-estado role="status"></p>
+                </div>
+              </div>
+              <label class="au-check" data-bio-wrap><input type="checkbox" name="biometrico" data-bio /> Autorizo a Maloka a guardar mi huella facial solo para encontrar esta autorización. Es un dato sensible y puedo pedir que se borre cuando quiera.</label>
+            </fieldset>
+
+            <fieldset class="au-bloque">
+              <legend class="au-leg"><span class="au-num">4</span>Firma</legend>
+              <div class="au-firma-wrap">
+                <canvas class="au-firma" data-firma width="600" height="200" aria-label="Firma con el dedo o el mouse"></canvas>
+                <span class="au-firma-guia">Firma aquí</span>
+              </div>
+              <button type="button" class="btn btn--enlace" data-borrar-firma>Borrar firma</button>
+              <label class="au-check"><input type="checkbox" name="datos" required /> Acepto la política de tratamiento de datos personales de Maloka (Ley 1581 de 2012) y autorizo el uso de mi imagen para los fines que marqué, sin costo y sin fines de lucro.</label>
+            </fieldset>
+
+            <p class="au-error" data-error role="alert" hidden></p>
+            <button type="submit" class="btn btn--destacado btn--lg btn--movil-bloque" data-enviar>Firmar y enviar autorización</button>
+          </form>
+
+          <div class="au-ok" data-ok hidden tabindex="-1">
+            <span class="au-ok-ic" aria-hidden="true">✓</span>
+            <h2 class="au-h2">Autorización registrada</h2>
+            <p>Código de autorización</p>
+            <p class="au-codigo" data-ok-codigo></p>
+            <div class="au-correo">
+              <p class="au-correo-h">Correo enviado <span class="au-opc">simulado en la demo</span></p>
+              <p><b>Para:</b> <span data-ok-correo></span><br /><b>Asunto:</b> Tu autorización de uso de imagen en Maloka · <span data-ok-codigo2></span></p>
+              <p>Hola, <span data-ok-nombre></span>. Gracias por autorizar el uso de tu imagen. Adjuntamos el PDF con lo que autorizaste. Si quieres cambiarlo o retirarlo, responde este correo citando tu código.</p>
+              <p class="au-adjunto">📎 Autorizacion-<span data-ok-codigo3></span>.pdf</p>
+            </div>
+            <div class="au-ok-acc">
+              <button type="button" class="btn btn--primario" data-ok-ver>Ver autorización</button>
+              <button type="button" class="btn btn--secundario" data-ok-otra>Registrar otra persona</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · BUSCAR POR FOTO -->
+      <section class="au-panel" id="p-buscar" role="tabpanel" aria-labelledby="t-buscar" hidden>
+        <div class="au-wrap">
+          <label class="au-drop" data-drop>
+            <input type="file" accept="image/*" data-foto />
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-6 6"/></svg>
+            <b>Carga la foto que quieres revisar</b>
+            <span>Arrástrala aquí o haz clic. La foto no sale de tu computador.</span>
+          </label>
+          <p class="au-estado" data-buscar-estado role="status"></p>
+          <div class="au-resultado" data-resultado hidden>
+            <div class="au-foto-wrap">
+              <div class="au-foto" data-foto-caja><img data-foto-img alt="Foto revisada" /></div>
+              <div class="au-leyenda">
+                <span><i class="au-pt au-pt--ok"></i>Autorizada</span>
+                <span><i class="au-pt au-pt--duda"></i>Posible: confirmar</span>
+                <span><i class="au-pt au-pt--no"></i>Sin autorización</span>
+              </div>
+            </div>
+            <div>
+              <p class="au-resumen" data-resumen></p>
+              <ol class="au-caras" data-caras></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 · LISTADO -->
+      <section class="au-panel" id="p-lista" role="tabpanel" aria-labelledby="t-lista" hidden>
+        <div class="au-wrap">
+          <div class="au-lista-top">
+            <label class="au-campo au-buscar">Buscar por nombre, documento, código o evento
+              <input type="search" data-filtro />
+            </label>
+            <div class="au-lista-acc">
+              <button type="button" class="btn btn--secundario btn--sm" data-csv>Descargar como hoja de cálculo</button>
+              <button type="button" class="btn btn--enlace" data-borrar-todo>Borrar todos los datos de la demo</button>
+            </div>
+          </div>
+          <div class="au-tabla-wrap">
+            <table class="au-tabla">
+              <thead><tr><th>Persona</th><th>Código</th><th>Fecha</th><th>Usos</th><th>Estado</th><th><span class="au-sr">Acciones</span></th></tr></thead>
+              <tbody data-filas></tbody>
+            </table>
+          </div>
+          <p class="au-vacio" data-vacio>Todavía no hay autorizaciones. Registra la primera en la pestaña 1.</p>
+        </div>
+      </section>
+
+      <section class="au-real n-hueso">
+        <div class="au-wrap">
+          <h2 class="au-h2">Cómo sería la versión real</h2>
+          <ul class="au-pasos">
+            <li><b>Google Apps Script</b><span>La misma página, publicada gratis desde la cuenta de Google de Maloka.</span></li>
+            <li><b>Google Sheets</b><span>Una fila por autorización: datos, usos, vigencia, estado y huella facial.</span></li>
+            <li><b>Google Drive</b><span>El PDF firmado de cada autorización, en una carpeta del equipo.</span></li>
+            <li><b>Correo</b><span>Sale solo desde la cuenta de Maloka, con el PDF adjunto.</span></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Comprobante (se ve como modal y se imprime como PDF) -->
+    <dialog class="au-dlg" data-dlg>
+      <div class="au-doc" data-doc></div>
+      <div class="au-dlg-acc">
+        <button type="button" class="btn btn--primario btn--sm" data-imprimir>Guardar como PDF</button>
+        <button type="button" class="btn btn--secundario btn--sm" data-cerrar>Cerrar</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import '../../lib/autorizaciones.js';
+</script>
+
+<style is:global>
+  .au { --au-ok: #0E7A45; --au-duda: #B8860B; --au-no: #C62828; min-height: 100vh; }
+  .au-wrap { width: min(1120px, 100% - 2 * var(--mk-margen)); margin-inline: auto; }
+  .au-top { padding: 16px 0; border-bottom: 1px solid var(--n-linea); }
+  .au-top-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .au-marca { display: inline-flex; align-items: center; gap: 14px; font-weight: 700; font-size: 18px; }
+  .au-demo { padding: 4px 12px; background: var(--n-amarillo); color: var(--n-noche); font-weight: 700; font-size: 14px; }
+
+  .au-intro { padding: 56px 0 0; }
+  .au-h1 { margin: 0; font-size: var(--n-display); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; max-width: 14ch; }
+  .au-lead { margin: 20px 0 0; font-size: var(--n-lead); line-height: 1.55; color: var(--n-texto2-osc); max-width: 640px; }
+  .au-tabs { display: flex; gap: 4px; margin-top: 40px; overflow-x: auto; }
+  .au-tab { flex: none; min-height: 56px; padding: 0 20px; border: 0; background: transparent; color: #fff; font: 600 16px var(--mk-fuente); cursor: pointer; }
+  .au-tab[aria-selected="true"] { background: #fff; color: var(--n-noche); font-weight: 700; }
+  .au-tab:not([aria-selected="true"]):hover { background: var(--n-carbon); }
+  .au-cuenta { display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-left: 6px; padding: 0 6px; background: var(--n-lavanda); color: var(--n-noche); font-size: 13px; font-weight: 700; }
+
+  .au-aviso { background: var(--n-amarillo); padding: 12px 0; font-size: 15px; }
+  .au-panel { background: #fff; padding: 48px 0 80px; }
+
+  .au-form { display: grid; gap: 24px; max-width: 820px; }
+  .au-bloque { margin: 0; padding: 28px; border: 2px solid var(--n-noche); display: grid; gap: 16px; min-width: 0; }
+  .au-leg { display: flex; align-items: center; gap: 12px; padding: 0 8px; margin-left: -8px; font-size: var(--n-sub); font-weight: 700; }
+  .au-num { display: inline-grid; place-items: center; width: 36px; height: 36px; background: var(--n-lavanda); font-size: 18px; }
+  .au-opc { padding: 2px 8px; background: var(--mk-hueso); font-size: 13px; font-weight: 600; color: var(--n-texto2); }
+  .au-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .au-campo { display: grid; gap: 6px; font-size: 14px; font-weight: 700; }
+  .au-campo--ancho { grid-column: 1 / -1; }
+  .au-campo--corto { max-width: 220px; }
+  .au-campo input, .au-campo select { height: 48px; padding: 0 12px; border: 1.5px solid var(--mk-neutro-500); border-radius: 0; background: #fff; font: 400 16px var(--mk-fuente); color: var(--n-noche); }
+  .au-campo input:focus, .au-campo select:focus { outline: var(--mk-foco); outline-offset: 0; border-color: var(--n-noche); }
+  .au-campo input[aria-invalid="true"] { border-color: var(--au-no); }
+  .au-check { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; cursor: pointer; }
+  .au-check input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--n-lavanda-osc); }
+  .au-usos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+  .au-nota { margin: 0; font-size: 14px; line-height: 1.5; color: var(--n-texto2); }
+  .au-acudiente { padding: 16px; background: var(--mk-hueso); }
+
+  .au-selfie { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .au-cam { position: relative; width: 200px; aspect-ratio: 1; background: var(--mk-hueso); overflow: hidden; }
+  .au-cam video, .au-cam img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .au-cam video { transform: scaleX(-1); }
+  .au-cam-vacio { display: grid; place-items: center; align-content: center; gap: 6px; height: 100%; color: var(--n-texto2); font-size: 14px; }
+  .au-selfie-acc { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; flex: 1; min-width: 220px; }
+  .au-subir input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .au-subir:focus-within { outline: var(--mk-foco); }
+  .au-estado { margin: 0; min-height: 1.4em; font-size: 14px; font-weight: 600; }
+  .au-estado.is-ok { color: var(--au-ok); } .au-estado.is-mal { color: var(--au-no); }
+
+  .au-firma-wrap { position: relative; }
+  .au-firma { display: block; width: 100%; max-width: 600px; aspect-ratio: 3 / 1; background: var(--mk-hueso); border-bottom: 2px solid var(--n-noche); touch-action: none; cursor: crosshair; }
+  .au-firma-guia { position: absolute; left: 16px; bottom: 10px; font-size: 13px; color: var(--n-texto2); pointer-events: none; }
+  .au-error { margin: 0; padding: 12px 16px; background: var(--mk-salmon-50); color: var(--mk-salmon-900); font-weight: 600; }
+
+  .au-ok { max-width: 640px; display: grid; gap: 8px; justify-items: start; }
+  .au-ok:focus { outline: none; }
+  .au-ok-ic { display: grid; place-items: center; width: 56px; height: 56px; background: var(--n-menta); font-size: 28px; font-weight: 700; }
+  .au-h2 { margin: 8px 0 0; font-size: var(--n-titulo); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; }
+  .au-codigo { margin: 0; font-size: var(--n-dato); font-weight: 700; letter-spacing: .02em; }
+  .au-correo { width: 100%; margin-top: 16px; padding: 20px 24px; background: var(--mk-hueso); font-size: 15px; line-height: 1.5; }
+  .au-correo p { margin: 0 0 10px; }
+  .au-correo-h { display: flex; gap: 10px; align-items: center; font-weight: 700; }
+  .au-adjunto { font-weight: 600; }
+  .au-ok-acc { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+
+  .au-drop { display: grid; justify-items: center; gap: 8px; padding: 48px 24px; border: 2px dashed var(--n-noche); background: var(--mk-hueso); text-align: center; cursor: pointer; }
+  .au-drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .au-drop b { font-size: var(--n-sub); }
+  .au-drop.is-sobre, .au-drop:hover { background: var(--n-lavanda); }
+  .au-drop:focus-within { outline: var(--mk-foco); }
+  .au-resultado { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; margin-top: 24px; align-items: start; }
+  .au-foto { position: relative; }
+  .au-foto img { display: block; width: 100%; height: auto; }
+  .au-caja { position: absolute; border: 3px solid var(--c); }
+  .au-caja b { position: absolute; left: -3px; top: -3px; transform: translateY(-100%); padding: 2px 8px; background: var(--c); color: #fff; font-size: 14px; }
+  .au-leyenda { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; font-size: 14px; }
+  .au-leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+  .au-pt { width: 14px; height: 14px; background: var(--c); }
+  .au-pt--ok, .au-cara--ok, .au-caja--ok { --c: var(--au-ok); }
+  .au-pt--duda, .au-cara--duda, .au-caja--duda { --c: var(--au-duda); }
+  .au-pt--no, .au-cara--no, .au-caja--no { --c: var(--au-no); }
+  .au-resumen { margin: 0 0 16px; font-size: 18px; font-weight: 700; }
+  .au-caras { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .au-cara { display: grid; grid-template-columns: auto auto 1fr; gap: 12px; padding: 14px; border-left: 6px solid var(--c); background: var(--mk-hueso); }
+  .au-cara img { width: 64px; height: 64px; object-fit: cover; background: #ddd; }
+  .au-cara-n { display: grid; place-items: center; width: 28px; height: 28px; background: var(--c); color: #fff; font-weight: 700; font-size: 14px; }
+  .au-cara-fotos { display: flex; gap: 4px; }
+  .au-cara h3 { margin: 0; font-size: 17px; }
+  .au-cara p { margin: 2px 0 0; font-size: 14px; line-height: 1.45; color: var(--n-texto2); }
+  .au-cara .au-cara-est { color: var(--c); font-weight: 700; }
+  .au-cara .btn { margin-top: 4px; }
+
+  .au-lista-top { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: flex-end; justify-content: space-between; margin-bottom: 24px; }
+  .au-buscar { flex: 1; min-width: 260px; max-width: 480px; }
+  .au-lista-acc { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+  .au-tabla-wrap { overflow-x: auto; }
+  .au-tabla { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .au-tabla th { text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--n-noche); font-size: 13px; }
+  .au-tabla td:nth-child(2) { white-space: nowrap; }
+  .au-tabla td { padding: 12px; border-bottom: 1px solid var(--mk-neutro-300); vertical-align: middle; }
+  .au-persona { display: flex; align-items: center; gap: 12px; min-width: 220px; }
+  .au-persona img, .au-persona .au-sin { width: 44px; height: 44px; object-fit: cover; flex: none; background: var(--mk-hueso); }
+  .au-persona small { display: block; color: var(--n-texto2); }
+  .au-est { display: inline-block; padding: 3px 10px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .au-est--vigente { background: var(--n-menta); } .au-est--revocada { background: var(--n-salmon); } .au-est--vencida { background: var(--mk-neutro-300); }
+  .au-acc { display: flex; gap: 14px; white-space: nowrap; }
+  .au-acc button { border: 0; background: none; padding: 4px 0; font: 700 14px var(--mk-fuente); color: var(--n-lavanda-osc); cursor: pointer; text-decoration: underline; }
+  .au-vacio { padding: 32px 0; color: var(--n-texto2); }
+  .au-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+  .au-real { padding: 64px 0 80px; }
+  .au-pasos { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .au-pasos li { display: grid; gap: 6px; padding: 20px; background: #fff; border-top: 6px solid var(--n-lavanda); font-size: 15px; line-height: 1.45; }
+  .au-pasos li:nth-child(2) { border-color: var(--n-menta); } .au-pasos li:nth-child(3) { border-color: var(--n-cielo); } .au-pasos li:nth-child(4) { border-color: var(--n-salmon); }
+  .au-pasos b { font-size: 17px; }
+
+  .au-dlg { width: min(760px, 100% - 32px); max-height: calc(100vh - 32px); padding: 0; border: 0; }
+  .au-dlg::backdrop { background: rgba(35, 27, 43, .7); }
+  .au-dlg-acc { position: sticky; bottom: 0; display: flex; gap: 12px; justify-content: flex-end; padding: 16px 24px; background: var(--mk-hueso); }
+  .au-doc { padding: 40px; font-size: 14px; line-height: 1.55; color: var(--n-noche); }
+  .au-doc h2 { margin: 0 0 4px; font-size: 22px; }
+  .au-doc-cab { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; padding-bottom: 16px; border-bottom: 2px solid var(--n-noche); margin-bottom: 20px; }
+  .au-doc-cod { font-size: 20px; font-weight: 700; text-align: right; }
+  .au-doc dl { display: grid; grid-template-columns: 180px 1fr; gap: 6px 16px; margin: 0 0 20px; }
+  .au-doc dt { font-weight: 700; }
+  .au-doc dd { margin: 0; }
+  .au-doc-firma { display: flex; gap: 32px; align-items: flex-end; flex-wrap: wrap; margin-top: 24px; }
+  .au-doc-firma img { display: block; width: 260px; border-bottom: 1.5px solid var(--n-noche); }
+  .au-doc-firma .au-doc-selfie { width: 96px; height: 96px; object-fit: cover; border: 0; }
+  .au-doc-pie { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--mk-neutro-300); font-size: 12px; color: var(--n-texto2); word-break: break-all; }
+  .au-doc-revocada { padding: 10px 14px; margin-bottom: 16px; background: var(--n-salmon); font-weight: 700; }
+
+  @media (max-width: 900px) {
+    .au-resultado { grid-template-columns: 1fr; }
+    .au-pasos { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .au-grid, .au-usos, .au-pasos { grid-template-columns: 1fr; }
+    .au-bloque { padding: 20px 16px; }
+    .au-doc { padding: 24px 16px; }
+    .au-doc dl { grid-template-columns: 1fr; gap: 0; }
+    .au-doc dd { margin-bottom: 8px; }
+    .au-tab { padding: 0 14px; font-size: 15px; }
+  }
+
+  @media print {
+    body * { visibility: hidden; }
+    .au-dlg, .au-dlg .au-doc, .au-dlg .au-doc * { visibility: visible; }
+    .au-dlg { position: absolute; inset: 0; width: 100%; max-height: none; }
+    .au-dlg-acc { display: none; }
+  }
+</style>
