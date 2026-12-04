@@ -1,0 +1,12 @@
+---
+/* Solo para `npm run apps-script`: renderiza la app en modo «google» para empaquetarla en apps-script/App.html.
+   Sin APPS_SCRIPT=1 no genera ninguna página, así que nunca se publica en GitHub Pages. */
+import Base from '../../layouts/Base.astro';
+import App from '../../components/autorizaciones/App.astro';
+export function getStaticPaths() {
+  return process.env.APPS_SCRIPT === '1' ? [{ params: { app: 'google' } }] : [];
+}
+---
+<Base title="Autorizaciones de imagen · Maloka" description="Autorizaciones de imagen de Maloka.">
+  <App modo="google" />
+</Base>

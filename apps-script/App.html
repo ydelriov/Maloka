@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<!--
+   ARCHIVO GENERADO con `npm run apps-script` desde src/components/autorizaciones/App.astro, src/lib/autorizaciones.js y src/lib/caras.js.
+   No lo edites aquí: cambia esos archivos y vuelve a generarlo.
+
+  Autorizaciones de imagen · Maloka. Va en el proyecto de Apps Script como archivo HTML «App».
+-->
+<html lang="es-CO">
+<head>
+  <base target="_top">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+  <style>
+:root{--mk-violeta-50:#f5f0fa;--mk-violeta-100:#ebe1f4;--mk-violeta-200:#d6c4e8;--mk-violeta-300:#b897d6;--mk-violeta-400:#8e62b8;--mk-violeta-500:#642d90;--mk-violeta-600:#55267c;--mk-violeta-700:#472066;--mk-violeta-800:#341749;--mk-violeta-900:#1f0e2c;--mk-neutro-50:#fbf9fd;--mk-neutro-100:#f5f2f8;--mk-neutro-200:#ece6f2;--mk-neutro-300:#d9d2e1;--mk-neutro-400:#b5adbf;--mk-neutro-500:#8c8496;--mk-neutro-600:#5b5366;--mk-neutro-700:#3d3447;--mk-neutro-800:#2a2133;--mk-neutro-900:#1f1428;--mk-amarillo-500:#ffe200;--n-noche:#231b2b;--n-carbon:#3a3242;--n-linea:#4f4955;--n-texto2:#4f4955;--n-texto2-osc:#d9d3e0;--n-amarillo:#ffe25c;--n-salmon:#f4a39a;--n-lavanda:#b4a5f5;--n-lavanda-osc:#6b5bd6;--n-menta:#9fe8c8;--n-cielo:#9ccbf2;--mk-hueso:#f4f1ec;--mk-amar-300:#ffed81;--mk-lavanda-300:#b39dff;--mk-cyan-300:#96fff0;--mk-cyan-100:#d1fff8;--mk-azul-200:#99c0ff;--mk-salmon-300:#ff9b94;--mk-verde-300:#96ffaa;--mk-azul-50:#e1ecfe;--mk-azul-500:#006cff;--mk-azul-700:#0048b0;--mk-azul-900:#002563;--mk-lavanda-50:#edeaff;--mk-lavanda-500:#915fff;--mk-lavanda-700:#6137b4;--mk-lavanda-900:#311b5e;--mk-verde-50:#e8feeb;--mk-verde-600:#00d45b;--mk-verde-800:#036d2c;--mk-verde-900:#004117;--mk-amar-50:#fcf9e5;--mk-amar-600:#d3bb03;--mk-amar-900:#3f3700;--mk-cyan-50:#e9fdfa;--mk-cyan-500:#00ffea;--mk-cyan-600:#0ad3c2;--mk-cyan-900:#00403a;--mk-salmon-50:#ffeae8;--mk-salmon-500:#ff5252;--mk-salmon-900:#570e11;--mk-texto:#1f1428;--mk-texto-2:#5b5366;--mk-texto-3:#8c8496;--mk-borde:#ece6f2;--mk-fondo:#fff;--mk-fondo-alt:#fbf9fd;--mk-fondo-tonal:#f5f0fa;--mk-enlace:#642d90;--mk-oscuro:#140a1f;--mk-oscuro-superficie:#22132f;--mk-oscuro-linea:#3a2550;--mk-oscuro-texto:#cfc4db;--mk-oscuro-texto-3:#b2a4c2;--mk-footer:#1f0e2c;--mk-exito:#0f7b4b;--mk-exito-fondo:#e3f7ec;--mk-atencion:#8a6a00;--mk-atencion-fondo:#fff7c2;--mk-info:#1f5fd1;--mk-info-fondo:#e8f0ff;--mk-error:#c0352b;--mk-error-fondo:#fdecea;--mk-hero-fondo:#141e27;--mk-velo:#140a1f99;--mk-fuente:"Montserrat", Arial, sans-serif;--mk-display:clamp(2.375rem, 1.771rem + 2.476vw, 4rem);--mk-h1:clamp(2.125rem, 1.707rem + 1.714vw, 3.25rem);--mk-h2:clamp(1.75rem, 1.471rem + 1.143vw, 2.5rem);--mk-h3:clamp(1.3125rem, 1.15rem + .667vw, 1.75rem);--mk-h4:clamp(1.125rem, 1.032rem + .381vw, 1.375rem);--mk-h5:clamp(1rem, .954rem + .19vw, 1.125rem);--mk-lead:clamp(1.125rem, 1.079rem + .19vw, 1.25rem);--mk-body:1rem;--mk-small:.875rem;--mk-caption:.75rem;--mk-r-12:12px;--mk-r-14:14px;--mk-r-20:20px;--mk-r-28:28px;--mk-r-40:40px;--mk-r-pill:999px;--mk-arco:999px 999px 0 0;--mk-sp-1:4px;--mk-sp-2:8px;--mk-sp-3:12px;--mk-sp-4:16px;--mk-sp-5:20px;--mk-sp-6:24px;--mk-sp-8:32px;--mk-sp-10:40px;--mk-sp-12:48px;--mk-sp-14:56px;--mk-sp-16:64px;--mk-seccion:clamp(3.5rem, 2.2rem + 5.333vw, 7rem);--mk-contenedor:1280px;--mk-margen:clamp(1rem, -.4875rem + 6.095vw, 5rem);--mk-sombra-1:0 1px 2px #1f0e2c0f, 0 1px 3px #1f0e2c0d;--mk-sombra-2:0 2px 6px #1f0e2c0f, 0 10px 20px -10px #1f0e2c24;--mk-sombra-3:0 4px 12px #1f0e2c14, 0 20px 36px -14px #1f0e2c2e;--mk-sombra-4:0 8px 24px #1f0e2c1a, 0 36px 64px -18px #1f0e2c42;--mk-foco:3px solid #b897d6;--mk-foco-oscuro:3px solid #fff;--mk-t-rapida:.15s;--mk-t:.3s;--mk-ease:cubic-bezier(.2, .7, .2, 1)}*,:before,:after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:104px}body{font-family:var(--mk-fuente);font-size:var(--mk-body);color:var(--mk-texto);background:var(--mk-fondo);-webkit-font-smoothing:antialiased;margin:0;line-height:1.6;overflow-x:hidden}img,svg,video{max-width:100%;display:block}p{margin:0}ul,ol{margin:0;padding:0;list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}h1,h2,h3,h4,h5{text-wrap:balance;margin:0}[hidden]{display:none!important}:focus-visible{outline:var(--mk-foco);outline-offset:3px}.mk-oscuro :focus-visible,.mk-sobre-foto :focus-visible{outline:var(--mk-foco-oscuro)}.sr-only{clip:rect(0 0 0 0);white-space:nowrap;border:0;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;position:absolute!important}.mk-saltar{z-index:300;background:var(--mk-violeta-700);color:#fff;border-radius:var(--mk-r-pill);padding:12px 20px;font-weight:700;position:absolute;top:-100px;left:16px}.mk-saltar:focus{top:12px}.mk-w{width:100%;max-width:calc(var(--mk-contenedor) + 2 * var(--mk-margen));padding-inline:var(--mk-margen);margin-inline:auto}.mk-seccion{padding-top:var(--mk-seccion)}.t-display{font-size:var(--mk-display);letter-spacing:-.025em;font-weight:700;line-height:1.08}.t-h1{font-size:var(--mk-h1);letter-spacing:-.02em;font-weight:700;line-height:1.1}.t-h2{font-size:var(--mk-h2);letter-spacing:-.015em;font-weight:700;line-height:1.15}.t-h3{font-size:var(--mk-h3);font-weight:600;line-height:1.25}.t-h4{font-size:var(--mk-h4);font-weight:600;line-height:1.3}.t-h5{font-size:var(--mk-h5);font-weight:600;line-height:1.35}.t-lead{font-size:var(--mk-lead);color:var(--mk-texto-2);max-width:680px;line-height:1.5}.t-small{font-size:var(--mk-small)}.t-caption{font-size:var(--mk-caption);font-weight:600}.t-muted{color:var(--mk-texto-2)}.t-eyebrow{font-size:var(--mk-small);color:var(--mk-violeta-500);font-weight:600}.t-num{font-variant-numeric:tabular-nums}.mk-ic{fill:none;stroke:currentColor;stroke-width:1.75px;stroke-linecap:round;stroke-linejoin:round;flex:none;width:24px;height:24px}.mk-ic--20{width:20px;height:20px}.mk-ic--18{width:18px;height:18px}.mk-ic--28{width:28px;height:28px}.mk-ib{background:var(--mk-fondo-tonal);width:52px;height:52px;color:var(--mk-violeta-700);border-radius:16px;flex:none;place-items:center;display:grid}.mk-enlace{color:var(--mk-enlace);align-items:center;gap:6px;min-height:32px;font-weight:700;display:inline-flex}.mk-enlace .mk-ic{transition:transform var(--mk-t-rapida) var(--mk-ease)}a:hover .mk-enlace .mk-ic,.mk-enlace:hover .mk-ic{transform:translate(4px)}.mk-tarjeta{border:1px solid var(--mk-borde);border-radius:var(--mk-r-28);background:#fff}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}@media (width<=767px){.mk-carrusel{scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--mk-margen));padding-inline:var(--mk-margen);scroll-padding-inline:var(--mk-margen);scrollbar-width:none;padding-bottom:8px;overflow-x:auto;gap:16px!important;display:flex!important}.mk-carrusel::-webkit-scrollbar{display:none}.mk-carrusel>*{scroll-snap-align:start;flex:0 0 82%}}.btn{--h:52px;height:var(--h);border-radius:var(--mk-r-pill);min-width:44px;font-family:var(--mk-fuente);white-space:nowrap;cursor:pointer;transition:background-color var(--mk-t-rapida) var(--mk-ease), color var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida) var(--mk-ease);border:0;justify-content:center;align-items:center;gap:8px;padding:0 24px;font-size:16px;font-weight:700;line-height:1;text-decoration:none;display:inline-flex;position:relative}.btn--sm{--h:44px;padding:0 20px;font-size:15px}.btn--lg{--h:58px;padding:0 30px;font-size:17px}.btn--icono{width:var(--h);padding:0}.btn--bloque{width:100%}.btn .mk-ic{width:20px;height:20px}.btn--destacado{background:var(--mk-amarillo-500);color:var(--mk-violeta-900)}.btn--destacado:hover{background:#d3bb03}.btn--destacado:active{background:#9b8907}.btn--primario{background:var(--mk-violeta-700);color:#fff}.btn--primario:hover{background:var(--mk-violeta-800)}.btn--primario:active{background:var(--mk-violeta-900)}.btn--secundario{color:var(--mk-violeta-700);box-shadow:inset 0 0 0 1.5px var(--mk-violeta-700);background:#fff}.btn--secundario:hover{background:var(--mk-violeta-50)}.btn--secundario:active{background:var(--mk-violeta-100)}.btn--tonal{background:var(--mk-violeta-50);color:var(--mk-violeta-700)}.btn--tonal:hover{background:var(--mk-violeta-100)}.btn--tonal:active{background:var(--mk-violeta-200)}.btn--tonal[aria-pressed=true],.btn--tonal[aria-selected=true]{background:var(--mk-violeta-700);color:#fff}.btn--azul{background:var(--mk-azul-500);color:#fff}.btn--azul:hover{background:var(--mk-azul-700)}.btn--azul:active{background:var(--mk-azul-900)}.btn--invertido{color:#fff;background:0 0;box-shadow:inset 0 0 0 1.5px #fff}.btn--invertido:hover{background:#ffffff1f}.btn--invertido:active{background:#fff3}.btn--invertido:focus-visible{outline:var(--mk-foco-oscuro)}.btn--enlace{--h:32px;color:var(--mk-enlace);background:0 0;padding:0}.btn--enlace .mk-ic{transition:transform var(--mk-t-rapida) var(--mk-ease)}.btn--enlace:hover .mk-ic{transform:translate(4px)}.btn:disabled,.btn[aria-disabled=true]{background:var(--mk-borde);color:var(--mk-texto-3);box-shadow:none;cursor:not-allowed}@media (width<=767px){.btn--movil-bloque{width:100%}}.vs[data-astro-cid-x7ruzbcx]{z-index:150;border-radius:var(--mk-r-pill);background:var(--mk-neutro-900);box-shadow:var(--mk-sombra-3);scrollbar-width:none;gap:4px;max-width:calc(100vw - 32px);padding:4px;font-size:13px;font-weight:700;display:flex;position:fixed;bottom:16px;left:16px;overflow-x:auto}.vs[data-astro-cid-x7ruzbcx]::-webkit-scrollbar{display:none}.vs[data-astro-cid-x7ruzbcx] a[data-astro-cid-x7ruzbcx]{border-radius:var(--mk-r-pill);color:#fff;flex:none;place-items:center;min-width:44px;height:36px;padding:0 12px;display:inline-grid}.vs[data-astro-cid-x7ruzbcx] a[data-astro-cid-x7ruzbcx]:hover{background:var(--mk-neutro-700)}.vs[data-astro-cid-x7ruzbcx] a[data-astro-cid-x7ruzbcx][aria-current=page]{color:var(--mk-neutro-900);background:#fff}.vs[data-astro-cid-x7ruzbcx] a[data-astro-cid-x7ruzbcx]:focus-visible{outline:var(--mk-foco-oscuro);outline-offset:2px}@media (width<=767px){.vs[data-astro-cid-x7ruzbcx]{bottom:12px;left:50%;transform:translate(-50%)}}
+
+.nn{--n-display:64px;--n-titulo:40px;--n-dato:36px;--n-sub:24px;--n-lead:18px;--mk-seccion:96px;--mk-margen:80px;--mk-foco:3px solid var(--n-lavanda-osc);background:var(--mk-hueso);color:var(--n-noche)}@media (width<=1024px){.nn{--n-display:48px;--n-titulo:34px;--n-dato:30px;--n-sub:22px;--mk-seccion:80px;--mk-margen:40px}}@media (width<=767px){.nn{--n-display:38px;--n-titulo:28px;--n-dato:26px;--n-sub:20px;--n-lead:16px;--mk-seccion:64px;--mk-margen:16px}}.nn img,.nn picture{border-radius:0}.n-noche{background:var(--n-noche);color:#fff}.n-noche :focus-visible{outline:3px solid var(--n-lavanda)}.n-hueso{background:var(--mk-hueso);color:var(--n-noche)}.n-blanco{color:var(--n-noche);background:#fff}.n-sec{padding-block:var(--mk-seccion)}.n-titulo{font-size:var(--n-titulo);letter-spacing:-.015em;margin:0;font-weight:700;line-height:1.1}.n-display{font-size:var(--n-display);letter-spacing:-.025em;margin:0;font-weight:700;line-height:1.05}.n-ante{color:var(--n-lavanda-osc);font-size:18px;font-weight:600}.n-noche .n-ante{color:var(--n-lavanda)}.n-lead{font-size:var(--n-lead);color:var(--n-texto2);max-width:620px;line-height:1.55}.n-noche .n-lead{color:var(--n-texto2-osc)}.n-head{flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;margin-bottom:40px;display:flex}.n-head>div{gap:10px;display:grid}.n-a{min-height:32px;color:inherit;border-bottom:2px solid;align-self:flex-start;align-items:center;gap:8px;padding-bottom:2px;font-weight:700;display:inline-flex}.n-a .mk-ic{transition:transform var(--mk-t-rapida) var(--mk-ease)}.n-a:hover .mk-ic{transform:translate(4px)}.n-b{font-size:var(--n-sub);color:inherit;border-bottom:3px solid;align-items:center;gap:14px;padding-bottom:4px;font-weight:700;line-height:1.2;display:inline-flex}.n-b .mk-ic{width:28px;height:28px;transition:transform var(--mk-t-rapida) var(--mk-ease)}.n-b:hover .mk-ic{transform:translate(6px)}.n-tag{height:30px;color:var(--n-noche);white-space:nowrap;place-self:flex-start start;align-items:center;padding:0 12px;font-size:14px;font-weight:700;display:inline-flex}.n-tag--cielo{background:var(--n-cielo)}.n-tag--lavanda{background:var(--n-lavanda)}.n-tag--menta{background:var(--n-menta)}.n-tag--salmon{background:var(--n-salmon)}.n-tag--amarillo{background:var(--n-amarillo)}.n-tag--blanco{background:#fff}.n-ej{color:var(--mk-atencion);background:var(--mk-atencion-fondo);margin-top:16px;padding:3px 10px;font-size:12px;font-weight:700;display:inline-block}.n-foto{background:var(--n-carbon);display:block;position:relative;overflow:hidden}.n-foto picture,.n-foto img{object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.n-zoom img{transition:transform .6s var(--mk-ease)}a:hover .n-zoom img{transform:scale(1.05)}.n-js [data-rv]{opacity:0;transition:opacity .7s var(--mk-ease), transform .7s var(--mk-ease);transition-delay:calc(var(--d,0) * 90ms);transform:translateY(28px)}.n-js [data-rv].is-in{opacity:1;transform:none}.n-js [data-rv=barrido]{opacity:1;clip-path:inset(0 100% 0 0);transition:clip-path .9s var(--mk-ease);transform:none}.n-js [data-rv=barrido].is-in{clip-path:inset(0)}@media (prefers-reduced-motion:reduce){.n-js [data-rv],.n-js [data-rv=barrido]{opacity:1;clip-path:none;transition:none;transform:none}a:hover .n-zoom img,.n-a:hover .mk-ic,.n-b:hover .mk-ic{transform:none}}.nn [hidden]{display:none!important}
+
+.au{--au-ok:#0e7a45;--au-duda:#b8860b;--au-no:#c62828;min-height:100vh}.au-wrap{width:min(1120px, 100% - 2 * var(--mk-margen));margin-inline:auto}.au-top{border-bottom:1px solid var(--n-linea);padding:16px 0}.au-top-in{justify-content:space-between;align-items:center;gap:16px;display:flex}.au-marca{align-items:center;gap:14px;font-size:18px;font-weight:700;display:inline-flex}.au-usuario{color:var(--n-texto2-osc);text-align:right;font-size:14px}.au-usuario a{color:#fff;font-weight:700}.au-demo{background:var(--n-amarillo);color:var(--n-noche);padding:4px 12px;font-size:14px;font-weight:700}.au-intro{padding:56px 0 0}.au-h1{font-size:var(--n-display);letter-spacing:-.025em;max-width:14ch;margin:0;font-weight:700;line-height:1.05}.au-lead{font-size:var(--n-lead);color:var(--n-texto2-osc);max-width:640px;margin:20px 0 0;line-height:1.55}.au-tabs{gap:4px;margin-top:40px;display:flex;overflow-x:auto}.au-tab{color:#fff;min-height:56px;font:600 16px var(--mk-fuente);cursor:pointer;background:0 0;border:0;flex:none;padding:0 20px}.au-tab[aria-selected=true]{color:var(--n-noche);background:#fff;font-weight:700}.au-tab:not([aria-selected=true]):hover{background:var(--n-carbon)}.au-cuenta{background:var(--n-lavanda);min-width:24px;height:24px;color:var(--n-noche);place-items:center;margin-left:6px;padding:0 6px;font-size:13px;font-weight:700;display:inline-grid}.au-aviso{background:var(--n-amarillo);padding:12px 0;font-size:15px}.au-panel{background:#fff;padding:48px 0 80px}.au-form{gap:24px;max-width:820px;display:grid}.au-bloque{border:2px solid var(--n-noche);grid-template-columns:minmax(0,1fr);gap:16px;min-width:0;margin:0;padding:28px;display:grid}.au-leg{font-size:var(--n-sub);align-items:center;gap:12px;margin-left:-8px;padding:0 8px;font-weight:700;display:flex}.au-num{background:var(--n-lavanda);place-items:center;width:36px;height:36px;font-size:18px;display:inline-grid}.au-opc{background:var(--mk-hueso);color:var(--n-texto2);padding:2px 8px;font-size:13px;font-weight:600}.au-grid{grid-template-columns:1fr 1fr;gap:16px;display:grid}.au-campo{gap:6px;font-size:14px;font-weight:700;display:grid}.au-campo--ancho{grid-column:1/-1}.au-campo--corto{max-width:220px}.au-campo input,.au-campo select{border:1.5px solid var(--mk-neutro-500);height:48px;font:400 16px var(--mk-fuente);color:var(--n-noche);background:#fff;border-radius:0;padding:0 12px}.au-campo input:focus,.au-campo select:focus{outline:var(--mk-foco);outline-offset:0;border-color:var(--n-noche)}.au-campo input[aria-invalid=true]{border-color:var(--au-no)}.au-check{cursor:pointer;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45;display:flex}.au-check input{width:20px;height:20px;accent-color:var(--n-lavanda-osc);flex:none;margin:1px 0 0}.au-usos{grid-template-columns:1fr 1fr;gap:10px 16px;display:grid}.au-nota{color:var(--n-texto2);margin:0;font-size:14px;line-height:1.5}.au-acudiente{background:var(--mk-hueso);padding:16px}.au-subir input{opacity:0;width:1px;height:1px;position:absolute}.au-subir:focus-within{outline:var(--mk-foco)}.au-estado{min-height:1.4em;margin:0;font-size:14px;font-weight:600}.au-estado.is-ok{color:var(--au-ok)}.au-estado.is-mal{color:var(--au-no)}.au-firma-wrap{position:relative}.au-firma{aspect-ratio:3;background:var(--mk-hueso);border-bottom:2px solid var(--n-noche);touch-action:none;cursor:crosshair;width:100%;max-width:600px;display:block}.au-firma-guia{color:var(--n-texto2);pointer-events:none;font-size:13px;position:absolute;bottom:10px;left:16px}.au-error{background:var(--mk-salmon-50);color:var(--mk-salmon-900);margin:0;padding:12px 16px;font-weight:600}.au-ok{justify-items:start;gap:8px;max-width:640px;display:grid}.au-ok:focus{outline:none}.au-ok-ic{background:var(--n-menta);place-items:center;width:56px;height:56px;font-size:28px;font-weight:700;display:grid}.au-h2{font-size:var(--n-titulo);letter-spacing:-.015em;margin:8px 0 0;font-weight:700;line-height:1.1}.au-codigo{font-size:var(--n-dato);letter-spacing:.02em;margin:0;font-weight:700}.au-correo-h{align-items:center;gap:10px;font-weight:700;display:flex}.au-ok-acc{flex-wrap:wrap;gap:12px;margin-top:16px;display:flex}.au-drop{border:2px dashed var(--n-noche);background:var(--mk-hueso);text-align:center;cursor:pointer;justify-items:center;gap:8px;padding:48px 24px;display:grid}.au-drop input{opacity:0;width:1px;height:1px;position:absolute}.au-drop b{font-size:var(--n-sub)}.au-drop.is-sobre,.au-drop:hover{background:var(--n-lavanda)}.au-drop:focus-within{outline:var(--mk-foco)}.au-resultado{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:start;gap:32px;margin-top:24px;display:grid}.au-foto{position:relative}.au-foto img{width:100%;height:auto;display:block}.au-caja{border:3px solid var(--c);position:absolute}.au-caja b{background:var(--c);color:#fff;padding:2px 8px;font-size:14px;position:absolute;top:-3px;left:-3px;transform:translateY(-100%)}.au-leyenda{flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:14px;display:flex}.au-leyenda span{align-items:center;gap:6px;display:inline-flex}.au-pt{background:var(--c);width:14px;height:14px}.au-pt--ok,.au-cara--ok,.au-caja--ok{--c:var(--au-ok)}.au-pt--duda,.au-cara--duda,.au-caja--duda{--c:var(--au-duda)}.au-pt--no,.au-cara--no,.au-caja--no{--c:var(--au-no)}.au-resumen{margin:0 0 16px;font-size:18px;font-weight:700}.au-caras{gap:12px;margin:0;padding:0;list-style:none;display:grid}.au-cara{border-left:6px solid var(--c);background:var(--mk-hueso);grid-template-columns:auto auto 1fr;gap:12px;padding:14px;display:grid}.au-cara img{object-fit:cover;background:#ddd;width:64px;height:64px}.au-cara-n{background:var(--c);color:#fff;place-items:center;width:28px;height:28px;font-size:14px;font-weight:700;display:grid}.au-cara-fotos{gap:4px;display:flex}.au-cara h3{margin:0;font-size:17px}.au-cara p{color:var(--n-texto2);margin:2px 0 0;font-size:14px;line-height:1.45}.au-cara .au-cara-est{color:var(--c);font-weight:700}.au-cara .btn{margin-top:4px}.au-lista-top{flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 24px;margin-bottom:24px;display:flex}.au-buscar{flex:1;min-width:260px;max-width:480px}.au-lista-acc{flex-wrap:wrap;align-items:center;gap:12px 20px;display:flex}.au-tabla-wrap{overflow-x:auto}.au-tabla{border-collapse:collapse;width:100%;font-size:15px}.au-tabla th{text-align:left;border-bottom:2px solid var(--n-noche);padding:10px 12px;font-size:13px}.au-tabla td:nth-child(2){white-space:nowrap}.au-tabla td{border-bottom:1px solid var(--mk-neutro-300);vertical-align:middle;padding:12px}.au-persona{align-items:center;gap:12px;min-width:220px;display:flex}.au-persona img,.au-persona .au-sin{object-fit:cover;background:var(--mk-hueso);flex:none;width:44px;height:44px}.au-persona small{color:var(--n-texto2);display:block}.au-est{white-space:nowrap;padding:3px 10px;font-size:13px;font-weight:700;display:inline-block}.au-est--vigente{background:var(--n-menta)}.au-est--revocada{background:var(--n-salmon)}.au-est--vencida{background:var(--mk-neutro-300)}.au-acc{white-space:nowrap;gap:14px;display:flex}.au-acc button{font:700 14px var(--mk-fuente);color:var(--n-lavanda-osc);cursor:pointer;background:0 0;border:0;padding:4px 0;text-decoration:underline}.au-vacio{color:var(--n-texto2);padding:32px 0}.au-sr{clip:rect(0 0 0 0);width:1px;height:1px;position:absolute;overflow:hidden}.au-real{padding:64px 0 80px}.au-pasos{grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0;padding:0;list-style:none;display:grid}.au-pasos li{border-top:6px solid var(--n-lavanda);background:#fff;gap:6px;padding:20px;font-size:15px;line-height:1.45;display:grid}.au-pasos li:nth-child(2){border-color:var(--n-menta)}.au-pasos li:nth-child(3){border-color:var(--n-cielo)}.au-pasos li:nth-child(4){border-color:var(--n-salmon)}.au-pasos b{font-size:17px}.au-dlg{border:0;width:min(760px,100% - 32px);max-height:calc(100vh - 32px);padding:0}.au-dlg::backdrop{background:#231b2bb3}.au-dlg-acc{background:var(--mk-hueso);justify-content:flex-end;gap:12px;padding:16px 24px;display:flex;position:sticky;bottom:0}.au-doc-intro{gap:10px;display:grid}.au-ante{color:var(--n-lavanda-osc);margin:0;font-size:14px;font-weight:700}.au-h2--form{font-size:var(--n-sub);margin:0;line-height:1.25}.au-sub{border-top:1px solid var(--mk-neutro-300);gap:8px;padding-top:16px;display:grid}.au-sub-t{flex-wrap:wrap;align-items:center;gap:8px;margin:0;font-size:15px;font-weight:700;display:flex}.au-face{flex-wrap:wrap;align-items:center;gap:16px;display:flex}.au-face-img{background:var(--mk-hueso);width:96px;height:96px;color:var(--n-texto2);flex:none;place-items:center;display:grid;position:relative;overflow:hidden}.au-face-img img{object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.au-face-acc{flex:1;gap:8px;min-width:220px;display:grid}.au-face-btns{flex-wrap:wrap;align-items:center;gap:10px;display:flex}.au-menores{gap:16px;display:grid}.au-menor{background:var(--mk-hueso);gap:16px;padding:20px;display:grid}.au-menor-cab{justify-content:space-between;align-items:center;font-size:17px;display:flex}.au-menor .au-face-img{background:#fff}.au-agregar{justify-self:start}.au-file{width:100%;min-width:0;height:auto!important;padding:10px 12px!important}.au-texto{background:var(--mk-hueso);max-height:360px;padding:20px 24px;font-size:14px;line-height:1.55;overflow-y:auto}.au-texto:focus{outline:var(--mk-foco)}.au-texto h3{text-transform:uppercase;letter-spacing:.02em;margin:20px 0 8px;font-size:15px}.au-texto section:first-child h3:first-child{margin-top:0}.au-texto p{margin:0 0 10px}.au-texto ul,.au-texto ol{margin:0 0 10px;padding-left:22px}.au-texto li{margin-bottom:6px}.au-casillas{gap:12px;display:grid}.au-casilla{border:1.5px solid var(--mk-neutro-300);padding:14px 16px}.au-casilla:has(input:checked){border-color:var(--n-noche);background:var(--mk-lavanda-50)}.au-casilla--extra{border-style:dashed}.au-casilla .n-ej{margin-top:8px;display:table}.au-firma-pie{flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px;max-width:600px;display:flex}.au-firma-pie p{margin:0;font-size:14px;line-height:1.5}.au-mail{border:1.5px solid var(--mk-neutro-300);background:#fff;width:100%;font-size:15px;line-height:1.55}.au-mail-cab{background:var(--mk-hueso);padding:14px 20px;font-size:14px}.au-mail-cab p{margin:0}.au-dlg--cam{width:min(480px,100% - 32px)}.au-cam-dlg{aspect-ratio:1;background:var(--n-noche)}.au-cam-dlg video{object-fit:cover;width:100%;height:100%;display:block;transform:scaleX(-1)}.au-cam-nota{padding:12px 24px 0}@media (width<=900px){.au-resultado{grid-template-columns:1fr}.au-pasos{grid-template-columns:1fr 1fr}}@media (width<=600px){.au-grid,.au-usos,.au-pasos{grid-template-columns:1fr}.au-bloque{padding:20px 16px}.au-dlg .au-doc{padding:24px 16px}.au-tab{padding:0 14px;font-size:15px}}@media print{body *{visibility:hidden}.au-dlg,.au-dlg .au-doc,.au-dlg .au-doc *{visibility:visible}.au-dlg{width:100%;max-height:none;position:absolute;inset:0}.au-dlg-acc{display:none}}
+
+  </style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-parking" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"></rect><path d="M9.5 17V7.5h3.25a2.75 2.75 0 0 1 0 5.5H9.5"></path></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"></path></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a13 13 0 0 1 18 0M6 12.5a8.5 8.5 0 0 1 12 0M9 16a4 4 0 0 1 6 0"></path><path d="M12 19.5h.01"></path></symbol><symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8M4.5 3v5a2.5 2.5 0 0 0 5 0V3M7 11v10M17 21V3c-2.2 1.4-3.5 3.8-3.5 7v3H17"></path></symbol><symbol id="i-candy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"></circle><path d="M8.2 9.5L4 7v10l4.2-2.5M15.8 9.5L20 7v10l-4.2-2.5"></path></symbol><symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5V20h16V9.5M3 9.5l2-5.5h14l2 5.5a2.5 2.5 0 0 1-4.5 1.5 2.5 2.5 0 0 1-4.5 0 2.5 2.5 0 0 1-4.5 0A2.5 2.5 0 0 1 3 9.5z"></path><path d="M10 20v-5h4v5"></path></symbol><symbol id="i-padel" viewBox="0 0 24 24"><path d="M14.5 3.5a6 6 0 0 1 6 6c0 3.3-2.7 6-6 6a6 6 0 0 1-4.2-1.7L5 19.1 4.9 19l5.3-5.3A6 6 0 0 1 8.5 9.5a6 6 0 0 1 6-6z"></path><path d="M3.5 20.5l1.5-1.5"></path><circle cx="19" cy="19" r="1.5"></circle></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"></path></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8z"></path><path d="M14 3.5V8h4.5M9 13h6M9 16.5h4"></path></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></symbol><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h15A1.5 1.5 0 0 1 21 7.5V10a2 2 0 0 0 0 4v2.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5V14a2 2 0 0 0 0-4z"></path><path d="M14.5 6.5v2M14.5 11v2M14.5 15.5v2"></path></symbol><symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"></circle><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3.5 6M12 14.5l3.5 6"></path></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6"></path><path d="M12 7.5h.01"></path></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.4c-.7.3-1.1.8-1.1 1.6v.6"></path><path d="M12 17h.01"></path></symbol><symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></symbol><symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"></path></symbol><symbol id="i-school" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v5"></path></symbol><symbol id="i-cake" viewBox="0 0 24 24"><path d="M4 20h16v-7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2z"></path><path d="M4 15.5c2 1.4 3.9 1.4 5.3 0 1.4 1.4 4 1.4 5.4 0 1.4 1.4 3.3 1.4 5.3 0M12 11V7.5"></path><path d="M12 3.5c.9.9.9 2 0 2.7-.9-.7-.9-1.8 0-2.7z"></path></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M4 20V7l8-3 8 3v13M2 20h20M9.5 20v-5h5v5M8 9.5h1M15 9.5h1M8 12.5h1M15 12.5h1"></path></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.4c0 5.4-7.5 10-7.5 10z"></path></symbol><symbol id="i-dome" viewBox="0 0 24 24"><path d="M3 19h18M4.5 19a7.5 7.5 0 0 1 15 0M12 11.5V19M7.2 13.2L12 19l4.8-5.8M5.3 16h13.4"></path></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.2 8.8A2.1 2.1 0 0 0 6.6 21h10.8a2.1 2.1 0 0 0 1.8-3.2L14 9V3M7.5 15h9"></path></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19M9 7h6"></path></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"></path></symbol><symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 8h10M7 12h10M7 16h6"></path></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></symbol><symbol id="i-arrowl" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"></path></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="M16 16l4.5 4.5"></path></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"></path></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"></path></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"></path></symbol><symbol id="i-guide" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"></rect><path d="M10.5 18.5h3"></path></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"></path></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M4 7l8 6 8-6"></path></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></symbol></svg><div class="nn au" data-modo="google"><header class="au-top n-noche"><div class="au-wrap au-top-in"><span class="au-marca"><svg class="mk-logo" aria-hidden="true" focusable="false" width="31" height="40" viewBox="0 0 100 130"><rect x="2" y="2" width="40" height="70" fill="none" stroke="currentColor" stroke-width="4"></rect><text x="8" y="27" font-family="Montserrat, sans-serif" font-weight="700" font-size="16" fill="currentColor">M A</text><text x="9" y="47" font-family="Montserrat, sans-serif" font-weight="700" font-size="16" fill="currentColor">L O</text><text x="9" y="66" font-family="Montserrat, sans-serif" font-weight="700" font-size="16" fill="currentColor">K A</text><polygon points="2,72 42,72 42,88" fill="currentColor"></polygon><path d="M42 10 A58 58 0 0 1 42 126 Z" fill="none" stroke="currentColor" stroke-width="4"></path></svg><span>Autorizaciones de imagen</span></span><span class="au-usuario"><span data-usuario></span> · <a href="#" target="_blank" rel="noopener" data-url-hoja>Abrir la hoja de cálculo</a></span></div></header><main id="contenido"><section class="au-intro n-noche"><div class="au-wrap"><h1 class="au-h1">Autorizaciones de imagen</h1><p class="au-lead">Registra la autorización con la persona fotografiada: ella lee y firma en este dispositivo, y la copia le llega a su correo. Para comprobar una foto, usa «Buscar por foto».</p><nav class="au-tabs" role="tablist" aria-label="Secciones"><button class="au-tab" role="tab" id="t-registro" aria-controls="p-registro" aria-selected="true">1 · Firmar autorización</button><button class="au-tab" role="tab" id="t-buscar" aria-controls="p-buscar" aria-selected="false" tabindex="-1">2 · Buscar por foto</button><button class="au-tab" role="tab" id="t-lista" aria-controls="p-lista" aria-selected="false" tabindex="-1">3 · Autorizaciones <span class="au-cuenta" data-cuenta>0</span></button></nav></div></section><div class="au-aviso" hidden><div class="au-wrap"><b>Es una demo.</b> Los datos se guardan solo en este navegador. En la versión real se guardan en Google Sheets y Google Drive, y el correo sale de verdad.</div></div><!-- 1 · FIRMAR --><section class="au-panel" id="p-registro" role="tabpanel" aria-labelledby="t-registro"><div class="au-wrap"><form class="au-form" id="form-registro" novalidate><div class="au-doc-intro"><p class="au-ante">Texto unificado v1.1</p><h2 class="au-h2 au-h2--form">Autorización única para el tratamiento de datos personales, biometría, videovigilancia y uso de derechos de imagen</h2><p class="au-nota"><b>Responsable:</b> Corporación Maloka de Ciencia, Tecnología e Innovación · NIT 830040745-0 · CR 68D 24A 51, Bogotá D.C., Colombia · 601-4272707 · Consultas y reclamos: info@maloka.org</p></div><fieldset class="au-bloque"><legend class="au-leg"><span class="au-num">1</span>¿En calidad de qué firmas?</legend><p class="au-nota">Marca una o varias.</p><div class="au-usos"><label class="au-check"><input type="checkbox" name="calidad" value="Empleado(a) / Colaborador(a)"> Empleado(a) / Colaborador(a)</label><label class="au-check"><input type="checkbox" name="calidad" value="Aspirante en proceso de selección"> Aspirante en proceso de selección</label><label class="au-check"><input type="checkbox" name="calidad" value="Visitante / Usuario(a) / Participante en actividades"> Visitante / Usuario(a) / Participante en actividades</label><label class="au-check"><input type="checkbox" name="calidad" value="Padre, Madre o Representante Legal de Menor(es) de Edad" data-rep> Padre, Madre o Representante Legal de Menor(es) de Edad</label><label class="au-check"><input type="checkbox" name="calidad" value="Contratista / Proveedor(a)"> Contratista / Proveedor(a)</label></div></fieldset><fieldset class="au-bloque"><legend class="au-leg"><span class="au-num">2</span>Tus datos</legend><p class="au-nota">Titular o representante legal. Fecha de autorización: <b data-hoy>4 de diciembre de 2026</b>.</p><div class="au-grid"><label class="au-campo au-campo--ancho">Nombre completo *<input name="nombre" required autocomplete="name" data-eco-nombre></label><label class="au-campo">Tipo de documento<select name="tipoDoc" data-eco-tipo><option>C.C.</option><option>C.E.</option><option>Pasaporte</option></select></label><label class="au-campo">Número de documento *<input name="documento" required inputmode="numeric" data-eco-doc></label><label class="au-campo">Lugar de expedición *<input name="lugarExp" required></label><label class="au-campo">Ciudad de domicilio *<input name="ciudad" required autocomplete="address-level2"></label><label class="au-campo au-campo--ancho">Dirección de domicilio *<input name="direccion" required autocomplete="street-address"></label><label class="au-campo">Correo electrónico *<input name="correo" type="email" required autocomplete="email"></label><label class="au-campo">Teléfono / Celular *<input name="telefono" type="tel" required autocomplete="tel"></label></div><div class="au-sub"><p class="au-sub-t">¿Tú también sales en las fotos? <span class="au-opc">opcional</span></p><p class="au-nota">Agrega una foto de tu cara para que el buscador te encuentre. No es obligatoria.</p><div class="au-face" data-face data-quien="titular"><div class="au-face-img"><img alt="" hidden data-face-img><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></div><div class="au-face-acc"><div class="au-face-btns"><label class="btn btn--tonal btn--sm au-subir">Tomar o subir foto<input type="file" accept="image/*" data-face-file></label><button type="button" class="btn btn--enlace" data-face-quitar hidden>Quitar</button></div><p class="au-estado" data-face-estado role="status"></p></div></div></div></fieldset><fieldset class="au-bloque" data-menores hidden><legend class="au-leg"><span class="au-num">2</span>Menores de edad que representas</legend><p class="au-nota">Obrando en ejercicio de la patria potestad y/o representación legal. Adjunta copia del documento que acredita esa calidad (registro civil de nacimiento, tarjeta de identidad u otro documento idóneo).</p><div class="au-menores" data-filas-menores></div><button type="button" class="btn btn--secundario btn--sm au-agregar" data-agregar-menor>+ Agregar otro menor</button><label class="au-campo">Copia del documento que acredita la representación *<input type="file" accept="image/*,application/pdf" multiple data-soporte class="au-file"></label></fieldset><fieldset class="au-bloque"><legend class="au-leg"><span class="au-num">3</span>Lee la autorización</legend><p class="au-nota">Este es el texto completo que firmas. También te llega en el correo.</p><div class="au-texto" tabindex="0" role="region" aria-label="Texto completo de la autorización"><section><h3>1. Identificación del responsable del tratamiento (aviso de privacidad)</h3>
+<p>La <b>CORPORACIÓN MALOKA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN</b> (en adelante <b>Maloka</b>), entidad privada sin ánimo de lucro constituida bajo las leyes de la República de Colombia, en su calidad de <b>Responsable del Tratamiento de Datos Personales</b>, pone a su disposición el presente documento en cumplimiento de la Constitución Política de Colombia, la Ley Estatutaria 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto Único Reglamentario 1074 de 2015), el Decreto 1072 de 2015, la Ley 23 de 1982, la Decisión Andina 351 de 1993 y demás normas que las modifiquen, adicionen o sustituyan.</p>
+<ul>
+<li><b>Razón Social:</b> Corporación Maloka de Ciencia, Tecnología e Innovación</li>
+<li><b>NIT:</b> 830040745-0</li>
+<li><b>Domicilio y Dirección:</b> CR 68D 24A 51, Bogotá D.C., Colombia</li>
+<li><b>Teléfono:</b> 601-4272707</li>
+<li><b>Correo electrónico para consultas y reclamos:</b> info@maloka.org</li>
+<li><b>Sitio web:</b> https://maloka.org/</li>
+<li><b>Política de Tratamiento de Datos Personales:</b> <i>PL02-GTI Política régimen general de protección de datos personales y bases de datos</i>, disponible para consulta permanente en https://maloka.org/</li>
+</ul><h3>2. Identificación del titular y/o representante legal</h3><p><i>Son los datos que llenaste arriba.</i></p></section><section><h3>3. Objeto de la autorización</h3>
+<p>Obrando en mi propio nombre y representación y/o en calidad de representante legal del(la) menor de edad arriba identificado(a), declaro que otorgo mi consentimiento <b>previo, expreso, libre e informado</b> a <b>Maloka</b> para que recolecte, almacene, use, circule, actualice, transmita, transfiera, suprima y, en general, realice el tratamiento de los datos personales suministrados en este documento o recolectados durante mi vinculación, visita o participación en sus instalaciones y actividades, conforme a las finalidades descritas a continuación.</p></section><section><h3>4. Finalidades del tratamiento de datos personales</h3>
+<p><b>4.1. Finalidades Generales (Aplicables a todos los Titulares)</b></p>
+<ul>
+<li>Gestionar, controlar y dar respuesta a solicitudes, consultas, peticiones, quejas y reclamos (PQRS) relacionados con los servicios y actividades de Maloka</li>
+<li>Adelantar trámites administrativos, operativos, contables, tributarios y contractuales necesarios para el cumplimiento de obligaciones legales de la Corporación</li>
+<li>Realizar campañas, actividades de divulgación científica, cultural y educativa, cursos, talleres y eventos presenciales o virtuales, así como informar sobre programas organizados por <b>Maloka</b> o por entidades aliadas a nivel nacional e internacional</li>
+<li>Aplicar encuestas, elaborar estudios, análisis estadísticos, mediciones de impacto y evaluaciones de calidad de los servicios prestados</li>
+<li>Actualizar, depurar, validar y homogenizar bases de datos, incluyendo la transmisión o transferencia nacional o internacional de información a encargados, proveedores, contratistas o aliados operativos bajo acuerdos de confidencialidad y seguridad</li>
+<li>Presentar reportes e informes exigidos por autoridades administrativas, judiciales o de control</li>
+</ul>
+<p><b>4.2. Finalidades Específicas para Empleados, Colaboradores y Aspirantes</b></p>
+<ul>
+<li>Adelantar procesos de reclutamiento, evaluación y selección de personal, garantizando el principio de acceso restringido a las hojas de vida y soportes</li>
+<li>Ejecutar la relación laboral y gestionar la nómina, pagos, prestaciones sociales, cadena presupuestal y emisión de certificados laborales, tributarios y de ingresos y retenciones</li>
+<li>Realizar las <b>afiliaciones, novedades, aportes y trámites ante el Sistema General de Seguridad Social Integral</b> (EPS, ARL, Fondos de Pensiones y Cesantías, Cajas de Compensación Familiar) y demás entidades parafiscales o de previsión, incluyendo los datos de beneficiarios y menores de edad a cargo cuando sea necesario para cumplir obligaciones legales</li>
+<li>Implementar, gestionar y hacer seguimiento al <b>Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST)</b>, realizar exámenes médicos ocupacionales, gestionar incapacidades, promover programas de bienestar laboral y atender situaciones de emergencia, recordando que conforme al artículo 2.2.4.6.10 del Decreto 1072 de 2015, el(la) colaborador(a) tiene el deber de procurar el cuidado integral de su salud y suministrar información clara, veraz y completa sobre su estado de salud</li>
+<li>Dar cumplimiento a los deberes, derechos y controles previstos en la modalidad de teletrabajo o trabajo en casa y en el Reglamento Interno de Trabajo</li>
+<li>Publicar y administrar el directorio corporativo interno para facilitar la comunicación entre colaboradores</li>
+<li>Gestionar información personal de contacto (como número celular o correo alterno) para implementar medidas de seguridad informática, tales como mecanismos de doble factor de autenticación (2FA), y proteger el acceso a cuentas y recursos digitales de <b>Maloka</b></li>
+</ul>
+<p><b>4.3. Finalidades Específicas para Visitantes y Participantes en Actividades</b></p>
+<ul>
+<li>Registrar, verificar y controlar el ingreso, permanencia y salida de las instalaciones de <b>Maloka</b> en Bogotá, garantizando condiciones óptimas de seguridad y atención de emergencias</li>
+<li>Ejecutar estrategias pedagógicas, científicas, culturales y de apropiación social de la ciencia, la tecnología y la innovación dirigidas a la ciudadanía, niños, niñas, adolescentes y sus familias</li>
+</ul>
+<p><b>4.4. Finalidades Específicas para Proveedores y Contratistas</b></p>
+<ul>
+<li>Adelantar procesos de selección, contratación, ejecución, seguimiento y liquidación contractual</li>
+<li>Gestionar la cadena presupuestal, pagos, facturación, contabilidad, emisión de certificados tributarios y certificaciones contractuales, y mantener el archivo digital de cada contrato</li>
+<li>Implementar controles de seguridad informática (como doble factor de autenticación) cuando requieran acceso a plataformas o recursos digitales de <b>Maloka</b></li>
+</ul></section><section><h3>5. Control de acceso biométrico (empleados) y videovigilancia (CCTV)</h3>
+<p><b>5.1. Control de Acceso Biométrico (Exclusivo para Empleados)</b> En mi calidad de <b>empleado(a) / colaborador(a)</b>, declaro haber sido informado(a) de que <b>Maloka</b> utiliza sistemas biométricos de <b>lectura de huella dactilar y reconocimiento facial</b> exclusivamente para el control de ingreso, salida y registro de acceso físico de los empleados a sus instalaciones. Estos datos biométricos tienen carácter sensible y serán tratados únicamente con fines de seguridad física, control de acceso laboral y prevención de suplantación o fraude interno o externo.</p>
+<p><b>5.2. Sistemas de Videovigilancia (CCTV)</b> Declaro haber sido informado(a) de que <b>Maloka</b> cuenta con sistemas de videovigilancia (CCTV) y monitoreo dentro y en el perímetro de sus instalaciones en Bogotá. Las imágenes y videos captados por dichos sistemas serán tratados exclusivamente con las siguientes finalidades:</p>
+<ul>
+<li>Contribuir a la seguridad física e integridad de los visitantes, colaboradores y, de manera especial, de los niños, niñas y adolescentes que asisten al centro interactivo</li>
+<li>Proteger los bienes, equipos tecnológicos, exhibiciones e infraestructura de la Corporación</li>
+<li>Servir como mecanismo de identificación, control de seguridad, soporte probatorio ante incidentes y prevención de fraude interno o externo</li>
+</ul></section><section><h3>6. Autorización especial para datos sensibles y de menores de edad (NNA)</h3>
+<p>En cumplimiento de los artículos 6 y 7 de la Ley 1581 de 2012 y del Decreto 1074 de 2015, <b>Maloka</b> informa que:</p>
+<ol>
+<li><b>Datos Sensibles:</b> Los datos relativos al estado de salud (recolectados para el SG-SST y atención de emergencias), los datos biométricos (huella dactilar y reconocimiento facial para el ingreso de empleados, así como registros de videovigilancia CCTV) y las fotografías o registros audiovisuales tienen la naturaleza de <b>datos sensibles</b>. El titular tiene derecho a optar por no responder preguntas o no suministrar datos sensibles, salvo cuando exista un deber legal o contractual específico (como el reporte de condiciones de salud en el marco del SG-SST).</li>
+<li><b>Derechos de Niños, Niñas y Adolescentes:</b> El tratamiento de datos personales de menores de edad responde y respeta el <b>interés superior</b> de los niños, niñas y adolescentes, asegurando el respeto de sus derechos fundamentales, su honra, dignidad e intimidad, y garantizando que, de acuerdo con su madurez, se haya escuchado su opinión respecto del tratamiento de sus datos y registros audiovisuales.</li>
+</ol></section><section><h3>7. Autorización para el uso de derechos de imagen, voz y registros audiovisuales (adultos y menores de edad)</h3>
+<p>De manera libre, expresa, previa e informada, autorizo a <b>Maloka</b> para la fijación, captación, reproducción, edición, utilización, divulgación y difusión de mi imagen y voz —y/o la del(la) menor de edad que represento— bajo las siguientes condiciones:</p>
+<ul>
+<li><b>7.1. Definición de Imagen:</b> Se entiende por imagen el nombre, seudónimo, voz, firma, iniciales, figura, fisonomía corporal o facial, testimonios, frases, declaraciones y cualquier otro elemento que permita la identificación personal.</li>
+<li><b>7.2. Alcance y Derechos Patrimoniales:</b> Autorizo a <b>Maloka</b>, directamente o a través de terceros vinculados contractualmente, para ejercer los derechos patrimoniales de autor y derechos conexos derivados del material fotográfico, sonoro o audiovisual (análogo o digital) en que aparezca mi imagen o la del(la) menor. Esto incluye su reproducción, comunicación pública, puesta a disposición, emisión, transmisión, retransmisión, traducción, doblaje, subtitulación, adaptación, transformación, distribución y divulgación en medios impresos, electrónicos, digitales, redes sociales y en Internet, sin limitación de soporte técnico, con fines organizacionales, pedagógicos, científicos, culturales, estadísticos, de sistematización, informativos, promocionales y/o comerciales propios del objeto social de <b>Maloka</b>.</li>
+<li><b>7.3. Reglas Especiales para Menores de Edad:</b> Cuando el material involucre a niños, niñas o adolescentes en el marco de observaciones pedagógicas, encuestas, entrevistas o actividades de divulgación científica y cultural, <b>Maloka</b> garantizará estrictamente el respeto a su honra, buen nombre, dignidad y derechos fundamentales.</li>
+<li><b>7.4. Gratuidad, Territorio y Vigencia:</b> La presente autorización de uso de imagen y voz se otorga a título <b>gratuito</b>, por lo que no genera contraprestación económica ni da lugar a reclamaciones presentes o futuras por dicho concepto. Se concede sin limitación territorial (ámbito mundial) y tendrá una vigencia de <b>diez (10) años</b>, sin perjuicio del derecho del titular o representante legal —o del menor una vez alcance la mayoría de edad— a solicitar su revocatoria mediante comunicación escrita enviada a info@Maloka.org. La revocatoria surtirá efectos hacia el futuro y no afectará los materiales ya producidos, editados o divulgados con anterioridad.</li>
+<li><b>7.5. Reserva de Derechos Morales:</b> Esta autorización no implica la cesión de los derechos morales de autor consagrados en el artículo 6 Bis del Convenio de Berna, el artículo 30 de la Ley 23 de 1982 y el artículo 11 de la Decisión Andina 351 de 1993, los cuales son irrenunciables, imprescriptibles, inembargables e inalienables.</li>
+</ul></section><section><h3>8. Derechos del titular, canales de atención y conservación de datos</h3>
+<p>Como titular de los datos personales (o representante legal del titular), le asisten los derechos previstos en el artículo 8 de la Ley 1581 de 2012, consistentes en:</p>
+<ol>
+<li>Conocer, actualizar y rectificar sus datos personales frente a <b>Maloka</b></li>
+<li>Solicitar prueba de la autorización otorgada, salvo cuando expresamente se exceptúe como requisito para el tratamiento</li>
+<li>Ser informado, previa solicitud, respecto del uso que se le ha dado a sus datos personales</li>
+<li>Presentar ante la <b>Superintendencia de Industria y Comercio (SIC)</b> quejas por infracciones a lo dispuesto en la Ley 1581 de 2012, previo agotamiento del trámite de consulta o reclamo ante <b>Maloka</b></li>
+<li>Revocar la autorización y/o solicitar la supresión del dato cuando en el tratamiento no se respeten los principios, derechos y garantías constitucionales y legales, o cuando no exista un deber legal o contractual que imponga permanecer en la base de datos</li>
+<li>Acceder en forma gratuita a sus datos personales que hayan sido objeto de tratamiento</li>
+</ol>
+<p>Para ejercer estos derechos, podrá dirigir sus consultas o reclamos al correo electrónico <b>info@maloka.org</b> o consultar la Política <b>PL02-GTI</b> en https://maloka.org/. Los datos personales se conservarán durante el tiempo necesario para cumplir las finalidades descritas, mientras subsista el vínculo laboral, contractual o legal correspondiente, o hasta que el titular solicite su revocatoria o supresión cuando ello sea legalmente procedente.</p></section></div></fieldset><fieldset class="au-bloque"><legend class="au-leg"><span class="au-num">4</span>Lo que autorizas</legend><p class="au-nota">Para que tu consentimiento sea libre e independiente frente a cada finalidad, marca expresamente las casillas que autorizas.</p><div class="au-casillas"><label class="au-check au-casilla" data-casilla="general"><input type="checkbox" name="ok-general"> <span>Autorizo el tratamiento general de mis datos personales (y los específicos aplicables a mi rol de empleado, aspirante, visitante o contratista) conforme a la Política PL02-GTI.</span></label><label class="au-check au-casilla" data-casilla="sensibles"><input type="checkbox" name="ok-sensibles"> <span>Autorizo el tratamiento de mis datos sensibles, incluyendo datos de salud en el marco del SG-SST, videovigilancia (CCTV) y, en caso de ser empleado(a), el uso de huella dactilar y reconocimiento facial para el control de ingreso, entendiendo su carácter facultativo.</span></label><label class="au-check au-casilla" data-casilla="imagen"><input type="checkbox" name="ok-imagen"> <span>Autorizo el uso de mis derechos de imagen, voz y registros audiovisuales en los términos de la cláusula 7.</span></label><label class="au-check au-casilla" data-casilla="menores" hidden><input type="checkbox" name="ok-menores"> <span>Autorizo (en calidad de padre/madre o representante legal) el tratamiento de datos personales y el uso de imagen, voz y registros audiovisuales del(la) menor de edad identificado(a) en la sección 2.</span></label><label class="au-check au-casilla au-casilla--extra" data-casilla-buscador hidden><input type="checkbox" name="ok-buscador"> <span>Autorizo a Maloka a guardar una huella facial (de mi rostro y/o del menor que represento) con el único fin de encontrar esta autorización cuando aparezcamos en una fotografía. Es un dato sensible, es facultativo y puedo pedir que se borre en cualquier momento. <span class="n-ej">Por validar con jurídica: no está en el Texto unificado v1.1</span></span></label></div></fieldset><fieldset class="au-bloque"><legend class="au-leg"><span class="au-num">5</span>Firma</legend><div class="au-firma-wrap"><canvas class="au-firma" data-firma width="600" height="200" aria-label="Firma con el dedo o el mouse"></canvas><span class="au-firma-guia">Firma aquí</span></div><div class="au-firma-pie"><p><b data-eco-nombre-txt>Nombre completo</b><br><span data-eco-doc-txt>N° de identificación</span></p><button type="button" class="btn btn--enlace" data-borrar-firma>Borrar firma</button></div></fieldset><p class="au-error" data-error role="alert" hidden></p><button type="submit" class="btn btn--destacado btn--lg btn--movil-bloque" data-enviar>Firmar y enviar autorización</button></form><template data-tpl-menor><div class="au-menor" data-menor><div class="au-menor-cab"><b>Menor <span data-n>1</span></b><button type="button" class="btn btn--enlace" data-quitar-menor>Quitar</button></div><div class="au-grid"><label class="au-campo au-campo--ancho">Nombre completo del menor *<input data-m="nombre"></label><label class="au-campo">Documento<select data-m="tipoDoc"><option>T.I.</option><option>R.C.</option></select></label><label class="au-campo">Número *<input data-m="documento" inputmode="numeric"></label><label class="au-campo">Lugar de expedición *<input data-m="lugarExp"></label><label class="au-campo">Parentesco / calidad<select data-m="parentesco"><option>Madre</option><option>Padre</option><option>Representante legal</option></select></label></div><div class="au-face" data-face><div class="au-face-img"><img alt="" hidden data-face-img><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="9" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></div><div class="au-face-acc"><p class="au-sub-t">Foto del menor <span class="au-opc">opcional, para el buscador</span></p><div class="au-face-btns"><label class="btn btn--tonal btn--sm au-subir">Tomar o subir foto<input type="file" accept="image/*" data-face-file></label><button type="button" class="btn btn--enlace" data-face-quitar hidden>Quitar</button></div><p class="au-estado" data-face-estado role="status"></p></div></div></div></template><div class="au-ok" data-ok hidden tabindex="-1"><span class="au-ok-ic" aria-hidden="true">✓</span><h2 class="au-h2">Autorización firmada</h2><p>Código de autorización</p><p class="au-codigo" data-ok-codigo></p><p class="au-correo-h">Le enviamos esta copia a su correo</p><div class="au-mail" data-ok-correo></div><div class="au-ok-acc"><button type="button" class="btn btn--primario" data-ok-ver>Ver copia completa firmada</button><button type="button" class="btn btn--secundario" data-ok-otra>Firmar otra autorización</button></div></div></div></section><!-- 2 · BUSCAR POR FOTO --><section class="au-panel" id="p-buscar" role="tabpanel" aria-labelledby="t-buscar" hidden><div class="au-wrap"><label class="au-drop" data-drop><input type="file" accept="image/*" data-foto><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"></rect><circle cx="9" cy="11" r="2"></circle><path d="m21 17-5-5-6 6"></path></svg><b>Carga la foto que quieres revisar</b><span>Arrástrala aquí o haz clic. La foto no sale de tu computador.</span></label><p class="au-estado" data-buscar-estado role="status"></p><div class="au-resultado" data-resultado hidden><div class="au-foto-wrap"><div class="au-foto" data-foto-caja><img data-foto-img alt="Foto revisada"></div><div class="au-leyenda"><span><i class="au-pt au-pt--ok"></i>Autorizada</span><span><i class="au-pt au-pt--duda"></i>Posible: confirmar</span><span><i class="au-pt au-pt--no"></i>Sin autorización</span></div></div><div><p class="au-resumen" data-resumen></p><ol class="au-caras" data-caras></ol></div></div></div></section><!-- 3 · LISTADO --><section class="au-panel" id="p-lista" role="tabpanel" aria-labelledby="t-lista" hidden><div class="au-wrap"><div class="au-lista-top"><label class="au-campo au-buscar">Buscar por nombre, documento, código o correo<input type="search" data-filtro></label><div class="au-lista-acc"><a class="btn btn--secundario btn--sm" href="#" target="_blank" rel="noopener" data-url-hoja>Abrir la hoja de cálculo</a></div></div><div class="au-tabla-wrap"><table class="au-tabla"><thead><tr><th>Quién firma</th><th>Código</th><th>Fecha</th><th>Imagen autorizada de</th><th>Estado</th><th><span class="au-sr">Acciones</span></th></tr></thead><tbody data-filas></tbody></table></div><p class="au-vacio" data-vacio>Todavía no hay autorizaciones. Firma la primera en la pestaña 1.</p></div></section><section class="au-real n-hueso" hidden><div class="au-wrap"><h2 class="au-h2">Cómo sería la versión real</h2><ul class="au-pasos"><li><b>Google Apps Script</b><span>La misma página como aplicación interna: solo la abren las cuentas @maloka.org del equipo de comunicaciones.</span></li><li><b>Google Sheets</b><span>Una fila por autorización: datos, casillas aceptadas, vigencia, estado y huella facial.</span></li><li><b>Google Drive</b><span>La copia firmada en PDF y el soporte de representación de menores, en una carpeta privada.</span></li><li><b>Correo</b><span>Sale desde la cuenta de Maloka con el resumen y el PDF adjunto.</span></li></ul></div></section></main><!-- Cámara --><dialog class="au-dlg au-dlg--cam" data-cam-dlg><div class="au-cam-dlg"><video data-video playsinline muted></video></div><p class="au-nota au-cam-nota">Mira a la cámara, con buena luz y sin gafas oscuras.</p><div class="au-dlg-acc"><button type="button" class="btn btn--primario btn--sm" data-cam-tomar>Tomar foto</button><button type="button" class="btn btn--secundario btn--sm" data-cam-cancelar>Cancelar</button></div></dialog><!-- Copia firmada (se ve como modal y se imprime como PDF) --><dialog class="au-dlg" data-dlg><div data-doc></div><div class="au-dlg-acc"><a class="btn btn--primario btn--sm" href="#" target="_blank" rel="noopener" data-pdf hidden>Abrir el PDF en Drive</a><button type="button" class="btn btn--secundario btn--sm" data-cerrar>Cerrar</button></div></dialog></div><style>
+.au-doc { padding: 40px; font-family: Montserrat, Arial, sans-serif; font-size: 13px; line-height: 1.5; color: #231B2B; background: #fff; }
+.au-doc h2 { margin: 0 0 4px; font-size: 20px; line-height: 1.25; }
+.au-doc h3 { margin: 18px 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .02em; }
+.au-doc p { margin: 0 0 8px; }
+.au-doc ul, .au-doc ol { margin: 0 0 8px; padding-left: 20px; }
+.au-doc li { margin-bottom: 4px; }
+.au-doc .au-lista-x { list-style: none; padding-left: 0; }
+.au-doc table { width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 12px; }
+.au-doc th, .au-doc td { padding: 6px 8px; border: 1px solid #D9D2E1; text-align: left; vertical-align: top; }
+.au-doc th { background: #F4F1EC; }
+.au-doc table.au-doc-cab, .au-doc table.au-doc-cab td, .au-doc table.au-doc-firma, .au-doc table.au-doc-firma td { border: 0; padding: 0; background: none; }
+.au-doc table.au-doc-cab { border-bottom: 2px solid #231B2B; margin-bottom: 16px; }
+.au-doc table.au-doc-cab td { padding-bottom: 14px; vertical-align: top; }
+.au-doc .au-doc-cod { width: 150px; text-align: right; font-size: 18px; font-weight: 700; white-space: nowrap; }
+.au-doc .au-est { display: inline-block; padding: 3px 10px; font-size: 12px; font-weight: 700; }
+.au-doc .au-est--vigente { background: #9FE8C8; } .au-doc .au-est--revocada { background: #F4A39A; } .au-doc .au-est--vencida { background: #D9D2E1; }
+.au-doc table.au-doc-firma { width: auto; margin-top: 20px; }
+.au-doc table.au-doc-firma td { padding-right: 32px; vertical-align: bottom; font-size: 12px; }
+.au-doc .au-doc-firma-img { display: block; width: 260px; height: 87px; border-bottom: 1.5px solid #231B2B; }
+.au-doc .au-doc-selfie { display: block; width: 90px; height: 90px; }
+.au-doc .au-x { display: inline-block; width: 26px; font-weight: 700; }
+.au-doc .au-doc-extra { padding: 8px 10px; border: 1px dashed #8C8496; }
+.au-doc .au-doc-pie { margin-top: 24px; padding-top: 12px; border-top: 1px solid #D9D2E1; font-size: 11px; color: #4F4955; word-break: break-all; }
+.au-doc .au-doc-revocada { padding: 10px 14px; margin-bottom: 16px; background: #F4A39A; font-weight: 700; }
+</style>
+<script>
+var Autorizaciones = (function(exports) {
+	Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
+	// src/lib/autorizacion-texto.js
+	var VERSION = "Texto unificado v1.1";
+	var TITULO = "Autorización única para el tratamiento de datos personales, biometría, videovigilancia y uso de derechos de imagen";
+	var RESPONSABLE = {
+		razon: "Corporación Maloka de Ciencia, Tecnología e Innovación",
+		nit: "830040745-0",
+		direccion: "CR 68D 24A 51, Bogotá D.C., Colombia",
+		telefono: "601-4272707",
+		correo: "info@maloka.org",
+		web: "https://maloka.org/",
+		politica: "PL02-GTI Política régimen general de protección de datos personales y bases de datos"
+	};
+	var CALIDADES = [
+		"Empleado(a) / Colaborador(a)",
+		"Aspirante en proceso de selección",
+		"Visitante / Usuario(a) / Participante en actividades",
+		"Padre, Madre o Representante Legal de Menor(es) de Edad",
+		"Contratista / Proveedor(a)"
+	];
+	CALIDADES[3];
+	var CASILLAS = [
+		{
+			id: "general",
+			corto: "Tratamiento general de datos personales",
+			texto: "Autorizo el tratamiento general de mis datos personales (y los específicos aplicables a mi rol de empleado, aspirante, visitante o contratista) conforme a la Política PL02-GTI."
+		},
+		{
+			id: "sensibles",
+			corto: "Datos sensibles (salud SG-SST, videovigilancia y, si es empleado, biometría de ingreso)",
+			texto: "Autorizo el tratamiento de mis datos sensibles, incluyendo datos de salud en el marco del SG-SST, videovigilancia (CCTV) y, en caso de ser empleado(a), el uso de huella dactilar y reconocimiento facial para el control de ingreso, entendiendo su carácter facultativo."
+		},
+		{
+			id: "imagen",
+			corto: "Uso de mi imagen, voz y registros audiovisuales (cláusula 7)",
+			texto: "Autorizo el uso de mis derechos de imagen, voz y registros audiovisuales en los términos de la cláusula 7."
+		},
+		{
+			id: "menores",
+			corto: "Datos e imagen del(los) menor(es) que represento",
+			soloMenores: true,
+			texto: "Autorizo (en calidad de padre/madre o representante legal) el tratamiento de datos personales y el uso de imagen, voz y registros audiovisuales del(la) menor de edad identificado(a) en la sección 2."
+		}
+	];
+	var SECCIONES = [
+		{
+			n: 1,
+			titulo: "Identificación del responsable del tratamiento (aviso de privacidad)",
+			html: `
+<p>La <b>CORPORACIÓN MALOKA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN</b> (en adelante <b>Maloka</b>), entidad privada sin ánimo de lucro constituida bajo las leyes de la República de Colombia, en su calidad de <b>Responsable del Tratamiento de Datos Personales</b>, pone a su disposición el presente documento en cumplimiento de la Constitución Política de Colombia, la Ley Estatutaria 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto Único Reglamentario 1074 de 2015), el Decreto 1072 de 2015, la Ley 23 de 1982, la Decisión Andina 351 de 1993 y demás normas que las modifiquen, adicionen o sustituyan.</p>
+<ul>
+<li><b>Razón Social:</b> Corporación Maloka de Ciencia, Tecnología e Innovación</li>
+<li><b>NIT:</b> 830040745-0</li>
+<li><b>Domicilio y Dirección:</b> CR 68D 24A 51, Bogotá D.C., Colombia</li>
+<li><b>Teléfono:</b> 601-4272707</li>
+<li><b>Correo electrónico para consultas y reclamos:</b> info@maloka.org</li>
+<li><b>Sitio web:</b> https://maloka.org/</li>
+<li><b>Política de Tratamiento de Datos Personales:</b> <i>PL02-GTI Política régimen general de protección de datos personales y bases de datos</i>, disponible para consulta permanente en https://maloka.org/</li>
+</ul>`
+		},
+		{
+			n: 3,
+			titulo: "Objeto de la autorización",
+			html: `
+<p>Obrando en mi propio nombre y representación y/o en calidad de representante legal del(la) menor de edad arriba identificado(a), declaro que otorgo mi consentimiento <b>previo, expreso, libre e informado</b> a <b>Maloka</b> para que recolecte, almacene, use, circule, actualice, transmita, transfiera, suprima y, en general, realice el tratamiento de los datos personales suministrados en este documento o recolectados durante mi vinculación, visita o participación en sus instalaciones y actividades, conforme a las finalidades descritas a continuación.</p>`
+		},
+		{
+			n: 4,
+			titulo: "Finalidades del tratamiento de datos personales",
+			html: `
+<p><b>4.1. Finalidades Generales (Aplicables a todos los Titulares)</b></p>
+<ul>
+<li>Gestionar, controlar y dar respuesta a solicitudes, consultas, peticiones, quejas y reclamos (PQRS) relacionados con los servicios y actividades de Maloka</li>
+<li>Adelantar trámites administrativos, operativos, contables, tributarios y contractuales necesarios para el cumplimiento de obligaciones legales de la Corporación</li>
+<li>Realizar campañas, actividades de divulgación científica, cultural y educativa, cursos, talleres y eventos presenciales o virtuales, así como informar sobre programas organizados por <b>Maloka</b> o por entidades aliadas a nivel nacional e internacional</li>
+<li>Aplicar encuestas, elaborar estudios, análisis estadísticos, mediciones de impacto y evaluaciones de calidad de los servicios prestados</li>
+<li>Actualizar, depurar, validar y homogenizar bases de datos, incluyendo la transmisión o transferencia nacional o internacional de información a encargados, proveedores, contratistas o aliados operativos bajo acuerdos de confidencialidad y seguridad</li>
+<li>Presentar reportes e informes exigidos por autoridades administrativas, judiciales o de control</li>
+</ul>
+<p><b>4.2. Finalidades Específicas para Empleados, Colaboradores y Aspirantes</b></p>
+<ul>
+<li>Adelantar procesos de reclutamiento, evaluación y selección de personal, garantizando el principio de acceso restringido a las hojas de vida y soportes</li>
+<li>Ejecutar la relación laboral y gestionar la nómina, pagos, prestaciones sociales, cadena presupuestal y emisión de certificados laborales, tributarios y de ingresos y retenciones</li>
+<li>Realizar las <b>afiliaciones, novedades, aportes y trámites ante el Sistema General de Seguridad Social Integral</b> (EPS, ARL, Fondos de Pensiones y Cesantías, Cajas de Compensación Familiar) y demás entidades parafiscales o de previsión, incluyendo los datos de beneficiarios y menores de edad a cargo cuando sea necesario para cumplir obligaciones legales</li>
+<li>Implementar, gestionar y hacer seguimiento al <b>Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST)</b>, realizar exámenes médicos ocupacionales, gestionar incapacidades, promover programas de bienestar laboral y atender situaciones de emergencia, recordando que conforme al artículo 2.2.4.6.10 del Decreto 1072 de 2015, el(la) colaborador(a) tiene el deber de procurar el cuidado integral de su salud y suministrar información clara, veraz y completa sobre su estado de salud</li>
+<li>Dar cumplimiento a los deberes, derechos y controles previstos en la modalidad de teletrabajo o trabajo en casa y en el Reglamento Interno de Trabajo</li>
+<li>Publicar y administrar el directorio corporativo interno para facilitar la comunicación entre colaboradores</li>
+<li>Gestionar información personal de contacto (como número celular o correo alterno) para implementar medidas de seguridad informática, tales como mecanismos de doble factor de autenticación (2FA), y proteger el acceso a cuentas y recursos digitales de <b>Maloka</b></li>
+</ul>
+<p><b>4.3. Finalidades Específicas para Visitantes y Participantes en Actividades</b></p>
+<ul>
+<li>Registrar, verificar y controlar el ingreso, permanencia y salida de las instalaciones de <b>Maloka</b> en Bogotá, garantizando condiciones óptimas de seguridad y atención de emergencias</li>
+<li>Ejecutar estrategias pedagógicas, científicas, culturales y de apropiación social de la ciencia, la tecnología y la innovación dirigidas a la ciudadanía, niños, niñas, adolescentes y sus familias</li>
+</ul>
+<p><b>4.4. Finalidades Específicas para Proveedores y Contratistas</b></p>
+<ul>
+<li>Adelantar procesos de selección, contratación, ejecución, seguimiento y liquidación contractual</li>
+<li>Gestionar la cadena presupuestal, pagos, facturación, contabilidad, emisión de certificados tributarios y certificaciones contractuales, y mantener el archivo digital de cada contrato</li>
+<li>Implementar controles de seguridad informática (como doble factor de autenticación) cuando requieran acceso a plataformas o recursos digitales de <b>Maloka</b></li>
+</ul>`
+		},
+		{
+			n: 5,
+			titulo: "Control de acceso biométrico (empleados) y videovigilancia (CCTV)",
+			html: `
+<p><b>5.1. Control de Acceso Biométrico (Exclusivo para Empleados)</b> En mi calidad de <b>empleado(a) / colaborador(a)</b>, declaro haber sido informado(a) de que <b>Maloka</b> utiliza sistemas biométricos de <b>lectura de huella dactilar y reconocimiento facial</b> exclusivamente para el control de ingreso, salida y registro de acceso físico de los empleados a sus instalaciones. Estos datos biométricos tienen carácter sensible y serán tratados únicamente con fines de seguridad física, control de acceso laboral y prevención de suplantación o fraude interno o externo.</p>
+<p><b>5.2. Sistemas de Videovigilancia (CCTV)</b> Declaro haber sido informado(a) de que <b>Maloka</b> cuenta con sistemas de videovigilancia (CCTV) y monitoreo dentro y en el perímetro de sus instalaciones en Bogotá. Las imágenes y videos captados por dichos sistemas serán tratados exclusivamente con las siguientes finalidades:</p>
+<ul>
+<li>Contribuir a la seguridad física e integridad de los visitantes, colaboradores y, de manera especial, de los niños, niñas y adolescentes que asisten al centro interactivo</li>
+<li>Proteger los bienes, equipos tecnológicos, exhibiciones e infraestructura de la Corporación</li>
+<li>Servir como mecanismo de identificación, control de seguridad, soporte probatorio ante incidentes y prevención de fraude interno o externo</li>
+</ul>`
+		},
+		{
+			n: 6,
+			titulo: "Autorización especial para datos sensibles y de menores de edad (NNA)",
+			html: `
+<p>En cumplimiento de los artículos 6 y 7 de la Ley 1581 de 2012 y del Decreto 1074 de 2015, <b>Maloka</b> informa que:</p>
+<ol>
+<li><b>Datos Sensibles:</b> Los datos relativos al estado de salud (recolectados para el SG-SST y atención de emergencias), los datos biométricos (huella dactilar y reconocimiento facial para el ingreso de empleados, así como registros de videovigilancia CCTV) y las fotografías o registros audiovisuales tienen la naturaleza de <b>datos sensibles</b>. El titular tiene derecho a optar por no responder preguntas o no suministrar datos sensibles, salvo cuando exista un deber legal o contractual específico (como el reporte de condiciones de salud en el marco del SG-SST).</li>
+<li><b>Derechos de Niños, Niñas y Adolescentes:</b> El tratamiento de datos personales de menores de edad responde y respeta el <b>interés superior</b> de los niños, niñas y adolescentes, asegurando el respeto de sus derechos fundamentales, su honra, dignidad e intimidad, y garantizando que, de acuerdo con su madurez, se haya escuchado su opinión respecto del tratamiento de sus datos y registros audiovisuales.</li>
+</ol>`
+		},
+		{
+			n: 7,
+			titulo: "Autorización para el uso de derechos de imagen, voz y registros audiovisuales (adultos y menores de edad)",
+			html: `
+<p>De manera libre, expresa, previa e informada, autorizo a <b>Maloka</b> para la fijación, captación, reproducción, edición, utilización, divulgación y difusión de mi imagen y voz —y/o la del(la) menor de edad que represento— bajo las siguientes condiciones:</p>
+<ul>
+<li><b>7.1. Definición de Imagen:</b> Se entiende por imagen el nombre, seudónimo, voz, firma, iniciales, figura, fisonomía corporal o facial, testimonios, frases, declaraciones y cualquier otro elemento que permita la identificación personal.</li>
+<li><b>7.2. Alcance y Derechos Patrimoniales:</b> Autorizo a <b>Maloka</b>, directamente o a través de terceros vinculados contractualmente, para ejercer los derechos patrimoniales de autor y derechos conexos derivados del material fotográfico, sonoro o audiovisual (análogo o digital) en que aparezca mi imagen o la del(la) menor. Esto incluye su reproducción, comunicación pública, puesta a disposición, emisión, transmisión, retransmisión, traducción, doblaje, subtitulación, adaptación, transformación, distribución y divulgación en medios impresos, electrónicos, digitales, redes sociales y en Internet, sin limitación de soporte técnico, con fines organizacionales, pedagógicos, científicos, culturales, estadísticos, de sistematización, informativos, promocionales y/o comerciales propios del objeto social de <b>Maloka</b>.</li>
+<li><b>7.3. Reglas Especiales para Menores de Edad:</b> Cuando el material involucre a niños, niñas o adolescentes en el marco de observaciones pedagógicas, encuestas, entrevistas o actividades de divulgación científica y cultural, <b>Maloka</b> garantizará estrictamente el respeto a su honra, buen nombre, dignidad y derechos fundamentales.</li>
+<li><b>7.4. Gratuidad, Territorio y Vigencia:</b> La presente autorización de uso de imagen y voz se otorga a título <b>gratuito</b>, por lo que no genera contraprestación económica ni da lugar a reclamaciones presentes o futuras por dicho concepto. Se concede sin limitación territorial (ámbito mundial) y tendrá una vigencia de <b>diez (10) años</b>, sin perjuicio del derecho del titular o representante legal —o del menor una vez alcance la mayoría de edad— a solicitar su revocatoria mediante comunicación escrita enviada a info@Maloka.org. La revocatoria surtirá efectos hacia el futuro y no afectará los materiales ya producidos, editados o divulgados con anterioridad.</li>
+<li><b>7.5. Reserva de Derechos Morales:</b> Esta autorización no implica la cesión de los derechos morales de autor consagrados en el artículo 6 Bis del Convenio de Berna, el artículo 30 de la Ley 23 de 1982 y el artículo 11 de la Decisión Andina 351 de 1993, los cuales son irrenunciables, imprescriptibles, inembargables e inalienables.</li>
+</ul>`
+		},
+		{
+			n: 8,
+			titulo: "Derechos del titular, canales de atención y conservación de datos",
+			html: `
+<p>Como titular de los datos personales (o representante legal del titular), le asisten los derechos previstos en el artículo 8 de la Ley 1581 de 2012, consistentes en:</p>
+<ol>
+<li>Conocer, actualizar y rectificar sus datos personales frente a <b>Maloka</b></li>
+<li>Solicitar prueba de la autorización otorgada, salvo cuando expresamente se exceptúe como requisito para el tratamiento</li>
+<li>Ser informado, previa solicitud, respecto del uso que se le ha dado a sus datos personales</li>
+<li>Presentar ante la <b>Superintendencia de Industria y Comercio (SIC)</b> quejas por infracciones a lo dispuesto en la Ley 1581 de 2012, previo agotamiento del trámite de consulta o reclamo ante <b>Maloka</b></li>
+<li>Revocar la autorización y/o solicitar la supresión del dato cuando en el tratamiento no se respeten los principios, derechos y garantías constitucionales y legales, o cuando no exista un deber legal o contractual que imponga permanecer en la base de datos</li>
+<li>Acceder en forma gratuita a sus datos personales que hayan sido objeto de tratamiento</li>
+</ol>
+<p>Para ejercer estos derechos, podrá dirigir sus consultas o reclamos al correo electrónico <b>info@maloka.org</b> o consultar la Política <b>PL02-GTI</b> en https://maloka.org/. Los datos personales se conservarán durante el tiempo necesario para cumplir las finalidades descritas, mientras subsista el vínculo laboral, contractual o legal correspondiente, o hasta que el titular solicite su revocatoria o supresión cuando ello sea legalmente procedente.</p>`
+		}
+	];
+	var CASILLA_BUSCADOR = "Autorizo a Maloka a guardar una huella facial (de mi rostro y/o del menor que represento) con el único fin de encontrar esta autorización cuando aparezcamos en una fotografía. Es un dato sensible, es facultativo y puedo pedir que se borre en cualquier momento.";
+	// src/lib/autorizacion-doc.js
+	var MESES = [
+		"enero",
+		"febrero",
+		"marzo",
+		"abril",
+		"mayo",
+		"junio",
+		"julio",
+		"agosto",
+		"septiembre",
+		"octubre",
+		"noviembre",
+		"diciembre"
+	];
+	var dos = (n) => String(n).padStart(2, "0");
+	function esc(t) {
+		return String(t ?? "").replace(/[&<>"']/g, (c) => ({
+			"&": "&amp;",
+			"<": "&lt;",
+			">": "&gt;",
+			"\"": "&quot;",
+			"'": "&#39;"
+		})[c]);
+	}
+	function fecha(iso) {
+		const d = new Date(iso);
+		return `${d.getDate()} de ${MESES[d.getMonth()]} de ${d.getFullYear()}`;
+	}
+	function hora(iso) {
+		const d = new Date(iso), h = d.getHours();
+		return `${h % 12 || 12}:${dos(d.getMinutes())} ${h < 12 ? "a. m." : "p. m."}`;
+	}
+	var fechaHora = (iso) => `${fecha(iso)}, ${hora(iso)}`;
+	function fechaCorta(iso) {
+		const d = new Date(iso);
+		return `${dos(d.getDate())}/${dos(d.getMonth() + 1)}/${d.getFullYear()}`;
+	}
+	function estado(r) {
+		if (r.revocada) return "revocada";
+		if (new Date(r.vence) < /* @__PURE__ */ new Date()) return "vencida";
+		return "vigente";
+	}
+	var ESTADO_TXT = {
+		vigente: "Vigente",
+		revocada: "Revocada",
+		vencida: "Vencida"
+	};
+	var imagenAutorizada = (r, quien) => quien === "titular" ? !!r.autoriza.imagen : !!r.autoriza.menores;
+	var x = (si) => `<span class="au-x">[${si ? "X" : "&nbsp;&nbsp;"}]</span>`;
+	var seccion = (n) => SECCIONES.find((s) => s.n === n);
+	var bloque = (n) => `<h3>${n}. ${esc(seccion(n).titulo)}</h3>${seccion(n).html}`;
+	function docHTML(r) {
+		const t = r.titular, est = estado(r);
+		const menores = r.menores || [], caras = r.caras || [], soporte = r.soporte || [];
+		return `<div class="au-doc">
+    ${r.revocada ? `<p class="au-doc-revocada">Autorización revocada el ${esc(fechaHora(r.revocada))}. Desde esa fecha no se puede usar la imagen.</p>` : ""}
+    <table class="au-doc-cab"><tr>
+      <td><h2>${esc(TITULO)}</h2><div>${esc(r.version)}</div></td>
+      <td class="au-doc-cod">${esc(r.codigo)}<br><span class="au-est au-est--${est}">${ESTADO_TXT[est]}</span></td>
+    </tr></table>
+    ${bloque(1)}
+    <h3>2. Identificación del titular y/o representante legal</h3>
+    <p>Calidad(es) en la(s) que suscribe esta autorización:</p>
+    <ul class="au-lista-x">${CALIDADES.map((c) => `<li>${x(r.calidades.includes(c))} ${esc(c)}</li>`).join("")}</ul>
+    <table>
+      <tr><th>Nombre completo</th><td>${esc(t.nombre)}</td></tr>
+      <tr><th>Tipo y N° de documento</th><td>${esc(t.tipoDoc)} ${esc(t.documento)}</td></tr>
+      <tr><th>Lugar de expedición</th><td>${esc(t.lugarExp)}</td></tr>
+      <tr><th>Ciudad y dirección de domicilio</th><td>${esc(t.ciudad)}, ${esc(t.direccion)}</td></tr>
+      <tr><th>Correo electrónico</th><td>${esc(t.correo)}</td></tr>
+      <tr><th>Teléfono / Celular</th><td>${esc(t.telefono)}</td></tr>
+      <tr><th>Fecha de autorización</th><td>${esc(fechaCorta(r.creado))}</td></tr>
+    </table>
+    ${menores.length ? `
+      <p><b>En representación de Niños, Niñas o Adolescentes (NNA):</b> obrando en ejercicio de la patria potestad y/o representación legal, adjunto copia del documento que acredita dicha calidad respecto de:</p>
+      <table>
+        <tr><th>Nombre completo del(la) menor</th><th>Documento y número</th><th>Lugar de expedición</th><th>Parentesco / calidad</th></tr>
+        ${menores.map((m) => `<tr><td>${esc(m.nombre)}</td><td>${esc(m.tipoDoc)} ${esc(m.documento)}</td><td>${esc(m.lugarExp)}</td><td>${esc(m.parentesco)}</td></tr>`).join("")}
+      </table>
+      <p>Soporte adjunto: ${soporte.map(esc).join(", ") || "—"}</p>` : ""}
+    ${[
+			3,
+			4,
+			5,
+			6,
+			7,
+			8
+		].map(bloque).join("")}
+    <h3>9. Declaración de aceptación independiente y firma</h3>
+    <p>Para garantizar que su consentimiento sea libre e independiente frente a cada finalidad, el titular marcó expresamente las casillas que autoriza:</p>
+    <ul class="au-lista-x">${CASILLAS.map((c) => `<li>${x(r.autoriza[c.id])} ${esc(c.texto)}</li>`).join("")}</ul>
+    ${r.buscador ? `<p class="au-doc-extra">${x(true)} ${esc(CASILLA_BUSCADOR)}</p>` : ""}
+    <p>En constancia de lo anterior, firmo el presente documento:</p>
+    <table class="au-doc-firma"><tr>
+      <td><img class="au-doc-firma-img" src="${r.firma}" alt="Firma"><b>${esc(t.nombre)}</b><br>${esc(t.tipoDoc)} ${esc(t.documento)}</td>
+      ${caras.filter((c) => c.miniatura).map((c) => `<td><img class="au-doc-selfie" src="${c.miniatura}" alt="Foto de ${esc(c.nombre)}">${esc(c.nombre)}</td>`).join("")}
+    </tr></table>
+    <p class="au-doc-pie">Firmado electrónicamente el ${esc(fechaHora(r.creado))} · Uso de imagen vigente hasta el ${esc(fecha(r.vence))}<br>
+    ${r.integridad ? `Huella de integridad (SHA-256): ${esc(r.integridad)}<br>Si alguien cambia un dato de este registro, la huella deja de coincidir.` : ""}</p>
+  </div>`;
+	}
+	function correoAsunto(r) {
+		return `Copia de tu autorización en Maloka · ${r.codigo}`;
+	}
+	function correoHTML(r) {
+		const t = r.titular, menores = r.menores || [];
+		const casillas = CASILLAS.filter((c) => !c.soloMenores || menores.length);
+		const fila = (k, v) => `<tr><td style="padding:6px 12px 6px 0;border-bottom:1px solid #ECE6F2;font-weight:700;vertical-align:top;width:40%">${k}</td><td style="padding:6px 0;border-bottom:1px solid #ECE6F2;vertical-align:top">${v}</td></tr>`;
+		const marca = (si) => `<td style="padding:3px 10px 3px 0;white-space:nowrap;vertical-align:top;font-weight:700;color:${si ? "#0E7A45" : "#C62828"}">${si ? "✓ Sí" : "✗ No"}</td>`;
+		return `<div style="font-family:Montserrat,Arial,sans-serif;font-size:15px;line-height:1.55;color:#231B2B;max-width:600px">
+    <div style="padding:20px 24px">
+      <p style="margin:0 0 12px">Hola, ${esc(t.nombre.split(" ")[0])}:</p>
+      <p style="margin:0 0 12px">Gracias por diligenciar la autorización única de Maloka (firmada el ${esc(fechaHora(r.creado))}). Este es el resumen de lo que autorizaste; la copia completa firmada va adjunta en PDF.</p>
+      <table style="width:100%;border-collapse:collapse;font-size:14px;margin-bottom:8px">
+        ${fila("Código", esc(r.codigo))}
+        ${fila("Firmaste como", r.calidades.map(esc).join("<br>"))}
+        ${fila("Titular", `${esc(t.nombre)} · ${esc(t.tipoDoc)} ${esc(t.documento)}`)}
+        ${menores.length ? fila("Menores que representas", menores.map((m) => `${esc(m.nombre)} (${esc(m.tipoDoc)} ${esc(m.documento)}), ${esc(m.parentesco.toLowerCase())}`).join("<br>")) : ""}
+        ${fila("Vigencia del uso de imagen", `10 años, hasta el ${esc(fecha(r.vence))}`)}
+      </table>
+      <p style="margin:18px 0 8px;font-weight:700">Lo que autorizaste</p>
+      <table style="border-collapse:collapse;font-size:14px;margin-bottom:8px">
+        ${casillas.map((c) => `<tr>${marca(r.autoriza[c.id])}<td style="padding:3px 0">${esc(c.corto)}</td></tr>`).join("")}
+        ${r.buscador ? `<tr>${marca(true)}<td style="padding:3px 0">Huella facial para encontrar esta autorización en las fotos</td></tr>` : ""}
+      </table>
+      <p style="margin:18px 0 8px;font-weight:700">Tus derechos</p>
+      <p style="margin:0 0 12px">Puedes conocer, actualizar o rectificar tus datos, pedir prueba de esta autorización y revocarla cuando quieras escribiendo a <b>${esc(RESPONSABLE.correo)}</b> con tu código <b>${esc(r.codigo)}</b>. La revocatoria aplica hacia el futuro y no afecta el material ya publicado.</p>
+      <p style="margin:0">📎 <b>Autorizacion-${esc(r.codigo)}.pdf</b> (copia completa firmada)</p>
+    </div>
+    <div style="padding:14px 24px;border-top:1px solid #ECE6F2;font-size:12px;color:#4F4955">${esc(RESPONSABLE.razon)} · NIT ${esc(RESPONSABLE.nit)} · ${esc(RESPONSABLE.direccion)} · ${esc(RESPONSABLE.telefono)}<br>Política de tratamiento de datos PL02-GTI en ${esc(RESPONSABLE.web)}</div>
+  </div>`;
+	}
+	function fichaCara(n, enFoto, { mejor, d, tipo }) {
+		if (!(tipo !== "no")) return {
+			tipo: "no",
+			html: `<span class="au-cara-n">${n}</span><div class="au-cara-fotos"><img src="${enFoto}" alt="Cara ${n} en la foto"></div>
+      <div><h3>Sin autorización encontrada</h3><p class="au-cara-est">No usar esta imagen hasta tener la autorización.</p>
+      ${mejor && d < .7 ? `<p>Se parece un poco a ${esc(mejor.nombre)} (${esc(mejor.r.codigo)}), pero no lo suficiente.</p>` : ""}</div>`
+		};
+		const r = mejor.r, est = estado(r), esMenor = mejor.quien !== "titular";
+		let final = tipo, txt;
+		if (est === "revocada") {
+			final = "no";
+			txt = "Autorización revocada: no usar";
+		} else if (est === "vencida") {
+			final = "no";
+			txt = `Autorización vencida el ${fecha(r.vence)}: no usar`;
+		} else if (!imagenAutorizada(r, mejor.quien)) {
+			final = "no";
+			txt = "Firmó, pero no autorizó el uso de su imagen: no usar";
+		} else txt = tipo === "ok" ? "Imagen autorizada" : "Posible coincidencia: confirma que es la misma persona";
+		return {
+			tipo: final,
+			html: `<span class="au-cara-n">${n}</span>
+    <div class="au-cara-fotos"><img src="${enFoto}" alt="Cara ${n} en la foto">${mejor.miniatura ? `<img src="${mejor.miniatura}" alt="Foto de registro de ${esc(mejor.nombre)}">` : ""}</div>
+    <div><h3>${esc(mejor.nombre)}${esMenor ? " <small>(menor)</small>" : ""}</h3><p class="au-cara-est">${esc(txt)}</p>
+    <p>${esc(r.codigo)} · firmada el ${esc(fecha(r.creado))}${esMenor ? ` por ${esc(r.titular.nombre)}` : ""}<br>Vigente hasta el ${esc(fecha(r.vence))}</p>
+    <button type="button" class="btn btn--enlace" data-ver="${esc(r.codigo)}">Ver autorización</button></div>`
+		};
+	}
+	function resumenCaras(cuentas) {
+		const n = cuentas.ok + cuentas.duda + cuentas.no;
+		return `${n} ${n === 1 ? "persona" : "personas"} en la foto: ${cuentas.ok} ${cuentas.ok === 1 ? "autorizada" : "autorizadas"}` + (cuentas.duda ? `, ${cuentas.duda} por confirmar` : "") + (cuentas.no ? `, ${cuentas.no} sin autorización` : "") + ".";
+	}
+	function personasConImagen(r) {
+		const p = [];
+		if (r.autoriza.imagen) p.push(r.titular.nombre);
+		if (r.autoriza.menores) (r.menores || []).forEach((m) => p.push(`${m.nombre} (menor)`));
+		return p;
+	}
+	var fuente = {
+		libreria: "https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.15/dist/face-api.esm.js",
+		modelos: "https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.15/model"
+	};
+	function configurar(f) {
+		fuente = f;
+	}
+	var promesa;
+	function cargarIA(avisar) {
+		if (!promesa) {
+			avisar?.("Cargando el reconocimiento facial (unos 12 MB, solo la primera vez)…");
+			promesa = (async () => {
+				const fa = await import(
+					/* @vite-ignore */
+					fuente.libreria
+);
+				try {
+					await fa.tf.setBackend("webgl");
+					await fa.tf.ready();
+				} catch {
+					await fa.tf.setBackend("cpu");
+					await fa.tf.ready();
+				}
+				const url = fuente.modelos;
+				await Promise.all([
+					fa.nets.ssdMobilenetv1.loadFromUri(url),
+					fa.nets.faceLandmark68Net.loadFromUri(url),
+					fa.nets.faceRecognitionNet.loadFromUri(url)
+				]);
+				return fa;
+			})().catch((e) => {
+				promesa = null;
+				throw e;
+			});
+		}
+		return promesa;
+	}
+	function aCanvas(img, max = 1400) {
+		const w = img.naturalWidth || img.videoWidth || img.width;
+		const h = img.naturalHeight || img.videoHeight || img.height;
+		const k = Math.min(1, max / Math.max(w, h));
+		const c = document.createElement("canvas");
+		c.width = Math.round(w * k);
+		c.height = Math.round(h * k);
+		c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+		return c;
+	}
+	function recorte(canvas, box, lado = 160) {
+		const m = Math.max(box.width, box.height) * .3;
+		const s = Math.max(box.width, box.height) + 2 * m;
+		const x = box.x + box.width / 2 - s / 2, y = box.y + box.height / 2 - s / 2;
+		const c = document.createElement("canvas");
+		c.width = c.height = lado;
+		const g = c.getContext("2d");
+		g.fillStyle = "#F4F1EC";
+		g.fillRect(0, 0, lado, lado);
+		g.drawImage(canvas, x, y, s, s, 0, 0, lado, lado);
+		return c.toDataURL("image/jpeg", .82);
+	}
+	async function detectar(canvas) {
+		const fa = await cargarIA();
+		return fa.detectAllFaces(canvas, new fa.SsdMobilenetv1Options({
+			minConfidence: .5,
+			maxResults: 60
+		})).withFaceLandmarks().withFaceDescriptors();
+	}
+	async function caraPrincipal(canvas) {
+		const caras = await detectar(canvas);
+		if (!caras.length) return {
+			cara: null,
+			total: 0
+		};
+		const c = caras.reduce((a, b) => b.detection.box.area > a.detection.box.area ? b : a);
+		return {
+			cara: {
+				descriptor: Array.from(c.descriptor, (v) => Math.round(v * 1e4) / 1e4),
+				miniatura: recorte(canvas, c.detection.box)
+			},
+			total: caras.length
+		};
+	}
+	function leerImagen(file) {
+		return new Promise((ok, mal) => {
+			const img = new Image();
+			img.onload = () => ok(img);
+			img.onerror = () => mal(/* @__PURE__ */ new Error("No se pudo abrir la imagen."));
+			img.src = URL.createObjectURL(file);
+		});
+	}
+	function distancia(a, b) {
+		let s = 0;
+		for (let i = 0; i < a.length; i++) {
+			const d = a[i] - b[i];
+			s += d * d;
+		}
+		return Math.sqrt(s);
+	}
+	function comparar(detecciones, guardadas) {
+		return [...detecciones].sort((a, b) => a.detection.box.x - b.detection.box.x).map((deteccion) => {
+			let mejor = null, d = Infinity;
+			for (const g of guardadas) {
+				if (!g.descriptor?.length) continue;
+				const dist = distancia(deteccion.descriptor, g.descriptor);
+				if (dist < d) {
+					d = dist;
+					mejor = g;
+				}
+			}
+			return {
+				deteccion,
+				mejor,
+				d,
+				tipo: mejor && d <= .5 ? "ok" : mejor && d <= .6 ? "duda" : "no"
+			};
+		});
+	}
+	// src/lib/autorizaciones.js
+	var $ = (s, el = document) => el.querySelector(s);
+	var $$ = (s, el = document) => [...el.querySelectorAll(s)];
+	var decir = (el, txt, tipo = "") => {
+		el.textContent = txt;
+		el.className = `au-estado${tipo ? ` is-${tipo}` : ""}`;
+	};
+	var MAX_SOPORTE_MB = 8;
+	var CLAVE = "maloka-autorizaciones-demo-v2";
+	function huellaIntegridad(r) {
+		const { integridad, ...datos } = r;
+		return crypto.subtle.digest("SHA-256", new TextEncoder().encode(JSON.stringify(datos))).then((buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join(""));
+	}
+	var almacenDemo = {
+		leer() {
+			try {
+				return JSON.parse(localStorage.getItem(CLAVE)) || [];
+			} catch {
+				return [];
+			}
+		},
+		escribir(lista) {
+			try {
+				localStorage.setItem(CLAVE, JSON.stringify(lista));
+			} catch {
+				throw new Error("El navegador no dejó guardar más datos. Borra algunos registros de la demo.");
+			}
+		},
+		async info() {
+			return {};
+		},
+		async todas() {
+			return this.leer();
+		},
+		async registrar(d) {
+			const lista = this.leer();
+			const anio = (/* @__PURE__ */ new Date()).getFullYear();
+			const n = lista.reduce((m, r) => Math.max(m, Number(r.codigo.split("-")[2]) || 0), 0) + 1;
+			const ahora = /* @__PURE__ */ new Date(), vence = new Date(ahora);
+			vence.setFullYear(vence.getFullYear() + 10);
+			const { soportes, ...resto } = d;
+			const r = {
+				codigo: `MLK-${anio}-${String(n).padStart(5, "0")}`,
+				version: VERSION,
+				creado: ahora.toISOString(),
+				vence: vence.toISOString(),
+				...resto,
+				soporte: soportes.map((s) => s.nombre),
+				revocada: null
+			};
+			r.integridad = await huellaIntegridad(r);
+			lista.push(r);
+			this.escribir(lista);
+			return {
+				registro: r,
+				correoEnviado: true
+			};
+		},
+		async miniaturas() {
+			return {};
+		},
+		async revocar(codigo) {
+			const lista = this.leer();
+			const r = lista.find((v) => v.codigo === codigo);
+			r.revocada = (/* @__PURE__ */ new Date()).toISOString();
+			r.caras = r.caras.map(({ descriptor, ...x }) => ({
+				...x,
+				descriptor: []
+			}));
+			r.integridad = await huellaIntegridad(r);
+			this.escribir(lista);
+			return { revocada: r.revocada };
+		},
+		async registrarBusqueda() {},
+		borrarTodo() {
+			localStorage.removeItem(CLAVE);
+		}
+	};
+	var servidor = (fn, ...args) => new Promise((ok, mal) => {
+		google.script.run.withSuccessHandler(ok).withFailureHandler((e) => mal(new Error(e && e.message ? e.message : String(e))))[fn](...args);
+	});
+	var almacenGoogle = {
+		cache: null,
+		info: () => servidor("info"),
+		async todas() {
+			if (!this.cache) {
+				const d = await servidor("datosAuditoria");
+				const porCodigo = {};
+				d.caras.forEach((c) => {
+					(porCodigo[c.codigo] = porCodigo[c.codigo] || []).push(c);
+				});
+				this.cache = d.registros.map((r) => ({
+					...r,
+					caras: porCodigo[r.codigo] || []
+				}));
+			}
+			return this.cache;
+		},
+		async registrar(d) {
+			const res = await servidor("registrar", d);
+			this.cache = null;
+			return res;
+		},
+		miniaturas: (claves) => servidor("miniaturas", claves),
+		async revocar(codigo, motivo) {
+			const res = await servidor("revocar", codigo, motivo);
+			this.cache = null;
+			return res;
+		},
+		registrarBusqueda: (detalle) => servidor("registrarBusqueda", detalle)
+	};
+	function iniciar() {
+		const DEMO = $("[data-modo]").dataset.modo !== "google";
+		const almacen = DEMO ? almacenDemo : almacenGoogle;
+		if (DEMO) configurar({
+			libreria: `${"/".replace(/\/$/, "")}/autorizaciones/face-api.esm.js`,
+			modelos: `${"/".replace(/\/$/, "")}/autorizaciones/modelos`
+		});
+		const elHoy = $("[data-hoy]");
+		if (elHoy) elHoy.textContent = fecha((/* @__PURE__ */ new Date()).toISOString());
+		const cuenta = $("[data-cuenta]");
+		const actualizarCuenta = () => almacen.todas().then((l) => {
+			cuenta.textContent = l.length;
+		}, () => {});
+		if (!DEMO) almacen.info().then((i) => {
+			$("[data-usuario]").textContent = i.usuario;
+			$$("[data-url-hoja]").forEach((a) => {
+				a.href = i.urlHoja;
+			});
+		}, (e) => console.error(e));
+		actualizarCuenta();
+		const tabs = $$(".au-tab");
+		function abrirTab(tab) {
+			tabs.forEach((t) => {
+				const sel = t === tab;
+				t.setAttribute("aria-selected", String(sel));
+				t.tabIndex = sel ? 0 : -1;
+				document.getElementById(t.getAttribute("aria-controls")).hidden = !sel;
+			});
+			if (tab.id === "t-lista") pintarLista();
+			if (tab.id === "t-buscar") cargarIA(estadoBuscar).then(() => estadoBuscar(""), () => {});
+		}
+		tabs.forEach((t, i) => {
+			t.addEventListener("click", () => abrirTab(t));
+			t.addEventListener("keydown", (e) => {
+				const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+				if (!d) return;
+				const n = tabs[(i + d + tabs.length) % tabs.length];
+				n.focus();
+				abrirTab(n);
+			});
+		});
+		const camDlg = $("[data-cam-dlg]"), video = $("[data-video]");
+		let stream = null, resolverCam = null;
+		function cerrarCam(valor) {
+			stream?.getTracks().forEach((t) => t.stop());
+			stream = null;
+			if (camDlg.open) camDlg.close();
+			resolverCam?.(valor);
+			resolverCam = null;
+		}
+		async function tomarConCamara() {
+			stream = await navigator.mediaDevices.getUserMedia({
+				video: {
+					facingMode: "user",
+					width: 720,
+					height: 720
+				},
+				audio: false
+			});
+			video.srcObject = stream;
+			camDlg.showModal();
+			await video.play();
+			cargarIA().catch(() => {});
+			return new Promise((ok) => {
+				resolverCam = ok;
+			});
+		}
+		$("[data-cam-tomar]").addEventListener("click", () => cerrarCam(aCanvas(video, 900)));
+		$("[data-cam-cancelar]").addEventListener("click", () => cerrarCam(null));
+		camDlg.addEventListener("cancel", () => cerrarCam(null));
+		function iniciarCara(el) {
+			const img = $("[data-face-img]", el), est = $("[data-face-estado]", el), quitar = $("[data-face-quitar]", el);
+			const procesar = async (canvas) => {
+				el.cara = null;
+				quitar.hidden = true;
+				img.src = canvas.toDataURL("image/jpeg", .85);
+				img.hidden = false;
+				try {
+					await cargarIA((t) => decir(est, t));
+					decir(est, "Buscando la cara…");
+					const { cara, total } = await caraPrincipal(canvas);
+					quitar.hidden = false;
+					if (!cara) {
+						decir(est, "No encontramos una cara. Prueba de frente y con más luz.", "mal");
+						return;
+					}
+					el.cara = cara;
+					img.src = cara.miniatura;
+					decir(est, total > 1 ? `✓ Lista. Había ${total} caras; usamos la más grande.` : "✓ Lista.", "ok");
+				} catch (e) {
+					console.error(e);
+					decir(est, "No se pudo cargar el reconocimiento facial. Puedes seguir sin foto.", "mal");
+					quitar.hidden = false;
+				} finally {
+					actualizarBuscador();
+				}
+			};
+			$("[data-face-cam]", el)?.addEventListener("click", async () => {
+				try {
+					const c = await tomarConCamara();
+					if (c) await procesar(c);
+				} catch {
+					decir(est, "No pudimos abrir la cámara. Puedes subir una foto.", "mal");
+				}
+			});
+			$("[data-face-file]", el).addEventListener("change", async (e) => {
+				const f = e.target.files[0];
+				e.target.value = "";
+				if (!f) return;
+				try {
+					await procesar(aCanvas(await leerImagen(f), 1200));
+				} catch (err) {
+					decir(est, err.message, "mal");
+				}
+			});
+			quitar.addEventListener("click", () => {
+				el.cara = null;
+				img.hidden = true;
+				quitar.hidden = true;
+				decir(est, "");
+				actualizarBuscador();
+			});
+		}
+		const casillaBuscador = $("[data-casilla-buscador]");
+		function actualizarBuscador() {
+			const hay = $$("[data-face]").some((el) => el.cara);
+			casillaBuscador.hidden = !hay;
+			if (!hay) casillaBuscador.querySelector("input").checked = false;
+		}
+		const form = $("#form-registro");
+		const bloqueMenores = $("[data-menores]"), filasMenores = $("[data-filas-menores]"), tplMenor = $("[data-tpl-menor]");
+		const casillaMenores = $("[data-casilla=\"menores\"]");
+		const caraTitular = $("[data-face][data-quien=\"titular\"]");
+		iniciarCara(caraTitular);
+		function numerarMenores() {
+			$$("[data-menor]", filasMenores).forEach((m, i) => {
+				$("[data-n]", m).textContent = i + 1;
+				$("[data-quitar-menor]", m).hidden = i === 0;
+			});
+		}
+		function agregarMenor() {
+			const nodo = tplMenor.content.firstElementChild.cloneNode(true);
+			filasMenores.append(nodo);
+			iniciarCara($("[data-face]", nodo));
+			$("[data-quitar-menor]", nodo).addEventListener("click", () => {
+				nodo.remove();
+				numerarMenores();
+				actualizarBuscador();
+			});
+			numerarMenores();
+			return nodo;
+		}
+		$("[data-agregar-menor]").addEventListener("click", () => $("[data-m=\"nombre\"]", agregarMenor()).focus());
+		$("[data-rep]").addEventListener("change", () => {
+			const rep = $("[data-rep]").checked;
+			bloqueMenores.hidden = !rep;
+			casillaMenores.hidden = !rep;
+			if (rep && !filasMenores.children.length) agregarMenor();
+			if (!rep) casillaMenores.querySelector("input").checked = false;
+			actualizarBuscador();
+		});
+		const ecoNombre = $("[data-eco-nombre-txt]"), ecoDoc = $("[data-eco-doc-txt]");
+		function eco() {
+			const f = form.elements;
+			ecoNombre.textContent = f.nombre.value.trim() || "Nombre completo";
+			ecoDoc.textContent = f.documento.value.trim() ? `${f.tipoDoc.value} ${f.documento.value.trim()}` : "N° de identificación";
+		}
+		[
+			"nombre",
+			"documento",
+			"tipoDoc"
+		].forEach((n) => form.elements[n].addEventListener("input", eco));
+		const firma = $("[data-firma]");
+		const gf = firma.getContext("2d");
+		let firmado = false, trazando = false;
+		gf.lineWidth = 3;
+		gf.lineCap = "round";
+		gf.lineJoin = "round";
+		gf.strokeStyle = "#231B2B";
+		const punto = (e) => {
+			const r = firma.getBoundingClientRect();
+			return [(e.clientX - r.left) * (firma.width / r.width), (e.clientY - r.top) * (firma.height / r.height)];
+		};
+		firma.addEventListener("pointerdown", (e) => {
+			trazando = true;
+			firma.setPointerCapture(e.pointerId);
+			const [x, y] = punto(e);
+			gf.beginPath();
+			gf.moveTo(x, y);
+			gf.lineTo(x + .1, y + .1);
+			gf.stroke();
+		});
+		firma.addEventListener("pointermove", (e) => {
+			if (!trazando) return;
+			const [x, y] = punto(e);
+			gf.lineTo(x, y);
+			gf.stroke();
+			firmado = true;
+		});
+		["pointerup", "pointercancel"].forEach((ev) => firma.addEventListener(ev, () => {
+			trazando = false;
+		}));
+		const borrarFirma = () => {
+			gf.clearRect(0, 0, firma.width, firma.height);
+			firmado = false;
+		};
+		$("[data-borrar-firma]").addEventListener("click", borrarFirma);
+		function firmaComprimida() {
+			const c = document.createElement("canvas");
+			c.width = 300;
+			c.height = 100;
+			c.getContext("2d").drawImage(firma, 0, 0, 300, 100);
+			return c.toDataURL("image/png");
+		}
+		const errorEl = $("[data-error]"), okEl = $("[data-ok]"), btnEnviar = $("[data-enviar]");
+		function fallo(msg, campo) {
+			errorEl.textContent = msg;
+			errorEl.hidden = false;
+			if (campo) {
+				campo.setAttribute("aria-invalid", "true");
+				campo.focus();
+			} else errorEl.scrollIntoView({ block: "center" });
+			return false;
+		}
+		function leerFormulario() {
+			const f = form.elements;
+			const v = (n) => (f[n]?.value || "").trim();
+			const rep = $("[data-rep]").checked;
+			const menores = rep ? $$("[data-menor]", filasMenores).map((m) => ({
+				nombre: $("[data-m=\"nombre\"]", m).value.trim(),
+				tipoDoc: $("[data-m=\"tipoDoc\"]", m).value,
+				documento: $("[data-m=\"documento\"]", m).value.trim(),
+				lugarExp: $("[data-m=\"lugarExp\"]", m).value.trim(),
+				parentesco: $("[data-m=\"parentesco\"]", m).value
+			})) : [];
+			const buscador = f["ok-buscador"].checked;
+			const carasForm = [];
+			if (buscador && caraTitular.cara) carasForm.push({
+				quien: "titular",
+				nombre: v("nombre"),
+				...caraTitular.cara
+			});
+			if (buscador) $$("[data-menor]", filasMenores).forEach((m, i) => {
+				const c = $("[data-face]", m).cara;
+				if (c) carasForm.push({
+					quien: `menor-${i}`,
+					nombre: menores[i].nombre,
+					...c
+				});
+			});
+			return {
+				calidades: $$("[name=\"calidad\"]:checked", form).map((c) => c.value),
+				titular: {
+					nombre: v("nombre"),
+					tipoDoc: v("tipoDoc"),
+					documento: v("documento"),
+					lugarExp: v("lugarExp"),
+					ciudad: v("ciudad"),
+					direccion: v("direccion"),
+					correo: v("correo"),
+					telefono: v("telefono")
+				},
+				menores,
+				archivos: rep ? [...$("[data-soporte]").files] : [],
+				autoriza: Object.fromEntries(CASILLAS.map((c) => [c.id, f[`ok-${c.id}`].checked])),
+				buscador,
+				caras: carasForm
+			};
+		}
+		function validar(d) {
+			errorEl.hidden = true;
+			$$("[aria-invalid]", form).forEach((el) => el.removeAttribute("aria-invalid"));
+			const f = form.elements, t = d.titular;
+			if (!d.calidades.length) return fallo("Marca en qué calidad firma.");
+			if (!t.nombre) return fallo("Escribe el nombre completo.", f.nombre);
+			if (!t.documento) return fallo("Escribe el número de documento.", f.documento);
+			if (!t.lugarExp) return fallo("Escribe el lugar de expedición del documento.", f.lugarExp);
+			if (!t.ciudad) return fallo("Escribe la ciudad de domicilio.", f.ciudad);
+			if (!t.direccion) return fallo("Escribe la dirección de domicilio.", f.direccion);
+			if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(t.correo)) return fallo("Revisa el correo electrónico: ahí llega la copia de la autorización.", f.correo);
+			if (!t.telefono) return fallo("Escribe el teléfono o celular.", f.telefono);
+			const filas = $$("[data-menor]", filasMenores);
+			for (const [i, m] of d.menores.entries()) {
+				if (!m.nombre) return fallo(`Escribe el nombre del menor ${i + 1}.`, $("[data-m=\"nombre\"]", filas[i]));
+				if (!m.documento) return fallo(`Escribe el documento del menor ${i + 1}.`, $("[data-m=\"documento\"]", filas[i]));
+				if (!m.lugarExp) return fallo(`Escribe el lugar de expedición del documento del menor ${i + 1}.`, $("[data-m=\"lugarExp\"]", filas[i]));
+			}
+			if (d.menores.length && !d.archivos.length) return fallo("Adjunta la copia del documento que acredita la representación del menor.", $("[data-soporte]"));
+			const mb = d.archivos.reduce((s, a) => s + a.size, 0) / 1048576;
+			if (mb > MAX_SOPORTE_MB) return fallo(`Los documentos adjuntos pesan ${mb.toFixed(1)} MB. El máximo es ${MAX_SOPORTE_MB} MB: toma la foto con menos resolución o adjunta un PDF.`, $("[data-soporte]"));
+			if (!Object.values(d.autoriza).some(Boolean)) return fallo("Marca al menos una de las casillas de lo que autoriza.");
+			if (d.menores.length && !d.autoriza.menores) return fallo("Agregaste menores: marca la casilla que autoriza el tratamiento de sus datos e imagen, o quítalos.");
+			if ($$("[data-face]").some((el) => el.cara) && !d.buscador) return fallo("Agregaste fotos para el buscador: marca la casilla de la huella facial o quita las fotos.");
+			if (!firmado) return fallo("Falta la firma.");
+			return true;
+		}
+		const aBase64 = (file) => new Promise((ok, mal) => {
+			const fr = new FileReader();
+			fr.onload = () => ok(String(fr.result).split(",")[1]);
+			fr.onerror = () => mal(/* @__PURE__ */ new Error(`No se pudo leer ${file.name}.`));
+			fr.readAsDataURL(file);
+		});
+		form.addEventListener("submit", async (e) => {
+			e.preventDefault();
+			const d = leerFormulario();
+			if (!validar(d)) return;
+			btnEnviar.disabled = true;
+			btnEnviar.textContent = "Guardando…";
+			try {
+				const { archivos, ...resto } = d;
+				const soportes = await Promise.all(archivos.map(async (a) => ({
+					nombre: a.name,
+					tipo: a.type || "application/octet-stream",
+					datos: DEMO ? "" : await aBase64(a)
+				})));
+				const firmaPng = firmaComprimida();
+				const res = await almacen.registrar({
+					...resto,
+					soportes,
+					firma: firmaPng
+				});
+				mostrarOk({
+					...res.registro,
+					caras: d.caras,
+					firma: firmaPng
+				}, res.correoEnviado);
+				actualizarCuenta();
+			} catch (err) {
+				console.error(err);
+				fallo(err.message || "No se pudo guardar la autorización. Intenta de nuevo.");
+			} finally {
+				btnEnviar.disabled = false;
+				btnEnviar.textContent = "Firmar y enviar autorización";
+			}
+		});
+		let ultimo = null;
+		function mostrarOk(r, correoEnviado) {
+			ultimo = r;
+			form.hidden = true;
+			okEl.hidden = false;
+			$("[data-ok-codigo]", okEl).textContent = r.codigo;
+			if (!correoEnviado) $(".au-correo-h", okEl).textContent = "La autorización quedó guardada, pero el correo no salió. Revisa la Bitácora y reenvía la copia desde Drive.";
+			$("[data-ok-correo]", okEl).innerHTML = `<div class="au-mail-cab">
+        <p><b>De:</b> Maloka &lt;${esc(RESPONSABLE.correo)}&gt;</p><p><b>Para:</b> ${esc(r.titular.correo)}</p>
+        <p><b>Asunto:</b> ${esc(correoAsunto(r))}</p></div>${correoHTML(r)}`;
+			okEl.focus();
+			window.scrollTo({
+				top: okEl.getBoundingClientRect().top + scrollY - 40,
+				behavior: "smooth"
+			});
+		}
+		$("[data-ok-ver]").addEventListener("click", () => ultimo && verCopia(ultimo));
+		$("[data-ok-otra]").addEventListener("click", () => {
+			form.reset();
+			filasMenores.innerHTML = "";
+			bloqueMenores.hidden = true;
+			casillaMenores.hidden = true;
+			caraTitular.cara = null;
+			$("[data-face-img]", caraTitular).hidden = true;
+			$("[data-face-quitar]", caraTitular).hidden = true;
+			decir($("[data-face-estado]", caraTitular), "");
+			actualizarBuscador();
+			borrarFirma();
+			eco();
+			okEl.hidden = true;
+			form.hidden = false;
+			form.elements.calidad[0].focus();
+			window.scrollTo({ top: 0 });
+		});
+		const dlg = $("[data-dlg]"), doc = $("[data-doc]"), enlacePdf = $("[data-pdf]");
+		function verCopia(r) {
+			doc.innerHTML = docHTML(r);
+			if (enlacePdf) {
+				enlacePdf.hidden = !r.pdf;
+				enlacePdf.href = r.pdf || "#";
+			}
+			dlg.showModal();
+			dlg.scrollTop = 0;
+		}
+		async function ver(codigo) {
+			const r = (await almacen.todas()).find((v) => v.codigo === codigo);
+			if (!r) return;
+			if (DEMO) verCopia(r);
+			else if (r.pdf) window.open(r.pdf, "_blank", "noopener");
+		}
+		$("[data-cerrar]").addEventListener("click", () => dlg.close());
+		$("[data-imprimir]")?.addEventListener("click", () => window.print());
+		dlg.addEventListener("click", (e) => {
+			if (e.target === dlg) dlg.close();
+		});
+		const drop = $("[data-drop]"), fotoInput = $("[data-foto]");
+		const buscarEstado = $("[data-buscar-estado]");
+		const estadoBuscar = (t, tipo) => decir(buscarEstado, t, tipo);
+		const resultado = $("[data-resultado]"), fotoCaja = $("[data-foto-caja]"), fotoImg = $("[data-foto-img]");
+		const resumen = $("[data-resumen]"), carasEl = $("[data-caras]");
+		fotoInput.addEventListener("change", (e) => {
+			const f = e.target.files[0];
+			e.target.value = "";
+			if (f) revisar(f);
+		});
+		["dragenter", "dragover"].forEach((ev) => drop.addEventListener(ev, (e) => {
+			e.preventDefault();
+			drop.classList.add("is-sobre");
+		}));
+		["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, () => drop.classList.remove("is-sobre")));
+		drop.addEventListener("drop", (e) => {
+			e.preventDefault();
+			const f = [...e.dataTransfer.files].find((v) => v.type.startsWith("image/"));
+			if (f) revisar(f);
+		});
+		async function revisar(file) {
+			resultado.hidden = true;
+			try {
+				await cargarIA(estadoBuscar);
+				estadoBuscar("Buscando caras en la foto…");
+				const img = await leerImagen(file);
+				const canvas = aCanvas(img, 1600);
+				const [detecciones, registros] = await Promise.all([detectar(canvas), almacen.todas()]);
+				fotoImg.src = img.src;
+				$$(".au-caja", fotoCaja).forEach((b) => b.remove());
+				carasEl.innerHTML = "";
+				if (!detecciones.length) {
+					estadoBuscar("No encontramos caras en esta foto.", "mal");
+					resultado.hidden = false;
+					resumen.textContent = "";
+					return;
+				}
+				const guardadas = registros.flatMap((r) => r.caras.map((c) => ({
+					...c,
+					r
+				})));
+				const resultados = comparar(detecciones, guardadas);
+				const claves = [...new Set(resultados.filter((x) => x.tipo !== "no" && !x.mejor.miniatura).map((x) => `${x.mejor.r.codigo}|${x.mejor.quien}`))];
+				const minis = claves.length ? await almacen.miniaturas(claves) : {};
+				const cuentas = {
+					ok: 0,
+					duda: 0,
+					no: 0
+				}, detalle = [];
+				resultados.forEach((res, i) => {
+					if (res.mejor && !res.mejor.miniatura) res.mejor = {
+						...res.mejor,
+						miniatura: minis[`${res.mejor.r.codigo}|${res.mejor.quien}`]
+					};
+					const box = res.deteccion.detection.box;
+					const { tipo, html } = fichaCara(i + 1, recorte(canvas, box, 128), res);
+					cuentas[tipo]++;
+					detalle.push(`${i + 1}: ${res.tipo === "no" ? "sin autorización" : `${res.mejor.r.codigo} (${tipo})`}`);
+					const caja = document.createElement("div");
+					caja.className = `au-caja au-caja--${tipo}`;
+					Object.assign(caja.style, {
+						left: `${box.x / canvas.width * 100}%`,
+						top: `${box.y / canvas.height * 100}%`,
+						width: `${box.width / canvas.width * 100}%`,
+						height: `${box.height / canvas.height * 100}%`
+					});
+					caja.innerHTML = `<b>${i + 1}</b>`;
+					fotoCaja.append(caja);
+					const li = document.createElement("li");
+					li.className = `au-cara au-cara--${tipo}`;
+					li.innerHTML = html;
+					carasEl.append(li);
+				});
+				resumen.textContent = resumenCaras(cuentas);
+				estadoBuscar(guardadas.some((g) => g.descriptor?.length) ? "" : "Aún no hay autorizaciones con foto registradas: por eso nadie aparece como autorizado.");
+				resultado.hidden = false;
+				almacen.registrarBusqueda(`${file.name} · ${detalle.join(" · ")}`).catch(() => {});
+			} catch (e) {
+				console.error(e);
+				estadoBuscar(`No se pudo revisar la foto. ${e.message || "Prueba con otra imagen (JPG o PNG)."}`, "mal");
+			}
+		}
+		carasEl.addEventListener("click", (e) => {
+			const b = e.target.closest("[data-ver]");
+			if (b) ver(b.dataset.ver);
+		});
+		const filas = $("[data-filas]"), vacio = $("[data-vacio]"), filtro = $("[data-filtro]");
+		const sinTildes = (t) => String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+		async function pintarLista() {
+			let todas;
+			try {
+				todas = await almacen.todas();
+			} catch (e) {
+				vacio.hidden = false;
+				vacio.textContent = `No se pudieron cargar las autorizaciones: ${e.message}`;
+				return;
+			}
+			const q = sinTildes(filtro.value.trim());
+			const lista = todas.filter((r) => !q || sinTildes([
+				r.codigo,
+				r.titular.nombre,
+				r.titular.documento,
+				r.titular.correo,
+				...r.menores.flatMap((m) => [m.nombre, m.documento])
+			].join(" ")).includes(q)).reverse();
+			filas.innerHTML = lista.map((r) => {
+				const est = estado(r), foto = r.caras.find((c) => c.miniatura)?.miniatura;
+				const imagen = personasConImagen(r);
+				return `<tr>
+        <td><div class="au-persona">${foto ? `<img src="${foto}" alt="">` : "<span class=\"au-sin\"></span>"}
+          <div><b>${esc(r.titular.nombre)}</b><small>${esc(r.titular.tipoDoc)} ${esc(r.titular.documento)} · ${esc(r.titular.correo)}</small>${r.registradaPor ? `<small>Registró: ${esc(r.registradaPor)}</small>` : ""}</div></div></td>
+        <td><b>${esc(r.codigo)}</b></td>
+        <td>${r.creado ? esc(fecha(r.creado)) : ""}</td>
+        <td>${imagen.length ? imagen.map(esc).join("<br>") : "<i>Nadie: no autorizó uso de imagen</i>"}</td>
+        <td><span class="au-est au-est--${est}">${ESTADO_TXT[est]}</span>${r.revocadaPor ? `<small>${esc(r.revocadaPor)}</small>` : ""}</td>
+        <td><div class="au-acc"><button type="button" data-ver="${esc(r.codigo)}">${DEMO ? "Ver" : "Ver PDF"}</button>${r.revocada ? "" : `<button type="button" data-revocar="${esc(r.codigo)}">Revocar</button>`}</div></td>
+      </tr>`;
+			}).join("");
+			vacio.hidden = lista.length > 0;
+			vacio.textContent = todas.length ? "Ninguna autorización coincide con la búsqueda." : "Todavía no hay autorizaciones. Registra la primera en la pestaña 1.";
+		}
+		filtro.addEventListener("input", pintarLista);
+		filas.addEventListener("click", async (e) => {
+			const b = e.target.closest("[data-ver]");
+			if (b) return ver(b.dataset.ver);
+			const rev = e.target.closest("[data-revocar]");
+			if (!rev) return;
+			const codigo = rev.dataset.revocar;
+			let motivo = "";
+			if (DEMO) {
+				if (!confirm(`¿Revocar la autorización ${codigo}? Las huellas faciales se borran y desde hoy la imagen ya no se puede usar.`)) return;
+			} else {
+				motivo = prompt(`Revocar ${codigo}. Las huellas faciales se borran y la persona recibe un correo de confirmación.\n\nEscribe el motivo o cómo llegó la solicitud (por ejemplo: «Correo de la titular a info@maloka.org del 3 de diciembre»).`);
+				if (!motivo) return;
+			}
+			rev.disabled = true;
+			try {
+				await almacen.revocar(codigo, motivo);
+				await pintarLista();
+			} catch (err) {
+				alert(err.message);
+				rev.disabled = false;
+			}
+		});
+		if (DEMO) {
+			$("[data-csv]").addEventListener("click", () => {
+				const csv = [[
+					"Código",
+					"Versión",
+					"Fecha",
+					"Calidades",
+					"Nombre",
+					"Tipo doc.",
+					"Documento",
+					"Lugar expedición",
+					"Ciudad",
+					"Dirección",
+					"Correo",
+					"Teléfono",
+					"Menores",
+					...CASILLAS.map((c) => c.corto),
+					"Huella facial",
+					"Vence",
+					"Estado",
+					"Integridad"
+				], ...almacenDemo.leer().map((r) => {
+					const t = r.titular;
+					return [
+						r.codigo,
+						r.version,
+						r.creado,
+						r.calidades.join(" | "),
+						t.nombre,
+						t.tipoDoc,
+						t.documento,
+						t.lugarExp,
+						t.ciudad,
+						t.direccion,
+						t.correo,
+						t.telefono,
+						r.menores.map((m) => `${m.nombre} (${m.tipoDoc} ${m.documento}, ${m.parentesco})`).join(" | "),
+						...CASILLAS.map((c) => r.autoriza[c.id] ? "Sí" : "No"),
+						r.caras.some((c) => c.descriptor.length) ? "Sí" : "No",
+						r.vence,
+						ESTADO_TXT[estado(r)],
+						r.integridad
+					];
+				})].map((fila) => fila.map((c) => `"${String(c).replace(/"/g, "\"\"")}"`).join(";")).join("\r\n");
+				const a = document.createElement("a");
+				a.href = URL.createObjectURL(new Blob(["﻿" + csv], { type: "text/csv;charset=utf-8" }));
+				a.download = `autorizaciones-maloka-${(/* @__PURE__ */ new Date()).toISOString().slice(0, 10)}.csv`;
+				a.click();
+			});
+			$("[data-borrar-todo]").addEventListener("click", () => {
+				if (!confirm("¿Borrar todas las autorizaciones de esta demo? No se puede deshacer.")) return;
+				almacenDemo.borrarTodo();
+				actualizarCuenta();
+				pintarLista();
+			});
+		}
+	}
+	exports.iniciar = iniciar;
+	return exports;
+})({});
+
+Autorizaciones.iniciar();
+</script>
+</body>
+</html>

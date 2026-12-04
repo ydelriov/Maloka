@@ -1,13 +1,23 @@
 # Autorizaciones de imagen: instalación en Google (Sheets + Drive + correo)
 
-Esto conecta el formulario de `/autorizaciones/` con la cuenta de Google de Maloka. Sin servidores ni pagos:
+Es una **aplicación interna de Google**: una sola dirección que solo abre con cuentas **@maloka.org**. La usa el equipo
+de comunicaciones con la persona fotografiada, que lee y firma en el celular o tableta del equipo. No depende de
+GitHub ni de la página web, no tiene servidores propios ni pagos.
 
-- **Google Sheets** guarda una fila por autorización (hoja *Autorizaciones*), las huellas faciales (hoja oculta *Caras*)
-  y el registro de quién hizo qué (hoja *Bitácora*).
-- **Google Drive** guarda la copia firmada en PDF y los soportes de representación de menores, en una carpeta por año.
-- **El correo** sale desde la cuenta que instala, con el resumen y el PDF adjunto. Las respuestas llegan a
-  info@maloka.org.
-- **La auditoría** (buscar por foto, listado y revocar) es una página de Google que solo abre con cuentas @maloka.org.
+Dentro de la aplicación hay tres pestañas:
+
+1. **Firmar autorización:** el texto completo de la *Autorización única v1.1*, las casillas, la firma y la foto
+   opcional para el buscador. Al firmar, la persona recibe en su correo el resumen y la copia en PDF.
+2. **Buscar por foto:** se carga una foto y cada cara sale en verde (autorizada), amarillo (revisar) o rojo (no usar).
+   El reconocimiento facial corre en el navegador.
+3. **Autorizaciones:** el listado, con el PDF firmado y el botón para revocar.
+
+Dónde queda todo:
+
+- **Google Sheets:** una fila por autorización (hoja *Autorizaciones*), las huellas faciales (hoja oculta *Caras*) y
+  quién hizo qué (hoja *Bitácora*).
+- **Google Drive:** la copia firmada en PDF y los soportes de representación de menores, en una carpeta por año.
+- **Correo:** sale desde la cuenta que instala, con el PDF adjunto. Las respuestas llegan a info@maloka.org.
 
 Toma unos 15 minutos. Hazlo desde un computador con la cuenta de Maloka.
 
@@ -24,8 +34,9 @@ como dueña del sistema: los correos salen a su nombre y, si la persona se va de
    **«Autorizaciones de imagen»**.
 2. Ábrela y copia su **ID**: es la parte final de la dirección.
    `https://drive.google.com/drive/folders/`**`1AbC…xYz`** ← esto
-3. Compártela **solo** con las personas que harán auditorías (como lectores). Tiene datos sensibles: documentos,
-   menores de edad, firmas y huellas faciales. Nunca la compartas con «cualquier persona con el enlace».
+3. Compártela **solo** con quien administre el sistema. Tiene datos sensibles: documentos, menores de edad, firmas y
+   huellas faciales. Nunca la compartas con «cualquier persona con el enlace». Para ver los PDF desde la aplicación, el
+   equipo de comunicaciones necesita permiso de lector.
 
 ## 2. Crea la hoja de cálculo
 
@@ -41,11 +52,12 @@ En el editor de Apps Script, a la izquierda, en **Archivos**:
 |---|---|---|
 | `Codigo.gs` | Cambia el nombre de `Código.gs` (o `Code.gs`) que ya existe | Todo `Codigo.gs` |
 | `Compartido.gs` | **+ › Secuencia de comandos**, nombre `Compartido` | Todo `Compartido.gs` |
-| `Auditoria.html` | **+ › HTML**, nombre `Auditoria` (sin `.html`) | Todo `Auditoria.html` |
-| `CompartidoCliente.html` | **+ › HTML**, nombre `CompartidoCliente` | Todo `CompartidoCliente.html` |
+| `App.html` | **+ › HTML**, nombre `App` (sin `.html`) | Todo `App.html` |
 | `appsscript.json` | **⚙ Configuración del proyecto › marca «Mostrar el archivo de manifiesto "appsscript.json"»** y vuelve al editor | Todo `appsscript.json` |
 
-Borra lo que traiga cada archivo antes de pegar. Los nombres tienen que quedar exactamente así (`Auditoria`, sin tilde).
+Borra lo que traiga cada archivo antes de pegar. `App.html` es largo (unos 115 KB): usa Ctrl + A y Ctrl + V.
+
+> **¿Ya lo habías instalado antes?** Borra los archivos `Auditoria` y `CompartidoCliente` (⋮ › Eliminar). Ya no se usan.
 
 ## 4. Configura y prueba los permisos
 
@@ -54,78 +66,75 @@ Borra lo que traiga cada archivo antes de pegar. Los nombres tienen que quedar e
 2. Guarda (💾 o Ctrl + S).
 3. Arriba, en la lista de funciones, elige **`instalar`** y pulsa **▶ Ejecutar**.
 4. Google pide permisos: **Revisar permisos › elige la cuenta › Permitir**. Pide acceso a la hoja, a Drive, a enviar
-   correos y a ver el correo de quien abre la auditoría.
+   correos y a ver el correo de quien abre la aplicación.
 5. Abajo, en el **Registro de ejecución**, debe salir «Listo». En la hoja aparecen las pestañas *Autorizaciones* y
    *Bitácora* (*Caras* queda oculta).
 
-## 5. Publica dos veces: formulario y auditoría
+## 5. Publica la aplicación (una sola vez)
 
-Es el mismo código publicado dos veces, con distinto acceso. Para cada una: **Implementar › Nueva implementación ›
-⚙ › Aplicación web**.
+**Implementar › Nueva implementación › ⚙ › Aplicación web**:
 
-| | Descripción | Ejecutar como | Quién tiene acceso |
-|---|---|---|---|
-| **A** | Formulario público | **Yo** | **Cualquier usuario** |
-| **B** | Auditoría | **Yo** | **Cualquier usuario de Maloka** (el dominio) |
+| Descripción | Ejecutar como | Quién tiene acceso |
+|---|---|---|
+| Autorizaciones de imagen | **Yo** | **Cualquier usuario de Maloka** (el dominio) |
 
-Cada una entrega una **URL que termina en `/exec`**:
+Pulsa **Implementar** y copia la **URL que termina en `/exec`**. Esa es la aplicación: compártela con el equipo de
+comunicaciones, guárdala en favoritos o ponla como enlace en la intranet. Si alguien de fuera de Maloka la abre, Google no
+lo deja entrar.
 
-- **URL A (formulario):** envíasela a quien mantiene la página para que la ponga en `src/data/autorizaciones.json` y la
-  publique. Desde ese momento, el formulario guarda en esta hoja y envía los correos de verdad.
-- **URL B (auditoría):** es la que usa el equipo. Guárdala en favoritos. Si alguien de fuera de Maloka la abre, solo ve un
-  aviso.
-
-> Si en «Quién tiene acceso» no aparece **Cualquier usuario**, la consola de administración de Google Workspace lo tiene
-> bloqueado. Pídele al administrador que permita compartir aplicaciones web de Apps Script fuera del dominio.
+> **¿Ya tenías implementaciones de antes (formulario público y auditoría)?** No crees una nueva: ve a **Implementar ›
+> Gestionar implementaciones**, edita la que tiene acceso **Cualquier usuario de Maloka** (✏️ › Versión: **Nueva
+> versión** › Implementar) y sigue usando su misma URL. La que tenía acceso **Cualquier usuario** (pública) ya no sirve:
+> selecciónala y pulsa **Archivar**.
 
 ## 6. Prueba completa (5 minutos)
 
-1. Abre el formulario, marca «Visitante», llena tus datos con **tu correo**, agrega tu foto, marca las casillas y firma.
-2. Revisa:
-   - la fila nueva en *Autorizaciones* (y en *Bitácora*);
+1. Abre la URL. Arriba a la derecha debe aparecer tu correo @maloka.org.
+2. En **1 · Firmar autorización**, marca «Visitante», llena tus datos con **tu correo**, agrega tu foto, marca las
+   casillas y firma.
+3. Revisa:
+   - la fila nueva en *Autorizaciones*, con tu correo en *Registrada por*, y en *Bitácora*;
    - el PDF en la carpeta del año, con el texto completo, las [X] y **tu firma visible**;
    - el correo en tu bandeja, con el resumen y el PDF adjunto (revisa también Spam).
-3. Abre la **URL B**, carga una foto donde salgas y comprueba que aparezcas en verde.
-4. En *Autorizaciones*, pulsa **Revocar** en tu prueba: el estado cambia a «Revocada» en la página y en la hoja, y te
-   llega el correo de confirmación.
+4. En **2 · Buscar por foto**, carga una foto donde salgas y comprueba que aparezcas en verde.
+5. En **3 · Autorizaciones**, pulsa **Revocar** en tu prueba: el estado cambia a «Revocada» en la aplicación y en la hoja,
+   y te llega el correo de confirmación.
 
 ---
 
 ## Cuando cambie el código
 
-Pega los archivos nuevos y luego **Implementar › Gestionar implementaciones › ✏️ (en cada una) › Versión: Nueva versión
-› Implementar**. Así las URL **no cambian**. Si en cambio haces «Nueva implementación», sale otra URL y el formulario
-dejaría de funcionar.
+Pega los archivos nuevos y luego **Implementar › Gestionar implementaciones › ✏️ › Versión: Nueva versión ›
+Implementar**. Así la URL **no cambia**. Si en cambio haces «Nueva implementación», sale otra URL.
 
-`Compartido.gs` y `CompartidoCliente.html` se generan con `npm run apps-script` desde `src/lib/autorizacion-texto.js` y
-`src/lib/autorizacion-doc.js`, para que el texto legal, la copia en PDF y el correo sean idénticos en la página y aquí.
+`Compartido.gs` y `App.html` se generan con `npm run apps-script` desde el repositorio: la aplicación es la misma página
+de la demo (`src/components/autorizaciones/App.astro` y `src/lib/autorizaciones.js`) en modo «google», y el texto legal,
+la copia en PDF y el correo salen de `src/lib/autorizacion-texto.js` y `src/lib/autorizacion-doc.js`.
 **Si jurídica cambia el texto**, se cambia en `autorizacion-texto.js` (subiendo `VERSION`), se regenera y se vuelven a
-pegar los dos archivos.
+pegar `Compartido.gs` y `App.html`.
 
 ## Qué guarda cada hoja
 
-- **Autorizaciones:** una fila por autorización. *Estado* se calcula solo (Vigente, Vencida a los 10 años o Revocada).
-  *Registro firmado (JSON)* es exactamente lo que se firmó, e *Integridad SHA-256* es su huella digital: si alguien
-  edita los datos firmados, la huella deja de coincidir. Para comprobar una fila: en el editor, ejecuta
-  `verificarIntegridad('MLK-2026-00001')`.
+- **Autorizaciones:** una fila por autorización. *Registrada por* es la cuenta del equipo que la tomó. *Estado* se
+  calcula solo (Vigente, Vencida a los 10 años o Revocada). *Registro firmado (JSON)* es exactamente lo que se firmó, e
+  *Integridad SHA-256* es su huella digital: si alguien edita los datos firmados, la huella deja de coincidir. Para
+  comprobar una fila: en el editor, ejecuta `verificarIntegridad('MLK-2026-00001')`.
 - **Caras** (oculta): una fila por cara, con la huella facial (128 números) y una miniatura. Al revocar se borran.
 - **Bitácora:** cada autorización firmada, cada búsqueda por foto (quién buscó y qué encontró) y cada revocatoria.
 
 Quien pueda **editar** la hoja ve todo, incluidas las huellas faciales. Dale permiso de edición solo a quien administre
-el sistema. El equipo de auditoría no necesita la hoja: usa la URL B.
+el sistema. El equipo de comunicaciones no necesita la hoja: usa la aplicación.
 
 ## Límites
 
 - **Correos:** Google Workspace permite unos 1.500 al día por cuenta.
-- **Adjuntos:** hasta 8 MB por autorización (soportes de menores).
-- **Contra abuso:** máximo 5 autorizaciones por correo en una hora y 30 por minuto en total, más un campo trampa para
-  robots. Se ajustan en `CONFIG`.
+- **Adjuntos:** hasta 8 MB por autorización (soportes de menores). Se ajusta en `CONFIG.MAX_ADJUNTOS_MB`.
+- **Cámara:** dentro de Google, el botón **«Tomar o subir foto»** abre la cámara del celular o tableta, o deja elegir
+  una foto de la galería.
+- **Reconocimiento facial:** la librería face-api.js (licencia MIT) y sus modelos se cargan desde jsDelivr, un CDN
+  gratuito. La primera vez tarda unos segundos (unos 12 MB); después el navegador los guarda. Las fotos no salen del
+  dispositivo: solo se guarda la huella facial de quien lo autoriza.
 
-## Pendientes antes de usarlo con el público
+## Pendiente antes de usarlo
 
 - **Jurídica:** validar la casilla de la huella facial para el buscador. No está en el *Texto unificado v1.1*.
-- **Reconocimiento facial alojado en Maloka:** hoy la auditoría carga `caras.js`, `face-api.esm.js` y los modelos desde
-  `https://ydelriov.github.io/Maloka/autorizaciones/`. Para producción, copia esa carpeta (`public/autorizaciones/` del
-  repositorio) a un sitio de Maloka y cambia `CONFIG.URL_CARAS`.
-- **Formulario en maloka.org:** la página puede incrustarse en WordPress (iframe) o publicarse en un subdominio. Solo
-  necesita la URL A.

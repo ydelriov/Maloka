@@ -1,21 +1,26 @@
-// Reconocimiento facial de las autorizaciones de imagen. Lo usan la demo (/autorizaciones/) y la página de
-// auditoría de Google Apps Script, que lo importa desde esta misma URL. face-api.js (MIT) y sus modelos viven al
-// lado de este archivo, así que todo se resuelve con import.meta.url y funciona desde cualquier dominio.
-// Todo corre en el navegador: ninguna foto sale del computador.
+// Reconocimiento facial de las autorizaciones de imagen. Todo corre en el navegador: ninguna foto sale del
+// computador. Usa face-api.js (MIT): en la demo, la copia de /public/autorizaciones; en la app de Google Apps Script,
+// la del CDN público jsDelivr (no depende de ningún GitHub personal). configurar() dice de dónde cargarla.
 
-const RAIZ = new URL('./', import.meta.url).href;
 export const UMBRAL_OK = 0.5;    // distancia ≤ 0,50: es la misma persona
 export const UMBRAL_DUDA = 0.6;  // 0,50–0,60: parecido; una persona confirma
+
+export const CDN = {
+  libreria: 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.15/dist/face-api.esm.js',
+  modelos: 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.15/model'
+};
+let fuente = CDN;
+export function configurar(f) { fuente = f; }
 
 let promesa;
 export function cargarIA(avisar) {
   if (!promesa) {
     avisar?.('Cargando el reconocimiento facial (unos 12 MB, solo la primera vez)…');
     promesa = (async () => {
-      const fa = await import(`${RAIZ}face-api.esm.js`);
+      const fa = await import(/* @vite-ignore */ fuente.libreria);
       try { await fa.tf.setBackend('webgl'); await fa.tf.ready(); }
       catch { await fa.tf.setBackend('cpu'); await fa.tf.ready(); }
-      const url = `${RAIZ}modelos`;
+      const url = fuente.modelos;
       await Promise.all([
         fa.nets.ssdMobilenetv1.loadFromUri(url),
         fa.nets.faceLandmark68Net.loadFromUri(url),

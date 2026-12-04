@@ -1,14 +1,14 @@
 /**
  * Autorizaciones de imagen · Maloka — Google Apps Script (va dentro de la hoja de cálculo).
  *
- * Qué hace:
- *  · doPost: recibe la autorización del formulario público (GitHub Pages o maloka.org), la valida, la guarda en
- *    Google Sheets, crea la copia firmada en PDF y guarda los soportes en Drive, y envía el correo con el resumen
- *    y el PDF adjunto.
- *  · doGet: la página de auditoría (buscar por foto, listado, revocar). Solo abre con cuentas del dominio de Maloka.
+ * Es una aplicación web interna: solo la abren cuentas @maloka.org (el equipo de comunicaciones). En ella:
+ *  1. Firmar autorización: la persona fotografiada llena y firma en el celular o tableta del equipo. Se guarda en
+ *     Google Sheets, la copia firmada en PDF y los soportes quedan en Drive, y le llega el correo con el PDF adjunto.
+ *  2. Buscar por foto: reconocimiento facial en el navegador contra las huellas guardadas.
+ *  3. Listado: ver el PDF y revocar.
  *
- * Archivos del proyecto: Codigo.gs (este), Compartido.gs y CompartidoCliente.html (generados con
- * `npm run apps-script`), Auditoria.html y appsscript.json. Instalación paso a paso en LEEME.md.
+ * Archivos del proyecto: Codigo.gs (este), Compartido.gs y App.html (generados con `npm run apps-script`) y
+ * appsscript.json. Instalación paso a paso en LEEME.md.
  */
 
 /* ======================= CONFIGURACIÓN: revisa estos valores ======================= */
@@ -16,25 +16,21 @@ const CONFIG = {
   // ID de la carpeta de Drive donde se guardan los PDF y los soportes. Es la parte final de la URL de la carpeta:
   // https://drive.google.com/drive/folders/ESTE_ES_EL_ID
   CARPETA_ID: 'PEGA_AQUI_EL_ID_DE_LA_CARPETA',
-  // Solo las cuentas de este dominio pueden abrir la auditoría
+  // Solo las cuentas de este dominio pueden abrir la aplicación
   DOMINIO: 'maloka.org',
   // Nombre que aparece como remitente y dirección a la que responden las personas
   REMITENTE: 'Maloka',
   RESPONDER_A: 'info@maloka.org',
-  // Reconocimiento facial que usa la auditoría (face-api.js y sus modelos viven al lado de este archivo)
-  URL_CARAS: 'https://ydelriov.github.io/Maloka/autorizaciones/caras.js',
   // Al revocar, ¿se le envía un correo de confirmación a la persona?
   AVISAR_REVOCATORIA: true,
-  // Límites contra abuso del formulario público
-  MAX_ADJUNTOS_MB: 8,
-  MAX_POR_CORREO_POR_HORA: 5,
-  MAX_POR_MINUTO: 30
+  // Tamaño máximo de los soportes de representación de menores, por autorización
+  MAX_ADJUNTOS_MB: 8
 };
 /* ==================================================================================== */
 
 const HOJAS = { AUT: 'Autorizaciones', CARAS: 'Caras', BIT: 'Bitácora' };
 const COLUMNAS = [
-  'Código', 'Fecha de firma', 'Versión del texto', 'Calidades', 'Nombre', 'Tipo doc.', 'Documento', 'Lugar de expedición',
+  'Código', 'Fecha de firma', 'Registrada por', 'Versión del texto', 'Calidades', 'Nombre', 'Tipo doc.', 'Documento', 'Lugar de expedición',
   'Ciudad', 'Dirección', 'Correo', 'Teléfono', 'Menores', 'Autoriza datos generales', 'Autoriza datos sensibles',
   'Autoriza imagen propia', 'Autoriza imagen de menores', 'Huella facial para buscador', 'Vence', 'Estado',
   'Revocada el', 'Revocada por', 'Copia firmada (PDF)', 'Soportes', 'Integridad SHA-256', 'Registro firmado (JSON)'
@@ -67,28 +63,39 @@ function prepararHoja(ss, nombre, encabezados) {
   return h;
 }
 
-/* ---------- Formulario público ---------- */
-function doPost(e) {
-  try {
-    const crudo = (e && e.postData && e.postData.contents) || '';
-    if (crudo.length > (CONFIG.MAX_ADJUNTOS_MB * 1.4 + 1) * 1048576) throw aviso('La autorización con sus adjuntos es demasiado grande.');
-    let d;
-    try { d = JSON.parse(crudo); } catch (err) { throw aviso('Solicitud no válida.'); }
-    if (!d || d.accion !== 'registrar') throw aviso('Solicitud no válida.');
-    return json(registrar(d));
-  } catch (err) {
-    if (!err.paraUsuario) console.error(err && err.stack || err);
-    return json({ ok: false, error: err.paraUsuario ? err.message : 'No pudimos guardar la autorización. Intenta de nuevo en unos minutos.' });
+/* ---------- La aplicación (solo cuentas del dominio) ---------- */
+function doGet() {
+  if (!usuarioEquipo()) {
+    return HtmlService.createHtmlOutput(`<div style="font-family:Arial,sans-serif;max-width:520px;margin:64px auto;padding:0 16px;color:#231B2B">
+      <h1 style="font-size:24px">Autorizaciones de imagen</h1>
+      <p>Esta aplicación es solo para el equipo de Maloka. Ábrela con tu cuenta @${CONFIG.DOMINIO}.</p></div>`)
+      .setTitle('Autorizaciones de imagen · Maloka');
+  }
+  return HtmlService.createHtmlOutputFromFile('App')
+    .setTitle('Autorizaciones de imagen · Maloka')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
+}
+
+// Lo que muestra la cabecera: quién está usando la aplicación y el enlace a la hoja
+function info() {
+  return { usuario: exigirEquipo(), urlHoja: SpreadsheetApp.getActive().getUrl() };
+}
+
+function aviso(msg) { const e = new Error(msg); e.paraUsuario = true; return e; }
+
+// Formulario: lo llama la aplicación con google.script.run
+function registrar(d) {
+  const usuario = exigirEquipo();
+  try { return guardar(d, usuario); }
+  catch (err) {
+    if (err.paraUsuario) throw err;
+    console.error(err && err.stack || err);
+    throw new Error(`No pudimos guardar la autorización (${err.message}). Intenta de nuevo en unos minutos.`);
   }
 }
-function aviso(msg) { const e = new Error(msg); e.paraUsuario = true; return e; }
-function json(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 
-function registrar(d) {
-  if (d.web) throw aviso('No se pudo enviar la autorización.'); // trampa para robots
-  const v = validar(d);
-  limitar(v.titular.correo);
-
+function guardar(d, usuario) {
+  const v = validar(d || {});
   const ahora = new Date();
   const vence = new Date(ahora); vence.setFullYear(vence.getFullYear() + VIGENCIA_ANIOS);
   const carpetaAnio = subcarpeta(carpetaRaiz(), String(ahora.getFullYear()));
@@ -101,7 +108,7 @@ function registrar(d) {
     const soportes = v.soportes.map((s, i) => subcarpeta(carpetaAnio, 'Soportes')
       .createFile(Utilities.newBlob(Utilities.base64Decode(s.datos), s.tipo, `${codigo} - soporte ${i + 1} - ${s.nombre}`)));
     r = {
-      codigo, version: VERSION, creado: ahora.toISOString(), vence: vence.toISOString(),
+      codigo, version: VERSION, creado: ahora.toISOString(), vence: vence.toISOString(), registradaPor: usuario,
       calidades: v.calidades, titular: v.titular, menores: v.menores, soporte: v.soportes.map((s) => s.nombre),
       autoriza: v.autoriza, buscador: v.buscador, firma: v.firma, revocada: null
     };
@@ -113,7 +120,7 @@ function registrar(d) {
     const h = SpreadsheetApp.getActive().getSheetByName(HOJAS.AUT);
     const t = r.titular;
     h.appendRow([
-      codigo, ahora, VERSION, r.calidades.join('\n'), t.nombre, t.tipoDoc, t.documento, t.lugarExp, t.ciudad, t.direccion,
+      codigo, ahora, usuario, VERSION, r.calidades.join('\n'), t.nombre, t.tipoDoc, t.documento, t.lugarExp, t.ciudad, t.direccion,
       t.correo, t.telefono, r.menores.map((m) => `${m.nombre} (${m.tipoDoc} ${m.documento}, ${m.parentesco})`).join('\n'),
       siNo(r.autoriza.general), siNo(r.autoriza.sensibles), siNo(r.autoriza.imagen), siNo(r.autoriza.menores),
       siNo(v.caras.length > 0), vence, '', '', '', pdf.getUrl(), soportes.map((s) => s.getUrl()).join('\n'), r.integridad, registroJSON
@@ -130,7 +137,7 @@ function registrar(d) {
       hc.getRange(hc.getLastRow() + 1, 1, v.caras.length, COLUMNAS_CARAS.length)
         .setValues(v.caras.map((cara) => [codigo, cara.quien, cara.nombre, JSON.stringify(cara.descriptor), cara.miniatura]));
     }
-    bitacora('Formulario público', 'Autorización firmada', `${codigo} · ${t.nombre}`);
+    bitacora(usuario, 'Autorización firmada', `${codigo} · ${t.nombre}`);
   } finally {
     lock.releaseLock();
   }
@@ -142,8 +149,9 @@ function registrar(d) {
     console.error(err);
     bitacora('Sistema', 'Correo no enviado', `${r.codigo} · ${r.titular.correo} · ${err.message}`);
   }
-  // Lo que necesita la página para mostrar la confirmación y la copia (sin la firma, que ya tiene)
+  // Lo que necesita la aplicación para la confirmación (sin la firma, que ya tiene)
   const { firma, ...registro } = r;
+  registro.pdf = pdf.getUrl();
   return { ok: true, correoEnviado, registro };
 }
 
@@ -211,18 +219,6 @@ function validar(d) {
   return { calidades, titular, menores, soportes, autoriza, buscador: caras.length > 0, caras, firma };
 }
 
-// Límites del formulario público: por correo y en total por minuto
-function limitar(correo) {
-  const cache = CacheService.getScriptCache();
-  const contar = (clave, max, segundos, msg) => {
-    const n = Number(cache.get(clave) || 0) + 1;
-    if (n > max) throw aviso(msg);
-    cache.put(clave, String(n), segundos);
-  };
-  contar('min:' + Math.floor(Date.now() / 60000), CONFIG.MAX_POR_MINUTO, 120, 'Hay muchas autorizaciones llegando al tiempo. Intenta de nuevo en un minuto.');
-  contar('correo:' + sha256(correo).slice(0, 32), CONFIG.MAX_POR_CORREO_POR_HORA, 3600, 'Ya recibimos varias autorizaciones con este correo en la última hora. Intenta más tarde.');
-}
-
 function siguienteCodigo(anio) {
   const props = PropertiesService.getScriptProperties();
   const clave = 'contador-' + anio;
@@ -248,25 +244,7 @@ function enviarCopia(r, pdf) {
   });
 }
 
-/* ---------- Auditoría (solo cuentas del dominio) ---------- */
-function doGet() {
-  const usuario = usuarioEquipo();
-  if (!usuario) {
-    return HtmlService.createHtmlOutput(`<div style="font-family:Arial,sans-serif;max-width:520px;margin:64px auto;padding:0 16px;color:#231B2B">
-      <h1 style="font-size:24px">Autorizaciones de imagen</h1>
-      <p>Esta página es solo para el equipo de Maloka. Ábrela con tu cuenta @${CONFIG.DOMINIO}.</p></div>`)
-      .setTitle('Autorizaciones de imagen · Maloka');
-  }
-  const t = HtmlService.createTemplateFromFile('Auditoria');
-  t.usuario = usuario;
-  t.urlCaras = CONFIG.URL_CARAS;
-  t.urlHoja = SpreadsheetApp.getActive().getUrl();
-  return t.evaluate()
-    .setTitle('Auditoría · Autorizaciones de imagen · Maloka')
-    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
-}
-function incluir(nombre) { return HtmlService.createHtmlOutputFromFile(nombre).getContent(); }
-
+/* ---------- Búsqueda y listado ---------- */
 // Con «Ejecutar como: yo», Google solo entrega el correo de quien visita si es del mismo dominio que el dueño.
 function usuarioEquipo() {
   const correo = (Session.getActiveUser().getEmail() || '').toLowerCase();
@@ -274,11 +252,11 @@ function usuarioEquipo() {
 }
 function exigirEquipo() {
   const u = usuarioEquipo();
-  if (!u) throw new Error('Solo el equipo de Maloka puede usar la auditoría.');
+  if (!u) throw new Error(`Solo el equipo de Maloka puede usar esta aplicación. Ábrela con tu cuenta @${CONFIG.DOMINIO}.`);
   return u;
 }
 
-// Todo lo que necesita la auditoría para buscar y listar (sin miniaturas ni firmas, que se piden aparte)
+// Todo lo que necesita la aplicación para buscar y listar (sin miniaturas ni firmas, que se piden aparte)
 function datosAuditoria() {
   exigirEquipo();
   const ss = SpreadsheetApp.getActive();
@@ -288,7 +266,7 @@ function datosAuditoria() {
     try { r = JSON.parse(f[c('Registro firmado (JSON)') - 1]); } catch (err) { /* fila editada a mano */ }
     const revocada = f[c('Revocada el') - 1];
     return {
-      codigo: f[0], version: r.version, creado: r.creado, vence: r.vence, calidades: r.calidades || [],
+      codigo: f[0], version: r.version, creado: r.creado, registradaPor: r.registradaPor || f[c('Registrada por') - 1] || '', vence: r.vence, calidades: r.calidades || [],
       titular: r.titular || { nombre: f[c('Nombre') - 1], tipoDoc: f[c('Tipo doc.') - 1], documento: String(f[c('Documento') - 1]), correo: f[c('Correo') - 1] },
       menores: r.menores || [], autoriza: r.autoriza || {}, buscador: !!r.buscador,
       revocada: revocada ? new Date(revocada).toISOString() : null, revocadaPor: f[c('Revocada por') - 1] || '',
