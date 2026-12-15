@@ -10,6 +10,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `menu-paneles-v13.json` | Los 4 paneles en hueso del mega menú (Visítanos, Ven en grupo, Descubre, Crea con Maloka) | Plantillas › Plantillas guardadas |
 | `logo-maloka.svg` / `.png` | Logo de las maquetas, por si el sitio aún no tiene uno | Apariencia › Personalizar › Identidad del sitio |
 | `popup-combos.json` | Modal de los combos de TuBoleta | Plantillas › Popups |
+| `popup-aniversario-28.json` | Modal del aniversario 28: concierto de cumpleaños en el Cine Domo (15 de diciembre) | Plantillas › Popups |
 | `acf-evento.json` | Campos de cada evento (tipo de contenido «eventos»): fecha, horario, lugar, acceso, enlace, destacado | ACF › Herramientas › Importar |
 | `acf-horarios.json` + `horarios-snippet.php` | Horarios en un solo lugar (página de inicio) para menú, home, Visítanos y footer | ACF › Importar y Code Snippets |
 | `evento-single-v13.json` | Ficha de cada evento (plantilla del Theme Builder para Eventos) | Plantillas › Theme Builder › Entrada individual |
@@ -100,6 +101,27 @@ Compáralo con https://ydelriov.github.io/Maloka/seleccion/:
 | Crea con Maloka | Patrocinios y alianzas `/patrocinios-y-alianzas/` · Experiencias museográficas `/experiencias-museograficas/` · Acompañamiento pedagógico `/acompanamiento-pedagogico/` · Investigación y consultoría `/investigacion-y-consultoria/` · Maloka viajera `/maloka-viajera/` |
 
 Los paneles ya traen estos enlaces. Si las páginas del sitio usan otros slugs, cámbialos en cada enlace del panel.
+
+## popup-aniversario-28.json · Modal del concierto de cumpleaños
+
+Resume la publicación de Instagram del aniversario 28: fecha grande en amarillo sobre noche a la izquierda; a la
+derecha el título, los tres horarios (3:00 llegada, 3:30 puertas, 4:00 concierto, este último en lavanda), el lugar,
+el aviso en amarillo (aforo de 300, solo personas inscritas, ingreso por orden de llegada) y el enlace «Cómo llegar».
+Sin botón relleno: el único botón de la vista sigue siendo «Compra tus entradas». Maqueta:
+`src/components/n/NAniversario.astro` (se ve en `/seleccion/?aniversario`).
+
+### Cómo importarla
+
+1. **Plantillas › Popups › Importar plantillas** y sube `popup-aniversario-28.json`.
+2. Abre el popup con Elementor y revisa el enlace «Cómo llegar» (apunta a `/visitanos/#llegar`).
+3. **Publicar** y configura (estos ajustes no viajan en el JSON):
+   - **Condiciones:** Incluir › Página de inicio (o Todo el sitio).
+   - **Disparadores:** Al cargar la página, con 1,5 s de retraso.
+   - **Reglas avanzadas:** Mostrar el popup hasta: 1 vez por sesión · **Programación:** hasta el 15 de diciembre,
+     11:59 p. m. (zona horaria de Bogotá), para que no salga después del evento.
+4. En **Ajustes del popup › Avanzado**, deja activado "Cerrar con la tecla Esc" y "Cerrar al hacer clic fuera".
+5. Si el sitio también tiene activo el popup de combos, deja uno solo con disparador al cargar para que no se
+   encimen.
 
 ## popup-combos.json · Modal de promoción de combos
 

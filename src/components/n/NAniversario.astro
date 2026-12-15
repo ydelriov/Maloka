@@ -1,0 +1,142 @@
+---
+/* Modal del aniversario 28 de Maloka (V13): resume la publicación de Instagram del concierto de cumpleaños en el
+   Cine Domo (martes 15 de diciembre de 2026). Fecha a la izquierda sobre noche; a la derecha los tres horarios, el
+   lugar y el aviso de ingreso (aforo de 300, solo personas inscritas, por orden de llegada).
+   Se abre sola 1,5 s después de cargar, una vez por sesión, y solo hasta el final del día del evento (data-hasta,
+   hora de Bogotá); con ?aniversario en la URL se abre siempre. Se cierra con la ×, con Esc o al hacer clic fuera.
+   Usa <dialog>: el foco queda dentro mientras está abierta. Sin botones rellenos (el único botón de la vista sigue
+   siendo «Compra tus entradas»): solo un enlace «Cómo llegar».
+   En Elementor Pro: Plantillas › Popups, disparador «Al cargar la página» (1,5 s), regla «Mostrar una vez por sesión»
+   y programación hasta el 15 de diciembre a las 11:59 p. m. JSON importable: elementor/popup-aniversario-28.json. */
+import Icon from '../ui/Icon.astro';
+import { url } from '../../lib/url.js';
+const { grupo } = Astro.props;
+const pre = grupo ? `${grupo}/` : '';
+const horarios = [
+  { hora: '3:00', texto: 'Llegada recomendada' },
+  { hora: '3:30', texto: 'Apertura de puertas' },
+  { hora: '4:00', texto: 'Inicio del concierto' },
+];
+---
+<dialog class="nan" aria-labelledby="nan-t" aria-describedby="nan-d" data-nan data-hasta="2026-12-16T00:00:00-05:00">
+  <div class="nan-in">
+    <div class="nan-fecha n-noche">
+      <Icon name="cake" size="32" />
+      <p class="nan-dia"><span class="nan-sem">Martes</span><span class="nan-num">15</span><span class="nan-mes">de diciembre</span></p>
+      <p class="nan-anos"><strong>28</strong> años de ciencia, curiosidad y asombro</p>
+    </div>
+
+    <div class="nan-c">
+      <button class="nan-x" type="button" aria-label="Cerrar aviso del aniversario" data-nan-cerrar><Icon name="close" size="24" /></button>
+      <div class="nan-head">
+        <p class="nan-ante">¡Maloka cumple 28 años!</p>
+        <h2 class="nan-t" id="nan-t">Concierto de cumpleaños en el Cine Domo</h2>
+        <p class="nan-lead" id="nan-d">Celebra con nosotros con música, ciencia y mucha curiosidad para disfrutar en familia.</p>
+      </div>
+
+      <ol class="nan-h" aria-label="Horarios">
+        {horarios.map((h) => (
+          <li><span class="nan-hh">{h.hora}<small>p. m.</small></span><span class="nan-ht">{h.texto}</span></li>
+        ))}
+      </ol>
+
+      <p class="nan-lugar"><Icon name="pin" size="20" /><span>Entrada del Cine Domo de Maloka · Cra. 68D # 24A-51</span></p>
+
+      <div class="nan-aviso">
+        <p class="nan-aviso-t"><Icon name="info" size="20" />Solo para personas inscritas</p>
+        <p>El aforo máximo es de 300 personas y el ingreso es por orden de llegada hasta llenar el Domo. La inscripción previa no garantiza un lugar.</p>
+      </div>
+
+      <a class="n-a nan-a" href={url(`${pre}visitanos/#llegar`)}>Cómo llegar<Icon name="arrow" size="20" /></a>
+    </div>
+  </div>
+</dialog>
+
+<style>
+  .nan { width: min(880px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 0; background: var(--mk-hueso); color: var(--n-noche); box-shadow: 0 24px 64px rgba(20, 10, 31, .35); overflow: auto; }
+  .nan::backdrop { background: rgba(20, 10, 31, .6); }
+  .nan[open] { animation: nan-in 280ms var(--mk-ease); }
+  @keyframes nan-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .nan :focus-visible { outline: 3px solid var(--n-lavanda-osc); outline-offset: 2px; }
+  .nan-in { position: relative; display: grid; grid-template-columns: 260px 1fr; }
+
+  /* Columna de la fecha */
+  .nan-fecha { display: grid; align-content: space-between; gap: 32px; padding: 40px 32px; }
+  .nan-fecha :global(.mk-ic) { color: var(--n-amarillo); width: 32px; height: 32px; }
+  .nan-dia { display: grid; gap: 4px; margin: 0; }
+  .nan-sem, .nan-mes { font-size: 20px; font-weight: 600; }
+  .nan-num { font-size: 120px; line-height: .9; font-weight: 700; letter-spacing: -0.04em; color: var(--n-amarillo); }
+  .nan-anos { margin: 0; font-size: 16px; line-height: 1.4; color: var(--n-texto2-osc); }
+  .nan-anos strong { display: block; font-size: 36px; line-height: 1; color: #fff; }
+
+  /* Columna del contenido */
+  .nan-c { position: relative; display: grid; gap: 24px; align-content: start; padding: 40px; }
+  .nan-x { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 2px solid var(--n-noche); background: none; color: inherit; cursor: pointer; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida); }
+  .nan-x:hover { background: var(--n-noche); color: #fff; }
+  .nan-head { display: grid; gap: 8px; padding-right: 56px; }
+  .nan-ante { margin: 0; font-size: 16px; font-weight: 600; color: var(--n-lavanda-osc); }
+  .nan-t { margin: 0; font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; }
+  .nan-lead { margin: 0; font-size: 17px; line-height: 1.5; color: var(--n-texto2); }
+
+  .nan-h { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 0; padding: 0; list-style: none; }
+  .nan-h li { display: grid; gap: 6px; align-content: start; padding: 16px; background: #fff; }
+  .nan-h li:last-child { background: var(--n-lavanda); }
+  .nan-hh { font-size: 30px; line-height: 1; font-weight: 700; letter-spacing: -0.02em; }
+  .nan-hh small { margin-left: 4px; font-size: 14px; font-weight: 600; letter-spacing: 0; }
+  .nan-ht { font-size: 15px; line-height: 1.3; }
+
+  .nan-lugar { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: 16px; font-weight: 600; }
+  .nan-lugar :global(.mk-ic) { flex: none; margin-top: 1px; }
+
+  .nan-aviso { display: grid; gap: 6px; padding: 16px 20px; background: var(--n-amarillo); font-size: 15px; line-height: 1.45; }
+  .nan-aviso p { margin: 0; }
+  .nan-aviso-t { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 16px; }
+  .nan-a { justify-self: start; margin-top: 4px; }
+
+  @media (max-width: 767px) {
+    .nan-in { grid-template-columns: 1fr; }
+    .nan-fecha { grid-template-columns: auto 1fr; align-items: end; gap: 4px 16px; padding: 20px 68px 20px 16px; }
+    .nan-fecha > :global(.mk-ic) { display: none; }
+    .nan-dia { grid-row: span 2; }
+    .nan-num { font-size: 72px; }
+    .nan-sem, .nan-mes { font-size: 15px; }
+    .nan-anos { font-size: 14px; }
+    .nan-anos strong { font-size: 28px; }
+    .nan-c { position: static; padding: 20px 16px 24px; gap: 18px; }
+    .nan-x { top: 12px; right: 12px; border-color: #fff; color: #fff; }
+    .nan-x:hover { background: #fff; color: var(--n-noche); }
+    .nan-head { padding-right: 0; }
+    .nan-t { font-size: 26px; }
+    .nan-lead { font-size: 16px; }
+    .nan-h li { padding: 12px 10px; }
+    .nan-hh { font-size: 22px; }
+    .nan-hh small { display: block; margin: 2px 0 0; font-size: 12px; }
+    .nan-ht { font-size: 13px; }
+    .nan-aviso { padding: 14px 16px; font-size: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .nan[open] { animation: none; } }
+  :global(html.nan-abierta) { overflow: hidden; }
+</style>
+
+<script>
+  const dlg = document.querySelector('[data-nan]');
+  if (dlg) {
+    const CLAVE = 'maloka-aniversario-28-visto';
+    let visto = false;
+    try { visto = sessionStorage.getItem(CLAVE) === '1'; } catch { /* sin almacenamiento: se muestra igual */ }
+    const forzar = new URLSearchParams(location.search).has('aniversario');
+    const vigente = Date.now() < Date.parse(dlg.dataset.hasta);
+    const cerrar = () => dlg.close();
+    dlg.addEventListener('close', () => document.documentElement.classList.remove('nan-abierta'));
+    dlg.querySelector('[data-nan-cerrar]').addEventListener('click', cerrar);
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) cerrar(); }); // clic en el fondo
+    if (dlg.showModal && (forzar || (vigente && !visto))) {
+      setTimeout(() => {
+        if (document.querySelector('dialog[open]')) return;
+        dlg.showModal();
+        document.documentElement.classList.add('nan-abierta');
+        try { sessionStorage.setItem(CLAVE, '1'); } catch { /* nada */ }
+      }, 1500);
+    }
+  }
+</script>
