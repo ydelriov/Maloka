@@ -20,6 +20,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `visitanos-v13-parte1.json`, `-parte2.json`, `-parte3.json` | Página Visítanos en 3 partes (10 secciones) | Se insertan en orden en la página Visítanos |
 | `descubre-v13.json` + `descubre-conoce-maloka-v13.json` + `conoce-<página>-v13.json` (4) + `descubre-experiencias-v13.json` + `experiencia-<sala>-v13.json` (15) + `descubre-recursos-educativos-v13.json` | Descubre (resumen) y sus páginas: Conoce Maloka con Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros; Experiencias y la página de cada sala; Recursos educativos | Cada uno en su página (ver la sección Descubre) |
 | `crea-con-maloka-v13.json` + `crea-<línea>-v13.json` (5) | Crea con Maloka: página general y una subpágina por línea del menú | Se inserta en cada página (ver la sección Crea con Maloka) |
+| `proyecto-<proyecto>-v13.json` (16) | Página de cada proyecto de Crea con Maloka | Se inserta en cada página hija de su línea (ver «Páginas de proyecto») |
 | `ven-en-grupo-v13.json` | Página Ven en grupo (colegios, cumpleaños, empresas y Maloka Puertas Abiertas) | Se inserta en la página Ven en grupo |
 | `loop-evento.json`, `loop-evento-destacado.json`, `loop-evento-texto.json`, `loop-evento-pasado.json` | Loop Items de la agenda: fila de Agéndate, destacado, fila de solo texto (home) y evento reciente | Plantillas › Theme Builder › Loop Item (tipo de contenido Eventos) |
 | `agendate-v13.json` | Página Agéndate conectada a los eventos: filtro, destacado, próximos, recientes y «Todos los días» | Se inserta en la página Agéndate |
@@ -252,12 +253,32 @@ Textos de maloka.org/programas-proyectos/, /maloka-viajeras/, /maloka-airbus/ y 
 
 Todas las subpáginas tienen la misma estructura: cabecera con una foto pequeña a la derecha (26 % del ancho en escritorio;
 en tablet y celular, una franja de 240 y 180 px de alto arriba del título), anclas fijas, «Qué hacemos», proyectos
-(tarjetas que abren la página del proyecto en maloka.org), «Otras formas de crear con nosotros» y «Hablemos», que abre
+(tarjetas que abren la página de cada proyecto, ver abajo), «Otras formas de crear con nosotros» y «Hablemos», que abre
 un correo a info@maloka.org con el asunto de cada línea.
 
 **Cómo importarlas:** crea la página **Crea con Maloka** (slug `crea-con-maloka`) y, como páginas hijas, las 5 de
 la tabla. En cada una: Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla **Elementor ancho
 completo**; revisa tablet y celular y publica.
+
+**Páginas de proyecto (16):** cada proyecto tiene su página dentro del sitio, como hija de su línea:
+`/crea-con-maloka/<línea>/<proyecto>/` (maqueta, p. ej.,
+https://ydelriov.github.io/Maloka/seleccion/crea-con-maloka/patrocinios-y-alianzas/clubes-de-ciencia-al-barrio/).
+Se generan con `python3 scripts/elementor-crea-proyectos.py` desde `src/data/proyectos-v13.json`, con los textos, cifras,
+guías y documentos de la página de cada proyecto en maloka.org.
+
+| Línea | Proyectos (slug de la página hija) |
+|---|---|
+| Patrocinios y alianzas | `clubes-de-ciencia-al-barrio` (Airbus) · `vanti-en-la-escuela` · `apropiacion-social-del-riesgo` (Cenit) |
+| Experiencias museográficas | `ciulab-bogota` · `gestion-del-riesgo-en-cundinamarca` · `magma-museo-interactivo-del-riesgo` · `museo-itinerante-de-derechos-humanos` |
+| Acompañamiento pedagógico | `chicas-steam` · `del-museo-al-aula` · `clubes-stem` · `aprende-en-casa-con-maloka` · `enfoque-stem-en-suba` · `mi-brujula-hacia-el-futuro` |
+| Investigación y consultoría | `modelos-de-financiamiento-basal` · `gente-convergente` · `reconocer-para-conectar` |
+
+Estructura: cabecera en dos columnas (texto sobre noche y foto a sangre; en tablet y celular la foto va arriba) ·
+franja de cifras en el color de la línea · «El proyecto» con la ficha (aliado, año, lugar, línea y botones de documentos)
+y el texto · resultados numerados sobre noche · guías para descargar (Airbus: 7; Del museo al aula: 10) · galería ·
+«Sobre Airbus Foundation» · otros proyectos (noche) · «¿Quieres crear algo así con nosotros?» en lavanda (amarillo en
+Experiencias museográficas, que ya es lavanda). Las secciones opcionales solo están en el JSON del proyecto que las tiene.
+Si prefieres un tipo de contenido «proyectos» con plantilla de Theme Builder, la estructura es la misma.
 
 **Aliados con logos:** «Han creado con nosotros» es un muro de logos (5 columnas, en gris y a color al pasar el mouse).
 Hoy solo el logo de Airbus Foundation está en maloka.org; los demás muestran el nombre del aliado hasta que el equipo

@@ -5,7 +5,7 @@
    la misma estructura (elementor/crea-<línea>-v13.json).
    1. Cabecera con foto cuadrada · 2. Anclas · 3. Qué hacemos y para quién
    4. Bloque propio: pauta (Patrocinios) o exposiciones y pasos (Maloka viajera)
-   5. Proyectos (tarjetas-enlace a maloka.org) · 6. Otras líneas · 7. Hablemos (#contacto) */
+   5. Proyectos (tarjetas-enlace a la página de cada proyecto) · 6. Otras líneas · 7. Hablemos (#contacto) */
 import Base from '../../../layouts/Base.astro';
 import NHeader from '../../../components/n/NHeader.astro';
 import NFooter from '../../../components/n/NFooter.astro';
@@ -126,13 +126,13 @@ const anclas = [
           <ul class="cr-proy">
             {l.proyectos.map((p, i) => (
               <li data-rv style={`--d:${i % 3}`}>
-                <a class="cr-proy-a" href={p.url} target="_blank" rel="noopener">
+                <a class="cr-proy-a" href={url(`${G}/crea-con-maloka/${l.slug}/${p.slug}/`)}>
                   <span class="cr-proy-f"><img src={p.imagen} alt="" width="600" height="600" loading="lazy" decoding="async" /></span>
                   <span class={`cr-tag cr-${l.color}`}>{p.aliado}</span>
                   <h3 class="cr-proy-t">{p.titulo}</h3>
                   <span class="cr-proy-x">{p.texto}</span>
                   <span class="cr-proy-c t-num">{p.cifra}</span>
-                  <span class="cr-proy-l">Ver proyecto<Icon name="ext" size="18" /><span class="sr-only"> en maloka.org (abre en una pestaña nueva)</span></span>
+                  <span class="cr-proy-l">Ver proyecto<Icon name="arrow" size="18" /></span>
                 </a>
               </li>
             ))}

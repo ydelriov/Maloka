@@ -20,7 +20,7 @@ Antes del commit, corre `npm run build` para no publicar un sitio roto.
   publicada sola en https://ydelriov.github.io/Maloka/seleccion/ junto con Visítanos (`/seleccion/visitanos/`), Agéndate,
   Noticias, Ven en grupo (`/seleccion/ven-en-grupo/`), Descubre (`/seleccion/descubre/`, resumen con sus páginas Conoce Maloka y sus 4 páginas de gestión, Experiencias con la página de cada sala
   y Recursos educativos) y Crea con Maloka
-  (`/seleccion/crea-con-maloka/` y sus 5 subpáginas). Programas y proyectos vive en Crea con Maloka, no en Descubre.
+  (`/seleccion/crea-con-maloka/`, sus 5 subpáginas y la página de cada uno de sus 16 proyectos). Programas y proyectos vive en Crea con Maloka, no en Descubre.
 - Todo se construirá en **WordPress + Elementor Pro**: las maquetas usan solo patrones que Elementor hace de forma
   nativa, y cada página tiene su JSON importable en `elementor/` (ver `elementor/README.md`).
 - Textos en español de Colombia; Design System v3 «Noche y pastel» (`src/styles/noche.css`, README).

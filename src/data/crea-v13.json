@@ -152,6 +152,7 @@
       },
       "proyectos": [
         {
+          "slug": "clubes-de-ciencia-al-barrio",
           "titulo": "Clubes de Ciencia al Barrio",
           "aliado": "Airbus Foundation",
           "texto": "Dos clubes en Engativá y Fontibón acercaron a niñas, niños y jóvenes a las ciencias aeronáuticas y aeroespaciales, con 7 guías para replicar las actividades.",
@@ -160,6 +161,7 @@
           "url": "https://maloka.org/maloka-airbus/"
         },
         {
+          "slug": "vanti-en-la-escuela",
           "titulo": "Vanti en la Escuela",
           "aliado": "Vanti",
           "texto": "Talleres virtuales y visitas a la Sala Vanti en Maloka sobre cultura energética y uso responsable del gas natural.",
@@ -168,6 +170,7 @@
           "url": "https://maloka.org/programas-proyectos/vanti-en-la-escuela/"
         },
         {
+          "slug": "apropiacion-social-del-riesgo",
           "titulo": "Apropiación social del riesgo",
           "aliado": "Cenit",
           "texto": "Co-creación con comunidades, colegios y autoridades: caja de herramientas educativas y la exposición interactiva Cenit, ruta de gestión del riesgo por Colombia.",
@@ -203,6 +206,7 @@
       "alt": "Visitantes recorriendo la sala CiuLab de Maloka",
       "proyectos": [
         {
+          "slug": "ciulab-bogota",
           "titulo": "CiuLab Bogotá – Laboratorio de Ciudad",
           "aliado": "IDU",
           "texto": "Espacio interactivo en el bloque Entorno Sostenible para reflexionar, experimentar y proponer soluciones para la sostenibilidad urbana.",
@@ -211,6 +215,7 @@
           "url": "https://maloka.org/programas-proyectos/ciulab-bogota-laboratorio-de-ciudad-y-cultura-ciudadana/"
         },
         {
+          "slug": "gestion-del-riesgo-en-cundinamarca",
           "titulo": "Gestión del Riesgo en Cundinamarca",
           "aliado": "Gobernación de Cundinamarca",
           "texto": "Exposición móvil, kits pedagógicos y un espacio virtual para fortalecer la gestión del riesgo; se formaron 124 líderes comunitarios.",
@@ -219,6 +224,7 @@
           "url": "https://maloka.org/programas-proyectos/gestion-del-riesgo-de-desastres-en-el-departamento-de-cundinamarca/"
         },
         {
+          "slug": "magma-museo-interactivo-del-riesgo",
           "titulo": "Magma: Museo Interactivo del Riesgo",
           "aliado": "UNGRD",
           "texto": "Diseño y producción del museo, reconocido como Centro de Ciencias, con experiencias sobre la prevención y el cuidado de la vida.",
@@ -227,6 +233,7 @@
           "url": "https://maloka.org/programas-proyectos/magma-museo-interactivo-del-riesgo/"
         },
         {
+          "slug": "museo-itinerante-de-derechos-humanos",
           "titulo": "Museo Itinerante de Derechos Humanos",
           "aliado": "Defensoría del Pueblo",
           "texto": "Museo interactivo co-creado con comunidades de distintas regiones; hoy tiene sede en Bogotá y presencia digital.",
@@ -262,6 +269,7 @@
       "alt": "Docentes haciendo un experimento en el curso Del museo al aula",
       "proyectos": [
         {
+          "slug": "chicas-steam",
           "titulo": "Chicas STEAM",
           "aliado": "MinTIC y Secretaría de Educación",
           "texto": "Programa que fomenta la participación de niñas y adolescentes de 12 a 15 años en ciencia, tecnología, ingeniería, artes y matemáticas.",
@@ -270,6 +278,7 @@
           "url": "https://maloka.org/programas-proyectos/chicas-steam/"
         },
         {
+          "slug": "del-museo-al-aula",
           "titulo": "Del museo al aula",
           "aliado": "SED – ICETEX",
           "texto": "Curso de 13 sesiones híbridas en el que docentes crearon recursos educativos abiertos para primaria a partir de preguntas investigables.",
@@ -278,6 +287,7 @@
           "url": "https://maloka.org/del-museo-al-aula/"
         },
         {
+          "slug": "clubes-stem",
           "titulo": "Clubes STEM",
           "aliado": "Secretaría de Educación de Bogotá",
           "texto": "Sesiones semanales y una visita al museo para estudiantes de 4.º y 5.º en ocho colegios oficiales de siete localidades.",
@@ -286,6 +296,7 @@
           "url": "https://maloka.org/programas-proyectos/clubes-stem/"
         },
         {
+          "slug": "aprende-en-casa-con-maloka",
           "titulo": "Aprende en casa con Maloka",
           "aliado": "Secretaría de Educación del Distrito",
           "texto": "Guías impresas y digitales, encuentros virtuales y acompañamiento pedagógico para niños, familias y docentes.",
@@ -294,6 +305,7 @@
           "url": "https://maloka.org/programas-proyectos/aprende-en-casa-con-maloka/"
         },
         {
+          "slug": "enfoque-stem-en-suba",
           "titulo": "Enfoque STEM+ en Suba",
           "aliado": "Fundación Grupo Social",
           "texto": "Talleres, asesoría y co-diseño con directivos y docentes de tres instituciones educativas para implementar el enfoque STEM+.",
@@ -302,6 +314,7 @@
           "url": "https://maloka.org/programas-proyectos/asesoria-pedagogica-para-la-implementacion-del-enfoque-stem/"
         },
         {
+          "slug": "mi-brujula-hacia-el-futuro",
           "titulo": "Mi Brújula hacia el Futuro",
           "aliado": "Secretaría de Educación Distrital",
           "texto": "Catálogo con videos, entrevistas y guías que orienta a jóvenes sobre su proyecto de vida en artes escénicas e industrias creativas.",
@@ -337,6 +350,7 @@
       "alt": "Investigadora trabajando en un laboratorio",
       "proyectos": [
         {
+          "slug": "modelos-de-financiamiento-basal",
           "titulo": "Modelos de financiamiento basal",
           "aliado": "Minciencias",
           "texto": "Diagnóstico y estudios de política comparada para diseñar tres modelos de financiamiento basal para los centros de investigación y desarrollo tecnológico de Colombia.",
@@ -345,6 +359,7 @@
           "url": "https://maloka.org/programas-proyectos/financiamiento-basal/"
         },
         {
+          "slug": "gente-convergente",
           "titulo": "Gente Convergente",
           "aliado": "Secretaría de Cultura, Recreación y Deporte",
           "texto": "Fortalecimiento de nueve empresas creativas con coproducciones, estímulos económicos y una ruta de formación con expertos.",
@@ -353,6 +368,7 @@
           "url": "https://maloka.org/gente-convergente/"
         },
         {
+          "slug": "reconocer-para-conectar",
           "titulo": "Reconocer para conectar",
           "aliado": "Ministerio de las Culturas",
           "texto": "Estudio de públicos con 22 grupos del programa Maloka Puertas Abiertas: para el 67 % fue su primera visita a un museo.",
