@@ -1,60 +1,188 @@
 ---
-/* Descubre · página resumen (publicada en /seleccion/descubre/). Cuatro filas-enlace, cada una lleva a su página:
-   Conoce Maloka (/descubre/conoce-maloka/, con sus 5 páginas de gestión), Experiencias (/descubre/experiencias/),
-   Recursos educativos (/descubre/recursos-educativos/) y Noticias (/noticias/).
-   Programas y proyectos no va aquí: está en Crea con Maloka. Misma fila-enlace que la página de Crea con Maloka
-   (src/styles/crea.css). JSON en elementor/descubre-v13.json. Última sección en blanco (nunca noche). */
+/* Descubre · página resumen (publicada en /seleccion/descubre/). Lleva a sus cuatro páginas: Conoce Maloka
+   (/descubre/conoce-maloka/ y sus 4 páginas de gestión), Experiencias (/descubre/experiencias/), Recursos educativos
+   (/descubre/recursos-educativos/) y Noticias (/noticias/). Programas y proyectos no va aquí: está en Crea con Maloka.
+   1. Cabecera noche: título grande, accesos de colores, mosaico de fotos y cifras
+   2. Cuadrícula «bento» con las 4 secciones (fotos y bloques de color)
+   3. Experiencias: carrusel horizontal de tarjetas con foto · 4. Conoce Maloka sobre noche, con sus 4 páginas
+   5. Recursos educativos en menta: categorías y 3 destacados · 6. Últimas noticias (blanco; nunca noche antes del footer)
+   JSON en elementor/descubre-v13.json (scripts/elementor-descubre.py). */
 import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NFooter from '../../components/n/NFooter.astro';
 import Icon from '../../components/ui/Icon.astro';
 import d from '../../data/descubre-v13.json';
 import cv from '../../data/conoce-v13.json';
+import xp from '../../data/experiencias-v13.json';
 import noticias from '../../data/n/noticias.json';
+import { slugNoticia } from '../../lib/noticias.js';
 import { url } from '../../lib/url.js';
 import '../../styles/noche.css';
-import '../../styles/crea.css';
 import '../../styles/descubre.css';
 const G = 'seleccion';
-const totalRec = d.recursos.colecciones.reduce((n, c) => n + c.items.length, 0);
-const bloques = [
-  { titulo: 'Conoce Maloka', href: url(`${G}/descubre/conoce-maloka/`), color: 'amarillo', tag: 'Quiénes somos', imagen: d.conoce.fotos[0].imagen,
-    texto: 'Qué es Maloka, quién la dirige, cómo rendimos cuentas y cómo trabajar con nosotros.', ej: `<b>Incluye:</b> ${cv.paginas.map((p) => p.titulo).join(' · ')}` },
-  { titulo: 'Experiencias', href: url(`${G}/descubre/experiencias/`), color: 'salmon', tag: `${d.experiencias.items.length} salas, exposiciones y cines`, imagen: d.experiencias.items[0].imagen,
-    texto: d.experiencias.texto, ej: `<b>Por ejemplo:</b> ${d.experiencias.items.slice(0, 3).map((x) => x.titulo).join(' · ')}` },
-  { titulo: 'Recursos educativos', href: url(`${G}/descubre/recursos-educativos/`), color: 'menta', tag: `${totalRec} materiales gratis`, imagen: 'https://maloka.org/wp-content/uploads/2026/10/IMG_4612-1.jpg',
-    texto: 'Guías, bitácoras, informes y publicaciones para llevar la ciencia a tu aula y a tu casa.', ej: `<b>Por ejemplo:</b> bitácoras de visita · guías Del museo al aula · podcast La Maloka` },
-  { titulo: 'Noticias', href: url(`${G}/noticias/`), color: 'cielo', tag: 'Lo último', imagen: noticias.items[0].imagen,
-    texto: 'Lo que pasa en Maloka: estrenos, convocatorias, alianzas y ciencia para todos.', ej: `<b>La más reciente:</b> ${noticias.items[0].titulo}` }
+const rec = d.recursos.colecciones.flatMap((c) => c.items);
+const totalRec = rec.length;
+const cats = d.recursos.categorias.map((c) => ({ ...c, n: rec.filter((r) => r.categoria === c.id).length })).filter((c) => c.n);
+const catDe = (id) => d.recursos.categorias.find((c) => c.id === id);
+const destacados = ['visita', 'aula', 'escucha'].map((id) => rec.find((r) => r.categoria === id)).filter(Boolean);
+const tipos = Object.fromEntries(d.experiencias.tipos.map((t) => [t.id, t]));
+const carrusel = ['latidos-de-colombia', 'cine-domo', 'alta-tension', 'guacala-la-ciencia-del-asco', 'laboratorios', 'biodiversidad', 'percepcion-no-todo-es-lo-que-parece', 'sala-digital']
+  .map((s) => xp.items.find((x) => x.slug === s)).filter(Boolean);
+const ultimas = [...noticias.items].sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 3);
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+const fecha = (f) => { const [a, m, dd] = f.split('-').map(Number); return `${dd} de ${MESES[m - 1]} de ${a}`; };
+const r = {
+  conoce: url(`${G}/descubre/conoce-maloka/`), exp: url(`${G}/descubre/experiencias/`),
+  rec: url(`${G}/descubre/recursos-educativos/`), not: url(`${G}/noticias/`)
+};
+const accesos = [
+  { t: 'Conoce Maloka', href: '#conoce', c: 'amarillo' }, { t: 'Experiencias', href: '#experiencias', c: 'salmon' },
+  { t: 'Recursos educativos', href: '#recursos', c: 'menta' }, { t: 'Noticias', href: '#noticias', c: 'cielo' }
 ];
+const cifras = [
+  { v: d.conoce.cifras[0].valor, l: d.conoce.cifras[0].label },
+  { v: String(xp.items.length), l: 'salas, exposiciones, cines y laboratorios' },
+  { v: String(totalRec), l: 'recursos educativos gratis' },
+  { v: d.conoce.cifras[2].valor, l: d.conoce.cifras[2].label }
+];
+const nt = { target: '_blank', rel: 'noopener' };
 ---
 <Base variante="descubre" grupo={G} title="Descubre Maloka · Quiénes somos, experiencias, recursos y noticias" description="Conoce Maloka, sus salas, exposiciones y cines, descarga gratis recursos educativos y lee las últimas noticias." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <section class="de-hero n-hueso" aria-labelledby="de-h1">
-      <div class="mk-w de-hero-in">
-        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Descubre</span></nav>
-        <h1 class="de-h1" id="de-h1">{d.hero.titulo}</h1>
-        <p class="de-lead">{d.hero.lead}</p>
+    <!-- 1 · Cabecera -->
+    <section class="ds-hero n-noche" aria-labelledby="ds-h1">
+      <div class="mk-w ds-hero-in">
+        <div class="ds-hero-t">
+          <nav class="ds-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Descubre</span></nav>
+          <h1 class="ds-h1" id="ds-h1">Descubre <span>Maloka.</span></h1>
+          <p class="ds-lead">{d.hero.lead}</p>
+          <ul class="ds-accesos" aria-label="Ir a">
+            {accesos.map((a) => <li><a href={a.href} style={`--c:var(--n-${a.c})`}><span aria-hidden="true"></span>{a.t}</a></li>)}
+          </ul>
+        </div>
+        <div class="ds-mosaico" aria-hidden="true">
+          {d.conoce.fotos.map((f) => <span><img src={f.imagen} alt="" width="800" height="800" loading="eager" decoding="async" /></span>)}
+          <i class="ds-acento"></i>
+        </div>
+      </div>
+      <div class="mk-w">
+        <ul class="ds-cifras">{cifras.map((x) => <li><b class="t-num">{x.v}</b><span>{x.l}</span></li>)}</ul>
       </div>
     </section>
 
-    <section class="n-sec n-blanco" aria-label="Secciones de Descubre">
+    <!-- 2 · Las cuatro secciones -->
+    <section class="n-sec n-hueso" aria-labelledby="ds-bt">
       <div class="mk-w">
-        <ul class="cr-lineas">
-          {bloques.map((b, i) => (
-            <li data-rv style={`--d:${i}`}>
-              <a class={`cr-linea cr-${b.color}`} href={b.href}>
-                <span class="cr-linea-f"><img src={b.imagen} alt="" width="400" height="400" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" /></span>
-                <span class="cr-linea-c">
-                  <span class="cr-tag">{b.tag}</span>
-                  <h2 class="cr-linea-t">{b.titulo}</h2>
-                  <span class="cr-linea-x">{b.texto}</span>
-                  <span class="cr-linea-p" set:html={b.ej} />
-                </span>
-                <span class="cr-linea-ic" aria-hidden="true"><Icon name="arrow" size="28" /></span>
-              </a>
-            </li>
+        <div class="n-head"><div><p class="n-ante">Elige por dónde empezar</p><h2 class="n-titulo" id="ds-bt">Cuatro formas de descubrirnos.</h2></div></div>
+        <ul class="ds-bento">
+          <li class="ds-b ds-b--exp">
+            <a href={r.exp} class="ds-b-foto" style="--c:var(--n-salmon)">
+              <img src={xp.items[0].imagen} alt="" width="900" height="900" loading="lazy" decoding="async" />
+              <span class="ds-b-c"><span class="ds-tag">{xp.items.length} experiencias</span><h3>Experiencias</h3><span class="ds-b-x">{d.experiencias.texto}</span></span>
+              <Icon name="arrow" size="32" />
+            </a>
+          </li>
+          <li class="ds-b ds-b--conoce">
+            <a href={r.conoce} class="ds-b-foto" style="--c:var(--n-amarillo)">
+              <img src={d.conoce.fotos[0].imagen} alt="" width="900" height="500" loading="lazy" decoding="async" />
+              <span class="ds-b-c"><span class="ds-tag">Quiénes somos</span><h3>Conoce Maloka</h3><span class="ds-b-x">Qué es Maloka, quién la dirige y cómo rendimos cuentas.</span></span>
+              <Icon name="arrow" size="32" />
+            </a>
+          </li>
+          <li class="ds-b">
+            <a href={r.rec} class="ds-b-color" style="--c:var(--n-menta)">
+              <b class="ds-b-n t-num">{totalRec}</b>
+              <span class="ds-b-c"><h3>Recursos educativos</h3><span class="ds-b-x">Guías, bitácoras y publicaciones gratis.</span></span>
+              <Icon name="arrow" size="28" />
+            </a>
+          </li>
+          <li class="ds-b">
+            <a href={r.not} class="ds-b-color" style="--c:var(--n-cielo)">
+              <Icon name="news" size="44" />
+              <span class="ds-b-c"><h3>Noticias</h3><span class="ds-b-x">Lo último: {ultimas[0].titulo}</span></span>
+              <Icon name="arrow" size="28" />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · Experiencias -->
+    <section class="n-sec n-blanco ds-sec" id="experiencias" aria-labelledby="ds-ex">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="ds-ex">Para vivir en tu próxima visita.</h2><p class="n-lead">{d.experiencias.texto}</p></div><a class="n-a" href={r.exp}>Ver las {xp.items.length}<Icon name="arrow" size="20" /></a></div>
+      </div>
+      <ul class="ds-rail" aria-label="Experiencias destacadas">
+        {carrusel.map((e) => (
+          <li>
+            <a class="ex-card" href={url(`${G}/descubre/experiencias/${e.slug}/`)} style={`--c:var(--n-${tipos[e.tipo].color})`}>
+              <img src={e.imagen} alt="" width="600" height="800" loading="lazy" decoding="async" />
+              <span class="ex-card-c">
+                <span class={`n-tag n-tag--${tipos[e.tipo].color}`}>{tipos[e.tipo].label}</span>
+                <h3 class="ex-card-t">{e.titulo}</h3>
+              </span>
+              <Icon name="arrow" size="24" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- 4 · Conoce Maloka -->
+    <section class="n-sec n-noche ds-sec" id="conoce" aria-labelledby="ds-co">
+      <div class="mk-w ds-conoce">
+        <div class="ds-conoce-t">
+          <p class="n-ante">Conoce Maloka</p>
+          <h2 class="ds-frase" id="ds-co">{d.conoce.titulo}</h2>
+          <p class="ds-conoce-x">{d.conoce.parrafos[0]}</p>
+          <a class="n-b" href={r.conoce}>Qué es Maloka<Icon name="arrow" /></a>
+        </div>
+        <ul class="ds-pags">
+          {cv.paginas.map((p) => (
+            <li><a href={url(`${G}/descubre/conoce-maloka/${p.slug}/`)} style={`--c:var(--n-${p.color})`}>
+              <span class="ds-pags-ic"><Icon name={p.icono} size="24" /></span>
+              <span><b>{p.titulo}</b><span>{p.corto}</span></span>
+              <Icon name="arrow" size="22" />
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5 · Recursos educativos -->
+    <section class="n-sec ds-sec ds-recursos" id="recursos" aria-labelledby="ds-re">
+      <div class="mk-w">
+        <div class="ds-re-cab">
+          <div><p class="n-ante">Recursos educativos</p><h2 class="n-display" id="ds-re"><span class="t-num">{totalRec}</span> materiales gratis para el aula y la casa.</h2></div>
+          <ul class="ds-cats">{cats.map((c) => <li style={`--c:var(--n-${c.color})`}><b class="t-num">{c.n}</b>{c.label}</li>)}</ul>
+        </div>
+        <ul class="ds-dest">
+          {destacados.map((x) => (
+            <li><a href={x.url} {...nt} style={`--c:var(--n-${catDe(x.categoria).color})`}>
+              <span class="ds-dest-k">{catDe(x.categoria).label} · {x.formato}</span>
+              <b>{x.titulo}</b>
+              <span class="ds-dest-x">{x.texto}</span>
+              <span class="ds-dest-l"><Icon name={x.formato === 'PDF' ? 'download' : 'ext'} size="18" />{x.formato === 'PDF' ? 'Descargar' : 'Abrir'}<span class="sr-only"> (abre en una pestaña nueva)</span></span>
+            </a></li>
+          ))}
+        </ul>
+        <a class="n-b ds-re-b" href={r.rec}>Ver todos los recursos<Icon name="arrow" /></a>
+      </div>
+    </section>
+
+    <!-- 6 · Noticias -->
+    <section class="n-sec n-blanco ds-sec" id="noticias" aria-labelledby="ds-no">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Noticias</p><h2 class="n-titulo" id="ds-no">Lo que pasa en Maloka.</h2></div><a class="n-a" href={r.not}>Todas las noticias<Icon name="arrow" size="20" /></a></div>
+        <ul class="ds-not">
+          {ultimas.map((n, i) => (
+            <li class={i === 0 ? 'ds-not--1' : ''}><a href={url(`${G}/noticias/${slugNoticia(n)}/`)}>
+              <span class="ds-not-f"><img src={n.imagen} alt="" width="800" height="600" loading="lazy" decoding="async" /></span>
+              <time datetime={n.fecha}>{fecha(n.fecha)}</time>
+              <h3>{n.titulo}</h3>
+              {i === 0 && <span class="ds-not-x">{n.resumen}</span>}
+            </a></li>
           ))}
         </ul>
       </div>
@@ -62,3 +190,145 @@ const bloques = [
   </main>
   <NFooter grupo={G} />
 </Base>
+
+<style>
+  .ds-sec { scroll-margin-top: 80px; }
+  /* 1 · Cabecera */
+  .ds-hero { padding-block: 32px 0; overflow: hidden; }
+  .ds-hero-in { display: grid; grid-template-columns: 6fr 6fr; gap: 40px 64px; align-items: center; }
+  .ds-hero-t { display: grid; gap: 20px; justify-items: start; }
+  .ds-migas { display: flex; gap: 8px; font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, .8); }
+  .ds-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .ds-migas [aria-current] { color: #fff; }
+  .ds-h1 { margin: 24px 0 0; font-size: clamp(52px, 7.4vw, 112px); line-height: .92; font-weight: 700; letter-spacing: -0.035em; }
+  .ds-h1 span { display: block; color: var(--n-amarillo); }
+  .ds-lead { max-width: 44ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2-osc); }
+  .ds-accesos { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .ds-accesos a { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 16px; border: 2px solid rgba(255, 255, 255, .28); font-size: 15px; font-weight: 700; color: #fff; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida), border-color var(--mk-t-rapida); }
+  .ds-accesos a span { width: 12px; height: 12px; background: var(--c); }
+  .ds-accesos a:hover { background: var(--c); border-color: var(--c); color: var(--n-noche); }
+  .ds-accesos a:hover span { background: var(--n-noche); }
+  .ds-mosaico { position: relative; display: grid; grid-template-columns: 3fr 2fr; grid-template-rows: 1fr 1fr; gap: 12px; height: 500px; }
+  .ds-mosaico span { position: relative; z-index: 1; overflow: hidden; background: var(--n-carbon); }
+  .ds-mosaico span:first-child { grid-row: 1 / -1; }
+  .ds-mosaico img { width: 100%; height: 100%; object-fit: cover; }
+  .ds-acento { position: absolute; right: -28px; bottom: -28px; width: 45%; height: 55%; background: var(--n-lavanda); }
+  .ds-cifras { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 72px; border-top: 1px solid rgba(255, 255, 255, .25); }
+  .ds-cifras li { display: grid; gap: 4px; padding: 24px 24px 32px; border-left: 1px solid rgba(255, 255, 255, .25); }
+  .ds-cifras li:first-child { padding-left: 0; border-left: 0; }
+  .ds-cifras b { font-size: var(--n-dato); line-height: 1.1; font-weight: 700; color: var(--n-amarillo); }
+  .ds-cifras span { font-size: 15px; color: var(--n-texto2-osc); }
+
+  /* 2 · Bento */
+  .ds-bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: 280px 280px; gap: 16px; }
+  .ds-b > a { position: relative; display: grid; height: 100%; overflow: hidden; color: #fff; }
+  .ds-b--exp { grid-column: 1 / 3; grid-row: 1 / 3; }
+  .ds-b--conoce { grid-column: 3 / 5; }
+  .ds-b-foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--mk-ease); }
+  .ds-b-foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(35, 27, 43, .05) 30%, rgba(35, 27, 43, .9) 100%); }
+  .ds-b-foto:hover img { transform: scale(1.05); }
+  .ds-b-c { position: relative; z-index: 1; display: grid; gap: 8px; align-content: end; justify-items: start; padding: 28px 80px 28px 28px; }
+  .ds-b h3 { margin: 0; font-size: var(--n-titulo); line-height: 1.05; font-weight: 700; letter-spacing: -0.015em; }
+  .ds-b--exp h3 { font-size: var(--n-display); }
+  .ds-b-x { max-width: 46ch; font-size: 16px; line-height: 1.45; color: var(--n-texto2-osc); }
+  .ds-tag { padding: 4px 12px; background: var(--c); color: var(--n-noche); font-size: 14px; font-weight: 700; }
+  .ds-b > a > :global(.mk-ic:last-child) { position: absolute; right: 24px; bottom: 28px; z-index: 1; color: var(--c); transition: transform var(--mk-t-rapida) var(--mk-ease); }
+  .ds-b > a:hover > :global(.mk-ic:last-child) { transform: translateX(6px); }
+  .ds-b-color { grid-template-rows: 1fr auto; background: var(--c); color: var(--n-noche) !important; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida); }
+  .ds-b-color .ds-b-c { padding: 0 64px 24px 24px; }
+  .ds-b-color h3 { font-size: var(--n-sub); }
+  .ds-b-color .ds-b-x { color: var(--n-noche); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ds-b-color > :global(.mk-ic:first-child) { margin: 24px; }
+  .ds-b-n { align-self: start; padding: 16px 24px 0; font-size: 96px; line-height: 1; font-weight: 700; letter-spacing: -0.04em; }
+  .ds-b-color > :global(.mk-ic:last-child) { color: var(--n-noche) !important; }
+  .ds-b-color:hover { background: var(--n-noche); color: #fff !important; }
+  .ds-b-color:hover .ds-b-x { color: var(--n-texto2-osc); }
+  .ds-b-color:hover > :global(.mk-ic) { color: var(--c) !important; }
+
+  /* 3 · Carrusel de experiencias */
+  .ds-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 300px; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(80px, calc((100vw - 1280px) / 2));
+    padding-inline: max(80px, calc((100vw - 1280px) / 2)); padding-bottom: 12px; scrollbar-width: thin; }
+  .ds-rail li { scroll-snap-align: start; }
+  .ds-rail .ex-card { aspect-ratio: 3 / 4; }
+
+  /* 4 · Conoce Maloka */
+  .ds-conoce { display: grid; grid-template-columns: 6fr 6fr; gap: 64px; align-items: center; }
+  .ds-conoce-t { display: grid; gap: 20px; justify-items: start; }
+  .ds-frase { margin: 0; font-size: clamp(34px, 4.4vw, 60px); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; }
+  .ds-conoce-x { max-width: 52ch; font-size: 18px; line-height: 1.6; color: var(--n-texto2-osc); }
+  .ds-pags { display: grid; gap: 12px; }
+  .ds-pags a { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 18px 20px 18px 18px; background: var(--n-carbon); color: #fff; border-left: 6px solid var(--c); transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida); }
+  .ds-pags-ic { display: grid; place-items: center; width: 56px; height: 56px; background: var(--c); color: var(--n-noche); }
+  .ds-pags a > span:nth-child(2) { display: grid; gap: 2px; }
+  .ds-pags b { font-size: 19px; line-height: 1.25; }
+  .ds-pags a > span:nth-child(2) span { font-size: 14px; line-height: 1.45; color: var(--n-texto2-osc); }
+  .ds-pags a:hover { background: var(--c); color: var(--n-noche); }
+  .ds-pags a:hover > span:nth-child(2) span { color: var(--n-noche); }
+  .ds-pags a:hover .ds-pags-ic { background: var(--n-noche); color: var(--c); }
+
+  /* 5 · Recursos */
+  .ds-recursos { background: var(--n-menta); color: var(--n-noche); }
+  .ds-recursos .n-ante { color: var(--n-noche); }
+  .ds-re-cab { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; margin-bottom: 48px; }
+  .ds-re-cab .n-display { max-width: 16ch; }
+  .ds-cats { display: grid; border-top: 2px solid var(--n-noche); }
+  .ds-cats li { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid rgba(35, 27, 43, .25); font-size: 16px; font-weight: 600; }
+  .ds-cats b { display: grid; place-items: center; min-width: 40px; height: 32px; padding: 0 8px; background: var(--n-noche); color: var(--c); font-size: 16px; }
+  .ds-dest { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .ds-dest a { display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; height: 100%; padding: 28px; background: #fff; color: var(--n-noche); border-top: 6px solid var(--c); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .ds-dest a:hover { transform: translateY(-4px); box-shadow: 0 12px 0 var(--n-noche); }
+  .ds-dest-k { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--n-texto2); }
+  .ds-dest b { font-size: 22px; line-height: 1.2; }
+  .ds-dest-x { font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
+  .ds-dest-l { display: inline-flex; align-items: center; gap: 8px; justify-self: start; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-weight: 700; }
+  .ds-re-b { margin-top: 40px; }
+
+  /* 6 · Noticias */
+  .ds-not { display: grid; grid-template-columns: 6fr 3fr 3fr; gap: 24px; }
+  .ds-not a { display: grid; gap: 10px; align-content: start; color: var(--n-noche); }
+  .ds-not-f { display: block; aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 6px; background: var(--n-carbon); }
+  .ds-not--1 .ds-not-f { aspect-ratio: 16 / 10; }
+  .ds-not-f img { width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--mk-ease); }
+  .ds-not a:hover img { transform: scale(1.04); }
+  .ds-not time { font-size: 14px; font-weight: 600; color: var(--n-lavanda-osc); }
+  .ds-not h3 { margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; }
+  .ds-not--1 h3 { font-size: var(--n-titulo); line-height: 1.1; letter-spacing: -0.015em; }
+  .ds-not a:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+  .ds-not-x { font-size: 16px; line-height: 1.55; color: var(--n-texto2); }
+
+  @media (max-width: 1024px) {
+    .ds-hero-in, .ds-conoce, .ds-re-cab { grid-template-columns: 1fr; }
+    .ds-mosaico { height: 380px; margin-right: 28px; }
+    .ds-cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 64px; }
+    .ds-cifras li:nth-child(3) { padding-left: 0; border-left: 0; }
+    .ds-cifras li:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, .25); }
+    .ds-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 420px 260px 240px; }
+    .ds-b--exp { grid-column: 1 / -1; grid-row: auto; }
+    .ds-b--conoce { grid-column: 1 / -1; }
+    .ds-rail { padding-inline: 40px; scroll-padding-inline: 40px; grid-auto-columns: 260px; }
+    .ds-dest { grid-template-columns: 1fr 1fr; }
+    .ds-dest li:last-child { grid-column: 1 / -1; }
+    .ds-not { grid-template-columns: 1fr 1fr; }
+    .ds-not--1 { grid-column: 1 / -1; }
+  }
+  @media (max-width: 767px) {
+    .ds-h1 { margin-top: 12px; }
+    .ds-lead { font-size: 17px; }
+    .ds-mosaico { height: 280px; gap: 8px; margin-right: 16px; }
+    .ds-acento { right: -16px; bottom: -16px; }
+    .ds-cifras li { padding: 18px 12px 22px; }
+    .ds-cifras span { font-size: 13px; }
+    .ds-bento { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: auto; }
+    .ds-b--exp > a { min-height: 380px; }
+    .ds-b--conoce > a { min-height: 260px; }
+    .ds-b-color { min-height: 200px; }
+    .ds-b-c { padding: 20px 64px 20px 20px; }
+    .ds-b-n { font-size: 72px; }
+    .ds-rail { padding-inline: 16px; scroll-padding-inline: 16px; grid-auto-columns: 72%; }
+    .ds-pags a { grid-template-columns: 48px minmax(0, 1fr); padding: 14px; gap: 14px; }
+    .ds-pags a > :global(.mk-ic:last-child) { display: none; }
+    .ds-pags-ic { width: 48px; height: 48px; }
+    .ds-dest, .ds-not { grid-template-columns: 1fr; }
+    .ds-dest a { padding: 22px; }
+  }
+</style>

@@ -5,7 +5,7 @@
     python3 scripts/elementor-descubre.py [ruta/a/elementor_helpers.py]
 
 Escribe en elementor/:
-  descubre-v13.json                      Descubre (resumen: 4 filas-enlace)
+  descubre-v13.json                      Descubre (resumen: cabecera con mosaico, bento, experiencias, Conoce, recursos y noticias)
   descubre-conoce-maloka-v13.json        Conoce Maloka (qué es, cifras, fotos, presidenta, libro, tarjetas de gestión)
   conoce-<página>-v13.json (4)           Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y
                                          Trabaja con nosotros (Sala de prensa es la página de Noticias)
@@ -28,7 +28,7 @@ from elementor_helpers import *  # noqa: E402,F401
 d = json.loads((RAIZ / 'src/data/descubre-v13.json').read_text())
 cv = json.loads((RAIZ / 'src/data/conoce-v13.json').read_text())
 F = 'Montserrat'
-NOCHE, HUESO, BLANCO = '#231B2B', '#F4F1EC', '#FFFFFF'
+NOCHE, HUESO, BLANCO, CARBON = '#231B2B', '#F4F1EC', '#FFFFFF', '#3A3242'
 LAV_OSC, LAV, TX2, TX2OSC = '#6B5BD6', '#B4A5F5', '#4F4955', '#D9D3E0'
 PASTEL = {'amarillo': '#FFE25C', 'cielo': '#9CCBF2', 'salmon': '#F4A39A', 'menta': '#9FE8C8', 'lavanda': LAV}
 
@@ -159,23 +159,115 @@ def tarjeta_pag(pg):
 
 
 # ---------- Descubre (resumen) ----------
-total = sum(len(c['items']) for c in d['recursos']['colecciones'])
-guardar('descubre-v13', 'Descubre V13 · resumen', [
-    cabecera(['Inicio', 'Descubre'], d['hero']['titulo'], d['hero']['lead']),
-    seccion([col([widget('divider', {'style': 'solid', 'weight': sz(2), 'color': NOCHE, 'width': sz(100, '%'), 'gap': sz(0)}),
-                  fila_enlace('Conoce Maloka', '/descubre/conoce-maloka/', 'amarillo', 'Quiénes somos', d['conoce']['fotos'][0]['imagen'],
-                              'Qué es Maloka, quién la dirige, cómo rendimos cuentas y cómo trabajar con nosotros.',
-                              '<strong>Incluye:</strong> ' + ' · '.join(p['titulo'] for p in cv['paginas'])),
-                  fila_enlace('Experiencias', '/descubre/experiencias/', 'salmon', f"{len(d['experiencias']['items'])} salas, exposiciones y cines",
-                              d['experiencias']['items'][0]['imagen'], d['experiencias']['texto'],
-                              '<strong>Por ejemplo:</strong> ' + ' · '.join(x['titulo'] for x in d['experiencias']['items'][:3])),
-                  fila_enlace('Recursos educativos', '/descubre/recursos-educativos/', 'menta', f'{total} materiales gratis',
-                              'https://maloka.org/wp-content/uploads/2026/10/IMG_4612-1.jpg',
-                              'Guías, bitácoras, informes y publicaciones para llevar la ciencia a tu aula y a tu casa.',
-                              '<strong>Por ejemplo:</strong> bitácoras de visita · guías Del museo al aula · podcast La Maloka'),
-                  fila_enlace('Noticias', '/noticias/', 'cielo', 'Lo último', 'https://ydelriov.github.io/Maloka/elementor/img/sala-tic.jpg',
-                              'Lo que pasa en Maloka: estrenos, convocatorias, alianzas y ciencia para todos.',
-                              '<strong>Siempre al día:</strong> las entradas del blog de Maloka')], gap_px=0)], BLANCO)])
+# Cabecera noche con mosaico y cifras · «bento» con las 4 secciones · experiencias destacadas · Conoce Maloka sobre
+# noche con sus 4 páginas · recursos en menta (categorías y 3 destacados) · 3 últimas noticias (Loop Grid; blanco al final).
+xp_ = json.loads((RAIZ / 'src/data/experiencias-v13.json').read_text())['items']
+tipos_ = {t['id']: t for t in d['experiencias']['tipos']}
+rec = [r_ for c_ in d['recursos']['colecciones'] for r_ in c_['items']]
+total = len(rec)
+cats = [(c_, sum(1 for r_ in rec if r_['categoria'] == c_['id'])) for c_ in d['recursos']['categorias']]
+catd = {c_['id']: c_ for c_ in d['recursos']['categorias']}
+fila = lambda hijos, **kw: container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16), **kw}, hijos)
+
+
+def baldosa_foto(titulo, href, img, color, tag_t, texto, alto, grande=False):
+    return col([tag(tag_t, PASTEL[color]), H(titulo, 'h3', BLANCO, **T(64 if grande else 40, '700', 1.05, t=48 if grande else 34, m=36 if grande else 28, ls=-0.02)),
+                P(f'<p>{texto}</p>', TX2OSC, **T(16, '400', 1.45)), H('→', color=PASTEL[color], **T(28, '700', 1))],
+               gap_px=8, html_tag='a', link=url(href), flex_justify_content='flex-end', flex_align_items='flex-start', _flex_size='grow',
+               width=sz(50 if grande else 100, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'),
+               min_height=sz(alto), min_height_tablet=sz(alto if not grande else 420), min_height_mobile=sz(380 if grande else 260), padding=dim(28), padding_mobile=dim(20),
+               background_background='classic', background_image=media(img), background_size='cover', background_position='center center',
+               background_overlay_background='gradient', background_overlay_color='rgba(35,27,43,0.05)', background_overlay_color_b='rgba(35,27,43,0.9)',
+               background_overlay_gradient_angle={'unit': 'deg', 'size': 180, 'sizes': []})
+
+
+def baldosa_color(titulo, href, color, arriba, texto):
+    return col([arriba, H(titulo, 'h3', **T(24, '700', 1.15, m=20)), P(f'<p>{texto}</p>', NOCHE, **T(14, '400', 1.45)), H('→', **T(26, '700', 1))],
+               gap_px=8, html_tag='a', link=url(href), flex_justify_content='space-between', flex_align_items='flex-start', _flex_size='grow',
+               min_height=sz(280), min_height_mobile=sz(200), padding=dim(24), width=sz(50, '%'), width_mobile=sz(100, '%'),
+               background_background='classic', background_color=PASTEL[color], background_hover_background='classic', background_hover_color=BLANCO)
+
+
+acceso = lambda t, href, color: H(f'■  {t}', BLANCO, link=url(href), _element_width='auto', _padding=dim(10, 16), _border_border='solid', _border_width=dim(2),
+                                  _border_color='rgba(255,255,255,0.28)', **T(15, '700', 1.3))
+secs = [
+    # 1 · Cabecera
+    seccion([dos([H('Inicio / Descubre', color='rgba(255,255,255,0.8)', **T(14, '600', 1.4)),
+                  H('Descubre <span style="color:#FFE25C;display:block">Maloka.</span>', 'h1', BLANCO, **T(112, '700', 0.92, t=72, m=52, ls=-0.035)),
+                  P(f"<p>{d['hero']['lead']}</p>", TX2OSC, **T(19, '400', 1.55, m=17)),
+                  container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(8)},
+                            [acceso('Conoce Maloka', '#conoce', 'amarillo'), acceso('Experiencias', '#experiencias', 'salmon'),
+                             acceso('Recursos educativos', '#recursos', 'menta'), acceso('Noticias', '#noticias', 'cielo')])],
+                 [grilla([foto(d['conoce']['fotos'][0]['imagen'], d['conoce']['fotos'][0]['alt'], 500, 280),
+                          col([foto(f_['imagen'], f_['alt'], 244, 136) for f_ in d['conoce']['fotos'][1:]], gap_px=12)],
+                         2, 2, 2, g=12, grid_columns_grid={'unit': 'custom', 'size': '3fr 2fr', 'sizes': []})], w=(48, 48), align='center'),
+             grilla([col([H(x['v'], color=PASTEL['amarillo'], **T(36, '700', 1.1, t=30, m=26)), H(x['l'], color=TX2OSC, **T(15, '400', 1.4, m=13))], gap_px=4,
+                         padding=dim(24, 0, 0, 0), border_border='solid', border_width=dim(1, 0, 0, 0), border_color='rgba(255,255,255,0.25)')
+                     for x in [{'v': d['conoce']['cifras'][0]['valor'], 'l': d['conoce']['cifras'][0]['label']},
+                               {'v': str(len(xp_)), 'l': 'salas, exposiciones, cines y laboratorios'},
+                               {'v': str(total), 'l': 'recursos educativos gratis'},
+                               {'v': d['conoce']['cifras'][2]['valor'], 'l': d['conoce']['cifras'][2]['label']}]], 4, 2, 2, g=24)],
+            NOCHE, pad=32, flex_gap=gap(72), flex_gap_mobile=gap(48), padding=dim(32, 80, 40, 80), padding_tablet=dim(28, 40, 32, 40), padding_mobile=dim(24, 16, 28, 16)),
+    # 2 · Bento
+    seccion([col([ante('Elige por dónde empezar'), h2('Cuatro formas de descubrirnos.')], gap_px=10),
+             fila([baldosa_foto('Experiencias', '/descubre/experiencias/', xp_[0]['imagen'], 'salmon', f'{len(xp_)} experiencias', d['experiencias']['texto'], 576, True),
+                   col([baldosa_foto('Conoce Maloka', '/descubre/conoce-maloka/', d['conoce']['fotos'][0]['imagen'], 'amarillo', 'Quiénes somos',
+                                     'Qué es Maloka, quién la dirige y cómo rendimos cuentas.', 280),
+                        fila([baldosa_color('Recursos educativos', '/descubre/recursos-educativos/', 'menta', H(str(total), **T(96, '700', 1, m=72, ls=-0.04)),
+                                            'Guías, bitácoras y publicaciones gratis.'),
+                              baldosa_color('Noticias', '/noticias/', 'cielo', widget('icon', {'selected_icon': fa('newspaper', 'fa-regular'), 'primary_color': NOCHE, 'size': sz(40), 'align': 'left'}),
+                                            'Lo último que pasa en Maloka: estrenos, convocatorias y alianzas.')], flex_direction_tablet='row')],
+                       gap_px=16, width=sz(50, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'))],
+                  flex_direction_tablet='column')], HUESO),
+    # 3 · Experiencias destacadas
+    seccion([container({'flex_direction': 'row', 'flex_wrap': 'nowrap', 'flex_direction_mobile': 'column', 'content_width': 'full', 'flex_justify_content': 'space-between',
+                        'flex_align_items': 'flex-end', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(16)},
+                       [col([ante('Experiencias'), h2('Para vivir en tu próxima visita.'), P(f"<p>{d['experiencias']['texto']}</p>", **T(18, '400', 1.55, m=16))], gap_px=10,
+                            width=sz(70, '%'), width_mobile=sz(100, '%')), enlace(f'Ver las {len(xp_)} →', '/descubre/experiencias/')]),
+             grilla([col([tag(tipos_[e_['tipo']]['label'], PASTEL[tipos_[e_['tipo']]['color']]), H(e_['titulo'], 'h3', BLANCO, **T(22, '700', 1.15, m=16))],
+                         gap_px=8, html_tag='a', link=url(f"/descubre/experiencias/{e_['slug']}/"), flex_justify_content='flex-end', flex_align_items='flex-start',
+                         min_height=sz(400), min_height_mobile=sz(240), padding=dim(22), padding_mobile=dim(14),
+                         background_background='classic', background_image=media(e_['imagen']), background_size='cover', background_position='center center',
+                         background_overlay_background='gradient', background_overlay_color='rgba(35,27,43,0)', background_overlay_color_b='rgba(35,27,43,0.88)',
+                         background_overlay_gradient_angle={'unit': 'deg', 'size': 180, 'sizes': []})
+                     for e_ in [next(x for x in xp_ if x['slug'] == s_) for s_ in ['latidos-de-colombia', 'cine-domo', 'alta-tension', 'guacala-la-ciencia-del-asco']]],
+                    4, 2, 2, g=16, gm=10)], BLANCO, _element_id='experiencias'),
+    # 4 · Conoce Maloka
+    seccion([dos([ante('Conoce Maloka', LAV), H(d['conoce']['titulo'], 'h2', BLANCO, **T(60, '700', 1.05, t=44, m=34, ls=-0.025)),
+                  P(f"<p>{d['conoce']['parrafos'][0]}</p>", TX2OSC, **T(18, '400', 1.6, m=16)), enlace('Qué es Maloka →', '/descubre/conoce-maloka/', BLANCO, 22)],
+                 [col([fila([widget('icon', {'selected_icon': fa({'news': 'newspaper', 'file': 'file-alt', 'users': 'users', 'check': 'check'}[pg['icono']]), 'view': 'stacked',
+                                             'shape': 'square', 'primary_color': PASTEL[pg['color']], 'secondary_color': NOCHE, 'size': sz(22), 'icon_padding': sz(16),
+                                             'border_radius': dim(0), '_element_width': 'auto'}),
+                              col([H(pg['titulo'], 'h3', BLANCO, **T(19, '700', 1.25)), H(pg['corto'], color=TX2OSC, **T(14, '400', 1.45))], gap_px=2, _flex_size='grow', width=sz(75, '%'), width_mobile=sz(75, '%')),
+                              H('→', BLANCO, _element_width='auto', **T(22, '700', 1))],
+                             flex_direction_mobile='row', flex_align_items='center', flex_gap=gap(18), html_tag='a', link=url(f"/descubre/conoce-maloka/{pg['slug']}/"),
+                             padding=dim(18, 20, 18, 18), background_background='classic', background_color=CARBON,
+                             background_hover_background='classic', background_hover_color='#4A4152',
+                             border_border='solid', border_width=dim(0, 0, 0, 6), border_color=PASTEL[pg['color']])
+                       for pg in cv['paginas']], gap_px=12)], w=(48, 48), align='center')], NOCHE, _element_id='conoce'),
+    # 5 · Recursos educativos
+    seccion([dos([ante('Recursos educativos', NOCHE), H(f'{total} materiales gratis para el aula y la casa.', 'h2', **T(64, '700', 1.05, t=48, m=38, ls=-0.025))],
+                 [col([fila([H(str(n_), color=PASTEL[c_['color']], align='center', _element_width='initial', _element_custom_width=sz(40), _padding=dim(6, 0),
+                                 _background_background='classic', _background_color=NOCHE, **T(16, '700', 1.2)), H(c_['label'], **T(16, '600', 1.3))],
+                            flex_direction_mobile='row', flex_align_items='center', flex_gap=gap(14), padding=dim(10, 0),
+                            border_border='solid', border_width=dim(0, 0, 1, 0), border_color='rgba(35,27,43,0.25)') for c_, n_ in cats if n_],
+                      gap_px=0, border_border='solid', border_width=dim(2, 0, 0, 0), border_color=NOCHE)], w=(56, 40), align='flex-end'),
+             grilla([col([H(f"{catd[x['categoria']]['label']} · {x['formato']}".upper(), color=TX2, **T(13, '700', 1.3, ls=0.04)), H(x['titulo'], 'h3', **T(22, '700', 1.2)),
+                          P(f"<p>{x['texto']}</p>", **T(15, '400', 1.5)), enlace('↓ Descargar' if x['formato'] == 'PDF' else '↗ Abrir', x['url'], NOCHE, 16, True)],
+                         gap_px=10, flex_align_items='flex-start', padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=BLANCO,
+                         border_border='solid', border_width=dim(6, 0, 0, 0), border_color=PASTEL[catd[x['categoria']]['color']])
+                     for x in [next(r_ for r_ in rec if r_['categoria'] == k) for k in ('visita', 'aula', 'escucha')]], 3, 2, 1, g=16),
+             H('Ver todos los recursos →', link=url('/descubre/recursos-educativos/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid',
+               _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(24, '700', 1.2, m=20))], PASTEL['menta'], _element_id='recursos'),
+    # 6 · Noticias (blanco: nunca noche antes del footer)
+    seccion([container({'flex_direction': 'row', 'flex_wrap': 'nowrap', 'flex_direction_mobile': 'column', 'content_width': 'full', 'flex_justify_content': 'space-between',
+                        'flex_align_items': 'flex-end', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(16)},
+                       [col([ante('Noticias'), h2('Lo que pasa en Maloka.')], gap_px=10, width=sz(70, '%'), width_mobile=sz(100, '%')), enlace('Todas las noticias →', '/noticias/')]),
+             widget('loop-grid', {'_skin': 'post', 'template_id': '@loop:noticia', 'columns': 3, 'columns_tablet': 2, 'columns_mobile': 1, 'posts_per_page': 3,
+                                  'post_query_post_type': 'post', 'pagination_type': '', 'equal_height': 'yes', 'column_gap': sz(24), 'row_gap': sz(24),
+                                  'nothing_found_message_text': 'Pronto publicaremos noticias.'})], BLANCO, _element_id='noticias'),
+]
+guardar('descubre-v13', 'Descubre V13 · resumen', secs)
 
 # ---------- Conoce Maloka ----------
 co = d['conoce']

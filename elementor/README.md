@@ -194,7 +194,7 @@ Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/
 
 | Archivo | Página (slug) | Qué tiene |
 |---|---|---|
-| `descubre-v13.json` | `descubre` | Resumen: 4 filas-enlace a Conoce Maloka, Experiencias, Recursos educativos y Noticias |
+| `descubre-v13.json` | `descubre` | Resumen: cabecera noche con mosaico, accesos y cifras · «bento» con las 4 secciones (Experiencias grande, Conoce Maloka, Recursos en menta, Noticias en cielo) · 4 experiencias destacadas (en la maqueta es un carrusel; en Elementor, una grilla o un Loop Carousel) · Conoce Maloka sobre noche con sus 4 páginas · recursos en menta (categorías y 3 destacados) · 3 últimas noticias (Loop Grid con la plantilla `noticia`; en blanco, antes del footer) |
 | `descubre-conoce-maloka-v13.json` | `descubre/conoce-maloka` | Qué es Maloka, 3 cifras, fotos, presidenta, libro de 25 años y 4 tarjetas a las páginas de gestión (Sala de prensa es la página de Noticias) |
 | `conoce-informes-de-gestion-v13.json` | `descubre/conoce-maloka/informes-de-gestion` | Informe 2025 destacado y los de 2013 a 2024 con su portada y enlace de descarga |
 | `conoce-junta-directiva-v13.json` | `descubre/conoce-maloka/junta-directiva` | Las 7 entidades de la Junta (con enlace) y el Consejo Asesor Científico |
