@@ -1,38 +1,36 @@
 ---
-/* Descubre · propuesta con el Design System v3 de la V13 (publicada en /seleccion/descubre/).
-   Reúne lo que hoy está disperso en maloka.org: «¿Qué es Maloka?» (acerca-de), «Vive la experiencia Maloka» de la home
-   y los materiales descargables que hoy están en las páginas de cada programa (bitácoras, guías, carpetas de Drive,
-   informes, libro y podcast). Programas y proyectos ya no va aquí: está en Crea con Maloka.
-   Maqueta pensada para Elementor (JSON en elementor/descubre-v13.json):
-   1. Cabecera · 2. Anclas · 3. Conoce Maloka (texto, fotos, cifras, presidenta, libro, enlaces de gestión)
-   4. Experiencias (noche: filtro + tarjetas cuadradas que abren cada sala en maloka.org)
-   5. Recursos educativos (hueso: filtro por tipo + filas de descarga; en WordPress, un tipo de contenido «recursos»)
-   6. Noticias (las 3 últimas; nunca noche porque va justo antes del footer).
-   Datos en src/data/descubre-v13.json. */
+/* Descubre · página resumen (publicada en /seleccion/descubre/). Cuatro filas-enlace, cada una lleva a su página:
+   Conoce Maloka (/descubre/conoce-maloka/, con sus 5 páginas de gestión), Experiencias (/descubre/experiencias/),
+   Recursos educativos (/descubre/recursos-educativos/) y Noticias (/noticias/).
+   Programas y proyectos no va aquí: está en Crea con Maloka. Misma fila-enlace que la página de Crea con Maloka
+   (src/styles/crea.css). JSON en elementor/descubre-v13.json. Última sección en blanco (nunca noche). */
 import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NFooter from '../../components/n/NFooter.astro';
-import NFiltros from '../../components/n/NFiltros.astro';
-import NNoticia from '../../components/n/NNoticia.astro';
 import Icon from '../../components/ui/Icon.astro';
 import d from '../../data/descubre-v13.json';
+import cv from '../../data/conoce-v13.json';
 import noticias from '../../data/n/noticias.json';
 import { url } from '../../lib/url.js';
 import '../../styles/noche.css';
+import '../../styles/crea.css';
+import '../../styles/descubre.css';
 const G = 'seleccion';
-const co = d.conoce, ex = d.experiencias, re = d.recursos;
-const tipoEx = Object.fromEntries(ex.tipos.map((t) => [t.id, t]));
-const cat = Object.fromEntries(re.categorias.map((c) => [c.id, c]));
-const anclas = [{ id: 'conoce', label: 'Conoce Maloka' }, { id: 'experiencias', label: 'Experiencias' }, { id: 'recursos', label: 'Recursos educativos' }, { id: 'noticias', label: 'Noticias' }];
-const nt = { target: '_blank', rel: 'noopener' };
-const accion = (r) => (r.formato === 'Carpeta' ? 'Abrir carpeta' : r.formato === 'Spotify' ? 'Escuchar' : r.formato === 'Libro' ? 'Leer' : 'Descargar');
-const icono = (r) => (r.formato === 'PDF' ? 'download' : 'ext');
-const totalRec = re.colecciones.reduce((n, c) => n + c.items.length, 0);
+const totalRec = d.recursos.colecciones.reduce((n, c) => n + c.items.length, 0);
+const bloques = [
+  { titulo: 'Conoce Maloka', href: url(`${G}/descubre/conoce-maloka/`), color: 'amarillo', tag: 'Quiénes somos', imagen: d.conoce.fotos[0].imagen,
+    texto: 'Qué es Maloka, quién la dirige, cómo rendimos cuentas y cómo trabajar con nosotros.', ej: `<b>Incluye:</b> ${cv.paginas.map((p) => p.titulo).join(' · ')}` },
+  { titulo: 'Experiencias', href: url(`${G}/descubre/experiencias/`), color: 'salmon', tag: `${d.experiencias.items.length} salas, exposiciones y cines`, imagen: d.experiencias.items[0].imagen,
+    texto: d.experiencias.texto, ej: `<b>Por ejemplo:</b> ${d.experiencias.items.slice(0, 3).map((x) => x.titulo).join(' · ')}` },
+  { titulo: 'Recursos educativos', href: url(`${G}/descubre/recursos-educativos/`), color: 'menta', tag: `${totalRec} materiales gratis`, imagen: 'https://maloka.org/wp-content/uploads/2026/10/IMG_4612-1.jpg',
+    texto: 'Guías, bitácoras, informes y publicaciones para llevar la ciencia a tu aula y a tu casa.', ej: `<b>Por ejemplo:</b> bitácoras de visita · guías Del museo al aula · podcast La Maloka` },
+  { titulo: 'Noticias', href: url(`${G}/noticias/`), color: 'cielo', tag: 'Lo último', imagen: noticias.items[0].imagen,
+    texto: 'Lo que pasa en Maloka: estrenos, convocatorias, alianzas y ciencia para todos.', ej: `<b>La más reciente:</b> ${noticias.items[0].titulo}` }
+];
 ---
-<Base variante="descubre" grupo={G} title="Descubre Maloka · Quiénes somos, salas y recursos educativos" description="Conoce Maloka, sus salas interactivas, exposiciones itinerantes y cine, y descarga gratis guías, bitácoras, informes y publicaciones para el aula y la casa." clase="nn">
+<Base variante="descubre" grupo={G} title="Descubre Maloka · Quiénes somos, experiencias, recursos y noticias" description="Conoce Maloka, sus salas, exposiciones y cines, descarga gratis recursos educativos y lee las últimas noticias." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <!-- 1 · Cabecera -->
     <section class="de-hero n-hueso" aria-labelledby="de-h1">
       <div class="mk-w de-hero-in">
         <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Descubre</span></nav>
@@ -41,223 +39,26 @@ const totalRec = re.colecciones.reduce((n, c) => n + c.items.length, 0);
       </div>
     </section>
 
-    <!-- 2 · Anclas -->
-    <nav class="de-anclas" aria-label="En esta página">
-      <ul class="mk-w">{anclas.map((a) => <li><a href={`#${a.id}`}>{a.label}</a></li>)}</ul>
-    </nav>
-
-    <!-- 3 · Conoce Maloka -->
-    <section class="n-sec n-blanco de-sec" id="conoce" aria-labelledby="de-co">
+    <section class="n-sec n-blanco" aria-label="Secciones de Descubre">
       <div class="mk-w">
-        <div class="de-co">
-          <div class="de-col">
-            <p class="n-ante">Conoce Maloka</p>
-            <h2 class="n-titulo" id="de-co">{co.titulo}</h2>
-            {co.parrafos.map((p, i) => <p class={i === 0 ? 'n-lead' : 'de-p'}>{p}</p>)}
-            <ul class="de-cifras">{co.cifras.map((c) => <li><b class="t-num">{c.valor}</b><span>{c.label}</span></li>)}</ul>
-          </div>
-          <div class="de-fotos">
-            {co.fotos.map((f, i) => <span class={`de-foto de-foto--${i}`}><img src={f.imagen} alt={f.alt} width="960" height="540" loading="lazy" decoding="async" /></span>)}
-          </div>
-        </div>
-
-        <div class="de-co2">
-          <article class="de-pres">
-            <span class="de-pres-f"><img src={co.presidenta.imagen} alt={`Retrato de ${co.presidenta.nombre}`} width="400" height="400" loading="lazy" decoding="async" /></span>
-            <div class="de-col">
-              <p class="de-k">Nuestra presidenta</p>
-              <h3 class="de-pres-t">{co.presidenta.nombre}</h3>
-              <p class="de-p">{co.presidenta.texto}</p>
-            </div>
-          </article>
-          <a class="de-libro" href={co.libro.url} {...nt}>
-            <span class="de-libro-f"><img src={co.libro.imagen} alt="" width="400" height="400" loading="lazy" decoding="async" /></span>
-            <span class="de-col">
-              <span class="de-k">Nuestra historia</span>
-              <h3 class="de-pres-t">{co.libro.titulo}</h3>
-              <span class="de-p">{co.libro.texto}</span>
-              <span class="n-a">Leer el libro<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></span>
-            </span>
-          </a>
-        </div>
-
-        <div class="de-gest">
-          <p class="de-k">Transparencia y gestión</p>
-          <ul>{co.enlaces.map((l) => <li><a href={l.url} {...nt}>{l.texto}<Icon name="ext" size="18" /></a></li>)}</ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4 · Experiencias -->
-    <section class="n-sec n-noche de-sec" id="experiencias" aria-labelledby="de-ex">
-      <div class="mk-w">
-        <div class="n-head">
-          <div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="de-ex">{ex.titulo}</h2><p class="n-lead">{ex.texto}</p></div>
-          <NFiltros filtros={[{ id: 'todo', label: 'Todas' }, ...ex.tipos]} objetivo="de-ex-l" tono="oscuro" etiqueta="Filtrar experiencias" unidad="experiencias" />
-        </div>
-        <ul class="de-ex" id="de-ex-l">
-          {ex.items.map((it, i) => (
-            <li data-filtro={it.tipo} data-rv style={`--d:${i % 4}`}>
-              <a class="de-ex-a" href={it.url} {...nt}>
-                <span class="de-ex-f"><img src={it.imagen} alt="" width="600" height="600" loading="lazy" decoding="async" /></span>
-                <span class={`n-tag n-tag--${tipoEx[it.tipo].color}`}>{tipoEx[it.tipo].label}</span>
-                <h3 class="de-ex-t">{it.titulo}</h3>
-                <span class="de-ex-x">{it.texto}</span>
-                <span class="sr-only"> (abre en maloka.org, en una pestaña nueva)</span>
+        <ul class="cr-lineas">
+          {bloques.map((b, i) => (
+            <li data-rv style={`--d:${i}`}>
+              <a class={`cr-linea cr-${b.color}`} href={b.href}>
+                <span class="cr-linea-f"><img src={b.imagen} alt="" width="400" height="400" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" /></span>
+                <span class="cr-linea-c">
+                  <span class="cr-tag">{b.tag}</span>
+                  <h2 class="cr-linea-t">{b.titulo}</h2>
+                  <span class="cr-linea-x">{b.texto}</span>
+                  <span class="cr-linea-p" set:html={b.ej} />
+                </span>
+                <span class="cr-linea-ic" aria-hidden="true"><Icon name="arrow" size="28" /></span>
               </a>
             </li>
           ))}
         </ul>
       </div>
     </section>
-
-    <!-- 5 · Recursos educativos -->
-    <section class="n-sec n-hueso de-sec" id="recursos" aria-labelledby="de-re">
-      <div class="mk-w">
-        <div class="n-head">
-          <div><p class="n-ante">Recursos educativos · {totalRec} gratis</p><h2 class="n-titulo" id="de-re">{re.titulo}</h2><p class="n-lead">{re.texto}</p></div>
-        </div>
-        <NFiltros filtros={[{ id: 'todo', label: 'Todos' }, ...re.categorias]} objetivo="de-re-l" etiqueta="Filtrar recursos" unidad="recursos" />
-        <div class="de-re" id="de-re-l">
-          {re.categorias.map((c) => (
-            <section class="de-re-g" data-filtro={c.id} aria-labelledby={`de-re-${c.id}`} style={`--c:var(--n-${c.color})`}>
-              <h3 class="de-re-gt" id={`de-re-${c.id}`}><span class="de-re-c" aria-hidden="true"></span>{c.label}</h3>
-              {re.colecciones.filter((col) => col.id === c.id).map((col) => (
-                <div class="de-re-col">
-                  {col.titulo && (
-                    <div class="de-re-ch">
-                      <p class="de-re-ct">{col.titulo}</p>
-                      <p class="de-re-cx">{col.texto} <a href={col.url} {...nt}>Conoce el proyecto<Icon name="ext" size="16" /></a></p>
-                    </div>
-                  )}
-                  <ul class="de-re-l">
-                    {col.items.map((r) => (
-                      <li>
-                        <a class="de-re-a" href={r.url} {...nt}>
-                          <span class="de-re-fmt">{r.formato}</span>
-                          <span class="de-re-tx"><b>{r.titulo}</b>{!col.titulo && <span>{r.texto}</span>}<small>{r.publico}</small></span>
-                          <span class="de-re-acc">{accion(r)}<Icon name={icono(r)} size="20" /><span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </section>
-          ))}
-        </div>
-        <p class="de-fuente"><Icon name="info" size="18" /><span>Hoy estos materiales están repartidos en las páginas de cada programa y en carpetas de Google Drive. En WordPress cada uno sería un «recurso» (archivo o enlace, tipo y público), así el equipo los agrega sin tocar el diseño.</span></p>
-      </div>
-    </section>
-
-    <!-- 6 · Noticias -->
-    <section class="n-sec n-blanco de-sec" id="noticias" aria-labelledby="de-no">
-      <div class="mk-w">
-        <div class="n-head"><div><p class="n-ante">Lo último</p><h2 class="n-titulo" id="de-no">Noticias</h2></div><a class="n-a" href={url(`${G}/noticias/`)}>Ver todas las noticias<Icon name="arrow" size="20" /></a></div>
-        <ul class="de-no">{noticias.items.slice(0, 3).map((it, i) => <li data-rv style={`--d:${i}`}><NNoticia item={it} grupo={G} /></li>)}</ul>
-      </div>
-    </section>
   </main>
   <NFooter grupo={G} />
 </Base>
-
-<style>
-  .de-hero { padding-block: 32px 40px; }
-  .de-hero-in { display: grid; gap: 10px; justify-items: start; }
-  .de-migas { display: flex; gap: 8px; font-size: 14px; font-weight: 600; color: var(--n-texto2); }
-  .de-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-  .de-migas [aria-current] { color: var(--n-noche); }
-  .de-h1 { margin: 0; font-size: var(--n-titulo); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; }
-  .de-lead { font-size: 16px; line-height: 1.5; color: var(--n-texto2); max-width: 680px; }
-
-  .de-anclas { position: sticky; top: 80px; z-index: 50; background: #fff; border-block: 1px solid rgba(35, 27, 43, .16); }
-  .de-anclas ul { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
-  .de-anclas ul::-webkit-scrollbar { display: none; }
-  .de-anclas a { position: relative; display: inline-flex; align-items: center; min-height: 56px; padding: 0 14px; font-size: 15px; font-weight: 600; color: var(--n-noche); white-space: nowrap; }
-  .de-anclas a::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 0; height: 3px; background: var(--n-noche); transform: scaleX(0); transition: transform var(--mk-t-rapida) var(--mk-ease); }
-  .de-anclas a:hover::after { transform: scaleX(1); }
-  .de-sec { scroll-margin-top: 136px; }
-  .de-col { display: grid; gap: 14px; align-content: start; justify-items: start; }
-  .de-p { font-size: 16px; line-height: 1.6; color: var(--n-texto2); }
-  .de-k { font-size: 14px; font-weight: 700; color: var(--n-lavanda-osc); }
-
-  /* Conoce */
-  .de-co { display: grid; grid-template-columns: 6fr 6fr; gap: 64px; align-items: start; }
-  .de-cifras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; margin-top: 12px; border-top: 2px solid var(--n-noche); }
-  .de-cifras li { display: grid; gap: 4px; padding: 16px 12px 0 0; }
-  .de-cifras li + li { padding-left: 16px; border-left: 1px solid rgba(35, 27, 43, .25); }
-  .de-cifras b { font-size: var(--n-dato); line-height: 1.1; font-weight: 700; }
-  .de-cifras span { font-size: 14px; color: var(--n-texto2); }
-  .de-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .de-foto { display: block; overflow: hidden; background: var(--n-carbon); aspect-ratio: 1; }
-  .de-foto--0 { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
-  .de-foto img { width: 100%; height: 100%; object-fit: cover; }
-  .de-co2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 64px; }
-  .de-pres, .de-libro { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: start; padding: 24px; background: var(--mk-hueso); color: var(--n-noche); }
-  .de-libro { background: var(--n-amarillo); transition: background-color var(--mk-t) var(--mk-ease); }
-  .de-libro:hover { background: #FFF3B0; }
-  .de-pres-f, .de-libro-f { display: block; aspect-ratio: 1; overflow: hidden; background: var(--n-carbon); }
-  .de-pres-f img, .de-libro-f img { width: 100%; height: 100%; object-fit: cover; }
-  .de-pres-t { margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700; }
-  .de-libro .de-p { color: var(--n-noche); }
-  .de-gest { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; margin-top: 40px; padding-top: 20px; border-top: 2px solid var(--n-noche); }
-  .de-gest ul { display: flex; flex-wrap: wrap; gap: 8px 28px; }
-  .de-gest a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--n-noche); border-bottom: 2px solid currentColor; padding-bottom: 2px; }
-
-  /* Experiencias */
-  .de-ex { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 20px; }
-  .de-ex-a { display: grid; gap: 10px; align-content: start; justify-items: start; color: #fff; }
-  .de-ex-f { display: block; width: 100%; aspect-ratio: 1; overflow: hidden; margin-bottom: 4px; background: var(--n-carbon); }
-  .de-ex-f img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--mk-ease); }
-  .de-ex-a:hover .de-ex-f img { transform: scale(1.04); }
-  .de-ex-t { margin: 0; font-size: 20px; line-height: 1.2; font-weight: 700; }
-  .de-ex-a:hover .de-ex-t { color: var(--n-amarillo); }
-  .de-ex-x { font-size: 14px; line-height: 1.5; color: var(--n-texto2-osc); }
-
-  /* Recursos */
-  .de-re { display: grid; gap: 48px; margin-top: 32px; }
-  .de-re-g[hidden] { display: none; }
-  .de-re-gt { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; font-size: var(--n-sub); font-weight: 700; }
-  .de-re-c { width: 20px; height: 20px; background: var(--c); border: 2px solid var(--n-noche); }
-  .de-re-col + .de-re-col { margin-top: 32px; }
-  .de-re-ch { display: grid; gap: 4px; margin-bottom: 12px; }
-  .de-re-ct { font-size: 18px; font-weight: 700; }
-  .de-re-cx { font-size: 15px; color: var(--n-texto2); max-width: 80ch; }
-  .de-re-cx a { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: var(--n-noche); text-decoration: underline; text-underline-offset: 3px; }
-  .de-re-l { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; border-top: 2px solid var(--n-noche); }
-  .de-re-a { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 16px; align-items: center; height: 100%; padding: 16px 8px; border-bottom: 1px solid rgba(35, 27, 43, .25); color: var(--n-noche); transition: background-color var(--mk-t-rapida); }
-  .de-re-a:hover { background: var(--c); }
-  .de-re-fmt { display: grid; place-items: center; height: 32px; padding: 0 8px; background: var(--n-noche); color: var(--c); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-  .de-re-tx { display: grid; gap: 2px; font-size: 14px; color: var(--n-texto2); }
-  .de-re-tx b { font-size: 16px; line-height: 1.35; color: var(--n-noche); }
-  .de-re-tx small { font-size: 13px; font-weight: 600; color: var(--n-lavanda-osc); }
-  .de-re-acc { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 700; white-space: nowrap; }
-  .de-fuente { display: flex; gap: 8px; margin-top: 40px; font-size: 14px; color: var(--n-texto2); max-width: 90ch; }
-  .de-fuente :global(.mk-ic) { flex: none; margin-top: 2px; }
-
-  /* Noticias */
-  .de-no { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-
-  @media (max-width: 1024px) {
-    .de-co { grid-template-columns: 1fr; gap: 40px; }
-    .de-co2 { grid-template-columns: 1fr; }
-    .de-ex { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .de-re-l { grid-template-columns: 1fr; }
-    .de-no { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .de-anclas { top: 72px; } .de-sec { scroll-margin-top: 128px; }
-  }
-  @media (max-width: 767px) {
-    .de-hero { padding-block: 24px 28px; }
-    .de-cifras { grid-template-columns: 1fr; }
-    .de-cifras li, .de-cifras li + li { padding: 14px 0; border-left: 0; border-bottom: 1px solid rgba(35, 27, 43, .25); }
-    .de-pres, .de-libro { grid-template-columns: 96px 1fr; gap: 16px; padding: 18px; }
-    .de-ex { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
-    .de-ex-t { font-size: 16px; }
-    .de-ex-x { display: none; }
-    .de-re-a { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; padding: 14px 4px; }
-    .de-re-fmt { padding: 0 4px; font-size: 11px; letter-spacing: 0; }
-    .de-re-acc { grid-column: 2; }
-    .de-no { grid-template-columns: 1fr; }
-    .de-anclas a { min-height: 48px; padding: 0 10px; font-size: 14px; }
-  }
-</style>

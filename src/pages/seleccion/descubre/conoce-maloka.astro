@@ -1,0 +1,80 @@
+---
+/* Conoce Maloka (publicada en /seleccion/descubre/conoce-maloka/): qué es Maloka (texto, cifras, fotos), la presidenta,
+   el libro de 25 años y tarjetas a sus 5 páginas: Sala de prensa, Informes de gestión, Junta Directiva, Sistema
+   Integrado de Gestión y Trabaja con nosotros (src/pages/seleccion/descubre/conoce-maloka/[slug].astro).
+   Datos: src/data/descubre-v13.json (conoce) y src/data/conoce-v13.json. JSON: elementor/descubre-conoce-maloka-v13.json.
+   Última sección en hueso (nunca noche). */
+import Base from '../../../layouts/Base.astro';
+import NHeader from '../../../components/n/NHeader.astro';
+import NFooter from '../../../components/n/NFooter.astro';
+import Icon from '../../../components/ui/Icon.astro';
+import d from '../../../data/descubre-v13.json';
+import cv from '../../../data/conoce-v13.json';
+import { url } from '../../../lib/url.js';
+import '../../../styles/noche.css';
+import '../../../styles/descubre.css';
+const G = 'seleccion';
+const co = d.conoce;
+---
+<Base variante="descubre" grupo={G} title="Conoce Maloka · Quiénes somos" description="Maloka es una entidad sin ánimo de lucro que invita a vivir la ciencia, la tecnología y la innovación. Conoce su historia, su presidenta, sus informes de gestión, su junta directiva y cómo trabajar con nosotros." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="de-hero n-hueso" aria-labelledby="de-h1">
+      <div class="mk-w de-hero-in">
+        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Conoce Maloka</span></nav>
+        <h1 class="de-h1" id="de-h1">Conoce Maloka</h1>
+        <p class="de-lead">Somos el centro interactivo de ciencia y tecnología de Bogotá: más de 27 años invitando a explorar, preguntar y experimentar.</p>
+      </div>
+    </section>
+
+    <section class="n-sec n-blanco" aria-labelledby="de-co">
+      <div class="mk-w">
+        <div class="de-co">
+          <div class="de-col">
+            <p class="n-ante">¿Qué es Maloka?</p>
+            <h2 class="n-titulo" id="de-co">{co.titulo}</h2>
+            {co.parrafos.map((p, i) => <p class={i === 0 ? 'n-lead' : 'de-p'}>{p}</p>)}
+            <ul class="de-cifras">{co.cifras.map((c) => <li><b class="t-num">{c.valor}</b><span>{c.label}</span></li>)}</ul>
+          </div>
+          <div class="de-fotos">
+            {co.fotos.map((f, i) => <span class={`de-foto de-foto--${i}`}><img src={f.imagen} alt={f.alt} width="960" height="540" loading={i ? 'lazy' : 'eager'} decoding="async" /></span>)}
+          </div>
+        </div>
+        <div class="de-co2">
+          <article class="de-pres">
+            <span class="de-pres-f"><img src={co.presidenta.imagen} alt={`Retrato de ${co.presidenta.nombre}`} width="400" height="400" loading="lazy" decoding="async" /></span>
+            <div class="de-col">
+              <p class="de-k">Nuestra presidenta</p>
+              <h3 class="de-pres-t">{co.presidenta.nombre}</h3>
+              <p class="de-p">{co.presidenta.texto}</p>
+            </div>
+          </article>
+          <a class="de-libro" href={co.libro.url} target="_blank" rel="noopener">
+            <span class="de-libro-f"><img src={co.libro.imagen} alt="" width="400" height="400" loading="lazy" decoding="async" /></span>
+            <span class="de-col">
+              <span class="de-k">Nuestra historia</span>
+              <h3 class="de-pres-t">{co.libro.titulo}</h3>
+              <span class="de-p">{co.libro.texto}</span>
+              <span class="n-a">Leer el libro<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="n-sec n-hueso" aria-labelledby="de-ge">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Transparencia y gestión</p><h2 class="n-titulo" id="de-ge">Así funciona Maloka por dentro.</h2></div></div>
+        <ul class="de-tarjetas" style={`--n:${cv.paginas.length}`}>
+          {cv.paginas.map((p) => (
+            <li><a class={`de-tarjeta de-${p.color}`} href={url(`${G}/descubre/conoce-maloka/${p.slug}/`)}>
+              <span class="de-tarjeta-ic"><Icon name={p.icono} size="22" /></span>
+              <b>{p.titulo}</b><span>{p.corto}</span><Icon name="arrow" size="24" />
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>

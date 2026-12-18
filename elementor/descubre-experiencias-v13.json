@@ -1,11 +1,168 @@
 {
- "title": "Descubre V13 · parte 2 · Experiencias",
- "type": "container",
+ "title": "Descubre V13 · Experiencias",
+ "type": "page",
  "version": "0.4",
  "page_settings": {},
  "content": [
   {
-   "id": "09c2008a",
+   "id": "ff71a0fc",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "10",
+     "row": "10",
+     "isLinked": true,
+     "unit": "px",
+     "size": 10
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "32",
+     "right": "80",
+     "bottom": "40",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "28",
+     "right": "40",
+     "bottom": "28",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "24",
+     "right": "16",
+     "bottom": "28",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4F1EC"
+   },
+   "elements": [
+    {
+     "id": "d3a8e949",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Inicio / Descubre / Experiencias",
+      "header_size": "div",
+      "title_color": "#4F4955",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.4,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "61bc40c1",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Vive la experiencia Maloka.",
+      "header_size": "h1",
+      "title_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 34,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 28,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.1,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "em",
+       "size": -0.015,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "54080084",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Salas interactivas, exposiciones itinerantes y cine para explorar la ciencia con todos los sentidos.</p>",
+      "text_color": "#4F4955",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "px",
+       "size": 680,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "216130fa",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -56,12 +213,11 @@
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#231B2B",
-    "_element_id": "experiencias"
+    "background_color": "#231B2B"
    },
    "elements": [
     {
-     "id": "bb29ea7d",
+     "id": "b796dbbd",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -78,12 +234,12 @@
      },
      "elements": [
       {
-       "id": "0d7fcf08",
+       "id": "52678f13",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "Experiencias",
+        "title": "15 experiencias",
         "header_size": "div",
         "title_color": "#B4A5F5",
         "typography_typography": "custom",
@@ -108,12 +264,12 @@
        "elements": []
       },
       {
-       "id": "95216421",
+       "id": "420c812a",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "Vive la experiencia Maloka.",
+        "title": "¿Qué quieres explorar?",
         "header_size": "h2",
         "title_color": "#FFFFFF",
         "typography_typography": "custom",
@@ -146,40 +302,11 @@
         "typography_font_family": "Montserrat"
        },
        "elements": []
-      },
-      {
-       "id": "5ccba617",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "isInner": false,
-       "settings": {
-        "editor": "<p>Salas interactivas, exposiciones itinerantes y cine para explorar la ciencia con todos los sentidos.</p>",
-        "text_color": "#D9D3E0",
-        "typography_typography": "custom",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 18,
-         "sizes": []
-        },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        },
-        "typography_font_weight": "400",
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.55,
-         "sizes": []
-        },
-        "typography_font_family": "Montserrat"
-       },
-       "elements": []
       }
      ]
     },
     {
-     "id": "f115abf9",
+     "id": "41334104",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -187,7 +314,7 @@
       "content_width": "full",
       "grid_columns_grid": {
        "unit": "fr",
-       "size": 4,
+       "size": 5,
        "sizes": []
       },
       "grid_columns_grid_tablet": {
@@ -217,11 +344,11 @@
       },
       "grid_auto_flow": "row",
       "grid_gaps": {
-       "column": "20",
-       "row": "40",
+       "column": "16",
+       "row": "28",
        "isLinked": false,
        "unit": "px",
-       "size": 20
+       "size": 16
       },
       "grid_gaps_mobile": {
        "column": "12",
@@ -234,7 +361,7 @@
      },
      "elements": [
       {
-       "id": "301b7604",
+       "id": "e5f3f9d2",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -242,11 +369,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -259,7 +386,7 @@
        },
        "elements": [
         {
-         "id": "5c0b9e1b",
+         "id": "b5269638",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -279,12 +406,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -292,7 +419,7 @@
          "elements": []
         },
         {
-         "id": "c2cfb143",
+         "id": "46e5e3d5",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -328,7 +455,7 @@
          "elements": []
         },
         {
-         "id": "dc1f5413",
+         "id": "5f4f73fa",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -339,43 +466,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "f3f4cf5a",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Una experiencia interactiva para conocer, conectar y cuidar la biodiversidad de nuestro país.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -385,7 +487,7 @@
        ]
       },
       {
-       "id": "74505dfa",
+       "id": "075965d3",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -393,11 +495,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -410,7 +512,7 @@
        },
        "elements": [
         {
-         "id": "03567b4c",
+         "id": "4b19d9bb",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -430,12 +532,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -443,7 +545,7 @@
          "elements": []
         },
         {
-         "id": "1ab3b471",
+         "id": "6f70a96e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -479,7 +581,7 @@
          "elements": []
         },
         {
-         "id": "e53a5951",
+         "id": "2e81503a",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -490,43 +592,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "84b83d78",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Una experiencia visual única en su pantalla curva de 180 grados: cada proyección te transporta a nuevos mundos.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -536,7 +613,7 @@
        ]
       },
       {
-       "id": "2b8bdc23",
+       "id": "73c1751f",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -544,11 +621,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -561,7 +638,7 @@
        },
        "elements": [
         {
-         "id": "de61c94d",
+         "id": "bae9371c",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -581,12 +658,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -594,7 +671,7 @@
          "elements": []
         },
         {
-         "id": "58a85629",
+         "id": "fed4161e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -630,7 +707,7 @@
          "elements": []
         },
         {
-         "id": "bc7842c0",
+         "id": "15900a1f",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -641,43 +718,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "6385b356",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Tecnología de vanguardia y sonido envolvente para proyecciones, presentaciones y lanzamientos.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -687,7 +739,7 @@
        ]
       },
       {
-       "id": "1cadbfbd",
+       "id": "6da61e0b",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -695,11 +747,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -712,7 +764,7 @@
        },
        "elements": [
         {
-         "id": "5c0aad77",
+         "id": "994d080c",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -732,12 +784,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -745,7 +797,7 @@
          "elements": []
         },
         {
-         "id": "27b0a4bb",
+         "id": "e8f260ee",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -781,7 +833,7 @@
          "elements": []
         },
         {
-         "id": "2b7f943a",
+         "id": "73f13b93",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -792,43 +844,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "5066045d",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Acompaña a Manuelita en su recorrido migratorio hacia Colombia y mira la migración desde una perspectiva humana.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -838,7 +865,7 @@
        ]
       },
       {
-       "id": "bafda72a",
+       "id": "22aab883",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -846,11 +873,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -863,7 +890,7 @@
        },
        "elements": [
         {
-         "id": "5c1ac210",
+         "id": "4be4abf0",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -883,12 +910,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -896,7 +923,7 @@
          "elements": []
         },
         {
-         "id": "469da3c5",
+         "id": "930b241a",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -932,7 +959,7 @@
          "elements": []
         },
         {
-         "id": "738e33bd",
+         "id": "512e69ab",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -943,43 +970,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "e03d1639",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "El asco como emoción esencial para la supervivencia: ¡lo que nos repugna también nos protege!",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -989,7 +991,7 @@
        ]
       },
       {
-       "id": "9ca25811",
+       "id": "9a58eb31",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -997,11 +999,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1014,7 +1016,7 @@
        },
        "elements": [
         {
-         "id": "aea27b68",
+         "id": "e08d9416",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1034,12 +1036,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1047,7 +1049,7 @@
          "elements": []
         },
         {
-         "id": "04e69128",
+         "id": "a00fcdbe",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1083,7 +1085,7 @@
          "elements": []
         },
         {
-         "id": "49d605b0",
+         "id": "0e127cc8",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1094,43 +1096,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "0d9ccf0a",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Ilusiones ópticas y fenómenos perceptivos que ponen a prueba a tu cerebro.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1140,7 +1117,7 @@
        ]
       },
       {
-       "id": "dc48c518",
+       "id": "79a45e59",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1148,11 +1125,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1165,7 +1142,7 @@
        },
        "elements": [
         {
-         "id": "a7fef37b",
+         "id": "cb3ce307",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1185,12 +1162,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1198,7 +1175,7 @@
          "elements": []
         },
         {
-         "id": "881d5101",
+         "id": "a29bd197",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1234,7 +1211,7 @@
          "elements": []
         },
         {
-         "id": "dfbe6ccc",
+         "id": "df4bc8f3",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1245,43 +1222,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "76039e06",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Cómo la tristeza, la alegría y la ira han sido importantes para la supervivencia humana.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1291,7 +1243,7 @@
        ]
       },
       {
-       "id": "9568729b",
+       "id": "3095a9af",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1299,11 +1251,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1316,7 +1268,7 @@
        },
        "elements": [
         {
-         "id": "6eb7f927",
+         "id": "71585725",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1336,12 +1288,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1349,7 +1301,7 @@
          "elements": []
         },
         {
-         "id": "608257c7",
+         "id": "e23cead7",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1385,7 +1337,7 @@
          "elements": []
         },
         {
-         "id": "b7696bc1",
+         "id": "b3e81f76",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1396,43 +1348,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "6205dd46",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Charlas que nos conectan con el universo, el cambio climático y la historia de nuestro planeta.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1442,7 +1369,7 @@
        ]
       },
       {
-       "id": "3ffbf6c7",
+       "id": "a6a48d0f",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1450,11 +1377,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1467,7 +1394,7 @@
        },
        "elements": [
         {
-         "id": "2fbe75a1",
+         "id": "4a850f29",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1487,12 +1414,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1500,7 +1427,7 @@
          "elements": []
         },
         {
-         "id": "87afd6a7",
+         "id": "87188aca",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1536,7 +1463,7 @@
          "elements": []
         },
         {
-         "id": "bec11503",
+         "id": "7362675a",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1547,43 +1474,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "8d489028",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "El cerebro del T. Rex, la paleofauna colombiana, las eras geológicas y la evolución de los homínidos.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1593,7 +1495,7 @@
        ]
       },
       {
-       "id": "ad693ddc",
+       "id": "08ff6722",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1601,11 +1503,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1618,7 +1520,7 @@
        },
        "elements": [
         {
-         "id": "124e3885",
+         "id": "28dbc28c",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1638,12 +1540,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1651,7 +1553,7 @@
          "elements": []
         },
         {
-         "id": "5e741172",
+         "id": "5f8e6cba",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1687,7 +1589,7 @@
          "elements": []
         },
         {
-         "id": "8920836f",
+         "id": "961b1fcf",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1698,43 +1600,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "43068cb9",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "La riqueza del bosque alto andino de la sabana de Bogotá y las especies que lo habitan.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1744,7 +1621,7 @@
        ]
       },
       {
-       "id": "654ebe7e",
+       "id": "35ef29af",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1752,11 +1629,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1769,7 +1646,7 @@
        },
        "elements": [
         {
-         "id": "f63c7ee3",
+         "id": "cf82dde0",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1789,12 +1666,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1802,7 +1679,7 @@
          "elements": []
         },
         {
-         "id": "6e97a759",
+         "id": "91b3f08d",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1838,7 +1715,7 @@
          "elements": []
         },
         {
-         "id": "823e865d",
+         "id": "f8e89efa",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1849,43 +1726,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "691f6b16",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Reflexión colectiva sobre participación, movilidad y sostenibilidad urbana.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -1895,7 +1747,7 @@
        ]
       },
       {
-       "id": "80a036bd",
+       "id": "59990984",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1903,11 +1755,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -1920,7 +1772,7 @@
        },
        "elements": [
         {
-         "id": "cc01ae3a",
+         "id": "48e2233c",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -1940,12 +1792,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -1953,7 +1805,7 @@
          "elements": []
         },
         {
-         "id": "383e1f74",
+         "id": "f7838473",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1989,7 +1841,7 @@
          "elements": []
         },
         {
-         "id": "f04577ad",
+         "id": "6334ea5d",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2000,43 +1852,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "0f04ca49",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Una experiencia electrizante: siente la fuerza de la electricidad como nunca antes.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2046,7 +1873,7 @@
        ]
       },
       {
-       "id": "8fd6fc1e",
+       "id": "98eb8c61",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2054,11 +1881,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -2071,7 +1898,7 @@
        },
        "elements": [
         {
-         "id": "d88c15bb",
+         "id": "581d2694",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -2091,12 +1918,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -2104,7 +1931,7 @@
          "elements": []
         },
         {
-         "id": "eb2e554d",
+         "id": "65e82dc6",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2140,7 +1967,7 @@
          "elements": []
         },
         {
-         "id": "d49d6f0c",
+         "id": "e61a974c",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2151,43 +1978,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "629d42f6",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Ondas, estados de la materia y energía: la física del mundo que nos rodea.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2197,7 +1999,7 @@
        ]
       },
       {
-       "id": "6064e9ae",
+       "id": "2b4a9a00",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2205,11 +2007,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -2222,7 +2024,7 @@
        },
        "elements": [
         {
-         "id": "06b42806",
+         "id": "7ae84ea9",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -2242,12 +2044,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -2255,7 +2057,7 @@
          "elements": []
         },
         {
-         "id": "8f8fa7a1",
+         "id": "cef4d2e4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2291,7 +2093,7 @@
          "elements": []
         },
         {
-         "id": "a46603e1",
+         "id": "716e3b3b",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2302,43 +2104,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "e62cf4ff",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Causas y consecuencias del cambio climático, y acciones que podemos emprender para mitigarlo.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2348,7 +2125,7 @@
        ]
       },
       {
-       "id": "b96164f4",
+       "id": "dc2f2aa6",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2356,11 +2133,11 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "10",
-         "row": "10",
+         "column": "8",
+         "row": "8",
          "isLinked": true,
          "unit": "px",
-         "size": 10
+         "size": 8
         },
         "flex_align_items": "flex-start",
         "html_tag": "a",
@@ -2373,7 +2150,7 @@
        },
        "elements": [
         {
-         "id": "92314a41",
+         "id": "f6987a12",
          "elType": "widget",
          "widgetType": "image",
          "isInner": false,
@@ -2393,12 +2170,12 @@
           },
           "height": {
            "unit": "px",
-           "size": 300,
+           "size": 180,
            "sizes": []
           },
           "height_mobile": {
            "unit": "px",
-           "size": 160,
+           "size": 120,
            "sizes": []
           },
           "object-fit": "cover"
@@ -2406,7 +2183,7 @@
          "elements": []
         },
         {
-         "id": "c7acce15",
+         "id": "e5924737",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2442,7 +2219,7 @@
          "elements": []
         },
         {
-         "id": "dddfd54a",
+         "id": "0f25e1f4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2453,43 +2230,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 20,
+           "size": 17,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 16,
+           "size": 15,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "e91c209a",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Fotografías e ilustraciones hechas por la ciudadanía sobre nosotros en el ecosistema.",
-          "header_size": "div",
-          "title_color": "#D9D3E0",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.5,
+           "size": 1.25,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2499,6 +2251,157 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "00081119",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "80",
+     "bottom": "48",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "40",
+     "right": "40",
+     "bottom": "40",
+     "left": "40",
+     "isLinked": true
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "36",
+     "right": "16",
+     "bottom": "36",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "2c54ad33",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Todas las salas están incluidas en el recorrido exploratorio. Arma tu plan con talleres y cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 60,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.25,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "e794199d",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
     }
    ]
   }

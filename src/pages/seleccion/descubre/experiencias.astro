@@ -1,0 +1,61 @@
+---
+/* Experiencias (publicada en /seleccion/descubre/experiencias/): las 15 salas, exposiciones itinerantes y cines de
+   «Vive la experiencia Maloka» en una grilla compacta (5 columnas, foto 4:3, etiqueta y título; el detalle está en la
+   página de cada sala en maloka.org) con filtro por tipo. Cierra con una franja amarilla para planear la visita
+   (nunca noche antes del footer). Datos: src/data/descubre-v13.json. JSON: elementor/descubre-experiencias-v13.json. */
+import Base from '../../../layouts/Base.astro';
+import NHeader from '../../../components/n/NHeader.astro';
+import NFooter from '../../../components/n/NFooter.astro';
+import NFiltros from '../../../components/n/NFiltros.astro';
+import Icon from '../../../components/ui/Icon.astro';
+import d from '../../../data/descubre-v13.json';
+import { rutaPara } from '../../../lib/rutas.js';
+import { url } from '../../../lib/url.js';
+import '../../../styles/noche.css';
+import '../../../styles/descubre.css';
+const G = 'seleccion';
+const ruta = rutaPara(G);
+const ex = d.experiencias;
+const tipo = Object.fromEntries(ex.tipos.map((t) => [t.id, t]));
+---
+<Base variante="descubre" grupo={G} title="Experiencias · Salas, exposiciones y cine · Maloka" description="Las salas interactivas, exposiciones itinerantes y cines de Maloka en Bogotá." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="de-hero n-hueso" aria-labelledby="de-h1">
+      <div class="mk-w de-hero-in">
+        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Experiencias</span></nav>
+        <h1 class="de-h1" id="de-h1">{ex.titulo}</h1>
+        <p class="de-lead">{ex.texto}</p>
+      </div>
+    </section>
+
+    <section class="n-sec n-noche" aria-labelledby="de-ex">
+      <div class="mk-w">
+        <div class="n-head">
+          <div><p class="n-ante">{ex.items.length} experiencias</p><h2 class="n-titulo" id="de-ex">¿Qué quieres explorar?</h2></div>
+          <NFiltros filtros={[{ id: 'todo', label: 'Todas' }, ...ex.tipos]} objetivo="de-ex-l" tono="oscuro" etiqueta="Filtrar experiencias" unidad="experiencias" />
+        </div>
+        <ul class="de-exc" id="de-ex-l">
+          {ex.items.map((it, i) => (
+            <li data-filtro={it.tipo} data-rv style={`--d:${i % 5}`}>
+              <a class="de-exc-a" href={it.url} target="_blank" rel="noopener" title={it.texto}>
+                <span class="de-exc-f"><img src={it.imagen} alt="" width="480" height="360" loading={i < 5 ? 'eager' : 'lazy'} decoding="async" /></span>
+                <span class={`n-tag n-tag--${tipo[it.tipo].color}`}>{tipo[it.tipo].label}</span>
+                <h3 class="de-exc-t">{it.titulo}</h3>
+                <span class="sr-only">{it.texto} (abre en maloka.org, en una pestaña nueva)</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="de-cierre" aria-label="Planea tu visita">
+      <div class="mk-w de-cierre-in">
+        <p class="de-cierre-t">Todas las salas están incluidas en el recorrido exploratorio. Arma tu plan con talleres y cine.</p>
+        <a class="n-b" href={ruta('Horarios y tarifas')}>Planea tu visita<Icon name="arrow" /></a>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>

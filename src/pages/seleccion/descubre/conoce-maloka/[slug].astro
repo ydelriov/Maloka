@@ -1,0 +1,179 @@
+---
+/* Las 5 páginas de Conoce Maloka (publicadas en /seleccion/descubre/conoce-maloka/<página>/): Sala de prensa,
+   Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros. Contenido real de
+   maloka.org en src/data/conoce-v13.json. Una cabecera común, un bloque propio por página y, al final, tarjetas a las
+   otras páginas en hueso (nunca noche, por el footer). JSON: elementor/conoce-<página>-v13.json. */
+import Base from '../../../../layouts/Base.astro';
+import NHeader from '../../../../components/n/NHeader.astro';
+import NFooter from '../../../../components/n/NFooter.astro';
+import Icon from '../../../../components/ui/Icon.astro';
+import cv from '../../../../data/conoce-v13.json';
+import { url } from '../../../../lib/url.js';
+import '../../../../styles/noche.css';
+import '../../../../styles/descubre.css';
+
+export function getStaticPaths() {
+  return cv.paginas.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const G = 'seleccion';
+const nt = { target: '_blank', rel: 'noopener' };
+const otras = cv.paginas.filter((x) => x.slug !== p.slug);
+const [ultimo, ...anteriores] = p.informes || [];
+---
+<Base variante="descubre" grupo={G} title={`${p.titulo} · Maloka`} description={p.lead} clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class={`de-hero n-hueso de-${p.color}`} aria-labelledby="de-h1">
+      <div class="mk-w de-hero-in">
+        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/conoce-maloka/`)}>Conoce Maloka</a><span aria-hidden="true">/</span><span aria-current="page">{p.titulo}</span></nav>
+        <h1 class="de-h1" id="de-h1">{p.titulo}</h1>
+        <p class="de-lead">{p.lead}</p>
+      </div>
+    </section>
+
+    {p.slug === 'sala-de-prensa' && (
+      <>
+        <section class="n-sec n-blanco" aria-labelledby="de-pr">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Comunicados</p><h2 class="n-titulo" id="de-pr">Lo más reciente.</h2></div><a class="n-a" href={url(`${G}/noticias/`)}>Todas las noticias<Icon name="arrow" size="20" /></a></div>
+            <ul class="de-prensa">
+              {p.comunicados.map((c) => (
+                <li><a class="de-prensa-a" href={c.url} {...nt}>
+                  <span class="de-prensa-f"><img src={c.imagen} alt="" width="600" height="600" loading="lazy" decoding="async" /></span>
+                  <span class="de-prensa-d">{c.fecha}</span>
+                  <h3 class="de-prensa-t">{c.titulo}</h3>
+                </a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+        <section class="n-sec n-blanco" aria-labelledby="de-qe" style="padding-top:0">
+          <div class="mk-w de-co">
+            <div class="de-col">
+              <p class="n-ante">¿Qué encontrarás?</p>
+              <h2 class="n-titulo" id="de-qe">Información para medios y aliados.</h2>
+              <ul class="de-lista">{p.encontraras.map((x) => <li><Icon name="check" size="20" />{x}</li>)}</ul>
+              <p class="de-p"><b>¿A quién está dirigida?</b> {p.dirigida}</p>
+            </div>
+            <div class="de-col">
+              <div class="de-caja de-amarillo">
+                <p class="de-k" style="color:var(--n-noche)">Contacto para medios</p>
+                <p class="de-pres-t">¿Eres periodista?</p>
+                <p>{p.contacto.texto}</p>
+                <a class="de-correo" href={`mailto:${p.contacto.correo}`}>{p.contacto.correo}</a>
+              </div>
+              <a class="n-a" href={p.trivia.url} {...nt}>{p.trivia.texto}<Icon name="ext" size="18" /></a>
+            </div>
+          </div>
+        </section>
+      </>
+    )}
+
+    {p.slug === 'informes-de-gestion' && (
+      <section class="n-sec n-blanco" aria-labelledby="de-in">
+        <div class="mk-w">
+          <a class="de-inf-dest" href={ultimo.url} {...nt}>
+            <img src={ultimo.portada} alt={`Portada del Informe de gestión ${ultimo.anio}`} width="560" height="740" decoding="async" />
+            <span class="de-col">
+              <span class="de-k" style="color:var(--n-noche)">El más reciente</span>
+              <h2 class="n-titulo" id="de-in">Informe de gestión {ultimo.anio}</h2>
+              <span class="de-p" style="color:var(--n-noche)">{p.destacadoTexto}</span>
+              <span class="n-b">Descargar el informe<Icon name="download" /><span class="sr-only"> (abre en una pestaña nueva)</span></span>
+            </span>
+          </a>
+          <h2 class="de-re-gt" style="margin-top:56px">Años anteriores</h2>
+          <ul class="de-inf">
+            {anteriores.map((x) => (
+              <li><a class="de-inf-a" href={x.url} {...nt}>
+                <span class="de-inf-f"><img src={x.portada} alt={`Portada del Informe de gestión ${x.anio}`} width="300" height="400" loading="lazy" decoding="async" /></span>
+                <span class="de-inf-y t-num">{x.anio}</span>
+                <span class="de-inf-l">Descargar<Icon name="download" size="16" /><span class="sr-only"> el informe {x.anio}</span></span>
+              </a></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    {p.slug === 'junta-directiva' && (
+      <section class="n-sec n-blanco" aria-labelledby="de-ju">
+        <div class="mk-w de-co">
+          <div class="de-col">
+            <p class="n-ante">Quiénes la conforman</p>
+            <h2 class="n-titulo" id="de-ju">Representantes de estas entidades.</h2>
+            <div class="de-entidades">{p.entidades.map((e) => <a href={e.url} {...nt}>{e.nombre}<Icon name="ext" size="18" /></a>)}</div>
+            <p class="de-p"><b>Consejo Asesor Científico:</b> {p.asesor}</p>
+          </div>
+          <div class="de-foto-g"><img src={p.imagen} alt="Sesión de la Junta Directiva de Maloka" width="960" height="720" loading="lazy" decoding="async" /></div>
+        </div>
+      </section>
+    )}
+
+    {p.slug === 'sistema-integrado-de-gestion' && (
+      <>
+        <section class="n-sec n-blanco" aria-labelledby="de-mi">
+          <div class="mk-w">
+            <h2 class="sr-only" id="de-mi">Misión y visión</h2>
+            <div class="de-mv">
+              <div style="background:var(--n-lavanda)"><h3>Misión</h3><p>{p.mision}</p></div>
+              <div style="background:var(--n-amarillo)"><h3>Visión</h3><p>{p.vision}</p></div>
+            </div>
+            <div class="de-co" style="margin-top:56px">
+              <div class="de-col"><p class="n-ante">Valores</p><img class="de-img" src={p.valores} alt="Valores de Maloka" width="1080" height="1080" loading="lazy" /></div>
+              <div class="de-col"><p class="n-ante">Maloka se organiza</p><img class="de-img" src={p.organigrama} alt="Organigrama de Maloka, versión enero de 2026" width="1600" height="1000" loading="lazy" /></div>
+            </div>
+          </div>
+        </section>
+        <section class="n-sec n-blanco" aria-labelledby="de-ca" style="padding-top:0">
+          <div class="mk-w de-co">
+            <div class="de-col">
+              <p class="n-ante">Calidad</p>
+              <h2 class="n-titulo" id="de-ca">Certificados en ISO 9001.</h2>
+              <p class="n-lead">{p.calidad}</p>
+              <div class="de-docs">{p.documentos.map((x) => <a class="n-a" href={x.url} {...nt}>{x.texto}<Icon name="ext" size="18" /></a>)}</div>
+            </div>
+            <div class="de-col"><p class="n-ante">Modelo de Operación por Procesos</p><img class="de-img" src={p.mop} alt="Modelo de Operación por Procesos de Maloka" width="1600" height="900" loading="lazy" /></div>
+          </div>
+        </section>
+      </>
+    )}
+
+    {p.slug === 'trabaja-con-nosotros' && (
+      <section class="n-sec n-blanco" aria-labelledby="de-of">
+        <div class="mk-w">
+          <div class="n-head"><div><p class="n-ante">Ofertas vigentes</p><h2 class="n-titulo" id="de-of">{p.ofertas.length} vacantes abiertas.</h2><p class="n-lead">Envía tu hoja de vida a <a href={`mailto:${p.correo}`} style="color:inherit;font-weight:700">{p.correo}</a> con el cargo en el asunto.</p></div></div>
+          <ul class="de-ofertas">
+            {p.ofertas.map((o) => (
+              <li class="de-oferta" style="background:var(--mk-hueso)">
+                <span class="n-tag n-tag--salmon">{o.tipo}</span>
+                <h3>{o.titulo}</h3>
+                <dl>
+                  <div><dt>Perfil</dt><dd>{o.perfil}</dd></div>
+                  <div><dt>Horario</dt><dd>{o.horario}</dd></div>
+                  <div><dt>Contrato y salario</dt><dd>{o.contrato}</dd></div>
+                </dl>
+                <a class="n-a" href={`mailto:${p.correo}?subject=${encodeURIComponent(o.asunto)}`}>Enviar hoja de vida<Icon name="mail" size="18" /></a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <section class="n-sec n-hueso" aria-labelledby="de-ot">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Conoce Maloka</p><h2 class="n-titulo" id="de-ot">Más sobre Maloka.</h2></div><a class="n-a" href={url(`${G}/descubre/conoce-maloka/`)}>¿Qué es Maloka?<Icon name="arrow" size="20" /></a></div>
+        <ul class="de-tarjetas" style={`--n:${otras.length}`}>
+          {otras.map((o) => (
+            <li><a class={`de-tarjeta de-${o.color}`} href={url(`${G}/descubre/conoce-maloka/${o.slug}/`)}>
+              <span class="de-tarjeta-ic"><Icon name={o.icono} size="22" /></span>
+              <b>{o.titulo}</b><span>{o.corto}</span><Icon name="arrow" size="24" />
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>

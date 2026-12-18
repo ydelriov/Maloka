@@ -18,7 +18,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `hero-campanas-v13.json` | Banner de la home: tres frases sobre la foto, cada una con su botón | Plantillas › Importar, y se inserta arriba en la home |
 | `agenda-snippet.php` | Ordena la agenda por fecha, oculta los eventos pasados y formatea las fechas | Plugin Code Snippets |
 | `visitanos-v13-parte1.json`, `-parte2.json`, `-parte3.json` | Página Visítanos en 3 partes (10 secciones) | Se insertan en orden en la página Visítanos |
-| `descubre-v13-parte1/2/3.json` | Página Descubre: Conoce Maloka, Experiencias (salas, exposiciones y cine), Recursos educativos y Noticias | Se insertan en orden en la página Descubre |
+| `descubre-v13.json` + `descubre-conoce-maloka-v13.json` + `conoce-<página>-v13.json` (5) + `descubre-experiencias-v13.json` + `descubre-recursos-educativos-v13.json` | Descubre (resumen) y sus páginas: Conoce Maloka con Sala de prensa, Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros; Experiencias; Recursos educativos | Cada uno en su página (ver la sección Descubre) |
 | `crea-con-maloka-v13.json` + `crea-<línea>-v13.json` (5) | Crea con Maloka: página general y una subpágina por línea del menú | Se inserta en cada página (ver la sección Crea con Maloka) |
 | `ven-en-grupo-v13.json` | Página Ven en grupo (colegios, cumpleaños, empresas y Maloka Puertas Abiertas) | Se inserta en la página Ven en grupo |
 | `loop-evento.json`, `loop-evento-destacado.json`, `loop-evento-texto.json`, `loop-evento-pasado.json` | Loop Items de la agenda: fila de Agéndate, destacado, fila de solo texto (home) y evento reciente | Plantillas › Theme Builder › Loop Item (tipo de contenido Eventos) |
@@ -104,7 +104,7 @@ Compáralo con https://ydelriov.github.io/Maloka/seleccion/:
 | Visítanos | Horarios y tarifas `/horarios-y-tarifas/` · Cómo llegar `/como-llegar/` · Servicios `/servicios/` · Accesibilidad `/accesibilidad/` · Experiencias `/experiencias/` · Preguntas frecuentes `/preguntas-frecuentes/` |
 | Agéndate | Programación `/programacion/` |
 | Ven en grupo | Colegios y universidades `/colegios-y-universidades/` · Cumpleaños `/cumpleanos/` · Empresas y eventos `/empresas-y-eventos/` · MPA `/mpa/` · recuadro **Cotiza tu evento** (formulario) |
-| Descubre | Conoce Maloka `/descubre/#conoce` · Experiencias `/descubre/#experiencias` · Recursos educativos `/descubre/#recursos` · Noticias `/noticias/` (Programas y proyectos ya no va en el menú: está en Crea con Maloka) |
+| Descubre | Conoce Maloka `/descubre/conoce-maloka/` · Experiencias `/descubre/experiencias/` · Recursos educativos `/descubre/recursos-educativos/` · Noticias `/noticias/` (Programas y proyectos ya no va en el menú: está en Crea con Maloka) |
 | Crea con Maloka | Patrocinios y alianzas `/patrocinios-y-alianzas/` · Experiencias museográficas `/experiencias-museograficas/` · Acompañamiento pedagógico `/acompanamiento-pedagogico/` · Investigación y consultoría `/investigacion-y-consultoria/` · Maloka viajera `/maloka-viajera/` |
 
 Los paneles ya traen estos enlaces. Si las páginas del sitio usan otros slugs, cámbialos en cada enlace del panel.
@@ -186,30 +186,38 @@ en violeta `#6B5BD6` (no el rosado del tema). El mapa es el widget Google Maps (
 - Más adelante, los planes y las funciones pueden salir de tipos de contenido con **Loop Grid** (Pro), para que el
   equipo los actualice sin editar la página.
 
-## descubre-v13-parte1/2/3.json · Página Descubre
+## Descubre · página resumen y sus páginas
 
-Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/data/descubre-v13.json` · generador
-`scripts/elementor-descubre.py`.
+Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/data/descubre-v13.json` y
+`src/data/conoce-v13.json` · generador `scripts/elementor-descubre.py` (vuelve a crear todos los JSON).
 
-| Parte | Sección | Contenedores y widgets |
+| Archivo | Página (slug) | Qué tiene |
 |---|---|---|
-| 1 | Cabecera y anclas | Migas, H1 y texto; anclas fijas a `#conoce`, `#experiencias`, `#recursos`, `#noticias` |
-| 1 | Conoce Maloka (`#conoce`) | Texto de «¿Qué es Maloka?», 3 cifras, 3 fotos, la presidenta, el libro «25 años inspirando mentes» y enlaces de gestión (prensa, informes, junta, SIG, trabaja con nosotros) |
-| 2 | Experiencias (`#experiencias`, noche) | Las 15 salas, exposiciones itinerantes y cines de «Vive la experiencia Maloka» de la home actual; cada tarjeta abre su página en maloka.org |
-| 3 | Recursos educativos (`#recursos`, hueso) | 34 materiales en 5 grupos: Prepara tu visita (bitácoras, tips, reglas), Guías para el aula (10 guías de Del museo al aula y 7 de Clubes de Ciencia al Barrio), Programas educativos (carpetas de Aprende en casa, Clubes STEM, Chicas STEAM, Mi Brújula), Informes y publicaciones, y el podcast |
-| 3 | Noticias (`#noticias`, blanco) | Loop Grid de Entradas con la plantilla `loop-noticia` (3 últimas) |
+| `descubre-v13.json` | `descubre` | Resumen: 4 filas-enlace a Conoce Maloka, Experiencias, Recursos educativos y Noticias |
+| `descubre-conoce-maloka-v13.json` | `descubre/conoce-maloka` | Qué es Maloka, 3 cifras, fotos, presidenta, libro de 25 años y 5 tarjetas a las páginas de gestión |
+| `conoce-sala-de-prensa-v13.json` | `descubre/conoce-maloka/sala-de-prensa` | 6 comunicados recientes, qué encontrarás, a quién va dirigida y contacto para medios (nvelasco@maloka.org) |
+| `conoce-informes-de-gestion-v13.json` | `descubre/conoce-maloka/informes-de-gestion` | Informe 2025 destacado y los de 2013 a 2024 con su portada y enlace de descarga |
+| `conoce-junta-directiva-v13.json` | `descubre/conoce-maloka/junta-directiva` | Las 7 entidades de la Junta (con enlace) y el Consejo Asesor Científico |
+| `conoce-sistema-integrado-de-gestion-v13.json` | `descubre/conoce-maloka/sistema-integrado-de-gestion` | Misión, visión, valores, organigrama, certificación ISO 9001, MOP y política del SIG |
+| `conoce-trabaja-con-nosotros-v13.json` | `descubre/conoce-maloka/trabaja-con-nosotros` | Las 4 ofertas vigentes (perfil, horario, contrato) y «Enviar hoja de vida» a procesoseleccion@maloka.org |
+| `descubre-experiencias-v13.json` | `descubre/experiencias` | Las 15 salas, exposiciones y cines en grilla compacta (5 columnas: foto, tipo y título) y franja amarilla «Planea tu visita» |
+| `descubre-recursos-educativos-v13.json` | `descubre/recursos-educativos` | Los 34 materiales en 5 grupos (visita, aula, programas, informes y podcast) |
 
-**Recursos educativos:** hoy esos materiales están repartidos en las páginas de cada programa de maloka.org y en
-carpetas de Google Drive. La propuesta es reunirlos aquí. En la maqueta (y en este JSON) van escritos a mano; el
-siguiente paso en WordPress es un tipo de contenido **«recursos»** (título, archivo o enlace, formato, categoría y
-público) con un **Loop Grid** y filtro por categoría, para que el equipo suba un PDF nuevo sin tocar el diseño. En la
-maqueta el filtro es el de Agéndate (NFiltros); en Elementor Pro es el widget **Filtro de taxonomía**.
+Todas terminan en blanco, hueso o amarillo, nunca en noche. El footer ya lleva ¿Qué es Maloka?, Prensa, Trabaja con
+nosotros, Informes de gestión, Sistema Integrado de Gestión y Junta Directiva a estas páginas.
 
-**Cómo importarla:** página **Descubre** (slug `descubre`) › Elementor › carpeta › **Importar** las 3 partes en orden ›
-plantilla **Elementor ancho completo**. En el Loop Grid de Noticias elige la plantilla de noticia si no queda elegida.
+**Cómo importarlas:** crea **Descubre** (slug `descubre`) y, como hijas, **Conoce Maloka** (`conoce-maloka`),
+**Experiencias** (`experiencias`) y **Recursos educativos** (`recursos-educativos`); las 5 de gestión van como hijas de
+Conoce Maloka. En cada una: Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla **Elementor ancho
+completo**. Informes de gestión trae 13 portadas: si Elementor se demora, impórtalo solo.
 
-**Por validar:** la cifra «+1.200 visitantes al día» (viene de la página de patrocinios), que los enlaces de Drive
-sigan públicos y si «Sentipensar Bogotá» y «Latidos de Colombia» siguen en exhibición.
+**Recursos educativos en WordPress:** hoy los materiales están repartidos en las páginas de cada programa de
+maloka.org y en carpetas de Google Drive. El siguiente paso es un tipo de contenido **«recursos»** (título, archivo o
+enlace, formato, categoría y público) con un **Loop Grid** y el widget **Filtro de taxonomía**, para que el equipo suba
+un PDF nuevo sin tocar el diseño. Lo mismo sirve para las ofertas de Trabaja con nosotros y los informes de gestión.
+
+**Por validar:** la cifra «+1.200 visitantes al día», que los enlaces de Drive sigan públicos, si «Sentipensar Bogotá»
+y «Latidos de Colombia» siguen en exhibición y que las ofertas de empleo sigan vigentes.
 
 ## Crea con Maloka · página general y 5 subpáginas
 

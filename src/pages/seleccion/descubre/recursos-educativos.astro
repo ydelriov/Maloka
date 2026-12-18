@@ -1,0 +1,74 @@
+---
+/* Recursos educativos (publicada en /seleccion/descubre/recursos-educativos/): los 34 materiales descargables que hoy
+   están repartidos en las páginas de programas de maloka.org y en carpetas de Google Drive, reunidos con filtro por
+   tipo: Prepara tu visita, Guías para el aula, Programas educativos, Informes y publicaciones, Escucha.
+   En WordPress: tipo de contenido «recursos» + Loop Grid con Filtro de taxonomía (ver elementor/README.md).
+   Datos: src/data/descubre-v13.json (recursos). JSON: elementor/descubre-recursos-educativos-v13.json. */
+import Base from '../../../layouts/Base.astro';
+import NHeader from '../../../components/n/NHeader.astro';
+import NFooter from '../../../components/n/NFooter.astro';
+import NFiltros from '../../../components/n/NFiltros.astro';
+import Icon from '../../../components/ui/Icon.astro';
+import d from '../../../data/descubre-v13.json';
+import { url } from '../../../lib/url.js';
+import '../../../styles/noche.css';
+import '../../../styles/descubre.css';
+const G = 'seleccion';
+const re = d.recursos;
+const nt = { target: '_blank', rel: 'noopener' };
+const accion = (r) => (r.formato === 'Carpeta' ? 'Abrir carpeta' : r.formato === 'Spotify' ? 'Escuchar' : r.formato === 'Libro' ? 'Leer' : 'Descargar');
+const icono = (r) => (r.formato === 'PDF' ? 'download' : 'ext');
+const totalRec = re.colecciones.reduce((n, c) => n + c.items.length, 0);
+---
+<Base variante="descubre" grupo={G} title="Recursos educativos · Maloka" description="Descarga gratis guías, bitácoras, informes y publicaciones de Maloka para el aula y la casa." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="de-hero n-hueso" aria-labelledby="de-h1">
+      <div class="mk-w de-hero-in">
+        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Recursos educativos</span></nav>
+        <h1 class="de-h1" id="de-h1">Recursos educativos</h1>
+        <p class="de-lead">{re.titulo} {re.texto}</p>
+      </div>
+    </section>
+
+    <!-- 5 · Recursos educativos -->
+    <section class="n-sec n-blanco" aria-labelledby="de-re">
+      <div class="mk-w">
+        <div class="n-head">
+          <div><p class="n-ante">{totalRec} materiales gratis</p><h2 class="n-titulo" id="de-re">Encuentra tu material.</h2></div>
+        </div>
+        <NFiltros filtros={[{ id: 'todo', label: 'Todos' }, ...re.categorias]} objetivo="de-re-l" etiqueta="Filtrar recursos" unidad="recursos" />
+        <div class="de-re" id="de-re-l">
+          {re.categorias.map((c) => (
+            <section class="de-re-g" data-filtro={c.id} aria-labelledby={`de-re-${c.id}`} style={`--c:var(--n-${c.color})`}>
+              <h3 class="de-re-gt" id={`de-re-${c.id}`}><span class="de-re-c" aria-hidden="true"></span>{c.label}</h3>
+              {re.colecciones.filter((col) => col.id === c.id).map((col) => (
+                <div class="de-re-col">
+                  {col.titulo && (
+                    <div class="de-re-ch">
+                      <p class="de-re-ct">{col.titulo}</p>
+                      <p class="de-re-cx">{col.texto} <a href={col.url} {...nt}>Conoce el proyecto<Icon name="ext" size="16" /></a></p>
+                    </div>
+                  )}
+                  <ul class="de-re-l">
+                    {col.items.map((r) => (
+                      <li>
+                        <a class="de-re-a" href={r.url} {...nt}>
+                          <span class="de-re-fmt">{r.formato}</span>
+                          <span class="de-re-tx"><b>{r.titulo}</b>{!col.titulo && <span>{r.texto}</span>}<small>{r.publico}</small></span>
+                          <span class="de-re-acc">{accion(r)}<Icon name={icono(r)} size="20" /><span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </section>
+          ))}
+        </div>
+        <p class="de-fuente"><Icon name="info" size="18" /><span>Hoy estos materiales están repartidos en las páginas de cada programa y en carpetas de Google Drive. En WordPress cada uno sería un «recurso» (archivo o enlace, tipo y público), así el equipo los agrega sin tocar el diseño.</span></p>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>

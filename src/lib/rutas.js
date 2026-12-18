@@ -40,9 +40,17 @@ const RUTAS = {
   'Cotiza tu visita': 'ven-en-grupo/#cotizar',
   // Descubre
   'Descubre': 'descubre/',
-  'Conoce Maloka': 'descubre/#conoce',
-  'Descubre experiencias': 'descubre/#experiencias',
-  'Recursos educativos': 'descubre/#recursos',
+  'Conoce Maloka': 'descubre/conoce-maloka/',
+  'Descubre experiencias': 'descubre/experiencias/',
+  'Recursos educativos': 'descubre/recursos-educativos/',
+  // Páginas de Conoce Maloka (también las usa el footer)
+  '¿Qué es Maloka?': 'descubre/conoce-maloka/',
+  'Prensa': 'descubre/conoce-maloka/sala-de-prensa/',
+  'Sala de prensa': 'descubre/conoce-maloka/sala-de-prensa/',
+  'Informes de gestión': 'descubre/conoce-maloka/informes-de-gestion/',
+  'Junta Directiva': 'descubre/conoce-maloka/junta-directiva/',
+  'Sistema Integrado de Gestión': 'descubre/conoce-maloka/sistema-integrado-de-gestion/',
+  'Trabaja con nosotros': 'descubre/conoce-maloka/trabaja-con-nosotros/',
   'Noticias': 'noticias/',
   // Crea con Maloka
   'Crea con Maloka': 'crea-con-maloka/',

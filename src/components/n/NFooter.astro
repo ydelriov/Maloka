@@ -15,6 +15,8 @@ const { grupo } = Astro.props;
 const ruta = rutaPara(grupo);
 const llegar = ruta('Cómo llegar') === '#' ? 'https://maloka.org/atrevete-y-visitanos-aqui-te-decimos-como-llegar/' : ruta('Cómo llegar');
 const ext = (u) => /^https?:/.test(u);
+// Enlaces del footer con página propia en la maqueta (p. ej. Prensa o Informes de gestión): dentro del grupo van a esa página.
+const enl = (l) => (ruta(l.texto) !== '#' ? ruta(l.texto) : l.url);
 ---
 <footer class="nf n-noche">
   <div class="mk-w nf-in">
@@ -36,7 +38,7 @@ const ext = (u) => /^https?:/.test(u);
       </div>
       <nav aria-label={f.maloka.titulo}>
         <p class="nf-ct">{f.maloka.titulo}</p>
-        <ul>{f.maloka.links.map((l) => <li><a href={l.url}>{l.texto}</a></li>)}</ul>
+        <ul>{f.maloka.links.map((l) => <li><a href={enl(l)}>{l.texto}</a></li>)}</ul>
       </nav>
       <div>
         <p class="nf-ct">{f.ubicacion.titulo}</p>
@@ -48,7 +50,7 @@ const ext = (u) => /^https?:/.test(u);
       </div>
       <nav class="nf-corp" aria-label={f.corporacion.titulo}>
         <p class="nf-ct">{f.corporacion.titulo}</p>
-        <ul>{f.corporacion.links.map((l) => <li><a href={l.url} {...(ext(l.url) && !l.url.includes('maloka.org') ? { target: '_blank', rel: 'noopener' } : {})}>{l.texto}</a></li>)}</ul>
+        <ul>{f.corporacion.links.map((l) => <li><a href={enl(l)} {...(ext(l.url) && !l.url.includes('maloka.org') ? { target: '_blank', rel: 'noopener' } : {})}>{l.texto}</a></li>)}</ul>
       </nav>
     </div>
 

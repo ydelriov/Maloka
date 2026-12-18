@@ -1,11 +1,11 @@
 {
- "title": "Descubre V13 · parte 1 · Cabecera, anclas y Conoce Maloka",
- "type": "container",
+ "title": "Conoce Maloka V13",
+ "type": "page",
  "version": "0.4",
  "page_settings": {},
  "content": [
   {
-   "id": "8ceb4b1d",
+   "id": "19341f48",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -60,20 +60,14 @@
    },
    "elements": [
     {
-     "id": "6a647bbb",
+     "id": "fb10a216",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
-      "title": "Inicio / Descubre",
+      "title": "Inicio / Descubre / Conoce Maloka",
       "header_size": "div",
       "title_color": "#4F4955",
-      "link": {
-       "url": "/",
-       "is_external": "",
-       "nofollow": "",
-       "custom_attributes": ""
-      },
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -91,12 +85,12 @@
      "elements": []
     },
     {
-     "id": "2f03e62e",
+     "id": "28d46d36",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
-      "title": "Descubre Maloka",
+      "title": "Conoce Maloka",
       "header_size": "h1",
       "title_color": "#231B2B",
       "typography_typography": "custom",
@@ -131,12 +125,12 @@
      "elements": []
     },
     {
-     "id": "b5ab06b1",
+     "id": "95e64da7",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
-      "editor": "<p>Quiénes somos, las salas y exposiciones que puedes vivir, y material educativo gratuito para llevar la ciencia a tu aula y a tu casa.</p>",
+      "editor": "<p>Somos el centro interactivo de ciencia y tecnología de Bogotá: más de 27 años invitando a explorar, preguntar y experimentar.</p>",
       "text_color": "#4F4955",
       "_element_width": "initial",
       "_element_custom_width": {
@@ -168,287 +162,7 @@
    ]
   },
   {
-   "id": "a7fd00a4",
-   "elType": "container",
-   "isInner": false,
-   "settings": {
-    "container_type": "flex",
-    "content_width": "boxed",
-    "boxed_width": {
-     "unit": "px",
-     "size": 1280,
-     "sizes": []
-    },
-    "flex_direction": "row",
-    "flex_wrap": "wrap",
-    "flex_gap": {
-     "column": "4",
-     "row": "0",
-     "isLinked": false,
-     "unit": "px",
-     "size": 4
-    },
-    "padding": {
-     "unit": "px",
-     "top": "0",
-     "right": "80",
-     "bottom": "0",
-     "left": "80",
-     "isLinked": false
-    },
-    "padding_tablet": {
-     "unit": "px",
-     "top": "0",
-     "right": "40",
-     "bottom": "0",
-     "left": "40",
-     "isLinked": false
-    },
-    "padding_mobile": {
-     "unit": "px",
-     "top": "0",
-     "right": "12",
-     "bottom": "0",
-     "left": "12",
-     "isLinked": false
-    },
-    "background_background": "classic",
-    "background_color": "#FFFFFF",
-    "border_border": "solid",
-    "border_width": {
-     "unit": "px",
-     "top": "1",
-     "right": "0",
-     "bottom": "1",
-     "left": "0",
-     "isLinked": false
-    },
-    "border_color": "rgba(35,27,43,0.16)",
-    "sticky": "top",
-    "sticky_on": [
-     "desktop",
-     "tablet",
-     "mobile"
-    ],
-    "sticky_offset": 80,
-    "sticky_offset_tablet": 72,
-    "sticky_offset_mobile": 72,
-    "z_index": 50,
-    "html_tag": "nav"
-   },
-   "elements": [
-    {
-     "id": "1c788daf",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
-     "settings": {
-      "title": "Conoce Maloka",
-      "header_size": "div",
-      "title_color": "#231B2B",
-      "link": {
-       "url": "#conoce",
-       "is_external": "",
-       "nofollow": "",
-       "custom_attributes": ""
-      },
-      "_padding": {
-       "unit": "px",
-       "top": "18",
-       "right": "14",
-       "bottom": "18",
-       "left": "14",
-       "isLinked": false
-      },
-      "_padding_mobile": {
-       "unit": "px",
-       "top": "12",
-       "right": "8",
-       "bottom": "12",
-       "left": "8",
-       "isLinked": false
-      },
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 15,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 14,
-       "sizes": []
-      },
-      "typography_font_weight": "600",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.3,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
-    },
-    {
-     "id": "0b981da2",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
-     "settings": {
-      "title": "Experiencias",
-      "header_size": "div",
-      "title_color": "#231B2B",
-      "link": {
-       "url": "#experiencias",
-       "is_external": "",
-       "nofollow": "",
-       "custom_attributes": ""
-      },
-      "_padding": {
-       "unit": "px",
-       "top": "18",
-       "right": "14",
-       "bottom": "18",
-       "left": "14",
-       "isLinked": false
-      },
-      "_padding_mobile": {
-       "unit": "px",
-       "top": "12",
-       "right": "8",
-       "bottom": "12",
-       "left": "8",
-       "isLinked": false
-      },
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 15,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 14,
-       "sizes": []
-      },
-      "typography_font_weight": "600",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.3,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
-    },
-    {
-     "id": "cf9b4069",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
-     "settings": {
-      "title": "Recursos educativos",
-      "header_size": "div",
-      "title_color": "#231B2B",
-      "link": {
-       "url": "#recursos",
-       "is_external": "",
-       "nofollow": "",
-       "custom_attributes": ""
-      },
-      "_padding": {
-       "unit": "px",
-       "top": "18",
-       "right": "14",
-       "bottom": "18",
-       "left": "14",
-       "isLinked": false
-      },
-      "_padding_mobile": {
-       "unit": "px",
-       "top": "12",
-       "right": "8",
-       "bottom": "12",
-       "left": "8",
-       "isLinked": false
-      },
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 15,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 14,
-       "sizes": []
-      },
-      "typography_font_weight": "600",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.3,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
-    },
-    {
-     "id": "a18634ff",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
-     "settings": {
-      "title": "Noticias",
-      "header_size": "div",
-      "title_color": "#231B2B",
-      "link": {
-       "url": "#noticias",
-       "is_external": "",
-       "nofollow": "",
-       "custom_attributes": ""
-      },
-      "_padding": {
-       "unit": "px",
-       "top": "18",
-       "right": "14",
-       "bottom": "18",
-       "left": "14",
-       "isLinked": false
-      },
-      "_padding_mobile": {
-       "unit": "px",
-       "top": "12",
-       "right": "8",
-       "bottom": "12",
-       "left": "8",
-       "isLinked": false
-      },
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 15,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 14,
-       "sizes": []
-      },
-      "typography_font_weight": "600",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.3,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
-    }
-   ]
-  },
-  {
-   "id": "48dbfaea",
+   "id": "193e7573",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -499,12 +213,11 @@
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#FFFFFF",
-    "_element_id": "conoce"
+    "background_color": "#FFFFFF"
    },
    "elements": [
     {
-     "id": "323cb1ab",
+     "id": "ac692f30",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -532,7 +245,7 @@
      },
      "elements": [
       {
-       "id": "94d99d49",
+       "id": "ab78dd0c",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -565,12 +278,12 @@
        },
        "elements": [
         {
-         "id": "8af7a594",
+         "id": "e9bb8749",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "title": "Conoce Maloka",
+          "title": "¿Qué es Maloka?",
           "header_size": "div",
           "title_color": "#6B5BD6",
           "typography_typography": "custom",
@@ -595,7 +308,7 @@
          "elements": []
         },
         {
-         "id": "67c676ed",
+         "id": "9f3b419e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -635,7 +348,7 @@
          "elements": []
         },
         {
-         "id": "2d19a87b",
+         "id": "52d97644",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -664,7 +377,7 @@
          "elements": []
         },
         {
-         "id": "7914f0c3",
+         "id": "35585d88",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -688,7 +401,7 @@
          "elements": []
         },
         {
-         "id": "d2755038",
+         "id": "844badcb",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -712,7 +425,7 @@
          "elements": []
         },
         {
-         "id": "c1919af9",
+         "id": "9cf89024",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -777,7 +490,7 @@
          },
          "elements": [
           {
-           "id": "83195607",
+           "id": "2bf5073e",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -810,7 +523,7 @@
            },
            "elements": [
             {
-             "id": "a01531cc",
+             "id": "ca739e91",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -845,7 +558,7 @@
              "elements": []
             },
             {
-             "id": "7d2aedf2",
+             "id": "671f21fa",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -872,7 +585,7 @@
            ]
           },
           {
-           "id": "5eca9d7d",
+           "id": "00ed5e9e",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -905,7 +618,7 @@
            },
            "elements": [
             {
-             "id": "9789e87f",
+             "id": "6ff74f86",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -940,7 +653,7 @@
              "elements": []
             },
             {
-             "id": "f7e3f4d5",
+             "id": "49bc188d",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -967,7 +680,7 @@
            ]
           },
           {
-           "id": "74d2de64",
+           "id": "c1a56146",
            "elType": "container",
            "isInner": true,
            "settings": {
@@ -1000,7 +713,7 @@
            },
            "elements": [
             {
-             "id": "0e8f61c5",
+             "id": "3676ace2",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1035,7 +748,7 @@
              "elements": []
             },
             {
-             "id": "128cc0aa",
+             "id": "af7f1b5e",
              "elType": "widget",
              "widgetType": "heading",
              "isInner": false,
@@ -1066,7 +779,7 @@
        ]
       },
       {
-       "id": "31ba64d5",
+       "id": "d70e6fdb",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1098,7 +811,7 @@
        },
        "elements": [
         {
-         "id": "832f4cf7",
+         "id": "ed7861ef",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1153,7 +866,7 @@
          },
          "elements": [
           {
-           "id": "567f0be9",
+           "id": "1dd102e3",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -1188,7 +901,7 @@
          ]
         },
         {
-         "id": "0254bf17",
+         "id": "2deae96f",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1243,7 +956,7 @@
          },
          "elements": [
           {
-           "id": "414da8e5",
+           "id": "7af6be15",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -1276,7 +989,7 @@
            "elements": []
           },
           {
-           "id": "2d4d5cfe",
+           "id": "71b6f0f1",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -1315,7 +1028,7 @@
      ]
     },
     {
-     "id": "252812ab",
+     "id": "531da97f",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1370,7 +1083,7 @@
      },
      "elements": [
       {
-       "id": "da661818",
+       "id": "c2e1b93d",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1415,7 +1128,7 @@
        },
        "elements": [
         {
-         "id": "6284ca79",
+         "id": "88770a9c",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1435,7 +1148,7 @@
          },
          "elements": [
           {
-           "id": "911ee6e3",
+           "id": "50d9d0af",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -1470,7 +1183,7 @@
          ]
         },
         {
-         "id": "d7fdfaa6",
+         "id": "26d915de",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1498,7 +1211,7 @@
          },
          "elements": [
           {
-           "id": "8bfc95aa",
+           "id": "90b28174",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1523,7 +1236,7 @@
            "elements": []
           },
           {
-           "id": "5e4d55d5",
+           "id": "731f04bf",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1553,7 +1266,7 @@
            "elements": []
           },
           {
-           "id": "ae38a1ca",
+           "id": "18324b5d",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1581,7 +1294,7 @@
        ]
       },
       {
-       "id": "4b2135c5",
+       "id": "80de0b5b",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1626,7 +1339,7 @@
        },
        "elements": [
         {
-         "id": "4a2394f3",
+         "id": "b6ec97b3",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1646,7 +1359,7 @@
          },
          "elements": [
           {
-           "id": "93371dfb",
+           "id": "36b1f92c",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -1681,7 +1394,7 @@
          ]
         },
         {
-         "id": "c5e30bd6",
+         "id": "8c244b3d",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1709,7 +1422,7 @@
          },
          "elements": [
           {
-           "id": "a54edec0",
+           "id": "36748ab7",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1734,7 +1447,7 @@
            "elements": []
           },
           {
-           "id": "74ae13fa",
+           "id": "b7581cfa",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1764,7 +1477,7 @@
            "elements": []
           },
           {
-           "id": "a2a95ab3",
+           "id": "dbf0fea7",
            "elType": "widget",
            "widgetType": "text-editor",
            "isInner": false,
@@ -1788,7 +1501,7 @@
            "elements": []
           },
           {
-           "id": "643dd5a6",
+           "id": "d89e1201",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1842,46 +1555,83 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "3393c99b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
     },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4F1EC"
+   },
+   "elements": [
     {
-     "id": "a6dcc186",
+     "id": "5df1685f",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "row",
-      "flex_wrap": "wrap",
+      "flex_direction": "column",
       "content_width": "full",
       "flex_gap": {
-       "column": "28",
-       "row": "12",
-       "isLinked": false,
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
        "unit": "px",
-       "size": 28
-      },
-      "flex_align_items": "center",
-      "padding": {
-       "unit": "px",
-       "top": "20",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": false
-      },
-      "border_border": "solid",
-      "border_width": {
-       "unit": "px",
-       "top": "2",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": false
-      },
-      "border_color": "#231B2B"
+       "size": 10
+      }
      },
      "elements": [
       {
-       "id": "d01db2e9",
+       "id": "88a0a908",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1889,14 +1639,18 @@
         "title": "Transparencia y gestión",
         "header_size": "div",
         "title_color": "#6B5BD6",
-        "_element_width": "auto",
         "typography_typography": "custom",
         "typography_font_size": {
          "unit": "px",
-         "size": 14,
+         "size": 18,
          "sizes": []
         },
-        "typography_font_weight": "700",
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
         "typography_line_height": {
          "unit": "em",
          "size": 1.4,
@@ -1907,254 +1661,836 @@
        "elements": []
       },
       {
-       "id": "1cc9bbea",
+       "id": "dfa189a6",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "Sala de prensa ↗",
-        "header_size": "div",
+        "title": "Así funciona Maloka por dentro.",
+        "header_size": "h2",
         "title_color": "#231B2B",
-        "link": {
-         "url": "https://maloka.org/sala-de-prensa/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "_element_width": "auto",
-        "_padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_border": "solid",
-        "_border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_color": "#231B2B",
         "typography_typography": "custom",
         "typography_font_size": {
          "unit": "px",
-         "size": 15,
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
          "sizes": []
         },
         "typography_font_weight": "700",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.3,
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
          "sizes": []
         },
         "typography_font_family": "Montserrat"
        },
        "elements": []
+      }
+     ]
+    },
+    {
+     "id": "7dab05d1",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 5,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "grid_gaps_mobile": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "0a1945cb",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/conoce-maloka/sala-de-prensa/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFE25C"
+       },
+       "elements": [
+        {
+         "id": "b325c1bb",
+         "elType": "widget",
+         "widgetType": "icon",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-newspaper",
+           "library": "fa-solid"
+          },
+          "view": "stacked",
+          "shape": "square",
+          "primary_color": "#231B2B",
+          "secondary_color": "#FFE25C",
+          "size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "icon_padding": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "align": "left"
+         },
+         "elements": []
+        },
+        {
+         "id": "5d9d833f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sala de prensa",
+          "header_size": "h3",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "6d9fb016",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Comunicados, galerías y contacto para medios.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.45,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "8be73d4a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "→",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       },
       {
-       "id": "711246fc",
-       "elType": "widget",
-       "widgetType": "heading",
-       "isInner": false,
+       "id": "119df4e1",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "title": "Informes de gestión ↗",
-        "header_size": "div",
-        "title_color": "#231B2B",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/informes-de-gestion",
-         "is_external": "on",
+         "url": "/descubre/conoce-maloka/informes-de-gestion/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
         },
-        "_element_width": "auto",
-        "_padding": {
+        "padding": {
          "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "_border_border": "solid",
-        "_border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_color": "#231B2B",
-        "typography_typography": "custom",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 15,
-         "sizes": []
-        },
-        "typography_font_weight": "700",
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.3,
-         "sizes": []
-        },
-        "typography_font_family": "Montserrat"
+        "background_background": "classic",
+        "background_color": "#9FE8C8"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "04e6caf5",
+         "elType": "widget",
+         "widgetType": "icon",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-file-alt",
+           "library": "fa-solid"
+          },
+          "view": "stacked",
+          "shape": "square",
+          "primary_color": "#231B2B",
+          "secondary_color": "#9FE8C8",
+          "size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "icon_padding": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "align": "left"
+         },
+         "elements": []
+        },
+        {
+         "id": "580dd534",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Informes de gestión",
+          "header_size": "h3",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "25724a02",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Resultados, decisiones y manejo de recursos, año por año.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.45,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b15a8970",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "→",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       },
       {
-       "id": "81970d9f",
-       "elType": "widget",
-       "widgetType": "heading",
-       "isInner": false,
+       "id": "b8bd4936",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "title": "Junta Directiva ↗",
-        "header_size": "div",
-        "title_color": "#231B2B",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/junta-directiva/",
-         "is_external": "on",
+         "url": "/descubre/conoce-maloka/junta-directiva/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
         },
-        "_element_width": "auto",
-        "_padding": {
+        "padding": {
          "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "_border_border": "solid",
-        "_border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_color": "#231B2B",
-        "typography_typography": "custom",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 15,
-         "sizes": []
-        },
-        "typography_font_weight": "700",
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.3,
-         "sizes": []
-        },
-        "typography_font_family": "Montserrat"
+        "background_background": "classic",
+        "background_color": "#9CCBF2"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "0b41338e",
+         "elType": "widget",
+         "widgetType": "icon",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-users",
+           "library": "fa-solid"
+          },
+          "view": "stacked",
+          "shape": "square",
+          "primary_color": "#231B2B",
+          "secondary_color": "#9CCBF2",
+          "size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "icon_padding": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "align": "left"
+         },
+         "elements": []
+        },
+        {
+         "id": "06243937",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Junta Directiva",
+          "header_size": "h3",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "17a89644",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Las entidades que orientan la estrategia de Maloka.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.45,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "1d3e4087",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "→",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       },
       {
-       "id": "4b102006",
-       "elType": "widget",
-       "widgetType": "heading",
-       "isInner": false,
+       "id": "336f2b3b",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "title": "Sistema Integrado de Gestión ↗",
-        "header_size": "div",
-        "title_color": "#231B2B",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/sistema-integrado-de-gestion",
-         "is_external": "on",
+         "url": "/descubre/conoce-maloka/sistema-integrado-de-gestion/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
         },
-        "_element_width": "auto",
-        "_padding": {
+        "padding": {
          "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "_border_border": "solid",
-        "_border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_color": "#231B2B",
-        "typography_typography": "custom",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 15,
-         "sizes": []
-        },
-        "typography_font_weight": "700",
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.3,
-         "sizes": []
-        },
-        "typography_font_family": "Montserrat"
+        "background_background": "classic",
+        "background_color": "#B4A5F5"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "5d5220b0",
+         "elType": "widget",
+         "widgetType": "icon",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          },
+          "view": "stacked",
+          "shape": "square",
+          "primary_color": "#231B2B",
+          "secondary_color": "#B4A5F5",
+          "size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "icon_padding": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "align": "left"
+         },
+         "elements": []
+        },
+        {
+         "id": "1740514a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sistema Integrado de Gestión",
+          "header_size": "h3",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "8818906c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Misión, visión, valores, organigrama y certificación ISO 9001.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.45,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "4b5323c8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "→",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       },
       {
-       "id": "611dc803",
-       "elType": "widget",
-       "widgetType": "heading",
-       "isInner": false,
+       "id": "17e131b1",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "title": "Trabaja con nosotros ↗",
-        "header_size": "div",
-        "title_color": "#231B2B",
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/trabaja-nosotros",
-         "is_external": "on",
+         "url": "/descubre/conoce-maloka/trabaja-con-nosotros/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
         },
-        "_element_width": "auto",
-        "_padding": {
+        "padding": {
          "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "_border_border": "solid",
-        "_border_width": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "2",
-         "left": "0",
-         "isLinked": false
-        },
-        "_border_color": "#231B2B",
-        "typography_typography": "custom",
-        "typography_font_size": {
-         "unit": "px",
-         "size": 15,
-         "sizes": []
-        },
-        "typography_font_weight": "700",
-        "typography_line_height": {
-         "unit": "em",
-         "size": 1.3,
-         "sizes": []
-        },
-        "typography_font_family": "Montserrat"
+        "background_background": "classic",
+        "background_color": "#F4A39A"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "de6870e1",
+         "elType": "widget",
+         "widgetType": "icon",
+         "isInner": false,
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-users",
+           "library": "fa-solid"
+          },
+          "view": "stacked",
+          "shape": "square",
+          "primary_color": "#231B2B",
+          "secondary_color": "#F4A39A",
+          "size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "icon_padding": {
+           "unit": "px",
+           "size": 12,
+           "sizes": []
+          },
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "align": "left"
+         },
+         "elements": []
+        },
+        {
+         "id": "91699821",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Trabaja con nosotros",
+          "header_size": "h3",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "d8124c48",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Ofertas laborales vigentes y cómo postularte.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.45,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "a0957deb",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "→",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       }
      ]
     }
