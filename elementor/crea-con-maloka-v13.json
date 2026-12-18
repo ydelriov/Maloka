@@ -3552,129 +3552,318 @@
    },
    "elements": [
     {
-     "id": "550d89d4",
+     "id": "8f7ed2ef",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "row",
+      "flex_direction": "column",
       "content_width": "full",
-      "flex_wrap": "nowrap",
-      "flex_direction_mobile": "column",
-      "flex_direction_tablet": "column",
       "flex_gap": {
-       "column": "64",
-       "row": "64",
+       "column": "16",
+       "row": "16",
        "isLinked": true,
        "unit": "px",
-       "size": 64
-      },
-      "flex_gap_tablet": {
-       "column": "40",
-       "row": "40",
-       "isLinked": true,
-       "unit": "px",
-       "size": 40
-      },
-      "flex_align_items": "flex-start"
+       "size": 16
+      }
      },
      "elements": [
       {
-       "id": "8f7ed2ef",
+       "id": "1d9bc261",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Aliados",
+        "header_size": "div",
+        "title_color": "#6B5BD6",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "1ed3f9b5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Han creado con nosotros.",
+        "header_size": "h2",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "8c40a617",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 5,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "0",
+       "row": "0",
+       "isLinked": true,
+       "unit": "px",
+       "size": 0
+      },
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "0",
+       "bottom": "0",
+       "left": "1",
+       "isLinked": false
+      },
+      "border_color": "rgba(35,27,43,0.18)"
+     },
+     "elements": [
+      {
+       "id": "adb906c7",
        "elType": "container",
        "isInner": true,
        "settings": {
         "container_type": "flex",
-        "flex_direction": "column",
         "content_width": "full",
-        "flex_gap": {
-         "column": "16",
-         "row": "16",
-         "isLinked": true,
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
          "unit": "px",
-         "size": 16
-        },
-        "width": {
-         "unit": "%",
-         "size": 38,
+         "size": 170,
          "sizes": []
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
          "sizes": []
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
        },
        "elements": [
         {
-         "id": "1d9bc261",
+         "id": "9ade40bb",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Aliados",
-          "header_size": "div",
-          "title_color": "#6B5BD6",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://maloka.org/wp-content/uploads/2026/06/Airbus_Foundation_Size2_Blue_Orange_RGB.png",
+           "id": 0,
+           "alt": "Airbus Foundation"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 18,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 16,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
+        }
+       ]
+      },
+      {
+       "id": "8f520a9c",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
         },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
         {
-         "id": "1ed3f9b5",
+         "id": "d6be0873",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "title": "Han creado con nosotros.",
-          "header_size": "h2",
-          "title_color": "#231B2B",
+          "title": "Vanti",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 40,
-           "sizes": []
-          },
-          "typography_font_size_tablet": {
-           "unit": "px",
-           "size": 34,
+           "size": 15,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 28,
+           "size": 13,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.1,
-           "sizes": []
-          },
-          "typography_letter_spacing": {
-           "unit": "em",
-           "size": -0.015,
+           "size": 1.3,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -3684,673 +3873,998 @@
        ]
       },
       {
-       "id": "3586acea",
+       "id": "70cf12a1",
        "elType": "container",
        "isInner": true,
        "settings": {
         "container_type": "flex",
-        "flex_direction": "column",
         "content_width": "full",
-        "flex_gap": {
-         "column": "16",
-         "row": "16",
-         "isLinked": true,
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
          "unit": "px",
-         "size": 16
-        },
-        "width": {
-         "unit": "%",
-         "size": 58,
+         "size": 170,
          "sizes": []
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
          "sizes": []
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
        },
        "elements": [
         {
-         "id": "085cd2c9",
-         "elType": "container",
-         "isInner": true,
+         "id": "7fd1e1f0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "row",
-          "flex_direction_mobile": "row",
-          "flex_wrap": "wrap",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "10",
-           "row": "10",
-           "isLinked": true,
+          "title": "Cenit",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 10
-          }
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "5bfd58a5",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Airbus Foundation",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "3b540061",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "8237fbae",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Fundación Grupo Social",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
           },
-          {
-           "id": "8b519dda",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Vanti",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
           },
-          {
-           "id": "1764a622",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Cenit",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
           },
-          {
-           "id": "850453bf",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Fundación Grupo Social",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "9ea1493d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "d0e5dd24",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "MinTIC",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
           },
-          {
-           "id": "7d874045",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "MinTIC",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
           },
-          {
-           "id": "fe6105d3",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Minciencias",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
           },
-          {
-           "id": "57eb99c3",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Ministerio de las Culturas",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "4837f7ba",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "32d10552",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Minciencias",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
           },
-          {
-           "id": "6b92cdc9",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "UNGRD",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
           },
-          {
-           "id": "26f01013",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Defensoría del Pueblo",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
           },
-          {
-           "id": "6e03e272",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "IDU",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "e15f68ca",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "c28be64e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Ministerio de las Culturas",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
           },
-          {
-           "id": "bf3a54cd",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Gobernación de Cundinamarca",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
           },
-          {
-           "id": "03839864",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Secretaría de Educación de Bogotá",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
           },
-          {
-           "id": "cc826680",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Secretaría de Cultura, Recreación y Deporte",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "9dc9f712",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "c6b1c9fe",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "UNGRD",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
           },
-          {
-           "id": "908d662d",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "ICETEX",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "10",
-             "right": "16",
-             "bottom": "10",
-             "left": "16",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "2",
-             "right": "2",
-             "bottom": "2",
-             "left": "2",
-             "isLinked": true
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "eff765fe",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "28a4493e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Defensoría del Pueblo",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "59aa4baf",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "40536f23",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "IDU",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "2ab62279",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "7f4ad4ef",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Gobernación de Cundinamarca",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "017f1bdd",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "fce99c2b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Secretaría de Educación de Bogotá",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "0fe7aef7",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "58238051",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Secretaría de Cultura, Recreación y Deporte",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "d8d0300a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_justify_content": "center",
+        "flex_align_items": "center",
+        "min_height": {
+         "unit": "px",
+         "size": 170,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 110,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "16",
+         "right": "16",
+         "bottom": "16",
+         "left": "16",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "1",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "rgba(35,27,43,0.18)"
+       },
+       "elements": [
+        {
+         "id": "f07c1ccd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "ICETEX",
+          "header_size": "div",
+          "align": "center",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
         }
        ]
       }

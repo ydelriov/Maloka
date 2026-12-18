@@ -81,9 +81,17 @@ const correo = `mailto:${c.correo}?subject=${encodeURIComponent('Crea con Maloka
 
     <!-- 5 · Aliados -->
     <section class="n-sec n-blanco" aria-labelledby="cr-al">
-      <div class="mk-w cr-dos">
-        <div class="cr-col"><p class="n-ante">Aliados</p><h2 class="n-titulo" id="cr-al">Han creado con nosotros.</h2></div>
-        <ul class="cr-aliados">{c.aliados.map((a) => <li>{a}</li>)}</ul>
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Aliados</p><h2 class="n-titulo" id="cr-al">Han creado con nosotros.</h2></div></div>
+        <!-- Muro de logos: imagen en gris que toma color al pasar el mouse; mientras no haya logo, el nombre del aliado -->
+        <ul class="cr-logos">
+          {c.aliados.map((a) => (
+            <li class:list={['cr-logo', !a.logo && 'cr-logo--sin']}>
+              {a.logo ? <img src={a.logo} alt={a.nombre} width="240" height="120" loading="lazy" decoding="async" /> : <span>{a.nombre}</span>}
+            </li>
+          ))}
+        </ul>
+        {c.aliados.some((a) => !a.logo) && <span class="n-ej">Logos por cargar: hoy solo el de Airbus Foundation está en maloka.org; el resto lo sube el equipo</span>}
       </div>
     </section>
 

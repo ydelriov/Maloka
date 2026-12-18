@@ -246,6 +246,11 @@ un correo a info@maloka.org con el asunto de cada línea.
 la tabla. En cada una: Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla **Elementor ancho
 completo**; revisa tablet y celular y publica.
 
+**Aliados con logos:** «Han creado con nosotros» es un muro de logos (5 columnas, en gris y a color al pasar el mouse).
+Hoy solo el logo de Airbus Foundation está en maloka.org; los demás muestran el nombre del aliado hasta que el equipo
+suba sus logos (PNG o SVG con fondo transparente, unos 480 × 240 px): en Elementor, reemplaza el encabezado de cada
+recuadro por un widget **Imagen** con el mismo filtro (Saturación 0, y 100 al pasar el mouse).
+
 **Por validar:** los 3 pasos de «Cómo trabajamos», las listas «Lo que podemos hacer contigo» y «Para» de cada línea
 (se dedujeron de los textos de maloka.org) y si conviene un formulario en lugar del correo para «Hablemos».
 
