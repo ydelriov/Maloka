@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "600f4146",
+   "id": "fe3ce017",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -17,57 +17,81 @@
      "sizes": []
     },
     "flex_direction": "column",
+    "flex_justify_content": "flex-end",
     "flex_gap": {
-     "column": "12",
-     "row": "12",
+     "column": "16",
+     "row": "16",
      "isLinked": true,
      "unit": "px",
-     "size": 12
+     "size": 16
     },
-    "flex_gap_mobile": {
-     "column": "28",
-     "row": "28",
-     "isLinked": true,
+    "min_height": {
      "unit": "px",
-     "size": 28
+     "size": 680,
+     "sizes": []
+    },
+    "min_height_tablet": {
+     "unit": "px",
+     "size": 560,
+     "sizes": []
+    },
+    "min_height_mobile": {
+     "unit": "px",
+     "size": 520,
+     "sizes": []
     },
     "padding": {
      "unit": "px",
-     "top": "32",
+     "top": "120",
      "right": "80",
-     "bottom": "0",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "28",
+     "top": "96",
      "right": "40",
-     "bottom": "0",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "24",
+     "top": "80",
      "right": "16",
-     "bottom": "0",
+     "bottom": "32",
      "left": "16",
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#F4F1EC"
+    "background_image": {
+     "url": "https://maloka.org/wp-content/uploads/2025/12/sala-cambio-climatico-maloka.jpg",
+     "id": 0,
+     "alt": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "rgba(35,27,43,0.25)",
+    "background_overlay_color_b": "rgba(35,27,43,0.92)",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180,
+     "sizes": []
+    },
+    "flex_align_items": "flex-start"
    },
    "elements": [
     {
-     "id": "dca1e831",
+     "id": "a66e6ef9",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Inicio / Descubre / Experiencias / Cambio climático",
       "header_size": "div",
-      "title_color": "#4F4955",
+      "title_color": "rgba(255,255,255,0.85)",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -85,7 +109,7 @@
      "elements": []
     },
     {
-     "id": "7e33b97e",
+     "id": "62842c2e",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -121,39 +145,39 @@
      "elements": []
     },
     {
-     "id": "dc5a1872",
+     "id": "a6e6ec7b",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Cambio climático",
       "header_size": "h1",
-      "title_color": "#231B2B",
+      "title_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
-       "size": 40,
+       "size": 96,
        "sizes": []
       },
       "typography_font_size_tablet": {
        "unit": "px",
-       "size": 34,
+       "size": 64,
        "sizes": []
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 44,
        "sizes": []
       },
       "typography_font_weight": "700",
       "typography_line_height": {
        "unit": "em",
-       "size": 1.1,
+       "size": 0.98,
        "sizes": []
       },
       "typography_letter_spacing": {
        "unit": "em",
-       "size": -0.015,
+       "size": -0.03,
        "sizes": []
       },
       "typography_font_family": "Montserrat"
@@ -161,17 +185,17 @@
      "elements": []
     },
     {
-     "id": "919bda88",
+     "id": "01f22905",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
       "editor": "<p>Exposición itinerante que nos invita a comprender las causas del cambio climático, sus consecuencias en el planeta y algunas acciones que podemos emprender para mitigarlo.</p>",
-      "text_color": "#4F4955",
+      "text_color": "rgba(255,255,255,0.9)",
       "_element_width": "initial",
       "_element_custom_width": {
        "unit": "px",
-       "size": 680,
+       "size": 640,
        "sizes": []
       },
       "_element_custom_width_mobile": {
@@ -181,6 +205,11 @@
       },
       "typography_typography": "custom",
       "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
        "unit": "px",
        "size": 16,
        "sizes": []
@@ -196,42 +225,124 @@
      "elements": []
     },
     {
-     "id": "6302893a",
-     "elType": "widget",
-     "widgetType": "image",
-     "isInner": false,
+     "id": "5d5c2822",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "image": {
-       "url": "https://maloka.org/wp-content/uploads/2025/12/sala-cambio-climatico-maloka.jpg",
-       "id": 0,
-       "alt": "Cambio climático en Maloka"
-      },
-      "image_size": "full",
-      "caption_source": "none",
-      "link_to": "none",
-      "width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "height": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "32",
+       "row": "16",
+       "isLinked": false,
        "unit": "px",
-       "size": 440,
-       "sizes": []
+       "size": 32
       },
-      "height_mobile": {
-       "unit": "px",
-       "size": 220,
-       "sizes": []
-      },
-      "object-fit": "cover"
+      "flex_align_items": "center",
+      "flex_align_items_mobile": "flex-start"
      },
-     "elements": []
+     "elements": [
+      {
+       "id": "73b83417",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Compra tus entradas ↗",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "https://www.tuboleta.com/es/venue/maloka",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#F4A39A",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "fd17eb11",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Horarios y tarifas →",
+        "header_size": "div",
+        "title_color": "#FFFFFF",
+        "link": {
+         "url": "/visitanos/#horarios",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_border": "solid",
+        "_border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     }
    ]
   },
   {
-   "id": "c6643604",
+   "id": "a5478c9b",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -244,11 +355,441 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "48",
-     "row": "48",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 48
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "26",
+     "right": "80",
+     "bottom": "26",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "24",
+     "right": "40",
+     "bottom": "24",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "18",
+     "right": "16",
+     "bottom": "18",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4A39A"
+   },
+   "elements": [
+    {
+     "id": "4c5f7a62",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "72407bf7",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "b90f6473",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Exposición itinerante",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "2dc1af2b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tipo de experiencia",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "a377fe6a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "179d887a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Incluida",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "23aaf336",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "en el recorrido exploratorio",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "1a4547ff",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "da935942",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "11:00 a. m. – 5:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "8fefa607",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Lunes a viernes",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "346e1266",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "e529511c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "9:30 a. m. – 6:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "0b956119",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sábados, domingos y festivos",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "659717ce",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -286,35 +827,327 @@
    },
    "elements": [
     {
-     "id": "13a5e612",
+     "id": "2b6b178e",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "row",
+      "flex_direction": "column",
       "content_width": "full",
-      "flex_wrap": "nowrap",
-      "flex_direction_tablet": "column",
-      "flex_direction_mobile": "column",
       "flex_gap": {
-       "column": "64",
-       "row": "64",
+       "column": "16",
+       "row": "16",
        "isLinked": true,
        "unit": "px",
-       "size": 64
+       "size": 16
       },
-      "flex_gap_tablet": {
-       "column": "40",
-       "row": "40",
-       "isLinked": true,
-       "unit": "px",
-       "size": 40
+      "width": {
+       "unit": "%",
+       "size": 70,
+       "sizes": []
       },
-      "flex_align_items": "flex-start"
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
      },
      "elements": [
       {
-       "id": "d3fe9158",
+       "id": "e7be2d94",
+       "elType": "widget",
+       "widgetType": "divider",
+       "isInner": false,
+       "settings": {
+        "style": "solid",
+        "weight": {
+         "unit": "px",
+         "size": 8,
+         "sizes": []
+        },
+        "color": "#F4A39A",
+        "width": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "gap": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "f1f102b2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "¿Por qué en Colombia a veces llueve sin parar y otras veces enfrentamos sequías extremas?",
+        "header_size": "p",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "ff4d7403",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>¿Qué relación existe entre el deshielo de los nevados y el reciclaje que hacemos en casa o en el colegio?</p><p>En la Sala Cambio Climático de Maloka, encontrarás respuestas a estas preguntas mientras exploras cómo la ciencia explica los cambios en el clima y cómo podemos actuar para cuidar nuestro planeta.</p>",
+        "text_color": "#4F4955",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1a8c4d87",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B"
+   },
+   "elements": [
+    {
+     "id": "7c1bcbbb",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "cdabdfd2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Qué vas a vivir",
+        "header_size": "div",
+        "title_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "5d02b3ff",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "5 momentos de la experiencia",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "65923fb2",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "grid_gaps_mobile": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "179b030e",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -322,53 +1155,79 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 62,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         },
-        "flex_align_items": "flex-start"
+        "border_color": "#F4A39A"
        },
        "elements": [
         {
-         "id": "f1e75f0c",
+         "id": "d7645581",
          "elType": "widget",
-         "widgetType": "text-editor",
+         "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "editor": "<p>¿Por qué en Colombia a veces llueve sin parar y otras veces enfrentamos sequías extremas?</p><p>¿Qué relación existe entre el deshielo de los nevados y el reciclaje que hacemos en casa o en el colegio?</p><p>En la Sala Cambio Climático de Maloka, encontrarás respuestas a estas preguntas mientras exploras cómo la ciencia explica los cambios en el clima y cómo podemos actuar para cuidar nuestro planeta.</p>",
-          "text_color": "#231B2B",
+          "title": "01",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 18,
+           "size": 22,
            "sizes": []
           },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
+          "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -376,699 +1235,92 @@
          "elements": []
         },
         {
-         "id": "c2405ae6",
-         "elType": "container",
-         "isInner": true,
+         "id": "39006e87",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "Una experiencia interactiva sobre el clima y la sostenibilidad",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "de396d0d",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "ebdc48ee",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Una experiencia interactiva sobre el clima y la sostenibilidad",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "191413d8",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Esta exposición te invita a conocer el fenómeno del cambio climático desde tres ejes principales:</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "eb1997b7",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>un recorrido educativo, científico y emocional que conecta lo global con lo local.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "c36298c9",
-         "elType": "container",
-         "isInner": true,
+         "id": "ad39a638",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>Esta exposición te invita a conocer el fenómeno del cambio climático desde tres ejes principales:</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "e9fd3f16",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "d64de211",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Eje 1: ¿Qué es el cambio climático?",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "0373979e",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Aquí podrás comprender la diferencia entre variabilidad climática y cambio climático, explorando cómo las transformaciones del clima afectan al planeta y a Colombia.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "e4e6e304",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Descubre los factores naturales y humanos que influyen en el equilibrio de los ecosistemas y la temperatura global.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "11fbe00b",
-         "elType": "container",
-         "isInner": true,
+         "id": "d89bf4e4",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>un recorrido educativo, científico y emocional que conecta lo global con lo local.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "787928cc",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "9d8635ab",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Eje 2: Causas y consecuencias",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "0e2565b8",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Entiende los efectos del fenómeno del Niño y de la Niña, el efecto invernadero, y cómo la contaminación y el consumo desmedido alteran los ecosistemas locales.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "315607e6",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>A través de actividades interactivas, verás cómo tus hábitos de consumo tienen un impacto directo en el clima.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "9f42162a",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "dadb5303",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "b9619db2",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Eje 3: Mitigación y adaptación",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "febbdc70",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Conoce las acciones que podemos tomar para reducir los efectos del cambio climático: reciclar, ahorrar energía, usar medios de transporte sostenibles y cuidar el agua.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "4eec2954",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Descubre cómo pequeñas decisiones cotidianas pueden contribuir a un cambio positivo a nivel global.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "8edcd3d0",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "9d4fe07e",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "6db57e10",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Aprender, reflexionar y actuar",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "893fdb1f",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Durante todo el recorrido, los mediadores de Maloka te acompañarán para conversar sobre los conceptos científicos, las soluciones sostenibles y los retos que enfrentamos como sociedad frente a esta crisis ambiental.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "65cc3889",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>La Sala Cambio Climático es un espacio para aprender, experimentar y comprometerse con la protección del planeta.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         }
        ]
       },
       {
-       "id": "4a8872f9",
+       "id": "fee21857",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1076,220 +1328,686 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 34,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
        },
        "elements": [
         {
-         "id": "2ab5cfbb",
-         "elType": "container",
-         "isInner": true,
+         "id": "c8361022",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "02",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
            "unit": "px",
-           "size": 12
+           "size": 56,
+           "sizes": []
           },
-          "padding": {
+          "_padding": {
            "unit": "px",
-           "top": "28",
-           "right": "28",
-           "bottom": "28",
-           "left": "28",
-           "isLinked": true
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
           },
-          "padding_mobile": {
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "top": "22",
-           "right": "22",
-           "bottom": "22",
-           "left": "22",
-           "isLinked": true
+           "size": 22,
+           "sizes": []
           },
-          "background_background": "classic",
-          "background_color": "#F4A39A",
-          "flex_align_items": "flex-start",
-          "sticky": "top",
-          "sticky_on": [
-           "desktop"
-          ],
-          "sticky_offset": 104
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "82af131f",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Inclúyela en tu visita",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+         "elements": []
+        },
+        {
+         "id": "6581c940",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Eje 1: ¿Qué es el cambio climático?",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
           },
-          {
-           "id": "8cfe3a07",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Está en el recorrido exploratorio. Lunes a viernes: 11:00 a. m. – 5:00 p. m.. Fines de semana y festivos: 9:30 a. m. – 6:00 p. m.</p>",
-            "text_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
           },
-          {
-           "id": "256b979d",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Compra tus entradas ↗",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "https://www.tuboleta.com/es/venue/maloka",
-             "is_external": "on",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "4",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "3",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
           },
-          {
-           "id": "6e4a0739",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Horarios y tarifas →",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "/visitanos/#horarios",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b7de940f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Aquí podrás comprender la diferencia entre variabilidad climática y cambio climático, explorando cómo las transformaciones del clima afectan al planeta y a Colombia.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "47318acd",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Descubre los factores naturales y humanos que influyen en el equilibrio de los ecosistemas y la temperatura global.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "666231bc",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
+       },
+       "elements": [
+        {
+         "id": "9c47ae84",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "03",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "f6561ea5",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Eje 2: Causas y consecuencias",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "edf80d32",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Entiende los efectos del fenómeno del Niño y de la Niña, el efecto invernadero, y cómo la contaminación y el consumo desmedido alteran los ecosistemas locales.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "46373dff",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>A través de actividades interactivas, verás cómo tus hábitos de consumo tienen un impacto directo en el clima.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "62373212",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
+       },
+       "elements": [
+        {
+         "id": "e3e7a0b4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "04",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "3abf1f2c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Eje 3: Mitigación y adaptación",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b9c43f63",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Conoce las acciones que podemos tomar para reducir los efectos del cambio climático: reciclar, ahorrar energía, usar medios de transporte sostenibles y cuidar el agua.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "c0e01cd0",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Descubre cómo pequeñas decisiones cotidianas pueden contribuir a un cambio positivo a nivel global.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "2dc62a4a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
+       },
+       "elements": [
+        {
+         "id": "7679189a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "05",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "39b0c6df",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Aprender, reflexionar y actuar",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "26dadc1b",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Durante todo el recorrido, los mediadores de Maloka te acompañarán para conversar sobre los conceptos científicos, las soluciones sostenibles y los retos que enfrentamos como sociedad frente a esta crisis ambiental.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "32d75e66",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>La Sala Cambio Climático es un espacio para aprender, experimentar y comprometerse con la protección del planeta.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
         }
        ]
       }
@@ -1298,7 +2016,158 @@
    ]
   },
   {
-   "id": "ab106f07",
+   "id": "98caf634",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4A39A"
+   },
+   "elements": [
+    {
+     "id": "14f5c550",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Cambio climático está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "2d655467",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "65c9370b",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1353,7 +2222,7 @@
    },
    "elements": [
     {
-     "id": "ce16f07f",
+     "id": "611469ab",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1375,7 +2244,7 @@
      },
      "elements": [
       {
-       "id": "112f034d",
+       "id": "879950a4",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1402,7 +2271,7 @@
        },
        "elements": [
         {
-         "id": "1910e197",
+         "id": "92ebb08e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1432,7 +2301,7 @@
          "elements": []
         },
         {
-         "id": "520a7404",
+         "id": "7ad99ac1",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1474,7 +2343,7 @@
        ]
       },
       {
-       "id": "c6ff3e80",
+       "id": "95050ca6",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1526,7 +2395,7 @@
      ]
     },
     {
-     "id": "880054f0",
+     "id": "888861d2",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1581,7 +2450,7 @@
      },
      "elements": [
       {
-       "id": "c063d1f1",
+       "id": "385b47b0",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1649,7 +2518,7 @@
        },
        "elements": [
         {
-         "id": "5001da85",
+         "id": "3e6d6134",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1685,7 +2554,7 @@
          "elements": []
         },
         {
-         "id": "bdfd1289",
+         "id": "eb33d06b",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1717,7 +2586,7 @@
        ]
       },
       {
-       "id": "c1210e54",
+       "id": "daa29c8d",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1785,7 +2654,7 @@
        },
        "elements": [
         {
-         "id": "ff669f0d",
+         "id": "cc9eaa21",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1821,7 +2690,7 @@
          "elements": []
         },
         {
-         "id": "5c4d98ae",
+         "id": "632b5f64",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1853,7 +2722,7 @@
        ]
       },
       {
-       "id": "248dbce2",
+       "id": "b7990025",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1921,7 +2790,7 @@
        },
        "elements": [
         {
-         "id": "47b23d5d",
+         "id": "6b558f65",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1957,7 +2826,7 @@
          "elements": []
         },
         {
-         "id": "e6f8d6a8",
+         "id": "4331b516",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,

@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "4ce72602",
+   "id": "f46e9385",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -17,57 +17,81 @@
      "sizes": []
     },
     "flex_direction": "column",
+    "flex_justify_content": "flex-end",
     "flex_gap": {
-     "column": "12",
-     "row": "12",
+     "column": "16",
+     "row": "16",
      "isLinked": true,
      "unit": "px",
-     "size": 12
+     "size": 16
     },
-    "flex_gap_mobile": {
-     "column": "28",
-     "row": "28",
-     "isLinked": true,
+    "min_height": {
      "unit": "px",
-     "size": 28
+     "size": 680,
+     "sizes": []
+    },
+    "min_height_tablet": {
+     "unit": "px",
+     "size": 560,
+     "sizes": []
+    },
+    "min_height_mobile": {
+     "unit": "px",
+     "size": 520,
+     "sizes": []
     },
     "padding": {
      "unit": "px",
-     "top": "32",
+     "top": "120",
      "right": "80",
-     "bottom": "0",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "28",
+     "top": "96",
      "right": "40",
-     "bottom": "0",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "24",
+     "top": "80",
      "right": "16",
-     "bottom": "0",
+     "bottom": "32",
      "left": "16",
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#F4F1EC"
+    "background_image": {
+     "url": "https://maloka.org/wp-content/uploads/2025/05/sala-guacala-ciencia-asco-maloka.jpg",
+     "id": 0,
+     "alt": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "rgba(35,27,43,0.25)",
+    "background_overlay_color_b": "rgba(35,27,43,0.92)",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180,
+     "sizes": []
+    },
+    "flex_align_items": "flex-start"
    },
    "elements": [
     {
-     "id": "6cdbab53",
+     "id": "9273e32f",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Inicio / Descubre / Experiencias / Guácala: la ciencia del asco",
       "header_size": "div",
-      "title_color": "#4F4955",
+      "title_color": "rgba(255,255,255,0.85)",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -85,7 +109,7 @@
      "elements": []
     },
     {
-     "id": "970df351",
+     "id": "147d0bf5",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -121,39 +145,39 @@
      "elements": []
     },
     {
-     "id": "f9b2870f",
+     "id": "8828bf93",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Guácala: la ciencia del asco",
       "header_size": "h1",
-      "title_color": "#231B2B",
+      "title_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
-       "size": 40,
+       "size": 96,
        "sizes": []
       },
       "typography_font_size_tablet": {
        "unit": "px",
-       "size": 34,
+       "size": 64,
        "sizes": []
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 44,
        "sizes": []
       },
       "typography_font_weight": "700",
       "typography_line_height": {
        "unit": "em",
-       "size": 1.1,
+       "size": 0.98,
        "sizes": []
       },
       "typography_letter_spacing": {
        "unit": "em",
-       "size": -0.015,
+       "size": -0.03,
        "sizes": []
       },
       "typography_font_family": "Montserrat"
@@ -161,17 +185,17 @@
      "elements": []
     },
     {
-     "id": "e771cab6",
+     "id": "86cb3f38",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
       "editor": "<p>Una exposición itinerante que profundiza en el asco como una emoción esencial para la supervivencia de nuestra especie. ¡Lo que nos repugna también nos protege!</p>",
-      "text_color": "#4F4955",
+      "text_color": "rgba(255,255,255,0.9)",
       "_element_width": "initial",
       "_element_custom_width": {
        "unit": "px",
-       "size": 680,
+       "size": 640,
        "sizes": []
       },
       "_element_custom_width_mobile": {
@@ -181,6 +205,11 @@
       },
       "typography_typography": "custom",
       "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
        "unit": "px",
        "size": 16,
        "sizes": []
@@ -196,42 +225,124 @@
      "elements": []
     },
     {
-     "id": "079ca0de",
-     "elType": "widget",
-     "widgetType": "image",
-     "isInner": false,
+     "id": "3b19d670",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "image": {
-       "url": "https://maloka.org/wp-content/uploads/2025/05/sala-guacala-ciencia-asco-maloka.jpg",
-       "id": 0,
-       "alt": "Guácala: la ciencia del asco en Maloka"
-      },
-      "image_size": "full",
-      "caption_source": "none",
-      "link_to": "none",
-      "width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "height": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "32",
+       "row": "16",
+       "isLinked": false,
        "unit": "px",
-       "size": 440,
-       "sizes": []
+       "size": 32
       },
-      "height_mobile": {
-       "unit": "px",
-       "size": 220,
-       "sizes": []
-      },
-      "object-fit": "cover"
+      "flex_align_items": "center",
+      "flex_align_items_mobile": "flex-start"
      },
-     "elements": []
+     "elements": [
+      {
+       "id": "70f69928",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Compra tus entradas ↗",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "https://www.tuboleta.com/es/venue/maloka",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#F4A39A",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "3399b271",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Horarios y tarifas →",
+        "header_size": "div",
+        "title_color": "#FFFFFF",
+        "link": {
+         "url": "/visitanos/#horarios",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_border": "solid",
+        "_border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     }
    ]
   },
   {
-   "id": "2711b1a4",
+   "id": "31a3c1cd",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -244,11 +355,441 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "48",
-     "row": "48",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 48
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "26",
+     "right": "80",
+     "bottom": "26",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "24",
+     "right": "40",
+     "bottom": "24",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "18",
+     "right": "16",
+     "bottom": "18",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4A39A"
+   },
+   "elements": [
+    {
+     "id": "fcd0d9c5",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "e214b7bd",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "e92b913a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Exposición itinerante",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "a84a71cc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tipo de experiencia",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "64461fab",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "578f2d5b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Incluida",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "12de5123",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "en el recorrido exploratorio",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "02103d95",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "889856b8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "11:00 a. m. – 5:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "e84dda21",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Lunes a viernes",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "02a3ad47",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "5a32a3cd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "9:30 a. m. – 6:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "84911213",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sábados, domingos y festivos",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d39d6ad",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -286,35 +827,327 @@
    },
    "elements": [
     {
-     "id": "8465531d",
+     "id": "eb46bda3",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "row",
+      "flex_direction": "column",
       "content_width": "full",
-      "flex_wrap": "nowrap",
-      "flex_direction_tablet": "column",
-      "flex_direction_mobile": "column",
       "flex_gap": {
-       "column": "64",
-       "row": "64",
+       "column": "16",
+       "row": "16",
        "isLinked": true,
        "unit": "px",
-       "size": 64
+       "size": 16
       },
-      "flex_gap_tablet": {
-       "column": "40",
-       "row": "40",
-       "isLinked": true,
-       "unit": "px",
-       "size": 40
+      "width": {
+       "unit": "%",
+       "size": 70,
+       "sizes": []
       },
-      "flex_align_items": "flex-start"
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
      },
      "elements": [
       {
-       "id": "7a925e4b",
+       "id": "0c8a853d",
+       "elType": "widget",
+       "widgetType": "divider",
+       "isInner": false,
+       "settings": {
+        "style": "solid",
+        "weight": {
+         "unit": "px",
+         "size": 8,
+         "sizes": []
+        },
+        "color": "#F4A39A",
+        "width": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "gap": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "67cc4449",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Descubre la emoción del asco desde la ciencia, la cultura y la experiencia.",
+        "header_size": "p",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "eb2cf77b",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>En Maloka, te invitamos a explorar “¡Guácala! La ciencia del asco”, una exposición interactiva que te hará sentir, sorprenderte y entender por qué esta emoción es tan importante como la alegría o el miedo.</p><p>El asco es una emoción natural que nos protege de enfermedades y sustancias dañinas. Aunque suele causar repulsión, cumple un papel esencial en nuestra evolución y supervivencia. A través de esta sala descubrirás cómo funciona tu cuerpo y tu mente cuando dices… ¡Guácala!</p>",
+        "text_color": "#4F4955",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c36417b8",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B"
+   },
+   "elements": [
+    {
+     "id": "154011d8",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "983027c3",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Qué vas a vivir",
+        "header_size": "div",
+        "title_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "4b6e8f66",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "4 momentos de la experiencia",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "66dc5332",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "grid_gaps_mobile": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "fb5f27fe",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -322,53 +1155,79 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 62,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         },
-        "flex_align_items": "flex-start"
+        "border_color": "#F4A39A"
        },
        "elements": [
         {
-         "id": "3204ee00",
+         "id": "b591cb7d",
          "elType": "widget",
-         "widgetType": "text-editor",
+         "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "editor": "<p>Descubre la emoción del asco desde la ciencia, la cultura y la experiencia.</p><p>En Maloka, te invitamos a explorar “¡Guácala! La ciencia del asco”, una exposición interactiva que te hará sentir, sorprenderte y entender por qué esta emoción es tan importante como la alegría o el miedo.</p><p>El asco es una emoción natural que nos protege de enfermedades y sustancias dañinas. Aunque suele causar repulsión, cumple un papel esencial en nuestra evolución y supervivencia. A través de esta sala descubrirás cómo funciona tu cuerpo y tu mente cuando dices… ¡Guácala!</p>",
-          "text_color": "#231B2B",
+          "title": "01",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 18,
+           "size": 22,
            "sizes": []
           },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
+          "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -376,561 +1235,92 @@
          "elements": []
         },
         {
-         "id": "a695483c",
-         "elType": "container",
-         "isInner": true,
+         "id": "cfbe4b65",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "La ciencia detrás del asco",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "30bf31d3",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "0ea2f4dd",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "La ciencia detrás del asco",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "f1323edc",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>En esta zona conocerás cómo el asco ha sido clave para la supervivencia humana, ayudándonos a evitar alimentos en descomposición, animales peligrosos o ambientes insalubres.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "e7ebad5c",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Mediante realidad aumentada, podrás explorar un cuerpo humano y descubrir los procesos biológicos que se activan ante esta emoción.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "fd1f8617",
-         "elType": "container",
-         "isInner": true,
+         "id": "8dcd595c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>En esta zona conocerás cómo el asco ha sido clave para la supervivencia humana, ayudándonos a evitar alimentos en descomposición, animales peligrosos o ambientes insalubres.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "3a65b2d9",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "9c976918",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "El asco y los sentidos",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "cb5843cf",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Prepárate para vivir una experiencia inmersiva que pondrá a prueba tu olfato, vista, oído y tacto.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "6223b06a",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Olores fuertes, texturas extrañas y sonidos inquietantes te harán entender cómo los sentidos participan en la reacción de asco.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "fff67dcd",
-         "elType": "container",
-         "isInner": true,
+         "id": "2696dac4",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>Mediante realidad aumentada, podrás explorar un cuerpo humano y descubrir los procesos biológicos que se activan ante esta emoción.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "4deb7f0c",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "b3cf4b14",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "El asco en la cultura",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "bca3762c",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>No todos sentimos asco por lo mismo. En esta sección descubrirás cómo esta emoción varía entre culturas y cómo lo que para algunos es desagradable, para otros puede ser normal.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "126ef5e2",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Conoce a los héroes del trabajo sucio, personas que realizan tareas esenciales que muchos evitarían.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "647ded7e",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "17ad586b",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "296e6127",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Gabinete de curiosidades",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "474a2e8d",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>En el corazón de la sala encontrarás el Gabinete de curiosidades, un espacio para desafiar tus límites y observar de cerca objetos que, a primera vista, podrían parecer… asquerosos.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "ed4b35bb",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>¿Te atreves a mirar dentro de los frascos?</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         }
        ]
       },
       {
-       "id": "c295761b",
+       "id": "f1b5f60a",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -938,220 +1328,513 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 34,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
        },
        "elements": [
         {
-         "id": "e333efe7",
-         "elType": "container",
-         "isInner": true,
+         "id": "58d2bcc6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "02",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
            "unit": "px",
-           "size": 12
+           "size": 56,
+           "sizes": []
           },
-          "padding": {
+          "_padding": {
            "unit": "px",
-           "top": "28",
-           "right": "28",
-           "bottom": "28",
-           "left": "28",
-           "isLinked": true
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
           },
-          "padding_mobile": {
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "top": "22",
-           "right": "22",
-           "bottom": "22",
-           "left": "22",
-           "isLinked": true
+           "size": 22,
+           "sizes": []
           },
-          "background_background": "classic",
-          "background_color": "#F4A39A",
-          "flex_align_items": "flex-start",
-          "sticky": "top",
-          "sticky_on": [
-           "desktop"
-          ],
-          "sticky_offset": 104
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "8817cea5",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Inclúyela en tu visita",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+         "elements": []
+        },
+        {
+         "id": "d31aed7d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "El asco y los sentidos",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
           },
-          {
-           "id": "b6804aa8",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Está en el recorrido exploratorio. Lunes a viernes: 11:00 a. m. – 5:00 p. m.. Fines de semana y festivos: 9:30 a. m. – 6:00 p. m.</p>",
-            "text_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
           },
-          {
-           "id": "41f137c8",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Compra tus entradas ↗",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "https://www.tuboleta.com/es/venue/maloka",
-             "is_external": "on",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "4",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "3",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
           },
-          {
-           "id": "511f0772",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Horarios y tarifas →",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "/visitanos/#horarios",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "5223b8af",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Prepárate para vivir una experiencia inmersiva que pondrá a prueba tu olfato, vista, oído y tacto.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "37b513a7",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Olores fuertes, texturas extrañas y sonidos inquietantes te harán entender cómo los sentidos participan en la reacción de asco.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "d36eabfa",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
+       },
+       "elements": [
+        {
+         "id": "a1fd2df0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "03",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "63f1563d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "El asco en la cultura",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "249a29e3",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>No todos sentimos asco por lo mismo. En esta sección descubrirás cómo esta emoción varía entre culturas y cómo lo que para algunos es desagradable, para otros puede ser normal.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "42da5b8b",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Conoce a los héroes del trabajo sucio, personas que realizan tareas esenciales que muchos evitarían.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "7cdb906a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#F4A39A"
+       },
+       "elements": [
+        {
+         "id": "2eed4b20",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "04",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#F4A39A",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "5f2bf491",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Gabinete de curiosidades",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "ab5b787a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>En el corazón de la sala encontrarás el Gabinete de curiosidades, un espacio para desafiar tus límites y observar de cerca objetos que, a primera vista, podrían parecer… asquerosos.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "63f6e022",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>¿Te atreves a mirar dentro de los frascos?</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
         }
        ]
       }
@@ -1160,7 +1843,158 @@
    ]
   },
   {
-   "id": "367973bf",
+   "id": "da9de3e6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4A39A"
+   },
+   "elements": [
+    {
+     "id": "23135f62",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Guácala: la ciencia del asco está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "2ab9fd63",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "0f1a7b2f",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1215,7 +2049,7 @@
    },
    "elements": [
     {
-     "id": "3c788291",
+     "id": "478a1741",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1237,7 +2071,7 @@
      },
      "elements": [
       {
-       "id": "cb5d57de",
+       "id": "d0989109",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1264,7 +2098,7 @@
        },
        "elements": [
         {
-         "id": "d3f61d88",
+         "id": "e1b9454c",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1294,7 +2128,7 @@
          "elements": []
         },
         {
-         "id": "32a1ce2a",
+         "id": "7c7b6b4c",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1336,7 +2170,7 @@
        ]
       },
       {
-       "id": "b74eb7cc",
+       "id": "2cac99ac",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1388,7 +2222,7 @@
      ]
     },
     {
-     "id": "cf2381f0",
+     "id": "f341c5bf",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1443,7 +2277,7 @@
      },
      "elements": [
       {
-       "id": "6a1d446a",
+       "id": "cdba9dbb",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1511,7 +2345,7 @@
        },
        "elements": [
         {
-         "id": "9e4a0589",
+         "id": "b744e5d9",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1547,7 +2381,7 @@
          "elements": []
         },
         {
-         "id": "6be11efe",
+         "id": "5910404a",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1579,7 +2413,7 @@
        ]
       },
       {
-       "id": "5ad85aa1",
+       "id": "928b19bc",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1647,7 +2481,7 @@
        },
        "elements": [
         {
-         "id": "14553e40",
+         "id": "8ee71abd",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1683,7 +2517,7 @@
          "elements": []
         },
         {
-         "id": "6b1507f0",
+         "id": "258932b4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1715,7 +2549,7 @@
        ]
       },
       {
-       "id": "25d39f30",
+       "id": "2184574f",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1783,7 +2617,7 @@
        },
        "elements": [
         {
-         "id": "c916e278",
+         "id": "59391c5f",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1819,7 +2653,7 @@
          "elements": []
         },
         {
-         "id": "e15429b8",
+         "id": "22f0e755",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,

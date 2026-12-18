@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "1f236f70",
+   "id": "04c3e926",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -17,57 +17,81 @@
      "sizes": []
     },
     "flex_direction": "column",
+    "flex_justify_content": "flex-end",
     "flex_gap": {
-     "column": "12",
-     "row": "12",
+     "column": "16",
+     "row": "16",
      "isLinked": true,
      "unit": "px",
-     "size": 12
+     "size": 16
     },
-    "flex_gap_mobile": {
-     "column": "28",
-     "row": "28",
-     "isLinked": true,
+    "min_height": {
      "unit": "px",
-     "size": 28
+     "size": 680,
+     "sizes": []
+    },
+    "min_height_tablet": {
+     "unit": "px",
+     "size": 560,
+     "sizes": []
+    },
+    "min_height_mobile": {
+     "unit": "px",
+     "size": 520,
+     "sizes": []
     },
     "padding": {
      "unit": "px",
-     "top": "32",
+     "top": "120",
      "right": "80",
-     "bottom": "0",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "28",
+     "top": "96",
      "right": "40",
-     "bottom": "0",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "24",
+     "top": "80",
      "right": "16",
-     "bottom": "0",
+     "bottom": "32",
      "left": "16",
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#F4F1EC"
+    "background_image": {
+     "url": "https://maloka.org/wp-content/uploads/2025/05/sala-percepcion-maloka.jpg",
+     "id": 0,
+     "alt": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "rgba(35,27,43,0.25)",
+    "background_overlay_color_b": "rgba(35,27,43,0.92)",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180,
+     "sizes": []
+    },
+    "flex_align_items": "flex-start"
    },
    "elements": [
     {
-     "id": "07f38a9e",
+     "id": "daf35460",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Inicio / Descubre / Experiencias / Percepción: no todo es lo que parece",
       "header_size": "div",
-      "title_color": "#4F4955",
+      "title_color": "rgba(255,255,255,0.85)",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -85,7 +109,7 @@
      "elements": []
     },
     {
-     "id": "ecbf9407",
+     "id": "16c3221d",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -121,39 +145,39 @@
      "elements": []
     },
     {
-     "id": "18c6bc79",
+     "id": "6b6ddb84",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Percepción: no todo es lo que parece",
       "header_size": "h1",
-      "title_color": "#231B2B",
+      "title_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
-       "size": 40,
+       "size": 96,
        "sizes": []
       },
       "typography_font_size_tablet": {
        "unit": "px",
-       "size": 34,
+       "size": 64,
        "sizes": []
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 44,
        "sizes": []
       },
       "typography_font_weight": "700",
       "typography_line_height": {
        "unit": "em",
-       "size": 1.1,
+       "size": 0.98,
        "sizes": []
       },
       "typography_letter_spacing": {
        "unit": "em",
-       "size": -0.015,
+       "size": -0.03,
        "sizes": []
       },
       "typography_font_family": "Montserrat"
@@ -161,17 +185,17 @@
      "elements": []
     },
     {
-     "id": "19b8a3ff",
+     "id": "0869fcbe",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
       "editor": "<p>Un espacio donde tu cerebro será puesto a prueba a través de ilusiones ópticas y fenómenos perceptivos que desafían tus sentidos.</p>",
-      "text_color": "#4F4955",
+      "text_color": "rgba(255,255,255,0.9)",
       "_element_width": "initial",
       "_element_custom_width": {
        "unit": "px",
-       "size": 680,
+       "size": 640,
        "sizes": []
       },
       "_element_custom_width_mobile": {
@@ -181,6 +205,11 @@
       },
       "typography_typography": "custom",
       "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
        "unit": "px",
        "size": 16,
        "sizes": []
@@ -196,42 +225,124 @@
      "elements": []
     },
     {
-     "id": "3d8867eb",
-     "elType": "widget",
-     "widgetType": "image",
-     "isInner": false,
+     "id": "ae88504c",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "image": {
-       "url": "https://maloka.org/wp-content/uploads/2025/05/sala-percepcion-maloka.jpg",
-       "id": 0,
-       "alt": "Percepción: no todo es lo que parece en Maloka"
-      },
-      "image_size": "full",
-      "caption_source": "none",
-      "link_to": "none",
-      "width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "height": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "32",
+       "row": "16",
+       "isLinked": false,
        "unit": "px",
-       "size": 440,
-       "sizes": []
+       "size": 32
       },
-      "height_mobile": {
-       "unit": "px",
-       "size": 220,
-       "sizes": []
-      },
-      "object-fit": "cover"
+      "flex_align_items": "center",
+      "flex_align_items_mobile": "flex-start"
      },
-     "elements": []
+     "elements": [
+      {
+       "id": "d70403a6",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Compra tus entradas ↗",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "https://www.tuboleta.com/es/venue/maloka",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#FFE25C",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "a8933ad6",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Horarios y tarifas →",
+        "header_size": "div",
+        "title_color": "#FFFFFF",
+        "link": {
+         "url": "/visitanos/#horarios",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_border": "solid",
+        "_border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     }
    ]
   },
   {
-   "id": "ee714967",
+   "id": "5902a108",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -244,11 +355,441 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "48",
-     "row": "48",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 48
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "26",
+     "right": "80",
+     "bottom": "26",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "24",
+     "right": "40",
+     "bottom": "24",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "18",
+     "right": "16",
+     "bottom": "18",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "9803fb03",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "ca2c550b",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "1d034f1c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sala interactiva",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "07ae2b5c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tipo de experiencia",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "bd378a74",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "b044c763",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Incluida",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "7689eac6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "en el recorrido exploratorio",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "549c4a71",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "6462074a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "11:00 a. m. – 5:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "6144d262",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Lunes a viernes",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "1c880845",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "690fad2e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "9:30 a. m. – 6:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "7cf210fc",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sábados, domingos y festivos",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "190c8c4e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -286,7 +827,7 @@
    },
    "elements": [
     {
-     "id": "59fcc940",
+     "id": "a2d11c5e",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -310,11 +851,11 @@
        "unit": "px",
        "size": 40
       },
-      "flex_align_items": "flex-start"
+      "flex_align_items": "center"
      },
      "elements": [
       {
-       "id": "3e31811a",
+       "id": "2a82d6ad",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -330,7 +871,7 @@
         },
         "width": {
          "unit": "%",
-         "size": 62,
+         "size": 56,
          "sizes": []
         },
         "width_tablet": {
@@ -347,13 +888,74 @@
        },
        "elements": [
         {
-         "id": "2444b22a",
+         "id": "dc192b08",
+         "elType": "widget",
+         "widgetType": "divider",
+         "isInner": false,
+         "settings": {
+          "style": "solid",
+          "weight": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "color": "#FFE25C",
+          "width": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "gap": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "f5d8758d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Nada es lo que parece.",
+          "header_size": "p",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 28,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b517a578",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
          "settings": {
-          "editor": "<p>Nada es lo que parece.</p><p>Explora la nueva sala interactiva “Percepción” en Maloka, un espacio donde tu mente será protagonista. Vive una experiencia inmersiva llena de ilusiones ópticas, experimentos sensoriales y retos visuales que pondrán a prueba tu cerebro.</p>",
-          "text_color": "#231B2B",
+          "editor": "<p>Explora la nueva sala interactiva “Percepción” en Maloka, un espacio donde tu mente será protagonista. Vive una experiencia inmersiva llena de ilusiones ópticas, experimentos sensoriales y retos visuales que pondrán a prueba tu cerebro.</p>",
+          "text_color": "#4F4955",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
@@ -368,431 +970,17 @@
           "typography_font_weight": "400",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.65,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
          },
          "elements": []
-        },
-        {
-         "id": "bd78ba5c",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "58306590",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "2c193b2d",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "¿Qué encontrarás en “Percepción”?",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "afbd6ad9",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Esta exposición itinerante, creada por el equipo de Arquitectura de Experiencias de Maloka, ha recorrido varias ciudades de Colombia y ahora llega a Bogotá con nuevas sorpresas.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "d0c37573",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Niños, jóvenes y adultos podrán descubrir cómo nuestro cerebro interpreta los estímulos sensoriales para construir lo que llamamos “realidad”.</p><p>Aquí aprenderás que lo que ves, oyes o sientes… no siempre es lo que realmente ocurre.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "e39f1de7",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "7518ac1f",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "3f4cb16e",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Ilusiones ópticas e interacción científica",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "144b5c00",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Entre las experiencias más sorprendentes está la famosa habitación de Ames, donde las proporciones se alteran y lo imposible se vuelve posible.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "b682296b",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>También podrás disfrutar de ilusiones ópticas, juegos visuales y experimentos que revelan cómo la percepción está influenciada por la biología, la psicología y las emociones.</p><p>Prepárate para cuestionar tus sentidos y descubrir que la ciencia puede engañar —y maravillar— a tu mente.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "5b71d60e",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "b561a893",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "ae358584",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Una experiencia para todos los sentidos",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "60813c28",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>“Percepción” hace parte del recorrido de salas interactivas de Maloka, un espacio que combina diversión, ciencia y aprendizaje.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "0a17c0f8",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Ideal para familias, estudiantes y amantes de la ciencia, esta exposición te invita a ver el mundo desde una perspectiva completamente nueva.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
         }
        ]
       },
       {
-       "id": "5708c9ec",
+       "id": "c13bbf86",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -808,7 +996,7 @@
         },
         "width": {
          "unit": "%",
-         "size": 34,
+         "size": 40,
          "sizes": []
         },
         "width_tablet": {
@@ -824,203 +1012,190 @@
        },
        "elements": [
         {
-         "id": "488aec93",
-         "elType": "container",
-         "isInner": true,
+         "id": "1bc45dfe",
+         "elType": "widget",
+         "widgetType": "image",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
+          "image": {
+           "url": "https://maloka.org/wp-content/uploads/2025/12/sala-percepcion-nada-es-lo-que-parece-4.jpg",
+           "id": 0,
+           "alt": "Percepción: no todo es lo que parece: foto de la sala"
           },
-          "padding": {
-           "unit": "px",
-           "top": "28",
-           "right": "28",
-           "bottom": "28",
-           "left": "28",
-           "isLinked": true
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
           },
-          "padding_mobile": {
+          "height": {
            "unit": "px",
-           "top": "22",
-           "right": "22",
-           "bottom": "22",
-           "left": "22",
-           "isLinked": true
+           "size": 520,
+           "sizes": []
           },
-          "background_background": "classic",
-          "background_color": "#FFE25C",
-          "flex_align_items": "flex-start",
-          "sticky": "top",
-          "sticky_on": [
-           "desktop"
-          ],
-          "sticky_offset": 104
+          "height_mobile": {
+           "unit": "px",
+           "size": 260,
+           "sizes": []
+          },
+          "object-fit": "cover"
          },
-         "elements": [
-          {
-           "id": "45dcd583",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Inclúyela en tu visita",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "7a0e67b4",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Está en el recorrido exploratorio. Lunes a viernes: 11:00 a. m. – 5:00 p. m.. Fines de semana y festivos: 9:30 a. m. – 6:00 p. m.</p>",
-            "text_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "ef81ba0e",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Compra tus entradas ↗",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "https://www.tuboleta.com/es/venue/maloka",
-             "is_external": "on",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "4",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "3",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "bd5cfdf8",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Horarios y tarifas →",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "/visitanos/#horarios",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         }
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "0625d13e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B"
+   },
+   "elements": [
+    {
+     "id": "ced35f0d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "3c706e4b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Qué vas a vivir",
+        "header_size": "div",
+        "title_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "da6191cb",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "3 momentos de la experiencia",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     },
     {
-     "id": "6457b3c7",
+     "id": "13011b17",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1033,7 +1208,7 @@
       },
       "grid_columns_grid_tablet": {
        "unit": "fr",
-       "size": 2,
+       "size": 1,
        "sizes": []
       },
       "grid_columns_grid_mobile": {
@@ -1058,61 +1233,698 @@
       },
       "grid_auto_flow": "row",
       "grid_gaps": {
-       "column": "12",
-       "row": "12",
+       "column": "20",
+       "row": "20",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 20
       },
       "grid_gaps_mobile": {
-       "column": "12",
-       "row": "12",
+       "column": "14",
+       "row": "14",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 14
       },
       "grid_align_items": "stretch"
      },
      "elements": [
       {
-       "id": "209ef7b4",
-       "elType": "widget",
-       "widgetType": "image",
-       "isInner": false,
+       "id": "bef1b0fe",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "image": {
-         "url": "https://maloka.org/wp-content/uploads/2025/12/sala-percepcion-nada-es-lo-que-parece-4.jpg",
-         "id": 0,
-         "alt": "Percepción: no todo es lo que parece: foto de la sala"
-        },
-        "image_size": "full",
-        "caption_source": "none",
-        "link_to": "none",
-        "width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
          "unit": "px",
-         "size": 300,
-         "sizes": []
+         "size": 14
         },
-        "height_mobile": {
+        "flex_align_items": "flex-start",
+        "padding": {
          "unit": "px",
-         "size": 200,
-         "sizes": []
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "object-fit": "cover"
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "2bc434a2",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "01",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "ee838308",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "¿Qué encontrarás en “Percepción”?",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "d8f5cb8c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Esta exposición itinerante, creada por el equipo de Arquitectura de Experiencias de Maloka, ha recorrido varias ciudades de Colombia y ahora llega a Bogotá con nuevas sorpresas.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "1dad15e8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Niños, jóvenes y adultos podrán descubrir cómo nuestro cerebro interpreta los estímulos sensoriales para construir lo que llamamos “realidad”.</p><p>Aquí aprenderás que lo que ves, oyes o sientes… no siempre es lo que realmente ocurre.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "f59f1910",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
+       },
+       "elements": [
+        {
+         "id": "1ff0e98e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "02",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "eb759979",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Ilusiones ópticas e interacción científica",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "fca011bb",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Entre las experiencias más sorprendentes está la famosa habitación de Ames, donde las proporciones se alteran y lo imposible se vuelve posible.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "c5b51f0f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>También podrás disfrutar de ilusiones ópticas, juegos visuales y experimentos que revelan cómo la percepción está influenciada por la biología, la psicología y las emociones.</p><p>Prepárate para cuestionar tus sentidos y descubrir que la ciencia puede engañar —y maravillar— a tu mente.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "403ea228",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
+       },
+       "elements": [
+        {
+         "id": "4f06b62c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "03",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "52582ce0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Una experiencia para todos los sentidos",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "f8f302d5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>“Percepción” hace parte del recorrido de salas interactivas de Maloka, un espacio que combina diversión, ciencia y aprendizaje.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "ff81576c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Ideal para familias, estudiantes y amantes de la ciencia, esta exposición te invita a ver el mundo desde una perspectiva completamente nueva.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       }
      ]
     }
    ]
   },
   {
-   "id": "c853c4b1",
+   "id": "cd6096f1",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "cc1528e4",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Percepción: no todo es lo que parece está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "21dd55c8",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "5535ed4d",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1167,7 +1979,7 @@
    },
    "elements": [
     {
-     "id": "c0cf66ff",
+     "id": "5e4c1734",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1189,7 +2001,7 @@
      },
      "elements": [
       {
-       "id": "b12d3331",
+       "id": "b07f8681",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1216,7 +2028,7 @@
        },
        "elements": [
         {
-         "id": "d04fa651",
+         "id": "4feeb2ec",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1246,7 +2058,7 @@
          "elements": []
         },
         {
-         "id": "077b7338",
+         "id": "bf6f1a46",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1288,7 +2100,7 @@
        ]
       },
       {
-       "id": "b7ef2e16",
+       "id": "849ea12a",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1340,7 +2152,7 @@
      ]
     },
     {
-     "id": "73ebb5dd",
+     "id": "662913d1",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1395,7 +2207,7 @@
      },
      "elements": [
       {
-       "id": "1557ddc5",
+       "id": "930ccfe3",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1463,7 +2275,7 @@
        },
        "elements": [
         {
-         "id": "da3f5db5",
+         "id": "df576efb",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1499,7 +2311,7 @@
          "elements": []
         },
         {
-         "id": "56e89351",
+         "id": "b7a96542",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1531,7 +2343,7 @@
        ]
       },
       {
-       "id": "3c9f5a90",
+       "id": "2d01c2b9",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1599,7 +2411,7 @@
        },
        "elements": [
         {
-         "id": "d512b7c6",
+         "id": "b3ca60ad",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1635,7 +2447,7 @@
          "elements": []
         },
         {
-         "id": "0a08a255",
+         "id": "47a0b075",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1667,7 +2479,7 @@
        ]
       },
       {
-       "id": "21597e54",
+       "id": "4f64bf49",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1735,7 +2547,7 @@
        },
        "elements": [
         {
-         "id": "2d4629fd",
+         "id": "94692fa9",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1771,7 +2583,7 @@
          "elements": []
         },
         {
-         "id": "1e7f1f45",
+         "id": "e8885e42",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,

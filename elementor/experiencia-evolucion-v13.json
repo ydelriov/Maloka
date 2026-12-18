@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "6e342683",
+   "id": "3a16109d",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -17,57 +17,81 @@
      "sizes": []
     },
     "flex_direction": "column",
+    "flex_justify_content": "flex-end",
     "flex_gap": {
-     "column": "12",
-     "row": "12",
+     "column": "16",
+     "row": "16",
      "isLinked": true,
      "unit": "px",
-     "size": 12
+     "size": 16
     },
-    "flex_gap_mobile": {
-     "column": "28",
-     "row": "28",
-     "isLinked": true,
+    "min_height": {
      "unit": "px",
-     "size": 28
+     "size": 680,
+     "sizes": []
+    },
+    "min_height_tablet": {
+     "unit": "px",
+     "size": 560,
+     "sizes": []
+    },
+    "min_height_mobile": {
+     "unit": "px",
+     "size": 520,
+     "sizes": []
     },
     "padding": {
      "unit": "px",
-     "top": "32",
+     "top": "120",
      "right": "80",
-     "bottom": "0",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "28",
+     "top": "96",
      "right": "40",
-     "bottom": "0",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "24",
+     "top": "80",
      "right": "16",
-     "bottom": "0",
+     "bottom": "32",
      "left": "16",
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#F4F1EC"
+    "background_image": {
+     "url": "https://maloka.org/wp-content/uploads/2025/05/sala-evolucion-maloka.jpg",
+     "id": 0,
+     "alt": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "rgba(35,27,43,0.25)",
+    "background_overlay_color_b": "rgba(35,27,43,0.92)",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180,
+     "sizes": []
+    },
+    "flex_align_items": "flex-start"
    },
    "elements": [
     {
-     "id": "41cee364",
+     "id": "5fd53b9f",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Inicio / Descubre / Experiencias / Evolución",
       "header_size": "div",
-      "title_color": "#4F4955",
+      "title_color": "rgba(255,255,255,0.85)",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -85,7 +109,7 @@
      "elements": []
     },
     {
-     "id": "bd6addd4",
+     "id": "2fe00cb9",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -121,39 +145,39 @@
      "elements": []
     },
     {
-     "id": "79d31c3b",
+     "id": "799d752b",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Evolución",
       "header_size": "h1",
-      "title_color": "#231B2B",
+      "title_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
-       "size": 40,
+       "size": 96,
        "sizes": []
       },
       "typography_font_size_tablet": {
        "unit": "px",
-       "size": 34,
+       "size": 64,
        "sizes": []
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 44,
        "sizes": []
       },
       "typography_font_weight": "700",
       "typography_line_height": {
        "unit": "em",
-       "size": 1.1,
+       "size": 0.98,
        "sizes": []
       },
       "typography_letter_spacing": {
        "unit": "em",
-       "size": -0.015,
+       "size": -0.03,
        "sizes": []
       },
       "typography_font_family": "Montserrat"
@@ -161,17 +185,17 @@
      "elements": []
     },
     {
-     "id": "7d5f9286",
+     "id": "0d69f842",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
       "editor": "<p>Adéntrate en el viaje de la vida: explora el cerebro del T. Rex, la paleofauna colombiana, las eras geológicas y la evolución de los homínidos.</p>",
-      "text_color": "#4F4955",
+      "text_color": "rgba(255,255,255,0.9)",
       "_element_width": "initial",
       "_element_custom_width": {
        "unit": "px",
-       "size": 680,
+       "size": 640,
        "sizes": []
       },
       "_element_custom_width_mobile": {
@@ -181,6 +205,11 @@
       },
       "typography_typography": "custom",
       "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
        "unit": "px",
        "size": 16,
        "sizes": []
@@ -196,42 +225,124 @@
      "elements": []
     },
     {
-     "id": "91aa727d",
-     "elType": "widget",
-     "widgetType": "image",
-     "isInner": false,
+     "id": "363d86d1",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "image": {
-       "url": "https://maloka.org/wp-content/uploads/2025/05/sala-evolucion-maloka.jpg",
-       "id": 0,
-       "alt": "Evolución en Maloka"
-      },
-      "image_size": "full",
-      "caption_source": "none",
-      "link_to": "none",
-      "width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "height": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "32",
+       "row": "16",
+       "isLinked": false,
        "unit": "px",
-       "size": 440,
-       "sizes": []
+       "size": 32
       },
-      "height_mobile": {
-       "unit": "px",
-       "size": 220,
-       "sizes": []
-      },
-      "object-fit": "cover"
+      "flex_align_items": "center",
+      "flex_align_items_mobile": "flex-start"
      },
-     "elements": []
+     "elements": [
+      {
+       "id": "7d59a389",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Compra tus entradas ↗",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "https://www.tuboleta.com/es/venue/maloka",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#FFE25C",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "7f230338",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Horarios y tarifas →",
+        "header_size": "div",
+        "title_color": "#FFFFFF",
+        "link": {
+         "url": "/visitanos/#horarios",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_border": "solid",
+        "_border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     }
    ]
   },
   {
-   "id": "aade92fe",
+   "id": "aafad1a1",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -244,11 +355,441 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "48",
-     "row": "48",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 48
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "26",
+     "right": "80",
+     "bottom": "26",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "24",
+     "right": "40",
+     "bottom": "24",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "18",
+     "right": "16",
+     "bottom": "18",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "0578f43c",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "d7f49cb3",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "bed708f0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sala interactiva",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "c1d4e80a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tipo de experiencia",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "e1a316ad",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "f420a6b7",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Incluida",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "cac3f03d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "en el recorrido exploratorio",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "771b0831",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "bdee2ba7",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "11:00 a. m. – 5:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "4556fc85",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Lunes a viernes",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "cb5e856c",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "c1240e55",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "9:30 a. m. – 6:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "48932592",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sábados, domingos y festivos",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8bf6e583",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -286,35 +827,327 @@
    },
    "elements": [
     {
-     "id": "b0830cca",
+     "id": "c3c445f9",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "row",
+      "flex_direction": "column",
       "content_width": "full",
-      "flex_wrap": "nowrap",
-      "flex_direction_tablet": "column",
-      "flex_direction_mobile": "column",
       "flex_gap": {
-       "column": "64",
-       "row": "64",
+       "column": "16",
+       "row": "16",
        "isLinked": true,
        "unit": "px",
-       "size": 64
+       "size": 16
       },
-      "flex_gap_tablet": {
-       "column": "40",
-       "row": "40",
-       "isLinked": true,
-       "unit": "px",
-       "size": 40
+      "width": {
+       "unit": "%",
+       "size": 70,
+       "sizes": []
       },
-      "flex_align_items": "flex-start"
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
      },
      "elements": [
       {
-       "id": "3b2f05e9",
+       "id": "5e10df37",
+       "elType": "widget",
+       "widgetType": "divider",
+       "isInner": false,
+       "settings": {
+        "style": "solid",
+        "weight": {
+         "unit": "px",
+         "size": 8,
+         "sizes": []
+        },
+        "color": "#FFE25C",
+        "width": {
+         "unit": "px",
+         "size": 64,
+         "sizes": []
+        },
+        "gap": {
+         "unit": "px",
+         "size": 4,
+         "sizes": []
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "658e8fe8",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Descubre cómo la vida ha cambiado, se ha adaptado y ha dado origen a la diversidad que hoy conocemos. En la Sala de Evolución de Maloka, vivirás un recorrido fascinante por millones de años de historia natural, desde los primeros organismos microscópicos hasta los seres humanos.",
+        "header_size": "p",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 32,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 24,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "5283c717",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Prepárate para explorar cómo la ciencia explica la evolución, los fósiles que cuentan la historia de nuestro planeta y la sorprendente conexión que tenemos con otras especies.</p>",
+        "text_color": "#4F4955",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "400",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.65,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5cc91232",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B"
+   },
+   "elements": [
+    {
+     "id": "49500a05",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "0e26f3b4",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Qué vas a vivir",
+        "header_size": "div",
+        "title_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "2dd3750f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "4 momentos de la experiencia",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "97710d46",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "grid_gaps_mobile": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "441c71b8",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -322,53 +1155,79 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 62,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
         },
-        "flex_align_items": "flex-start"
+        "border_color": "#FFE25C"
        },
        "elements": [
         {
-         "id": "0960a90f",
+         "id": "06ba9a66",
          "elType": "widget",
-         "widgetType": "text-editor",
+         "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "editor": "<p>Descubre cómo la vida ha cambiado, se ha adaptado y ha dado origen a la diversidad que hoy conocemos. En la Sala de Evolución de Maloka, vivirás un recorrido fascinante por millones de años de historia natural, desde los primeros organismos microscópicos hasta los seres humanos.</p><p>Prepárate para explorar cómo la ciencia explica la evolución, los fósiles que cuentan la historia de nuestro planeta y la sorprendente conexión que tenemos con otras especies.</p>",
-          "text_color": "#231B2B",
+          "title": "01",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 18,
+           "size": 22,
            "sizes": []
           },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 16,
-           "sizes": []
-          },
-          "typography_font_weight": "400",
+          "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -376,622 +1235,92 @@
          "elements": []
         },
         {
-         "id": "ca48997c",
-         "elType": "container",
-         "isInner": true,
+         "id": "94067a16",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "De los orígenes a la diversidad de la vida",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "e419d51f",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "a814e64b",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "De los orígenes a la diversidad de la vida",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "1e3942a5",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>En esta sala conocerás:</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "5707ce14",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>La escala de tiempo geológica, que muestra los grandes eventos de la Tierra.</p><p>El árbol filogenético, que revela cómo todas las especies comparten un ancestro común.</p><p>El papel del ADN y el código genético en la evolución de las especies.</p><p>Los procesos de fosilización y su importancia para comprender el pasado.</p><p>Verás fósiles marinos y terrestres descubiertos en Colombia, como el Kronosaurus boyacensis y el Callawayasaurus colombiensis, hallados en Boyacá cuando esa región estaba cubierta por el mar en el Cretácico superior.</p><p>También podrás comparar la mandíbula del gran Megalodón con la de un tiburón actual .</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "c24f1652",
-         "elType": "container",
-         "isInner": true,
+         "id": "bb3fd3dd",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>En esta sala conocerás:</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "b683f5ab",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "d2c1490a",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Dinosaurios, cerebro y evolución",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "376b0a98",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Uno de los puntos más llamativos del recorrido es Juliana, nuestro modelo de Tyrannosaurus Rex, que ilustra la evolución del sistema nervioso y su vínculo con aves y mamíferos.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "8cd2d4ca",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Esta conexión demuestra que los dinosaurios siguen entre nosotros… ¡en forma de aves!</p><p>Aprenderás cómo la evolución del cerebro y las emociones ha sido clave para la supervivencia, la toma de decisiones y la adaptación de las especies.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         },
         {
-         "id": "01e308f5",
-         "elType": "container",
-         "isInner": true,
+         "id": "52d1d6e7",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "editor": "<p>La escala de tiempo geológica, que muestra los grandes eventos de la Tierra.</p><p>El árbol filogenético, que revela cómo todas las especies comparten un ancestro común.</p><p>El papel del ADN y el código genético en la evolución de las especies.</p><p>Los procesos de fosilización y su importancia para comprender el pasado.</p><p>Verás fósiles marinos y terrestres descubiertos en Colombia, como el Kronosaurus boyacensis y el Callawayasaurus colombiensis, hallados en Boyacá cuando esa región estaba cubierta por el mar en el Cretácico superior.</p><p>También podrás comparar la mandíbula del gran Megalodón con la de un tiburón actual .</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "size": 12
-          }
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "0af80e66",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "3645427d",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "La evolución humana: nuestro lugar en la historia",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "b4371efb",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>En la sección dedicada a los homínidos, podrás conocer a nuestros posibles ancestros y los mecanismos que nos han permitido sobrevivir y evolucionar como especie.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "b378f5e1",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Descubre cómo la cooperación, la inteligencia y las emociones han sido esenciales en el desarrollo humano.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
-        },
-        {
-         "id": "97b48e2c",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "aed60d99",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "704cb4fc",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Actividades interactivas",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "e9a81e4d",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Además del recorrido, disfruta de experiencias educativas que conectan ciencia y diversión:</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "f6ea61a0",
-           "elType": "widget",
-           "widgetType": "icon-list",
-           "isInner": false,
-           "settings": {
-            "icon_list": [
-             {
-              "_id": "u4406d8",
-              "text": "“Paleontólogo por un día”, una actividad para niños que les permite explorar fósiles y simular excavaciones.",
-              "selected_icon": {
-               "value": "fas fa-check",
-               "library": "fa-solid"
-              },
-              "link": {
-               "url": ""
-              }
-             }
-            ],
-            "view": "traditional",
-            "icon_color": "#231B2B",
-            "text_color": "#231B2B",
-            "icon_size": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "space_between": {
-             "unit": "px",
-             "size": 28,
-             "sizes": []
-            },
-            "text_indent": {
-             "unit": "px",
-             "size": 10,
-             "sizes": []
-            },
-            "icon_typography_typography": "custom",
-            "icon_typography_font_size": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "icon_typography_font_weight": "400",
-            "icon_typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "icon_typography_font_family": "Montserrat",
-            "divider": "yes",
-            "divider_style": "solid",
-            "divider_weight": {
-             "unit": "px",
-             "size": 1,
-             "sizes": []
-            },
-            "divider_color": "rgba(35,27,43,0.25)"
-           },
-           "elements": []
-          },
-          {
-           "id": "b86618eb",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Los mediadores de Maloka te acompañarán durante la visita para profundizar en los temas y responder tus preguntas.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         }
        ]
       },
       {
-       "id": "b287e7c7",
+       "id": "39c88d2e",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -999,220 +1328,574 @@
         "flex_direction": "column",
         "content_width": "full",
         "flex_gap": {
-         "column": "16",
-         "row": "16",
+         "column": "14",
+         "row": "14",
          "isLinked": true,
          "unit": "px",
-         "size": 16
+         "size": 14
         },
-        "width": {
-         "unit": "%",
-         "size": 34,
-         "sizes": []
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
         },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        }
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
        },
        "elements": [
         {
-         "id": "77145db8",
-         "elType": "container",
-         "isInner": true,
+         "id": "dac0e933",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
+          "title": "02",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
            "unit": "px",
-           "size": 12
+           "size": 56,
+           "sizes": []
           },
-          "padding": {
+          "_padding": {
            "unit": "px",
-           "top": "28",
-           "right": "28",
-           "bottom": "28",
-           "left": "28",
-           "isLinked": true
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
           },
-          "padding_mobile": {
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
            "unit": "px",
-           "top": "22",
-           "right": "22",
-           "bottom": "22",
-           "left": "22",
-           "isLinked": true
+           "size": 22,
+           "sizes": []
           },
-          "background_background": "classic",
-          "background_color": "#FFE25C",
-          "flex_align_items": "flex-start",
-          "sticky": "top",
-          "sticky_on": [
-           "desktop"
-          ],
-          "sticky_offset": 104
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
-         "elements": [
-          {
-           "id": "2ed7b1c4",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Inclúyela en tu visita",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+         "elements": []
+        },
+        {
+         "id": "87434807",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Dinosaurios, cerebro y evolución",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
           },
-          {
-           "id": "a3727922",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Está en el recorrido exploratorio. Lunes a viernes: 11:00 a. m. – 5:00 p. m.. Fines de semana y festivos: 9:30 a. m. – 6:00 p. m.</p>",
-            "text_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
           },
-          {
-           "id": "270c8de2",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Compra tus entradas ↗",
-            "header_size": "div",
-            "title_color": "#231B2B",
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "706da480",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Uno de los puntos más llamativos del recorrido es Juliana, nuestro modelo de Tyrannosaurus Rex, que ilustra la evolución del sistema nervioso y su vínculo con aves y mamíferos.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "4e2f99da",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Esta conexión demuestra que los dinosaurios siguen entre nosotros… ¡en forma de aves!</p><p>Aprenderás cómo la evolución del cerebro y las emociones ha sido clave para la supervivencia, la toma de decisiones y la adaptación de las especies.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "36e94187",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
+       },
+       "elements": [
+        {
+         "id": "3101ceec",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "03",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "731f3d74",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "La evolución humana: nuestro lugar en la historia",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "45e9b879",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>En la sección dedicada a los homínidos, podrás conocer a nuestros posibles ancestros y los mecanismos que nos han permitido sobrevivir y evolucionar como especie.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "98d306e9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Descubre cómo la cooperación, la inteligencia y las emociones han sido esenciales en el desarrollo humano.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "19ef9ae9",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px",
+         "size": 14
+        },
+        "flex_align_items": "flex-start",
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
+       },
+       "elements": [
+        {
+         "id": "548e5d06",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "04",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "40b56978",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Actividades interactivas",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "a0c63a13",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Además del recorrido, disfruta de experiencias educativas que conectan ciencia y diversión:</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "bf3661c9",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "isInner": false,
+         "settings": {
+          "icon_list": [
+           {
+            "_id": "ox5g1b0",
+            "text": "“Paleontólogo por un día”, una actividad para niños que les permite explorar fósiles y simular excavaciones.",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            },
             "link": {
-             "url": "https://www.tuboleta.com/es/venue/maloka",
-             "is_external": "on",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "4",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "3",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
+             "url": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#FFE25C",
+          "text_color": "#FFFFFF",
+          "icon_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
           },
-          {
-           "id": "1097818a",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Horarios y tarifas →",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "/visitanos/#horarios",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+          "space_between": {
+           "unit": "px",
+           "size": 28,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 15,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "400",
+          "icon_typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          },
+          "icon_typography_font_family": "Montserrat",
+          "divider": "yes",
+          "divider_style": "solid",
+          "divider_weight": {
+           "unit": "px",
+           "size": 1,
+           "sizes": []
+          },
+          "divider_color": "rgba(35,27,43,0.25)"
+         },
+         "elements": []
+        },
+        {
+         "id": "2160ce5d",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Los mediadores de Maloka te acompañarán durante la visita para profundizar en los temas y responder tus preguntas.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
         }
        ]
       }
@@ -1221,7 +1904,158 @@
    ]
   },
   {
-   "id": "50d091fb",
+   "id": "90d40df0",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "5f58db99",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Evolución está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "6e2c8573",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "0005b7f4",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1276,7 +2110,7 @@
    },
    "elements": [
     {
-     "id": "73f6e26a",
+     "id": "1141a5af",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1298,7 +2132,7 @@
      },
      "elements": [
       {
-       "id": "306cfb1a",
+       "id": "def2ee68",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1325,7 +2159,7 @@
        },
        "elements": [
         {
-         "id": "a5711e29",
+         "id": "39eabe9f",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1355,7 +2189,7 @@
          "elements": []
         },
         {
-         "id": "5951f588",
+         "id": "bd70d380",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1397,7 +2231,7 @@
        ]
       },
       {
-       "id": "23b67266",
+       "id": "1f8b9187",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1449,7 +2283,7 @@
      ]
     },
     {
-     "id": "9bf68ee7",
+     "id": "4ece62e2",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1504,7 +2338,7 @@
      },
      "elements": [
       {
-       "id": "5e125af0",
+       "id": "3c9cef62",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1572,7 +2406,7 @@
        },
        "elements": [
         {
-         "id": "edee087f",
+         "id": "633391e6",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1608,7 +2442,7 @@
          "elements": []
         },
         {
-         "id": "06edfdeb",
+         "id": "abc4adb5",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1640,7 +2474,7 @@
        ]
       },
       {
-       "id": "b876ead8",
+       "id": "b63435b6",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1708,7 +2542,7 @@
        },
        "elements": [
         {
-         "id": "e8885cdb",
+         "id": "76b2dcce",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1744,7 +2578,7 @@
          "elements": []
         },
         {
-         "id": "03a954e2",
+         "id": "173e94d0",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1776,7 +2610,7 @@
        ]
       },
       {
-       "id": "43682d2f",
+       "id": "e77dd24c",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1844,7 +2678,7 @@
        },
        "elements": [
         {
-         "id": "6e887dba",
+         "id": "4d075f6e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1880,7 +2714,7 @@
          "elements": []
         },
         {
-         "id": "15b59a3f",
+         "id": "20fab5e6",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,

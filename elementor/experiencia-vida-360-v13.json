@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "aeaf631c",
+   "id": "ae542bc1",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -17,57 +17,81 @@
      "sizes": []
     },
     "flex_direction": "column",
+    "flex_justify_content": "flex-end",
     "flex_gap": {
-     "column": "12",
-     "row": "12",
+     "column": "16",
+     "row": "16",
      "isLinked": true,
      "unit": "px",
-     "size": 12
+     "size": 16
     },
-    "flex_gap_mobile": {
-     "column": "28",
-     "row": "28",
-     "isLinked": true,
+    "min_height": {
      "unit": "px",
-     "size": 28
+     "size": 680,
+     "sizes": []
+    },
+    "min_height_tablet": {
+     "unit": "px",
+     "size": 560,
+     "sizes": []
+    },
+    "min_height_mobile": {
+     "unit": "px",
+     "size": 520,
+     "sizes": []
     },
     "padding": {
      "unit": "px",
-     "top": "32",
+     "top": "120",
      "right": "80",
-     "bottom": "0",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
     "padding_tablet": {
      "unit": "px",
-     "top": "28",
+     "top": "96",
      "right": "40",
-     "bottom": "0",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "24",
+     "top": "80",
      "right": "16",
-     "bottom": "0",
+     "bottom": "32",
      "left": "16",
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#F4F1EC"
+    "background_image": {
+     "url": "https://maloka.org/wp-content/uploads/2025/05/sala-vida-360-maloka.jpg",
+     "id": 0,
+     "alt": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "gradient",
+    "background_overlay_color": "rgba(35,27,43,0.25)",
+    "background_overlay_color_b": "rgba(35,27,43,0.92)",
+    "background_overlay_gradient_angle": {
+     "unit": "deg",
+     "size": 180,
+     "sizes": []
+    },
+    "flex_align_items": "flex-start"
    },
    "elements": [
     {
-     "id": "79606ed2",
+     "id": "8f4efd97",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Inicio / Descubre / Experiencias / Vida 360",
       "header_size": "div",
-      "title_color": "#4F4955",
+      "title_color": "rgba(255,255,255,0.85)",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
@@ -85,7 +109,7 @@
      "elements": []
     },
     {
-     "id": "e7203dc0",
+     "id": "10697de5",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -121,39 +145,39 @@
      "elements": []
     },
     {
-     "id": "83d55d8e",
+     "id": "c338a104",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
      "settings": {
       "title": "Vida 360",
       "header_size": "h1",
-      "title_color": "#231B2B",
+      "title_color": "#FFFFFF",
       "typography_typography": "custom",
       "typography_font_size": {
        "unit": "px",
-       "size": 40,
+       "size": 96,
        "sizes": []
       },
       "typography_font_size_tablet": {
        "unit": "px",
-       "size": 34,
+       "size": 64,
        "sizes": []
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 44,
        "sizes": []
       },
       "typography_font_weight": "700",
       "typography_line_height": {
        "unit": "em",
-       "size": 1.1,
+       "size": 0.98,
        "sizes": []
       },
       "typography_letter_spacing": {
        "unit": "em",
-       "size": -0.015,
+       "size": -0.03,
        "sizes": []
       },
       "typography_font_family": "Montserrat"
@@ -161,17 +185,17 @@
      "elements": []
     },
     {
-     "id": "c3f141ae",
+     "id": "bbe5b120",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
      "settings": {
       "editor": "<p>Charlas programadas que nos conectan con grandes temas del conocimiento como el universo, el cambio climático y la historia de nuestro planeta.</p>",
-      "text_color": "#4F4955",
+      "text_color": "rgba(255,255,255,0.9)",
       "_element_width": "initial",
       "_element_custom_width": {
        "unit": "px",
-       "size": 680,
+       "size": 640,
        "sizes": []
       },
       "_element_custom_width_mobile": {
@@ -181,6 +205,11 @@
       },
       "typography_typography": "custom",
       "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
        "unit": "px",
        "size": 16,
        "sizes": []
@@ -196,42 +225,124 @@
      "elements": []
     },
     {
-     "id": "538522d5",
-     "elType": "widget",
-     "widgetType": "image",
-     "isInner": false,
+     "id": "5ab48a2d",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "image": {
-       "url": "https://maloka.org/wp-content/uploads/2025/05/sala-vida-360-maloka.jpg",
-       "id": 0,
-       "alt": "Vida 360 en Maloka"
-      },
-      "image_size": "full",
-      "caption_source": "none",
-      "link_to": "none",
-      "width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "height": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "32",
+       "row": "16",
+       "isLinked": false,
        "unit": "px",
-       "size": 440,
-       "sizes": []
+       "size": 32
       },
-      "height_mobile": {
-       "unit": "px",
-       "size": 220,
-       "sizes": []
-      },
-      "object-fit": "cover"
+      "flex_align_items": "center",
+      "flex_align_items_mobile": "flex-start"
      },
-     "elements": []
+     "elements": [
+      {
+       "id": "40383e8b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Compra tus entradas ↗",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "https://www.tuboleta.com/es/venue/maloka",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#FFE25C",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "4e3b0771",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Horarios y tarifas →",
+        "header_size": "div",
+        "title_color": "#FFFFFF",
+        "link": {
+         "url": "/visitanos/#horarios",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_border": "solid",
+        "_border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "2",
+         "left": "0",
+         "isLinked": false
+        },
+        "_border_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     }
    ]
   },
   {
-   "id": "70746574",
+   "id": "e5568f19",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -244,11 +355,441 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "48",
-     "row": "48",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 48
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "26",
+     "right": "80",
+     "bottom": "26",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "24",
+     "right": "40",
+     "bottom": "24",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "18",
+     "right": "16",
+     "bottom": "18",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "5dbbb146",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_gaps_mobile": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px",
+       "size": 24
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "afe0bfc4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "c81a847a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sala interactiva",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "d0c0de92",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tipo de experiencia",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "d84ff9e2",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "56fd426d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Incluida",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "3fbc0781",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "en el recorrido exploratorio",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "462d6e40",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "e1cdcda2",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "11:00 a. m. – 5:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "48dba3e8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Lunes a viernes",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "1ca2f7e7",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "4",
+         "row": "4",
+         "isLinked": true,
+         "unit": "px",
+         "size": 4
+        }
+       },
+       "elements": [
+        {
+         "id": "12ad3293",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "9:30 a. m. – 6:00 p. m.",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b2880858",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sábados, domingos y festivos",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "185a897f",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -286,7 +827,7 @@
    },
    "elements": [
     {
-     "id": "a1840167",
+     "id": "6728c900",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -310,11 +851,11 @@
        "unit": "px",
        "size": 40
       },
-      "flex_align_items": "flex-start"
+      "flex_align_items": "center"
      },
      "elements": [
       {
-       "id": "1050fb06",
+       "id": "87c97070",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -330,7 +871,7 @@
         },
         "width": {
          "unit": "%",
-         "size": 62,
+         "size": 56,
          "sizes": []
         },
         "width_tablet": {
@@ -347,13 +888,74 @@
        },
        "elements": [
         {
-         "id": "8145d6b4",
+         "id": "871fc832",
+         "elType": "widget",
+         "widgetType": "divider",
+         "isInner": false,
+         "settings": {
+          "style": "solid",
+          "weight": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "color": "#FFE25C",
+          "width": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "gap": {
+           "unit": "px",
+           "size": 4,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "183c8088",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Descubre Vida 360°, una sala interactiva de Maloka donde la ciencia, la tecnología y la vida cotidiana se encuentran en una experiencia envolvente.",
+          "header_size": "p",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 32,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 28,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "f821767b",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
          "settings": {
-          "editor": "<p>Descubre Vida 360°, una sala interactiva de Maloka donde la ciencia, la tecnología y la vida cotidiana se encuentran en una experiencia envolvente.</p><p>A través de un sistema de proyección esférica de imágenes satelitales, podrás ver cómo la Tierra cuenta su historia de más de 4.500 millones de años… resumida en un solo día.</p>",
-          "text_color": "#231B2B",
+          "editor": "<p>A través de un sistema de proyección esférica de imágenes satelitales, podrás ver cómo la Tierra cuenta su historia de más de 4.500 millones de años… resumida en un solo día.</p>",
+          "text_color": "#4F4955",
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
@@ -368,155 +970,17 @@
           "typography_font_weight": "400",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.6,
+           "size": 1.65,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
          },
          "elements": []
-        },
-        {
-         "id": "803eba32",
-         "elType": "container",
-         "isInner": true,
-         "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
-          }
-         },
-         "elements": [
-          {
-           "id": "0015889f",
-           "elType": "widget",
-           "widgetType": "divider",
-           "isInner": false,
-           "settings": {
-            "style": "solid",
-            "weight": {
-             "unit": "px",
-             "size": 2,
-             "sizes": []
-            },
-            "color": "#231B2B",
-            "width": {
-             "unit": "%",
-             "size": 100,
-             "sizes": []
-            },
-            "gap": {
-             "unit": "px",
-             "size": 4,
-             "sizes": []
-            }
-           },
-           "elements": []
-          },
-          {
-           "id": "24c20bef",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Un viaje visual por la historia del planeta",
-            "header_size": "h2",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 24,
-             "sizes": []
-            },
-            "typography_font_size_tablet": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "aca8b926",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Imagina un álbum de fotos gigante de la Tierra, donde cada imagen muestra los momentos más importantes de su evolución.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "248b0a12",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>En Vida 360°, infografías e imágenes destacan los hitos científicos y culturales que han marcado la historia de la humanidad.</p><p>Durante la demostración guiada, nuestros mediadores te ayudarán a comprender cómo nuestro planeta ha cambiado y qué papel desempeña la ciencia en su conservación.</p>",
-            "text_color": "#4F4955",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 17,
-             "sizes": []
-            },
-            "typography_font_size_mobile": {
-             "unit": "px",
-             "size": 16,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.65,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
         }
        ]
       },
       {
-       "id": "8f7f257d",
+       "id": "603057b9",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -532,7 +996,7 @@
         },
         "width": {
          "unit": "%",
-         "size": 34,
+         "size": 40,
          "sizes": []
         },
         "width_tablet": {
@@ -548,203 +1012,190 @@
        },
        "elements": [
         {
-         "id": "b00fabb7",
-         "elType": "container",
-         "isInner": true,
+         "id": "44d28009",
+         "elType": "widget",
+         "widgetType": "image",
+         "isInner": false,
          "settings": {
-          "container_type": "flex",
-          "flex_direction": "column",
-          "content_width": "full",
-          "flex_gap": {
-           "column": "12",
-           "row": "12",
-           "isLinked": true,
-           "unit": "px",
-           "size": 12
+          "image": {
+           "url": "https://maloka.org/wp-content/uploads/2025/12/Sala_360.jpg",
+           "id": 0,
+           "alt": "Vida 360: foto de la sala"
           },
-          "padding": {
-           "unit": "px",
-           "top": "28",
-           "right": "28",
-           "bottom": "28",
-           "left": "28",
-           "isLinked": true
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 100,
+           "sizes": []
           },
-          "padding_mobile": {
+          "height": {
            "unit": "px",
-           "top": "22",
-           "right": "22",
-           "bottom": "22",
-           "left": "22",
-           "isLinked": true
+           "size": 520,
+           "sizes": []
           },
-          "background_background": "classic",
-          "background_color": "#FFE25C",
-          "flex_align_items": "flex-start",
-          "sticky": "top",
-          "sticky_on": [
-           "desktop"
-          ],
-          "sticky_offset": 104
+          "height_mobile": {
+           "unit": "px",
+           "size": 260,
+           "sizes": []
+          },
+          "object-fit": "cover"
          },
-         "elements": [
-          {
-           "id": "430c3f08",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Inclúyela en tu visita",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 22,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "fbd3cd35",
-           "elType": "widget",
-           "widgetType": "text-editor",
-           "isInner": false,
-           "settings": {
-            "editor": "<p>Está en el recorrido exploratorio. Lunes a viernes: 11:00 a. m. – 5:00 p. m.. Fines de semana y festivos: 9:30 a. m. – 6:00 p. m.</p>",
-            "text_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 15,
-             "sizes": []
-            },
-            "typography_font_weight": "400",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.5,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "08408be3",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Compra tus entradas ↗",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "https://www.tuboleta.com/es/venue/maloka",
-             "is_external": "on",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "4",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "3",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 20,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.2,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          },
-          {
-           "id": "e8c34c67",
-           "elType": "widget",
-           "widgetType": "heading",
-           "isInner": false,
-           "settings": {
-            "title": "Horarios y tarifas →",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "/visitanos/#horarios",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
-            },
-            "_element_width": "auto",
-            "_padding": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_border": "solid",
-            "_border_width": {
-             "unit": "px",
-             "top": "0",
-             "right": "0",
-             "bottom": "2",
-             "left": "0",
-             "isLinked": false
-            },
-            "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
-             "unit": "px",
-             "size": 14,
-             "sizes": []
-            },
-            "typography_font_weight": "700",
-            "typography_line_height": {
-             "unit": "em",
-             "size": 1.3,
-             "sizes": []
-            },
-            "typography_font_family": "Montserrat"
-           },
-           "elements": []
-          }
-         ]
+         "elements": []
         }
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "71c90aab",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B"
+   },
+   "elements": [
+    {
+     "id": "12b98945",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "6b7c5941",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Qué vas a vivir",
+        "header_size": "div",
+        "title_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 18,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "600",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.4,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "7d0ef806",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "La experiencia",
+        "header_size": "h2",
+        "title_color": "#FFFFFF",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
     },
     {
-     "id": "e5163c86",
+     "id": "5849c7e2",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -752,12 +1203,12 @@
       "content_width": "full",
       "grid_columns_grid": {
        "unit": "fr",
-       "size": 2,
+       "size": 1,
        "sizes": []
       },
       "grid_columns_grid_tablet": {
        "unit": "fr",
-       "size": 2,
+       "size": 1,
        "sizes": []
       },
       "grid_columns_grid_mobile": {
@@ -782,61 +1233,352 @@
       },
       "grid_auto_flow": "row",
       "grid_gaps": {
-       "column": "12",
-       "row": "12",
+       "column": "20",
+       "row": "20",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 20
       },
       "grid_gaps_mobile": {
-       "column": "12",
-       "row": "12",
+       "column": "14",
+       "row": "14",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 14
       },
       "grid_align_items": "stretch"
      },
      "elements": [
       {
-       "id": "fc6ada30",
-       "elType": "widget",
-       "widgetType": "image",
-       "isInner": false,
+       "id": "08d41b08",
+       "elType": "container",
+       "isInner": true,
        "settings": {
-        "image": {
-         "url": "https://maloka.org/wp-content/uploads/2025/12/Sala_360.jpg",
-         "id": 0,
-         "alt": "Vida 360: foto de la sala"
-        },
-        "image_size": "full",
-        "caption_source": "none",
-        "link_to": "none",
-        "width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
          "unit": "px",
-         "size": 300,
-         "sizes": []
+         "size": 14
         },
-        "height_mobile": {
+        "flex_align_items": "flex-start",
+        "padding": {
          "unit": "px",
-         "size": 200,
-         "sizes": []
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
         },
-        "object-fit": "cover"
+        "padding_mobile": {
+         "unit": "px",
+         "top": "24",
+         "right": "24",
+         "bottom": "24",
+         "left": "24",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#3A3242",
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "6",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_color": "#FFE25C"
        },
-       "elements": []
+       "elements": [
+        {
+         "id": "278e8fc9",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "01",
+          "header_size": "#231B2B",
+          "title_color": "#231B2B",
+          "align": "center",
+          "_element_width": "initial",
+          "_element_custom_width": {
+           "unit": "px",
+           "size": 56,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "14",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "3b2531e0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Un viaje visual por la historia del planeta",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "2667b5e5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Imagina un álbum de fotos gigante de la Tierra, donde cada imagen muestra los momentos más importantes de su evolución.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "f2ddcf97",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>En Vida 360°, infografías e imágenes destacan los hitos científicos y culturales que han marcado la historia de la humanidad.</p><p>Durante la demostración guiada, nuestros mediadores te ayudarán a comprender cómo nuestro planeta ha cambiado y qué papel desempeña la ciencia en su conservación.</p>",
+          "text_color": "#D9D3E0",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
       }
      ]
     }
    ]
   },
   {
-   "id": "4da0ad91",
+   "id": "7f00f970",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "nowrap",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "center",
+    "flex_align_items_mobile": "flex-start",
+    "flex_gap": {
+     "column": "48",
+     "row": "16",
+     "isLinked": false,
+     "unit": "px",
+     "size": 48
+    },
+    "padding": {
+     "unit": "px",
+     "top": "56",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "48",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFE25C"
+   },
+   "elements": [
+    {
+     "id": "fd2af1ef",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Vida 360 está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.",
+      "header_size": "p",
+      "title_color": "#231B2B",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "b6595796",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Planea tu visita →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "4",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "3",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.2,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "aef7bb62",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -891,7 +1633,7 @@
    },
    "elements": [
     {
-     "id": "85dee89c",
+     "id": "340985a8",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -913,7 +1655,7 @@
      },
      "elements": [
       {
-       "id": "96efc71f",
+       "id": "7ea0ebba",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -940,7 +1682,7 @@
        },
        "elements": [
         {
-         "id": "7c350bf2",
+         "id": "52f4e93f",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -970,7 +1712,7 @@
          "elements": []
         },
         {
-         "id": "6c4f9c9d",
+         "id": "a9fe7cc7",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1012,7 +1754,7 @@
        ]
       },
       {
-       "id": "1036d49f",
+       "id": "ab590642",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -1064,7 +1806,7 @@
      ]
     },
     {
-     "id": "4542f3fc",
+     "id": "bacd785f",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1119,7 +1861,7 @@
      },
      "elements": [
       {
-       "id": "d1578e23",
+       "id": "028fb1ce",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1187,7 +1929,7 @@
        },
        "elements": [
         {
-         "id": "6e6f02d9",
+         "id": "f8cfd9c8",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1223,7 +1965,7 @@
          "elements": []
         },
         {
-         "id": "4a853926",
+         "id": "75eb2b6e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1255,7 +1997,7 @@
        ]
       },
       {
-       "id": "c78dc95e",
+       "id": "b3ffd2e7",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1323,7 +2065,7 @@
        },
        "elements": [
         {
-         "id": "85bd6a8f",
+         "id": "d0b2798c",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1359,7 +2101,7 @@
          "elements": []
         },
         {
-         "id": "efecc201",
+         "id": "6735598e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1391,7 +2133,7 @@
        ]
       },
       {
-       "id": "27d06bd2",
+       "id": "c6358729",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1459,7 +2201,7 @@
        },
        "elements": [
         {
-         "id": "6ce47939",
+         "id": "5ccb2a71",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1495,7 +2237,7 @@
          "elements": []
         },
         {
-         "id": "d27913fa",
+         "id": "adbcc7f4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
