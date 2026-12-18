@@ -18,7 +18,7 @@ Antes del commit, corre `npm run build` para no publicar un sitio roto.
 
 - Prototipo de la home de maloka.org en Astro; la versión elegida es la **V13** (`src/components/home/V13.astro`),
   publicada sola en https://ydelriov.github.io/Maloka/seleccion/ junto con Visítanos (`/seleccion/visitanos/`), Agéndate,
-  Noticias, Ven en grupo (`/seleccion/ven-en-grupo/`), Descubre (`/seleccion/descubre/`, resumen con sus páginas Conoce Maloka y sus 5 páginas de gestión, Experiencias
+  Noticias, Ven en grupo (`/seleccion/ven-en-grupo/`), Descubre (`/seleccion/descubre/`, resumen con sus páginas Conoce Maloka y sus 4 páginas de gestión, Experiencias con la página de cada sala
   y Recursos educativos) y Crea con Maloka
   (`/seleccion/crea-con-maloka/` y sus 5 subpáginas). Programas y proyectos vive en Crea con Maloka, no en Descubre.
 - Todo se construirá en **WordPress + Elementor Pro**: las maquetas usan solo patrones que Elementor hace de forma

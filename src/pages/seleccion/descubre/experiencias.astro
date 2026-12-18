@@ -1,54 +1,79 @@
 ---
-/* Experiencias (publicada en /seleccion/descubre/experiencias/): las 15 salas, exposiciones itinerantes y cines de
-   «Vive la experiencia Maloka» en una grilla compacta (5 columnas, foto 4:3, etiqueta y título; el detalle está en la
-   página de cada sala en maloka.org) con filtro por tipo. Cierra con una franja amarilla para planear la visita
-   (nunca noche antes del footer). Datos: src/data/descubre-v13.json. JSON: elementor/descubre-experiencias-v13.json. */
+/* Experiencias · «Vive la experiencia Maloka» (publicada en /seleccion/descubre/experiencias/).
+   1. Cabecera con mosaico de 3 fotos y accesos por tipo (Salas interactivas, Exposiciones itinerantes, Cine)
+   2. Un bloque por tipo, con tarjetas de foto y el título encima (al pasar el mouse aparece el resumen); cada tarjeta
+      lleva a la página de la experiencia (/descubre/experiencias/<experiencia>/). Salas en blanco, exposiciones
+      itinerantes en noche, cine en blanco con 2 tarjetas anchas.
+   3. Franja amarilla «Planea tu visita» (nunca noche antes del footer).
+   Datos: src/data/experiencias-v13.json y src/data/descubre-v13.json (tipos). JSON: elementor/descubre-experiencias-v13.json. */
 import Base from '../../../layouts/Base.astro';
 import NHeader from '../../../components/n/NHeader.astro';
 import NFooter from '../../../components/n/NFooter.astro';
-import NFiltros from '../../../components/n/NFiltros.astro';
 import Icon from '../../../components/ui/Icon.astro';
 import d from '../../../data/descubre-v13.json';
+import xp from '../../../data/experiencias-v13.json';
 import { rutaPara } from '../../../lib/rutas.js';
 import { url } from '../../../lib/url.js';
 import '../../../styles/noche.css';
 import '../../../styles/descubre.css';
 const G = 'seleccion';
 const ruta = rutaPara(G);
-const ex = d.experiencias;
-const tipo = Object.fromEntries(ex.tipos.map((t) => [t.id, t]));
+const tipos = d.experiencias.tipos;
+const grupos = tipos.map((t) => ({ ...t, items: xp.items.filter((x) => x.tipo === t.id) }));
+const TXT = {
+  sala: { id: 'salas', titulo: 'Salas interactivas', texto: 'Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.', fondo: 'n-blanco', n: 3 },
+  itinerante: { id: 'itinerantes', titulo: 'Exposiciones itinerantes', texto: 'Muestras temporales que viajan por el país y hoy están en Maloka.', fondo: 'n-noche', n: 4 },
+  cine: { id: 'cine', titulo: 'Cine', texto: 'Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.', fondo: 'n-blanco', n: 2 }
+};
+const mosaico = ['latidos-de-colombia', 'cine-domo', 'alta-tension'].map((s) => xp.items.find((x) => x.slug === s));
 ---
 <Base variante="descubre" grupo={G} title="Experiencias · Salas, exposiciones y cine · Maloka" description="Las salas interactivas, exposiciones itinerantes y cines de Maloka en Bogotá." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <section class="de-hero n-hueso" aria-labelledby="de-h1">
-      <div class="mk-w de-hero-in">
-        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Experiencias</span></nav>
-        <h1 class="de-h1" id="de-h1">{ex.titulo}</h1>
-        <p class="de-lead">{ex.texto}</p>
+    <section class="ex-hero n-hueso" aria-labelledby="de-h1">
+      <div class="mk-w ex-hero-in">
+        <div class="de-col">
+          <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Experiencias</span></nav>
+          <h1 class="de-h1" id="de-h1">Vive la experiencia Maloka.</h1>
+          <p class="de-lead">{d.experiencias.texto}</p>
+          <div class="ex-cuenta">
+            {grupos.map((g) => <a href={`#${TXT[g.id].id}`} style={`--c:var(--n-${g.color})`}><b class="t-num">{g.items.length}</b>{TXT[g.id].titulo}</a>)}
+          </div>
+        </div>
+        <div class="ex-mosaico" aria-hidden="true">
+          {mosaico.map((m, i) => <span><img src={m.imagen} alt="" width={i ? 400 : 800} height={i ? 300 : 840} loading="eager" decoding="async" /></span>)}
+        </div>
       </div>
     </section>
 
-    <section class="n-sec n-noche" aria-labelledby="de-ex">
-      <div class="mk-w">
-        <div class="n-head">
-          <div><p class="n-ante">{ex.items.length} experiencias</p><h2 class="n-titulo" id="de-ex">¿Qué quieres explorar?</h2></div>
-          <NFiltros filtros={[{ id: 'todo', label: 'Todas' }, ...ex.tipos]} objetivo="de-ex-l" tono="oscuro" etiqueta="Filtrar experiencias" unidad="experiencias" />
+    {grupos.map((g) => (
+      <section class:list={['n-sec', TXT[g.id].fondo, 'de-sec']} id={TXT[g.id].id} aria-labelledby={`ex-${g.id}`} style={`--c:var(--n-${g.color})`}>
+        <div class="mk-w">
+          <div class="ex-grupo-h">
+            <div class="de-col">
+              <h2 class="n-titulo" id={`ex-${g.id}`}><span class="ex-chip t-num">{g.items.length}</span>{TXT[g.id].titulo}</h2>
+              <p class="n-lead">{TXT[g.id].texto}</p>
+            </div>
+            {g.id === 'cine' && <a class="n-a" href={ruta('Ver funciones')}>Ver la cartelera<Icon name="arrow" size="20" /></a>}
+          </div>
+          <ul class:list={['ex-grid', g.id === 'itinerante' && 'ex-grid--alta']} style={`--n:${TXT[g.id].n}`}>
+            {g.items.map((it, i) => (
+              <li data-rv style={`--d:${i % 3}`}>
+                <a class:list={['ex-card', g.id === 'cine' && 'ex-card--ancha']} href={url(`${G}/descubre/experiencias/${it.slug}/`)}>
+                  <img src={it.imagen} alt="" width="800" height="1000" loading="lazy" decoding="async" />
+                  <span class="ex-card-c">
+                    <span class={`n-tag n-tag--${g.color}`}>{g.label}</span>
+                    <h3 class="ex-card-t">{it.titulo}</h3>
+                    <span class="ex-card-x">{it.resumen}</span>
+                  </span>
+                  <Icon name="arrow" size="28" />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
-        <ul class="de-exc" id="de-ex-l">
-          {ex.items.map((it, i) => (
-            <li data-filtro={it.tipo} data-rv style={`--d:${i % 5}`}>
-              <a class="de-exc-a" href={it.url} target="_blank" rel="noopener" title={it.texto}>
-                <span class="de-exc-f"><img src={it.imagen} alt="" width="480" height="360" loading={i < 5 ? 'eager' : 'lazy'} decoding="async" /></span>
-                <span class={`n-tag n-tag--${tipo[it.tipo].color}`}>{tipo[it.tipo].label}</span>
-                <h3 class="de-exc-t">{it.titulo}</h3>
-                <span class="sr-only">{it.texto} (abre en maloka.org, en una pestaña nueva)</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
+      </section>
+    ))}
 
     <section class="de-cierre" aria-label="Planea tu visita">
       <div class="mk-w de-cierre-in">

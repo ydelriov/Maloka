@@ -18,7 +18,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `hero-campanas-v13.json` | Banner de la home: tres frases sobre la foto, cada una con su botón | Plantillas › Importar, y se inserta arriba en la home |
 | `agenda-snippet.php` | Ordena la agenda por fecha, oculta los eventos pasados y formatea las fechas | Plugin Code Snippets |
 | `visitanos-v13-parte1.json`, `-parte2.json`, `-parte3.json` | Página Visítanos en 3 partes (10 secciones) | Se insertan en orden en la página Visítanos |
-| `descubre-v13.json` + `descubre-conoce-maloka-v13.json` + `conoce-<página>-v13.json` (5) + `descubre-experiencias-v13.json` + `descubre-recursos-educativos-v13.json` | Descubre (resumen) y sus páginas: Conoce Maloka con Sala de prensa, Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros; Experiencias; Recursos educativos | Cada uno en su página (ver la sección Descubre) |
+| `descubre-v13.json` + `descubre-conoce-maloka-v13.json` + `conoce-<página>-v13.json` (4) + `descubre-experiencias-v13.json` + `experiencia-<sala>-v13.json` (15) + `descubre-recursos-educativos-v13.json` | Descubre (resumen) y sus páginas: Conoce Maloka con Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros; Experiencias y la página de cada sala; Recursos educativos | Cada uno en su página (ver la sección Descubre) |
 | `crea-con-maloka-v13.json` + `crea-<línea>-v13.json` (5) | Crea con Maloka: página general y una subpágina por línea del menú | Se inserta en cada página (ver la sección Crea con Maloka) |
 | `ven-en-grupo-v13.json` | Página Ven en grupo (colegios, cumpleaños, empresas y Maloka Puertas Abiertas) | Se inserta en la página Ven en grupo |
 | `loop-evento.json`, `loop-evento-destacado.json`, `loop-evento-texto.json`, `loop-evento-pasado.json` | Loop Items de la agenda: fila de Agéndate, destacado, fila de solo texto (home) y evento reciente | Plantillas › Theme Builder › Loop Item (tipo de contenido Eventos) |
@@ -194,21 +194,25 @@ Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/
 | Archivo | Página (slug) | Qué tiene |
 |---|---|---|
 | `descubre-v13.json` | `descubre` | Resumen: 4 filas-enlace a Conoce Maloka, Experiencias, Recursos educativos y Noticias |
-| `descubre-conoce-maloka-v13.json` | `descubre/conoce-maloka` | Qué es Maloka, 3 cifras, fotos, presidenta, libro de 25 años y 5 tarjetas a las páginas de gestión |
-| `conoce-sala-de-prensa-v13.json` | `descubre/conoce-maloka/sala-de-prensa` | 6 comunicados recientes, qué encontrarás, a quién va dirigida y contacto para medios (nvelasco@maloka.org) |
+| `descubre-conoce-maloka-v13.json` | `descubre/conoce-maloka` | Qué es Maloka, 3 cifras, fotos, presidenta, libro de 25 años y 4 tarjetas a las páginas de gestión (Sala de prensa es la página de Noticias) |
 | `conoce-informes-de-gestion-v13.json` | `descubre/conoce-maloka/informes-de-gestion` | Informe 2025 destacado y los de 2013 a 2024 con su portada y enlace de descarga |
 | `conoce-junta-directiva-v13.json` | `descubre/conoce-maloka/junta-directiva` | Las 7 entidades de la Junta (con enlace) y el Consejo Asesor Científico |
 | `conoce-sistema-integrado-de-gestion-v13.json` | `descubre/conoce-maloka/sistema-integrado-de-gestion` | Misión, visión, valores, organigrama, certificación ISO 9001, MOP y política del SIG |
 | `conoce-trabaja-con-nosotros-v13.json` | `descubre/conoce-maloka/trabaja-con-nosotros` | Las 4 ofertas vigentes (perfil, horario, contrato) y «Enviar hoja de vida» a procesoseleccion@maloka.org |
-| `descubre-experiencias-v13.json` | `descubre/experiencias` | Las 15 salas, exposiciones y cines en grilla compacta (5 columnas: foto, tipo y título) y franja amarilla «Planea tu visita» |
+| `descubre-experiencias-v13.json` | `descubre/experiencias` | «Vive la experiencia Maloka»: cabecera con mosaico de 3 fotos y accesos por tipo; un bloque por tipo (9 salas en blanco, 4 exposiciones itinerantes en noche, 2 cines en tarjetas anchas) con la foto de fondo y el título encima; franja amarilla «Planea tu visita» |
+| `experiencia-<sala>-v13.json` (15) | `descubre/experiencias/<sala>` | La página de cada sala con el texto de maloka.org: cabecera con foto ancha, cifras (Cine Domo y Sala Digital), secciones, caja «Inclúyela en tu visita» o «Mira la cartelera», galería y otras experiencias del mismo tipo |
 | `descubre-recursos-educativos-v13.json` | `descubre/recursos-educativos` | Los 34 materiales en 5 grupos (visita, aula, programas, informes y podcast) |
 
-Todas terminan en blanco, hueso o amarillo, nunca en noche. El footer ya lleva ¿Qué es Maloka?, Prensa, Trabaja con
-nosotros, Informes de gestión, Sistema Integrado de Gestión y Junta Directiva a estas páginas.
+Todas terminan en blanco, hueso o amarillo, nunca en noche. El footer ya lleva ¿Qué es Maloka?, Trabaja con nosotros,
+Informes de gestión, Sistema Integrado de Gestión y Junta Directiva a estas páginas, y Prensa a Noticias.
+
+**Las 15 experiencias en WordPress:** se pueden importar como 15 páginas hijas de Experiencias (un JSON por sala) o,
+mejor a mediano plazo, como un tipo de contenido **«experiencias»** (tipo, imagen destacada, resumen y contenido) con
+una plantilla de Theme Builder y un Loop Grid en el listado, como ya funciona la agenda.
 
 **Cómo importarlas:** crea **Descubre** (slug `descubre`) y, como hijas, **Conoce Maloka** (`conoce-maloka`),
-**Experiencias** (`experiencias`) y **Recursos educativos** (`recursos-educativos`); las 5 de gestión van como hijas de
-Conoce Maloka. En cada una: Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla **Elementor ancho
+**Experiencias** (`experiencias`) y **Recursos educativos** (`recursos-educativos`); las 4 de gestión van como hijas de
+Conoce Maloka y las 15 salas como hijas de Experiencias. En cada una: Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla **Elementor ancho
 completo**. Informes de gestión trae 13 portadas: si Elementor se demora, impórtalo solo.
 
 **Recursos educativos en WordPress:** hoy los materiales están repartidos en las páginas de cada programa de

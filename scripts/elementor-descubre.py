@@ -7,9 +7,10 @@
 Escribe en elementor/:
   descubre-v13.json                      Descubre (resumen: 4 filas-enlace)
   descubre-conoce-maloka-v13.json        Conoce Maloka (qué es, cifras, fotos, presidenta, libro, tarjetas de gestión)
-  conoce-<página>-v13.json (5)           Sala de prensa, Informes de gestión, Junta Directiva, Sistema Integrado de
-                                         Gestión y Trabaja con nosotros
-  descubre-experiencias-v13.json         Experiencias en grilla compacta (5 columnas) y franja «Planea tu visita»
+  conoce-<página>-v13.json (4)           Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y
+                                         Trabaja con nosotros (Sala de prensa es la página de Noticias)
+  descubre-experiencias-v13.json         Experiencias: cabecera con mosaico, un bloque por tipo con tarjetas de foto y franja «Planea tu visita»
+  experiencia-<sala>-v13.json (15)       La página de cada sala, exposición itinerante o cine
   descubre-recursos-educativos-v13.json  Recursos educativos (34 materiales)
 
 Usa los helpers del skill elementor-converter (elementor_helpers.py); si no se pasa la ruta, los busca en ~/.claude.
@@ -278,23 +279,102 @@ for pg in cv['paginas']:
                          grilla([tarjeta_pag(x) for x in otras], 4, 2, 1, g=16)], HUESO))
     guardar(f"conoce-{pg['slug']}-v13", f"Conoce Maloka V13 · {pg['titulo']}", secs)
 
-# ---------- Experiencias ----------
-ex = d['experiencias']
-tipo = {t['id']: t for t in ex['tipos']}
-tarjeta = lambda it: col([foto(it['imagen'], '', 180, 120), tag(tipo[it['tipo']]['label'], PASTEL[tipo[it['tipo']]['color']]),
-                          H(it['titulo'], 'h3', BLANCO, **T(17, '700', 1.25, m=15))],
-                         gap_px=8, flex_align_items='flex-start', html_tag='a', link=url(it['url'], external=True))
-guardar('descubre-experiencias-v13', 'Descubre V13 · Experiencias', [
-    cabecera(['Inicio', 'Descubre', 'Experiencias'], ex['titulo'], ex['texto']),
-    seccion([container({'flex_direction': 'column', 'content_width': 'full', 'flex_gap': gap(10)}, [ante(f"{len(ex['items'])} experiencias", LAV), h2('¿Qué quieres explorar?', BLANCO)]),
-             grilla([tarjeta(it) for it in ex['items']], 5, 3, 2, g=16, gr=28, gm=12)], NOCHE),
-    container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
-               'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
-               'padding': dim(48, 80), 'padding_tablet': dim(40, 40), 'padding_mobile': dim(36, 16), 'background_background': 'classic', 'background_color': PASTEL['amarillo']},
-              [H('Todas las salas están incluidas en el recorrido exploratorio. Arma tu plan con talleres y cine.', 'p', _element_width='initial',
-                 _element_custom_width=sz(60, '%'), _element_custom_width_mobile=sz(100, '%'), **T(24, '700', 1.25, m=20)),
-               H('Planea tu visita →', link=url('/visitanos/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
-                 _border_color=NOCHE, **T(24, '700', 1.2, m=20))], inner=False)])
+# ---------- Experiencias: listado y una página por experiencia ----------
+xp = json.loads((RAIZ / 'src/data/experiencias-v13.json').read_text())['items']
+site = json.loads((RAIZ / 'src/data/site.json').read_text())
+tipos = {t['id']: t for t in d['experiencias']['tipos']}
+GRUPO = {'sala': ('salas', 'Salas interactivas', 'Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.', BLANCO, 3, 240),
+         'itinerante': ('itinerantes', 'Exposiciones itinerantes', 'Muestras temporales que viajan por el país y hoy están en Maloka.', NOCHE, 4, 380),
+         'cine': ('cine', 'Cine', 'Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.', BLANCO, 2, 340)}
+
+
+def tarjeta_xp(it, alto):
+    """Tarjeta con la foto de fondo, velo degradado y el título encima; lleva a la página de la experiencia."""
+    t = tipos[it['tipo']]
+    return col([tag(t['label'], PASTEL[t['color']]), H(it['titulo'], 'h3', BLANCO, **T(22, '700', 1.15, m=16))],
+               gap_px=8, html_tag='a', link=url(f"/descubre/experiencias/{it['slug']}/"), flex_justify_content='flex-end', flex_align_items='flex-start',
+               min_height=sz(alto), min_height_mobile=sz(200), padding=dim(22), padding_mobile=dim(14),
+               background_background='classic', background_image=media(it['imagen']), background_size='cover', background_position='center center',
+               background_overlay_background='gradient', background_overlay_color='rgba(35,27,43,0)', background_overlay_color_b='rgba(35,27,43,0.88)',
+               background_overlay_gradient_angle={'unit': 'deg', 'size': 180, 'sizes': []})
+
+
+def cuenta(tid):
+    g = GRUPO[tid]
+    return H(f"{sum(1 for x in xp if x['tipo'] == tid)}  {g[1]}", link=url(f'#{g[0]}'), _element_width='auto', _padding=dim(10, 14),
+             _background_background='classic', _background_color=PASTEL[tipos[tid]['color']], **T(14, '700', 1.3))
+
+
+secs = [seccion([dos(
+    [H('Inicio / Descubre / Experiencias', color=TX2, **T(14, '600', 1.4)), H('Vive la experiencia Maloka.', 'h1', **T(64, '700', 1.05, t=48, m=38, ls=-0.025)),
+     lead(d['experiencias']['texto']),
+     container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(8)}, [cuenta(t) for t in GRUPO])],
+    [grilla([foto(next(x for x in xp if x['slug'] == s_)['imagen'], '', 420 if i == 0 else 204, 240 if i == 0 else 116) for i, s_ in enumerate(['latidos-de-colombia', 'cine-domo', 'alta-tension'])],
+            2, 2, 2, g=12, grid_columns_grid={'unit': 'custom', 'size': '2fr 1fr', 'sizes': []})], w=(40, 56), align='flex-end')],
+    HUESO, pad=32, padding=dim(32, 80, 56, 80), padding_tablet=dim(28, 40, 40, 40), padding_mobile=dim(24, 16, 36, 16))]
+for tid, (sid, titulo, texto, bg, n, alto) in GRUPO.items():
+    color = PASTEL[tipos[tid]['color']]
+    cab = [H(f"{sum(1 for x in xp if x['tipo'] == tid)}", _element_width='auto', _padding=dim(6, 14), _background_background='classic', _background_color=color, **T(22, '700', 1.2)),
+           h2(titulo, BLANCO if bg == NOCHE else NOCHE)]
+    secs.append(seccion([container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14), 'flex_align_items': 'center'}, cab),
+                         lead(texto, TX2OSC if bg == NOCHE else TX2),
+                         grilla([tarjeta_xp(it, alto) for it in xp if it['tipo'] == tid], n, 2, 2, g=16, gm=10)]
+                        + ([enlace('Ver la cartelera →', '/visitanos/#funciones')] if tid == 'cine' else []), bg, sid))
+secs.append(container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
+                       'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
+                       'padding': dim(48, 80), 'padding_tablet': dim(40, 40), 'padding_mobile': dim(36, 16), 'background_background': 'classic', 'background_color': PASTEL['amarillo']},
+                      [H('Todas las salas están incluidas en el recorrido exploratorio. Arma tu plan con talleres y cine.', 'p', _element_width='initial',
+                         _element_custom_width=sz(60, '%'), _element_custom_width_mobile=sz(100, '%'), **T(24, '700', 1.25, m=20)),
+                       H('Planea tu visita →', link=url('/visitanos/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
+                         _border_color=NOCHE, **T(24, '700', 1.2, m=20))], inner=False))
+guardar('descubre-experiencias-v13', 'Descubre V13 · Experiencias', secs)
+
+for e in xp:
+    t = tipos[e['tipo']]; color = PASTEL[t['color']]
+    s_ = [seccion([H(f"Inicio / Descubre / Experiencias / {e['titulo']}", color=TX2, **T(14, '600', 1.4)), tag(t['label'], color),
+                   H(e['titulo'], 'h1', **T(40, '700', 1.1, t=34, m=28, ls=-0.015)),
+                   P(f"<p>{e['lead']}</p>", _element_width='initial', _element_custom_width=sz(680), _element_custom_width_mobile=sz(100, '%'), **T(16, '400', 1.5)),
+                   foto(e['imagen'], f"{e['titulo']} en Maloka", 440, 220)],
+                  HUESO, pad=32, flex_gap=gap(12), padding=dim(32, 80, 0, 80), padding_tablet=dim(28, 40, 0, 40), padding_mobile=dim(24, 16, 0, 16))]
+    if e['datos']:
+        s_.append(seccion([grilla([col([H(x['valor'], color, **T(36, '700', 1.1, t=30, m=26)), H(x['label'], color=TX2OSC, **T(14, '400', 1.4))], gap_px=4) for x in e['datos']],
+                                  len(e['datos']), 2, 2, g=24)], NOCHE, pad=28, padding_tablet=dim(24, 40), padding_mobile=dim(20, 16)))
+    cuerpo = [P(''.join(f'<p>{p_}</p>' for p_ in e['intro']), NOCHE, **T(18, '400', 1.6, m=16))] if e['intro'] else []
+    for sec in e['secciones']:
+        k = next((i for i, p_ in enumerate(sec['parrafos']) if p_.strip().endswith(':')), -1)
+        corte = k + 1 if k >= 0 else min(1, len(sec['parrafos']))
+        bloque = [widget('divider', {'style': 'solid', 'weight': sz(2), 'color': NOCHE, 'width': sz(100, '%'), 'gap': sz(4)}) if not sec.get('nota') else None,
+                  H(sec['titulo'], 'h2', **T(24, '700', 1.2, t=22, m=20))]
+        if sec['parrafos'][:corte]:
+            bloque.append(P(''.join(f'<p>{p_}</p>' for p_ in sec['parrafos'][:corte]), **T(17, '400', 1.65, m=16)))
+        if sec['items']:
+            bloque.append(lista([(x, ('check', 'fa-solid')) for x in sec['items']], size=16, divider=True, fsize=16))
+        if sec['parrafos'][corte:]:
+            bloque.append(P(''.join(f'<p>{p_}</p>' for p_ in sec['parrafos'][corte:]), **T(17, '400', 1.65, m=16)))
+        bloque = [b_ for b_ in bloque if b_]
+        cuerpo.append(col(bloque, gap_px=12, **({'padding': dim(28), 'padding_mobile': dim(22), 'background_background': 'classic', 'background_color': PASTEL['salmon']} if sec.get('nota') else {})))
+    if e['cartelera']:
+        caja = [H('Mira la cartelera', **T(22, '700', 1.2)), P('<p>Funciones todos los días. Compra tu entrada en TuBoleta o elige un combo con recorrido y taller.</p>', NOCHE, **T(15, '400', 1.5)),
+                H('Ver funciones →', link=url('/visitanos/#funciones'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(20, '700', 1.2)),
+                enlace('¿Un evento aquí? Cotízalo →', '/ven-en-grupo/#empresas', size=14)]
+    else:
+        caja = [H('Inclúyela en tu visita', **T(22, '700', 1.2)),
+                P(f"<p>Está en el recorrido exploratorio. Lunes a viernes: {site['horarios']['semana']['texto']}. Fines de semana y festivos: {site['horarios']['finde']['texto']}</p>", NOCHE, **T(15, '400', 1.5)),
+                H(f"{site['entradas']['texto']} ↗", link=url(site['entradas']['url'], external=True), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid',
+                  _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(20, '700', 1.2)),
+                enlace('Horarios y tarifas →', '/visitanos/#horarios', size=14)]
+    s_.append(seccion([dos(cuerpo, [col(caja, gap_px=12, padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=color, flex_align_items='flex-start',
+                                        sticky='top', sticky_on=['desktop'], sticky_offset=104)], w=(62, 34))]
+                      + ([grilla([foto(g_, f"{e['titulo']}: foto de la sala", 300, 200) for g_ in e['galeria'][:3]], max(2, min(3, len(e['galeria']))), 2, 1, g=12)] if e['galeria'] else []),
+                      BLANCO, flex_gap=gap(48)))
+    otras = [x for x in xp if x['tipo'] == e['tipo'] and x['slug'] != e['slug']][:3]
+    otras += [x for x in xp if x['tipo'] != e['tipo']][:3 - len(otras)]
+    s_.append(seccion([container({'flex_direction': 'row', 'flex_wrap': 'nowrap', 'flex_direction_mobile': 'column', 'content_width': 'full', 'flex_justify_content': 'space-between',
+                                  'flex_align_items': 'flex-end', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(16)},
+                                 [col([ante('Sigue explorando'), h2('Otras experiencias.')], gap_px=10, width=sz(70, '%'), width_mobile=sz(100, '%')),
+                                  enlace('Todas las experiencias →', '/descubre/experiencias/')]),
+                       grilla([tarjeta_xp(x, 280) for x in otras], 3, 2, 1, g=16)], HUESO))
+    guardar(f"experiencia-{e['slug']}-v13", f"Experiencia V13 · {e['titulo']}", s_)
 
 # ---------- Recursos educativos ----------
 re_ = d['recursos']

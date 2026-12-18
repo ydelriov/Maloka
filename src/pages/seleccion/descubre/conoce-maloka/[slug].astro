@@ -1,8 +1,7 @@
 ---
-/* Las 5 páginas de Conoce Maloka (publicadas en /seleccion/descubre/conoce-maloka/<página>/): Sala de prensa,
-   Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros. Contenido real de
+/* Las 4 páginas de Conoce Maloka (publicadas en /seleccion/descubre/conoce-maloka/<página>/): Informes de gestión, Junta Directiva, Sistema Integrado de Gestión y Trabaja con nosotros. Contenido real de
    maloka.org en src/data/conoce-v13.json. Una cabecera común, un bloque propio por página y, al final, tarjetas a las
-   otras páginas en hueso (nunca noche, por el footer). JSON: elementor/conoce-<página>-v13.json. */
+   otras páginas en hueso (nunca noche, por el footer). Sala de prensa no va aquí: es la página de Noticias. JSON: elementor/conoce-<página>-v13.json. */
 import Base from '../../../../layouts/Base.astro';
 import NHeader from '../../../../components/n/NHeader.astro';
 import NFooter from '../../../../components/n/NFooter.astro';
@@ -31,44 +30,6 @@ const [ultimo, ...anteriores] = p.informes || [];
         <p class="de-lead">{p.lead}</p>
       </div>
     </section>
-
-    {p.slug === 'sala-de-prensa' && (
-      <>
-        <section class="n-sec n-blanco" aria-labelledby="de-pr">
-          <div class="mk-w">
-            <div class="n-head"><div><p class="n-ante">Comunicados</p><h2 class="n-titulo" id="de-pr">Lo más reciente.</h2></div><a class="n-a" href={url(`${G}/noticias/`)}>Todas las noticias<Icon name="arrow" size="20" /></a></div>
-            <ul class="de-prensa">
-              {p.comunicados.map((c) => (
-                <li><a class="de-prensa-a" href={c.url} {...nt}>
-                  <span class="de-prensa-f"><img src={c.imagen} alt="" width="600" height="600" loading="lazy" decoding="async" /></span>
-                  <span class="de-prensa-d">{c.fecha}</span>
-                  <h3 class="de-prensa-t">{c.titulo}</h3>
-                </a></li>
-              ))}
-            </ul>
-          </div>
-        </section>
-        <section class="n-sec n-blanco" aria-labelledby="de-qe" style="padding-top:0">
-          <div class="mk-w de-co">
-            <div class="de-col">
-              <p class="n-ante">¿Qué encontrarás?</p>
-              <h2 class="n-titulo" id="de-qe">Información para medios y aliados.</h2>
-              <ul class="de-lista">{p.encontraras.map((x) => <li><Icon name="check" size="20" />{x}</li>)}</ul>
-              <p class="de-p"><b>¿A quién está dirigida?</b> {p.dirigida}</p>
-            </div>
-            <div class="de-col">
-              <div class="de-caja de-amarillo">
-                <p class="de-k" style="color:var(--n-noche)">Contacto para medios</p>
-                <p class="de-pres-t">¿Eres periodista?</p>
-                <p>{p.contacto.texto}</p>
-                <a class="de-correo" href={`mailto:${p.contacto.correo}`}>{p.contacto.correo}</a>
-              </div>
-              <a class="n-a" href={p.trivia.url} {...nt}>{p.trivia.texto}<Icon name="ext" size="18" /></a>
-            </div>
-          </div>
-        </section>
-      </>
-    )}
 
     {p.slug === 'informes-de-gestion' && (
       <section class="n-sec n-blanco" aria-labelledby="de-in">

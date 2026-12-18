@@ -45,8 +45,8 @@ const RUTAS = {
   'Recursos educativos': 'descubre/recursos-educativos/',
   // Páginas de Conoce Maloka (también las usa el footer)
   '¿Qué es Maloka?': 'descubre/conoce-maloka/',
-  'Prensa': 'descubre/conoce-maloka/sala-de-prensa/',
-  'Sala de prensa': 'descubre/conoce-maloka/sala-de-prensa/',
+  'Prensa': 'noticias/',
+  'Sala de prensa': 'noticias/',
   'Informes de gestión': 'descubre/conoce-maloka/informes-de-gestion/',
   'Junta Directiva': 'descubre/conoce-maloka/junta-directiva/',
   'Sistema Integrado de Gestión': 'descubre/conoce-maloka/sistema-integrado-de-gestion/',

@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "ff71a0fc",
+   "id": "a7254869",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -18,11 +18,11 @@
     },
     "flex_direction": "column",
     "flex_gap": {
-     "column": "10",
-     "row": "10",
+     "column": "40",
+     "row": "40",
      "isLinked": true,
      "unit": "px",
-     "size": 10
+     "size": 40
     },
     "flex_gap_mobile": {
      "column": "28",
@@ -35,7 +35,7 @@
      "unit": "px",
      "top": "32",
      "right": "80",
-     "bottom": "40",
+     "bottom": "56",
      "left": "80",
      "isLinked": false
     },
@@ -43,7 +43,7 @@
      "unit": "px",
      "top": "28",
      "right": "40",
-     "bottom": "28",
+     "bottom": "40",
      "left": "40",
      "isLinked": false
     },
@@ -51,7 +51,7 @@
      "unit": "px",
      "top": "24",
      "right": "16",
-     "bottom": "28",
+     "bottom": "36",
      "left": "16",
      "isLinked": false
     },
@@ -60,109 +60,505 @@
    },
    "elements": [
     {
-     "id": "d3a8e949",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
+     "id": "c4794f55",
+     "elType": "container",
+     "isInner": true,
      "settings": {
-      "title": "Inicio / Descubre / Experiencias",
-      "header_size": "div",
-      "title_color": "#4F4955",
-      "typography_typography": "custom",
-      "typography_font_size": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
        "unit": "px",
-       "size": 14,
-       "sizes": []
+       "size": 64
       },
-      "typography_font_weight": "600",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.4,
-       "sizes": []
+      "flex_gap_tablet": {
+       "column": "40",
+       "row": "40",
+       "isLinked": true,
+       "unit": "px",
+       "size": 40
       },
-      "typography_font_family": "Montserrat"
+      "flex_align_items": "flex-end"
      },
-     "elements": []
-    },
-    {
-     "id": "61bc40c1",
-     "elType": "widget",
-     "widgetType": "heading",
-     "isInner": false,
-     "settings": {
-      "title": "Vive la experiencia Maloka.",
-      "header_size": "h1",
-      "title_color": "#231B2B",
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 40,
-       "sizes": []
+     "elements": [
+      {
+       "id": "6e692bac",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "width": {
+         "unit": "%",
+         "size": 40,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_align_items": "flex-start"
+       },
+       "elements": [
+        {
+         "id": "40999cbe",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Inicio / Descubre / Experiencias",
+          "header_size": "div",
+          "title_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "1f6acd81",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Vive la experiencia Maloka.",
+          "header_size": "h1",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 48,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 38,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.025,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "d37e3978",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Salas interactivas, exposiciones itinerantes y cine para explorar la ciencia con todos los sentidos.</p>",
+          "text_color": "#4F4955",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.55,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "5601d200",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "flex",
+          "flex_direction": "row",
+          "flex_direction_mobile": "row",
+          "flex_wrap": "wrap",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px",
+           "size": 8
+          }
+         },
+         "elements": [
+          {
+           "id": "e3322243",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "9  Salas interactivas",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "link": {
+             "url": "#salas",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_element_width": "auto",
+            "_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "14",
+             "bottom": "10",
+             "left": "14",
+             "isLinked": false
+            },
+            "_background_background": "classic",
+            "_background_color": "#FFE25C",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "77e99104",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "4  Exposiciones itinerantes",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "link": {
+             "url": "#itinerantes",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_element_width": "auto",
+            "_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "14",
+             "bottom": "10",
+             "left": "14",
+             "isLinked": false
+            },
+            "_background_background": "classic",
+            "_background_color": "#F4A39A",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "1fd65227",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "2  Cine",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "link": {
+             "url": "#cine",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_element_width": "auto",
+            "_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "14",
+             "bottom": "10",
+             "left": "14",
+             "isLinked": false
+            },
+            "_background_background": "classic",
+            "_background_color": "#9CCBF2",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
       },
-      "typography_font_size_tablet": {
-       "unit": "px",
-       "size": 34,
-       "sizes": []
-      },
-      "typography_font_size_mobile": {
-       "unit": "px",
-       "size": 28,
-       "sizes": []
-      },
-      "typography_font_weight": "700",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.1,
-       "sizes": []
-      },
-      "typography_letter_spacing": {
-       "unit": "em",
-       "size": -0.015,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
-    },
-    {
-     "id": "54080084",
-     "elType": "widget",
-     "widgetType": "text-editor",
-     "isInner": false,
-     "settings": {
-      "editor": "<p>Salas interactivas, exposiciones itinerantes y cine para explorar la ciencia con todos los sentidos.</p>",
-      "text_color": "#4F4955",
-      "_element_width": "initial",
-      "_element_custom_width": {
-       "unit": "px",
-       "size": 680,
-       "sizes": []
-      },
-      "_element_custom_width_mobile": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "typography_typography": "custom",
-      "typography_font_size": {
-       "unit": "px",
-       "size": 16,
-       "sizes": []
-      },
-      "typography_font_weight": "400",
-      "typography_line_height": {
-       "unit": "em",
-       "size": 1.5,
-       "sizes": []
-      },
-      "typography_font_family": "Montserrat"
-     },
-     "elements": []
+      {
+       "id": "b62d2ccd",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "width": {
+         "unit": "%",
+         "size": 56,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "d2aad827",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "grid",
+          "content_width": "full",
+          "grid_columns_grid": {
+           "unit": "custom",
+           "size": "2fr 1fr",
+           "sizes": []
+          },
+          "grid_columns_grid_tablet": {
+           "unit": "fr",
+           "size": 2,
+           "sizes": []
+          },
+          "grid_columns_grid_mobile": {
+           "unit": "fr",
+           "size": 2,
+           "sizes": []
+          },
+          "grid_rows_grid": {
+           "unit": "custom",
+           "size": "auto",
+           "sizes": []
+          },
+          "grid_rows_grid_tablet": {
+           "unit": "custom",
+           "size": "auto",
+           "sizes": []
+          },
+          "grid_rows_grid_mobile": {
+           "unit": "custom",
+           "size": "auto",
+           "sizes": []
+          },
+          "grid_auto_flow": "row",
+          "grid_gaps": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "grid_gaps_mobile": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "grid_align_items": "stretch"
+         },
+         "elements": [
+          {
+           "id": "1cfe1f39",
+           "elType": "widget",
+           "widgetType": "image",
+           "isInner": false,
+           "settings": {
+            "image": {
+             "url": "https://maloka.org/wp-content/uploads/2025/10/exposicion-latidos-de-colombia-2025-1.jpg",
+             "id": 0,
+             "alt": ""
+            },
+            "image_size": "full",
+            "caption_source": "none",
+            "link_to": "none",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 420,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 240,
+             "sizes": []
+            },
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "0718b7f5",
+           "elType": "widget",
+           "widgetType": "image",
+           "isInner": false,
+           "settings": {
+            "image": {
+             "url": "https://maloka.org/wp-content/uploads/2025/05/cine-domo-maloka-1.jpg",
+             "id": 0,
+             "alt": ""
+            },
+            "image_size": "full",
+            "caption_source": "none",
+            "link_to": "none",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 204,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 116,
+             "sizes": []
+            },
+            "object-fit": "cover"
+           },
+           "elements": []
+          },
+          {
+           "id": "175c981a",
+           "elType": "widget",
+           "widgetType": "image",
+           "isInner": false,
+           "settings": {
+            "image": {
+             "url": "https://maloka.org/wp-content/uploads/2025/05/alta-tension-maloka.jpg",
+             "id": 0,
+             "alt": ""
+            },
+            "image_size": "full",
+            "caption_source": "none",
+            "link_to": "none",
+            "width": {
+             "unit": "%",
+             "size": 100,
+             "sizes": []
+            },
+            "height": {
+             "unit": "px",
+             "size": 204,
+             "sizes": []
+            },
+            "height_mobile": {
+             "unit": "px",
+             "size": 116,
+             "sizes": []
+            },
+            "object-fit": "cover"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
   {
-   "id": "216130fa",
+   "id": "373761e1",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -213,50 +609,60 @@
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#231B2B"
+    "background_color": "#FFFFFF",
+    "_element_id": "salas"
    },
    "elements": [
     {
-     "id": "b796dbbd",
+     "id": "4e3f373d",
      "elType": "container",
      "isInner": true,
      "settings": {
       "container_type": "flex",
-      "flex_direction": "column",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "nowrap",
       "content_width": "full",
       "flex_gap": {
-       "column": "10",
-       "row": "10",
+       "column": "14",
+       "row": "14",
        "isLinked": true,
        "unit": "px",
-       "size": 10
-      }
+       "size": 14
+      },
+      "flex_align_items": "center"
      },
      "elements": [
       {
-       "id": "52678f13",
+       "id": "a7e26bb6",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "15 experiencias",
+        "title": "9",
         "header_size": "div",
-        "title_color": "#B4A5F5",
+        "title_color": "#231B2B",
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "6",
+         "right": "14",
+         "bottom": "6",
+         "left": "14",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#FFE25C",
         "typography_typography": "custom",
         "typography_font_size": {
          "unit": "px",
-         "size": 18,
+         "size": 22,
          "sizes": []
         },
-        "typography_font_size_mobile": {
-         "unit": "px",
-         "size": 16,
-         "sizes": []
-        },
-        "typography_font_weight": "600",
+        "typography_font_weight": "700",
         "typography_line_height": {
          "unit": "em",
-         "size": 1.4,
+         "size": 1.2,
          "sizes": []
         },
         "typography_font_family": "Montserrat"
@@ -264,12 +670,1478 @@
        "elements": []
       },
       {
-       "id": "420c812a",
+       "id": "8cd1dd41",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "¿Qué quieres explorar?",
+        "title": "Salas interactivas",
+        "header_size": "h2",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "2daed0b4",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.</p>",
+      "text_color": "#4F4955",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.55,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "9a058370",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "grid_gaps_mobile": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "ce365012",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/latidos-de-colombia/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/10/exposicion-latidos-de-colombia-2025-1.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "974793cd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "e6818e40",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Latidos de Colombia",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "6161aef4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/percepcion-no-todo-es-lo-que-parece/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-percepcion-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "568d649b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "7af9c390",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Percepción: no todo es lo que parece",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "33da6fea",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/la-ciencia-de-las-emociones/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/12/la-ciencia-del-amor-y-el-perdon-1.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "bcaeb69e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "38510b22",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "La ciencia de las emociones",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "977fc81d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/vida-360/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-vida-360-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "3553c422",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "cd345395",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Vida 360",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "5405cfcd",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/evolucion/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-evolucion-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "a412d152",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "0e07b6c0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Evolución",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "efc27ad6",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/biodiversidad/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-biodiversidad-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "7241ebd6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "3384cbc5",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Biodiversidad",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "ea249d0f",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/ciulab-laboratorio-de-ciudad/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/12/ciulab-laboratorio-de-ciudad-1.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "520d6b56",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "6bdfc973",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "CiuLab: laboratorio de ciudad",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "ae0232cf",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/alta-tension/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/alta-tension-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "bd72bd17",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "86b6d4ee",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Alta Tensión",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "9f6c0b99",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/materia-y-energia/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 240,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-materia-energia-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "eb468eb1",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Salas interactivas",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#FFE25C",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "a31d1c69",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Materia y Energía",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "64b1d5d6",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#231B2B",
+    "_element_id": "itinerantes"
+   },
+   "elements": [
+    {
+     "id": "df136b31",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "nowrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "ae292e3c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "4",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "6",
+         "right": "14",
+         "bottom": "6",
+         "left": "14",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#F4A39A",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "bc802f4e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Exposiciones itinerantes",
         "header_size": "h2",
         "title_color": "#FFFFFF",
         "typography_typography": "custom",
@@ -306,7 +2178,36 @@
      ]
     },
     {
-     "id": "41334104",
+     "id": "e5969e92",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Muestras temporales que viajan por el país y hoy están en Maloka.</p>",
+      "text_color": "#D9D3E0",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.55,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "ae618fcc",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -314,12 +2215,12 @@
       "content_width": "full",
       "grid_columns_grid": {
        "unit": "fr",
-       "size": 5,
+       "size": 4,
        "sizes": []
       },
       "grid_columns_grid_tablet": {
        "unit": "fr",
-       "size": 3,
+       "size": 2,
        "sizes": []
       },
       "grid_columns_grid_mobile": {
@@ -345,23 +2246,23 @@
       "grid_auto_flow": "row",
       "grid_gaps": {
        "column": "16",
-       "row": "28",
-       "isLinked": false,
+       "row": "16",
+       "isLinked": true,
        "unit": "px",
        "size": 16
       },
       "grid_gaps_mobile": {
-       "column": "12",
-       "row": "12",
+       "column": "10",
+       "row": "10",
        "isLinked": true,
        "unit": "px",
-       "size": 12
+       "size": 10
       },
       "grid_align_items": "stretch"
      },
      "elements": [
       {
-       "id": "e5f3f9d2",
+       "id": "aeabf9e4",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -375,429 +2276,61 @@
          "unit": "px",
          "size": 8
         },
-        "flex_align_items": "flex-start",
         "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/latidos-de-colombia/",
-         "is_external": "on",
+         "url": "/descubre/experiencias/migrar-un-acto-de-valor/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "b5269638",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/10/exposicion-latidos-de-colombia-2025-1.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
         },
-        {
-         "id": "46e5e3d5",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "5f4f73fa",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Latidos de Colombia",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "075965d3",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
          "unit": "px",
-         "size": 8
+         "size": 380,
+         "sizes": []
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/cine-domo/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "4b19d9bb",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/cine-domo-maloka-1.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "6f70a96e",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Cine",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#9CCBF2",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "2e81503a",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Cine Domo",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "73c1751f",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "min_height_mobile": {
          "unit": "px",
-         "size": 8
+         "size": 200,
+         "sizes": []
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/sala-cine-digital/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "bae9371c",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_experimenta_saladigital_0.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "fed4161e",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Cine",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#9CCBF2",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "15900a1f",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Sala Digital",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "6da61e0b",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "padding": {
          "unit": "px",
-         "size": 8
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/noticias/sala-migrar-un-acto-de-valor/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-migrar-acto-valor-expo-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
         }
        },
        "elements": [
         {
-         "id": "994d080c",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-migrar-acto-valor-expo-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "e8f260ee",
+         "id": "e4f72de9",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -833,7 +2366,7 @@
          "elements": []
         },
         {
-         "id": "73f13b93",
+         "id": "4ae5a4a0",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -844,18 +2377,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 22,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 15,
+           "size": 16,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.25,
+           "size": 1.15,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -865,7 +2398,7 @@
        ]
       },
       {
-       "id": "22aab883",
+       "id": "421b3deb",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -879,51 +2412,61 @@
          "unit": "px",
          "size": 8
         },
-        "flex_align_items": "flex-start",
         "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/sala-guacala-la-ciencia-del-asco/",
-         "is_external": "on",
+         "url": "/descubre/experiencias/guacala-la-ciencia-del-asco/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 380,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/sala-guacala-ciencia-asco-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
         }
        },
        "elements": [
         {
-         "id": "4be4abf0",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-guacala-ciencia-asco-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "930b241a",
+         "id": "21e2ceda",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -959,7 +2502,7 @@
          "elements": []
         },
         {
-         "id": "512e69ab",
+         "id": "9cf0e530",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -970,18 +2513,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 22,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 15,
+           "size": 16,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.25,
+           "size": 1.15,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -991,7 +2534,7 @@
        ]
       },
       {
-       "id": "9a58eb31",
+       "id": "04410fb0",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1005,1059 +2548,61 @@
          "unit": "px",
          "size": 8
         },
-        "flex_align_items": "flex-start",
         "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/sala-percepcion-nada-es-lo-que-parece/",
-         "is_external": "on",
+         "url": "/descubre/experiencias/cambio-climatico/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "e08d9416",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-percepcion-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
         },
-        {
-         "id": "a00fcdbe",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "0e127cc8",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Percepción: no todo es lo que parece",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "79a45e59",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
          "unit": "px",
-         "size": 8
+         "size": 380,
+         "sizes": []
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/la-ciencia-de-las-emociones/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "cb3ce307",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/12/la-ciencia-del-amor-y-el-perdon-1.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "a29bd197",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "df4bc8f3",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "La ciencia de las emociones",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "3095a9af",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "min_height_mobile": {
          "unit": "px",
-         "size": 8
+         "size": 200,
+         "sizes": []
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/vida-360/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "71585725",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-vida-360-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "e23cead7",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "b3e81f76",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Vida 360",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "a6a48d0f",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "padding": {
          "unit": "px",
-         "size": 8
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/sala-de-evolucion/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "4a850f29",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-evolucion-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "87188aca",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "7362675a",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Evolución",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "08ff6722",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
+        "padding_mobile": {
          "unit": "px",
-         "size": 8
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
         },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/sala-de-biodiversidad/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/12/sala-cambio-climatico-maloka.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
         }
        },
        "elements": [
         {
-         "id": "28dbc28c",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-biodiversidad-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "5f8e6cba",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "961b1fcf",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Biodiversidad",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "35ef29af",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
-         "unit": "px",
-         "size": 8
-        },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/ciulab-laboratorio-de-ciudad/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "cf82dde0",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/12/ciulab-laboratorio-de-ciudad-1.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "91b3f08d",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "f8e89efa",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "CiuLab: laboratorio de ciudad",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "59990984",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
-         "unit": "px",
-         "size": 8
-        },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/laboratorio-de-alta-tension/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "48e2233c",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/alta-tension-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "f7838473",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "6334ea5d",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Alta Tensión",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "98eb8c61",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
-         "unit": "px",
-         "size": 8
-        },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/sala-materia-y-energia/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "581d2694",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/05/sala-materia-energia-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "65e82dc6",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Salas interactivas",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "_background_background": "classic",
-          "_background_color": "#FFE25C",
-          "_padding": {
-           "unit": "px",
-           "top": "5",
-           "right": "12",
-           "bottom": "5",
-           "left": "12",
-           "isLinked": false
-          },
-          "_element_width": "auto",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 14,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.4,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        },
-        {
-         "id": "e61a974c",
-         "elType": "widget",
-         "widgetType": "heading",
-         "isInner": false,
-         "settings": {
-          "title": "Materia y Energía",
-          "header_size": "h3",
-          "title_color": "#FFFFFF",
-          "typography_typography": "custom",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 17,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 15,
-           "sizes": []
-          },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.25,
-           "sizes": []
-          },
-          "typography_font_family": "Montserrat"
-         },
-         "elements": []
-        }
-       ]
-      },
-      {
-       "id": "2b4a9a00",
-       "elType": "container",
-       "isInner": true,
-       "settings": {
-        "container_type": "flex",
-        "flex_direction": "column",
-        "content_width": "full",
-        "flex_gap": {
-         "column": "8",
-         "row": "8",
-         "isLinked": true,
-         "unit": "px",
-         "size": 8
-        },
-        "flex_align_items": "flex-start",
-        "html_tag": "a",
-        "link": {
-         "url": "https://maloka.org/sala-cambio-climatico/",
-         "is_external": "on",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "7ae84ea9",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/12/sala-cambio-climatico-maloka.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "cef4d2e4",
+         "id": "915c67e4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2093,7 +2638,7 @@
          "elements": []
         },
         {
-         "id": "716e3b3b",
+         "id": "7e300c45",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2104,18 +2649,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 22,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 15,
+           "size": 16,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.25,
+           "size": 1.15,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2125,7 +2670,7 @@
        ]
       },
       {
-       "id": "dc2f2aa6",
+       "id": "9b60645f",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2139,51 +2684,61 @@
          "unit": "px",
          "size": 8
         },
-        "flex_align_items": "flex-start",
         "html_tag": "a",
         "link": {
-         "url": "https://maloka.org/sentipensar-bogota/",
-         "is_external": "on",
+         "url": "/descubre/experiencias/sentipensar-bogota/",
+         "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 380,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/10/sentipensar-bogota-nosotros-ecosistema-convocatoria-maloka-TERMINOS.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
         }
        },
        "elements": [
         {
-         "id": "f6987a12",
-         "elType": "widget",
-         "widgetType": "image",
-         "isInner": false,
-         "settings": {
-          "image": {
-           "url": "https://maloka.org/wp-content/uploads/2025/10/sentipensar-bogota-nosotros-ecosistema-convocatoria-maloka-TERMINOS.jpg",
-           "id": 0,
-           "alt": ""
-          },
-          "image_size": "full",
-          "caption_source": "none",
-          "link_to": "none",
-          "width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 180,
-           "sizes": []
-          },
-          "height_mobile": {
-           "unit": "px",
-           "size": 120,
-           "sizes": []
-          },
-          "object-fit": "cover"
-         },
-         "elements": []
-        },
-        {
-         "id": "e5924737",
+         "id": "371c9389",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2219,7 +2774,7 @@
          "elements": []
         },
         {
-         "id": "0f25e1f4",
+         "id": "7b4d1e8f",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2230,18 +2785,18 @@
           "typography_typography": "custom",
           "typography_font_size": {
            "unit": "px",
-           "size": 17,
+           "size": 22,
            "sizes": []
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 15,
+           "size": 16,
            "sizes": []
           },
           "typography_font_weight": "700",
           "typography_line_height": {
            "unit": "em",
-           "size": 1.25,
+           "size": 1.15,
            "sizes": []
           },
           "typography_font_family": "Montserrat"
@@ -2255,7 +2810,571 @@
    ]
   },
   {
-   "id": "00081119",
+   "id": "d09cb392",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF",
+    "_element_id": "cine"
+   },
+   "elements": [
+    {
+     "id": "1c8a72a9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "nowrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "cdbc1598",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "2",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "6",
+         "right": "14",
+         "bottom": "6",
+         "left": "14",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#9CCBF2",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "e421e318",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Cine",
+        "header_size": "h2",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "4d708c6e",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.</p>",
+      "text_color": "#4F4955",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.55,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "fec75020",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "grid_gaps_mobile": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "71339eff",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/cine-domo/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 340,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2025/05/cine-domo-maloka-1.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "fe10e58e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Cine",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9CCBF2",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "a2ae68da",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Cine Domo",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "77678ba7",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/sala-digital/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 340,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_experimenta_saladigital_0.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "23936174",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Cine",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9CCBF2",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "19245277",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Sala Digital",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "938289b8",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Ver la cartelera →",
+      "header_size": "div",
+      "title_color": "#231B2B",
+      "link": {
+       "url": "/visitanos/#funciones",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "_element_width": "auto",
+      "_padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "2",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_border": "solid",
+      "_border_width": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "2",
+       "left": "0",
+       "isLinked": false
+      },
+      "_border_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.3,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "b9bbe0d6",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2308,7 +3427,7 @@
    },
    "elements": [
     {
-     "id": "2c54ad33",
+     "id": "ca05c739",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -2349,7 +3468,7 @@
      "elements": []
     },
     {
-     "id": "e794199d",
+     "id": "e7ffa8ad",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
