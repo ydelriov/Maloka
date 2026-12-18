@@ -381,7 +381,7 @@ cab = cont('Agéndate · cabecera', [
 prox = seccion('Agéndate · próximos eventos', BLANCO, [
     cabeza([ante('Programación'), h2('Próximos eventos')], cont('Filtro', [filtro(ID_PROXIMOS)], custom_css='selector { --width: auto; width: auto; }\n')),
     cont('Destacado', [loop_grid('evento-destacado', 'evento_destacado', 1)]),
-    cont('Lista', [loop_grid('evento', 'proximos_eventos', 20, vacio='No hay eventos de este tipo por ahora.', idx=ID_PROXIMOS)],
+    cont('Lista', [loop_grid('evento', 'proximos_eventos', 20, vacio='Por ahora no hay eventos programados. Estamos preparando la agenda de los próximos meses: suscríbete al boletín para enterarte primero.', idx=ID_PROXIMOS)],
          border_border='solid', border_width=caja(2, 0, 0, 0), border_color=NOCHE),
 ], idx='programacion', custom_css='selector { scroll-margin-top: 96px; }\n')
 
@@ -424,7 +424,7 @@ AGENDATE = {'title': 'Agéndate · V13', 'type': 'page', 'version': '0.4',
 ID_HOME = 'b7e4c02'
 HOME = seccion('Inicio · Agenda', BLANCO, [
     cabeza([ante('Agéndate'), h2('Próximos eventos')], cont('Filtro', [filtro(ID_HOME)], custom_css='selector { --width: auto; width: auto; }\n')),
-    cont('Agenda · filas', [loop_grid('evento-texto', 'proximos_home', 3, vacio='No hay eventos próximos por ahora. Mira toda la programación.', idx=ID_HOME)],
+    cont('Agenda · filas', [loop_grid('evento-texto', 'proximos_home', 3, vacio='Por ahora no hay eventos programados. Estamos preparando la agenda de los próximos meses: suscríbete al boletín para enterarte primero.', idx=ID_HOME)],
          border_border='solid', border_width=caja(2, 0, 0, 0), border_color=NOCHE),
     cont('Agenda · pie', [enlace_grande('Toda la programación', '/agendate/')], flex_direction='row'),
 ], idx='agenda')

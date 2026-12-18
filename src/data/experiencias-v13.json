@@ -784,6 +784,128 @@
    "datos": [],
    "cartelera": false,
    "eventos": false
+  },
+  {
+   "slug": "laboratorios",
+   "titulo": "Laboratorios",
+   "tipo": "laboratorio",
+   "imagen": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-microscopio.jpg",
+   "resumen": "Talleres prácticos de una hora, guiados por mediadores y diseñados para cada edad.",
+   "lead": "Ponte la bata: talleres prácticos y divertidos de una hora, guiados por nuestros mediadores y diseñados para cada edad. Súmalos a tu recorrido exploratorio.",
+   "intro": [
+    "Además de recorrer las salas, puedes sumarle a tu visita un taller en el laboratorio. Hay uno para cada edad, desde los 4 años, y cada taller dura aproximadamente una hora.",
+    "Puedes comprarlo solo o en combo con la entrada al recorrido exploratorio, que es la forma más completa de vivir Maloka en un día."
+   ],
+   "datos": [
+    {
+     "valor": "4",
+     "label": "laboratorios"
+    },
+    {
+     "valor": "1 hora",
+     "label": "por taller"
+    },
+    {
+     "valor": "Desde 4",
+     "label": "años de edad"
+    },
+    {
+     "valor": "Combo",
+     "label": "con el recorrido exploratorio"
+    }
+   ],
+   "secciones": [
+    {
+     "titulo": "Pequeños Inventores",
+     "nivel": 3,
+     "ancla": "pequenos-inventores",
+     "parrafos": [
+      "Taller práctico para las y los más pequeños de la familia, diseñado para su edad y guiado por mediadores."
+     ],
+     "items": [
+      "Edades: 4 a 7 años",
+      "Duración: 1 hora",
+      "Entrada exclusiva al laboratorio: $28.000"
+     ]
+    },
+    {
+     "titulo": "Bio",
+     "nivel": 3,
+     "ancla": "bio",
+     "parrafos": [
+      "Taller en el laboratorio Bio, para explorar la ciencia de la vida con las manos."
+     ],
+     "items": [
+      "Edades: 7 a 9 años",
+      "Duración: 1 hora",
+      "Combo Bio con recorrido exploratorio: $60.200"
+     ]
+    },
+    {
+     "titulo": "Inventores",
+     "nivel": 3,
+     "ancla": "inventores",
+     "parrafos": [
+      "Taller en el laboratorio Inventores para crear, probar y construir."
+     ],
+     "items": [
+      "Edades: mayores de 9 años",
+      "Duración: 1 hora",
+      "Combo Inventores con recorrido exploratorio: $60.200"
+     ]
+    },
+    {
+     "titulo": "TIC: Misión Rover",
+     "nivel": 3,
+     "ancla": "tic",
+     "parrafos": [
+      "Taller en el laboratorio TIC, incluido en el combo Misión Rover."
+     ],
+     "items": [
+      "Edades: mayores de 7 años",
+      "Duración: 1 hora",
+      "Combo Misión Rover con recorrido exploratorio: $60.200"
+     ]
+    }
+   ],
+   "galeria": [
+    "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-sala.jpg",
+    "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-familia.jpg"
+   ],
+   "fuente": "https://maloka.org/horarios-y-tarifas/",
+   "cartelera": false,
+   "eventos": false,
+   "boton": {
+    "texto": "Ver planes y combos",
+    "ruta": "Horarios y tarifas"
+   },
+   "talleres": [
+    {
+     "titulo": "Pequeños Inventores",
+     "edad": "4 a 7 años",
+     "imagen": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-familia.jpg",
+     "ancla": "pequenos-inventores"
+    },
+    {
+     "titulo": "Bio",
+     "edad": "7 a 9 años",
+     "imagen": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-microscopio.jpg",
+     "ancla": "bio"
+    },
+    {
+     "titulo": "Inventores",
+     "edad": "Mayores de 9 años",
+     "imagen": "https://ydelriov.github.io/Maloka/elementor/img/sala-inventores.jpg",
+     "ancla": "inventores"
+    },
+    {
+     "titulo": "TIC: Misión Rover",
+     "edad": "Mayores de 7 años",
+     "imagen": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-sala.jpg",
+     "ancla": "tic"
+    }
+   ],
+   "porValidar": "Las descripciones de cada taller son breves porque maloka.org solo publica nombre, edad y precio: por validar con el equipo."
   }
  ]
 }

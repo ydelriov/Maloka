@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "7f95024d",
+   "id": "acec4927",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -60,7 +60,7 @@
    },
    "elements": [
     {
-     "id": "93c08c58",
+     "id": "35125c45",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -88,7 +88,7 @@
      },
      "elements": [
       {
-       "id": "9abc5636",
+       "id": "f59877b8",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -121,7 +121,7 @@
        },
        "elements": [
         {
-         "id": "851b2220",
+         "id": "efd65c23",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -146,7 +146,7 @@
          "elements": []
         },
         {
-         "id": "f2197099",
+         "id": "720a97f7",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -186,7 +186,7 @@
          "elements": []
         },
         {
-         "id": "61dc25b5",
+         "id": "bf086ff6",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
@@ -215,7 +215,7 @@
          "elements": []
         },
         {
-         "id": "29d61b12",
+         "id": "78c10342",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -234,7 +234,7 @@
          },
          "elements": [
           {
-           "id": "05f2d9f8",
+           "id": "3aa9616a",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -276,7 +276,7 @@
            "elements": []
           },
           {
-           "id": "c5c31bf6",
+           "id": "31bee2b2",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -318,7 +318,49 @@
            "elements": []
           },
           {
-           "id": "6c52c0a2",
+           "id": "5dda8637",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "4  Laboratorios",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "link": {
+             "url": "#laboratorios",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "_element_width": "auto",
+            "_padding": {
+             "unit": "px",
+             "top": "10",
+             "right": "14",
+             "bottom": "10",
+             "left": "14",
+             "isLinked": false
+            },
+            "_background_background": "classic",
+            "_background_color": "#9FE8C8",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 14,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "2836bb33",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -364,7 +406,7 @@
        ]
       },
       {
-       "id": "37f83e40",
+       "id": "abe54927",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -396,7 +438,7 @@
        },
        "elements": [
         {
-         "id": "32edf5d5",
+         "id": "41b7e9d7",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -451,7 +493,7 @@
          },
          "elements": [
           {
-           "id": "9a8ae0dd",
+           "id": "c123d7ff",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -484,7 +526,7 @@
            "elements": []
           },
           {
-           "id": "9f0bf9da",
+           "id": "37b101e7",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -517,7 +559,7 @@
            "elements": []
           },
           {
-           "id": "a4624e47",
+           "id": "bde42a88",
            "elType": "widget",
            "widgetType": "image",
            "isInner": false,
@@ -558,7 +600,7 @@
    ]
   },
   {
-   "id": "ad73b485",
+   "id": "6785509e",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -614,7 +656,7 @@
    },
    "elements": [
     {
-     "id": "e5b360a9",
+     "id": "284d435b",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -634,7 +676,7 @@
      },
      "elements": [
       {
-       "id": "deac5728",
+       "id": "78b44f6f",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -670,7 +712,7 @@
        "elements": []
       },
       {
-       "id": "25897671",
+       "id": "284bbced",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -712,7 +754,7 @@
      ]
     },
     {
-     "id": "3924999d",
+     "id": "b391987b",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
@@ -741,7 +783,7 @@
      "elements": []
     },
     {
-     "id": "ad178b22",
+     "id": "4809550b",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -796,7 +838,7 @@
      },
      "elements": [
       {
-       "id": "fd360bec",
+       "id": "2f63a515",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -864,7 +906,7 @@
        },
        "elements": [
         {
-         "id": "aea56372",
+         "id": "8f0741dc",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -900,7 +942,7 @@
          "elements": []
         },
         {
-         "id": "39dc5946",
+         "id": "7347469d",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -932,7 +974,7 @@
        ]
       },
       {
-       "id": "a44336c1",
+       "id": "5815c2b2",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1000,7 +1042,7 @@
        },
        "elements": [
         {
-         "id": "58b96b26",
+         "id": "04f11925",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1036,7 +1078,7 @@
          "elements": []
         },
         {
-         "id": "0be7375c",
+         "id": "542bd832",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1068,7 +1110,7 @@
        ]
       },
       {
-       "id": "6b67f857",
+       "id": "bf361545",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1136,7 +1178,7 @@
        },
        "elements": [
         {
-         "id": "1d12c025",
+         "id": "413695b5",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1172,7 +1214,7 @@
          "elements": []
         },
         {
-         "id": "4c02b150",
+         "id": "c0d712e4",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1204,7 +1246,7 @@
        ]
       },
       {
-       "id": "c5ab063a",
+       "id": "c2ce5f61",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1272,7 +1314,7 @@
        },
        "elements": [
         {
-         "id": "c2d519f2",
+         "id": "b92b20d9",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1308,7 +1350,7 @@
          "elements": []
         },
         {
-         "id": "c7072d2a",
+         "id": "dcd4fcc7",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1340,7 +1382,7 @@
        ]
       },
       {
-       "id": "80d49f51",
+       "id": "1b5d36cd",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1408,7 +1450,7 @@
        },
        "elements": [
         {
-         "id": "73203b3a",
+         "id": "5ff35524",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1444,7 +1486,7 @@
          "elements": []
         },
         {
-         "id": "23045426",
+         "id": "3cadada3",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1476,7 +1518,7 @@
        ]
       },
       {
-       "id": "22178739",
+       "id": "045ab560",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1544,7 +1586,7 @@
        },
        "elements": [
         {
-         "id": "3dd85dbc",
+         "id": "0063d044",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1580,7 +1622,7 @@
          "elements": []
         },
         {
-         "id": "f8c0aa53",
+         "id": "65689a73",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1612,7 +1654,7 @@
        ]
       },
       {
-       "id": "c6d3d8e2",
+       "id": "cc3384ff",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1680,7 +1722,7 @@
        },
        "elements": [
         {
-         "id": "24bb1b4f",
+         "id": "b0f78952",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1716,7 +1758,7 @@
          "elements": []
         },
         {
-         "id": "d798a47f",
+         "id": "97ab8241",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1748,7 +1790,7 @@
        ]
       },
       {
-       "id": "0ad1d9d8",
+       "id": "06f68080",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1816,7 +1858,7 @@
        },
        "elements": [
         {
-         "id": "3c103d51",
+         "id": "cbfc9e7d",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1852,7 +1894,7 @@
          "elements": []
         },
         {
-         "id": "be3e1594",
+         "id": "88d42d38",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1884,7 +1926,7 @@
        ]
       },
       {
-       "id": "c6d0fe80",
+       "id": "68e8c565",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1952,7 +1994,7 @@
        },
        "elements": [
         {
-         "id": "f89dc060",
+         "id": "d6b7db70",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -1988,7 +2030,7 @@
          "elements": []
         },
         {
-         "id": "9f31209f",
+         "id": "e31d684e",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2024,7 +2066,7 @@
    ]
   },
   {
-   "id": "43b69dcf",
+   "id": "c874f7af",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2080,7 +2122,7 @@
    },
    "elements": [
     {
-     "id": "8a43bc3b",
+     "id": "1b5952ae",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2100,7 +2142,7 @@
      },
      "elements": [
       {
-       "id": "af5b6267",
+       "id": "fe4162cc",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -2136,7 +2178,7 @@
        "elements": []
       },
       {
-       "id": "e9d9e0d4",
+       "id": "84674bbe",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -2178,7 +2220,7 @@
      ]
     },
     {
-     "id": "fe403d8f",
+     "id": "3ea2abf2",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
@@ -2207,7 +2249,7 @@
      "elements": []
     },
     {
-     "id": "9ab4df5c",
+     "id": "79775069",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2262,7 +2304,7 @@
      },
      "elements": [
       {
-       "id": "0ce43dc0",
+       "id": "df9357ef",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2330,7 +2372,7 @@
        },
        "elements": [
         {
-         "id": "bf4a73f6",
+         "id": "67d288d5",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2366,7 +2408,7 @@
          "elements": []
         },
         {
-         "id": "0c73ec8d",
+         "id": "59eb8451",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2398,7 +2440,7 @@
        ]
       },
       {
-       "id": "a06eb663",
+       "id": "7aceb813",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2466,7 +2508,7 @@
        },
        "elements": [
         {
-         "id": "b0f9895f",
+         "id": "4fa63285",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2502,7 +2544,7 @@
          "elements": []
         },
         {
-         "id": "ce576d04",
+         "id": "5a138943",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2534,7 +2576,7 @@
        ]
       },
       {
-       "id": "b753e8a8",
+       "id": "3a77c142",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2602,7 +2644,7 @@
        },
        "elements": [
         {
-         "id": "10bf5ac2",
+         "id": "4a982ec1",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2638,7 +2680,7 @@
          "elements": []
         },
         {
-         "id": "01bafff4",
+         "id": "f62d75a6",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2670,7 +2712,7 @@
        ]
       },
       {
-       "id": "28f6f508",
+       "id": "967b640d",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2738,7 +2780,7 @@
        },
        "elements": [
         {
-         "id": "060b9816",
+         "id": "2ad97944",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2774,7 +2816,7 @@
          "elements": []
         },
         {
-         "id": "f6b46aec",
+         "id": "b20821ad",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2810,7 +2852,793 @@
    ]
   },
   {
-   "id": "ec062ac1",
+   "id": "5ec0ea08",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4F1EC",
+    "_element_id": "laboratorios"
+   },
+   "elements": [
+    {
+     "id": "51527938",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "nowrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "14",
+       "row": "14",
+       "isLinked": true,
+       "unit": "px",
+       "size": 14
+      },
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "cf89e565",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "4",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "6",
+         "right": "14",
+         "bottom": "6",
+         "left": "14",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#9FE8C8",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 22,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.2,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "8181a297",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Laboratorios",
+        "header_size": "h2",
+        "title_color": "#231B2B",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 40,
+         "sizes": []
+        },
+        "typography_font_size_tablet": {
+         "unit": "px",
+         "size": 34,
+         "sizes": []
+        },
+        "typography_font_size_mobile": {
+         "unit": "px",
+         "size": 28,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.1,
+         "sizes": []
+        },
+        "typography_letter_spacing": {
+         "unit": "em",
+         "size": -0.015,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "5ba45584",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Talleres prácticos de una hora para cada edad, guiados por mediadores: se suman a tu entrada.</p>",
+      "text_color": "#4F4955",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 16,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.55,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "dc4dfd2a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_tablet": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_rows_grid_mobile": {
+       "unit": "custom",
+       "size": "auto",
+       "sizes": []
+      },
+      "grid_auto_flow": "row",
+      "grid_gaps": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px",
+       "size": 16
+      },
+      "grid_gaps_mobile": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      },
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "ab8ba508",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/laboratorios/#pequenos-inventores/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 300,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-familia.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "1f28ed49",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Laboratorios",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9FE8C8",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "85ee97f4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Pequeños Inventores",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "6e715af9",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/laboratorios/#bio/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 300,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-microscopio.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "746cbbec",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Laboratorios",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9FE8C8",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "b1a66b06",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Bio",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "80d19f69",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/laboratorios/#inventores/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 300,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://ydelriov.github.io/Maloka/elementor/img/sala-inventores.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "5b46bcd4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Laboratorios",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9FE8C8",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "015ce619",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Inventores",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "6a5242e8",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px",
+         "size": 8
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/descubre/experiencias/laboratorios/#tic/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "flex_justify_content": "flex-end",
+        "flex_align_items": "flex-start",
+        "min_height": {
+         "unit": "px",
+         "size": 300,
+         "sizes": []
+        },
+        "min_height_mobile": {
+         "unit": "px",
+         "size": 200,
+         "sizes": []
+        },
+        "padding": {
+         "unit": "px",
+         "top": "22",
+         "right": "22",
+         "bottom": "22",
+         "left": "22",
+         "isLinked": true
+        },
+        "padding_mobile": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://ydelriov.github.io/Maloka/elementor/img/laboratorio-sala.jpg",
+         "id": 0,
+         "alt": ""
+        },
+        "background_size": "cover",
+        "background_position": "center center",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(35,27,43,0)",
+        "background_overlay_color_b": "rgba(35,27,43,0.88)",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "89471829",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Laboratorios",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "_background_background": "classic",
+          "_background_color": "#9FE8C8",
+          "_padding": {
+           "unit": "px",
+           "top": "5",
+           "right": "12",
+           "bottom": "5",
+           "left": "12",
+           "isLinked": false
+          },
+          "_element_width": "auto",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "81e519ea",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "TIC: Misión Rover",
+          "header_size": "h3",
+          "title_color": "#FFFFFF",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 22,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "327b23dd",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -2866,7 +3694,7 @@
    },
    "elements": [
     {
-     "id": "7da3e975",
+     "id": "63e78725",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -2886,7 +3714,7 @@
      },
      "elements": [
       {
-       "id": "42d81eab",
+       "id": "29856593",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -2922,7 +3750,7 @@
        "elements": []
       },
       {
-       "id": "eeeead04",
+       "id": "bf8f7474",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -2964,7 +3792,7 @@
      ]
     },
     {
-     "id": "d4ab6f71",
+     "id": "62161e67",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
@@ -2993,7 +3821,7 @@
      "elements": []
     },
     {
-     "id": "6d135d5e",
+     "id": "0fc3a91c",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -3048,7 +3876,7 @@
      },
      "elements": [
       {
-       "id": "248ba37c",
+       "id": "ebbaa5f8",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -3116,7 +3944,7 @@
        },
        "elements": [
         {
-         "id": "b5b1b6cf",
+         "id": "1c7cd601",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -3152,7 +3980,7 @@
          "elements": []
         },
         {
-         "id": "a5b55c41",
+         "id": "45fbc1b1",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -3184,7 +4012,7 @@
        ]
       },
       {
-       "id": "5b890dff",
+       "id": "3deeb134",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -3252,7 +4080,7 @@
        },
        "elements": [
         {
-         "id": "bb55ab54",
+         "id": "fefee6bf",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -3288,7 +4116,7 @@
          "elements": []
         },
         {
-         "id": "7b418cbb",
+         "id": "a6c636e2",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -3322,7 +4150,7 @@
      ]
     },
     {
-     "id": "9c990e7c",
+     "id": "23870594",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -3374,7 +4202,7 @@
    ]
   },
   {
-   "id": "44fb809d",
+   "id": "a9609b11",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -3427,7 +4255,7 @@
    },
    "elements": [
     {
-     "id": "48db0d7b",
+     "id": "896310d0",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -3468,7 +4296,7 @@
      "elements": []
     },
     {
-     "id": "9409e761",
+     "id": "1bf19e31",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,

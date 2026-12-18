@@ -17,6 +17,7 @@ import NCarrusel from '../../components/n/NCarrusel.astro';
 import NCardFoto from '../../components/n/NCardFoto.astro';
 import NFooter from '../../components/n/NFooter.astro';
 import NNoticia from '../../components/n/NNoticia.astro';
+import NSinEventos from '../../components/n/NSinEventos.astro';
 import noticias from '../../data/n/noticias.json';
 import Icon from '../../components/ui/Icon.astro';
 import d from '../../data/n/home.json';
@@ -69,8 +70,9 @@ const t = d.territorios;
       <div class="mk-w">
         <div class="n-head">
           <div><p class="n-ante">Agéndate</p><h2 class="n-titulo" id="v13-ag">Próximos eventos</h2></div>
-          <NFiltros filtros={agFiltros} objetivo="v13-ag-l" etiqueta="Filtrar por tipo de evento" unidad="eventos" />
+          {proximos.length > 0 && <NFiltros filtros={agFiltros} objetivo="v13-ag-l" etiqueta="Filtrar por tipo de evento" unidad="eventos" />}
         </div>
+        {proximos.length === 0 && <NSinEventos experiencias={ruta('Descubre experiencias')} pasados={grupo ? `${ruta('Toda la programación')}#pasados` : undefined} />}
         <ul class="v13-ag" id="v13-ag-l">
           {proximos.slice(0, 4).map((e, i) => (
             <li data-filtro={e.tipo} data-rv style={`--d:${i}`}>

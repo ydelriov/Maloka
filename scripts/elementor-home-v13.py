@@ -25,13 +25,14 @@ PASTEL = {'cielo': '#9CCBF2', 'lavanda': '#B4A5F5', 'menta': '#9FE8C8', 'salmon'
 
 # Páginas del sitio (slugs de pruebas.maloka.org)
 RUTAS = {
-    'Ver funciones': '/agendate/#programacion', 'Salas interactivas': '/visitanos/#experiencias',
-    'Laboratorios': '/visitanos/#experiencias', 'Sala Digital': '/visitanos/#experiencias',
+    'Ver funciones': '/visitanos/#funciones', 'Cine Domo': '/descubre/experiencias/cine-domo/',
+    'Salas interactivas': '/descubre/experiencias/#salas', 'Laboratorios': '/descubre/experiencias/laboratorios/',
+    'Sala Digital': '/descubre/experiencias/sala-digital/',
     'Programación': '/agendate/', 'Toda la programación': '/agendate/',
     'Colegios y universidades': '/ven-en-grupo/#colegios', 'Cumpleaños': '/ven-en-grupo/#cumpleanos',
     'Empresas y eventos': '/ven-en-grupo/#empresas', 'Maloka Puertas Abiertas': '/ven-en-grupo/#mpa',
-    'Descubre experiencias': '/descubre/#experiencias', 'Recursos educativos': '/descubre/#recursos',
-    'Conoce Maloka': '/descubre/#conoce', 'Noticias': '/noticias/', 'Ver todas': '/noticias/',
+    'Descubre experiencias': '/descubre/experiencias/', 'Recursos educativos': '/descubre/recursos-educativos/',
+    'Conoce Maloka': '/descubre/conoce-maloka/', 'Noticias': '/noticias/', 'Ver todas': '/noticias/',
     'Patrocinios y alianzas': '/crea-con-maloka/patrocinios-y-alianzas/',
     'Experiencias museográficas': '/crea-con-maloka/experiencias-museograficas/',
     'Acompañamiento pedagógico': '/crea-con-maloka/acompanamiento-pedagogico/',

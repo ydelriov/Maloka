@@ -200,11 +200,20 @@ Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/
 | `conoce-sistema-integrado-de-gestion-v13.json` | `descubre/conoce-maloka/sistema-integrado-de-gestion` | Misión, visión, valores, organigrama, certificación ISO 9001, MOP y política del SIG |
 | `conoce-trabaja-con-nosotros-v13.json` | `descubre/conoce-maloka/trabaja-con-nosotros` | Las 4 ofertas vigentes (perfil, horario, contrato) y «Enviar hoja de vida» a procesoseleccion@maloka.org |
 | `descubre-experiencias-v13.json` | `descubre/experiencias` | «Vive la experiencia Maloka»: cabecera con mosaico de 3 fotos y accesos por tipo; un bloque por tipo (9 salas en blanco, 4 exposiciones itinerantes en noche, 2 cines en tarjetas anchas) con la foto de fondo y el título encima; franja amarilla «Planea tu visita» |
+| `experiencia-laboratorios-v13.json` | `descubre/experiencias/laboratorios` | Laboratorios: los 4 talleres (Pequeños Inventores, Bio, Inventores y TIC · Misión Rover) con edad, duración y precio de maloka.org; botón «Ver planes y combos». Cada tarjeta del listado baja a su taller (`#pequenos-inventores`, `#bio`, `#inventores`, `#tic`) |
 | `experiencia-<sala>-v13.json` (15) | `descubre/experiencias/<sala>` | La página de cada sala con el texto de maloka.org, en diseño inmersivo: cabecera a pantalla completa (foto de fondo con velo, título grande y botón de compra o cartelera), franja de datos en el color del tipo, introducción con frase grande y foto, «Qué vas a vivir» con las secciones numeradas sobre noche (seguridad en salmón), franja «Planea tu visita» y otras experiencias |
 | `descubre-recursos-educativos-v13.json` | `descubre/recursos-educativos` | Los 34 materiales en 5 grupos (visita, aula, programas, informes y podcast) |
 
 Todas terminan en blanco, hueso o amarillo, nunca en noche. El footer ya lleva ¿Qué es Maloka?, Trabaja con nosotros,
 Informes de gestión, Sistema Integrado de Gestión y Junta Directiva a estas páginas, y Prensa a Noticias.
+
+**Imperdibles de la home:** Cine Domo lleva a `/descubre/experiencias/cine-domo/`, Salas interactivas a
+`/descubre/experiencias/#salas`, Laboratorios a `/descubre/experiencias/laboratorios/` y Sala Digital a
+`/descubre/experiencias/sala-digital/` (ya actualizado en `home-v13-secciones.json`).
+
+**Sin eventos próximos:** la home y Agéndate muestran «Por ahora no hay eventos programados…» con enlaces al boletín,
+a las experiencias y a los eventos recientes. En Elementor es el **Mensaje si no hay resultados** de los Loop Grid
+`proximos_home` y `proximos_eventos` (ya está en `home-v13-agenda.json` y `agendate-v13.json`).
 
 **Las 15 experiencias en WordPress:** se pueden importar como 15 páginas hijas de Experiencias (un JSON por sala) o,
 mejor a mediano plazo, como un tipo de contenido **«experiencias»** (tipo, imagen destacada, resumen y contenido) con

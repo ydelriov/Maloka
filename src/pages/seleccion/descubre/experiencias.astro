@@ -1,7 +1,7 @@
 ---
 /* Experiencias · «Vive la experiencia Maloka» (publicada en /seleccion/descubre/experiencias/).
    1. Cabecera con mosaico de 3 fotos y accesos por tipo (Salas interactivas, Exposiciones itinerantes, Cine)
-   2. Un bloque por tipo, con tarjetas de foto y el título encima (al pasar el mouse aparece el resumen); cada tarjeta
+   2. Un bloque por tipo (salas, exposiciones itinerantes, laboratorios y cine), con tarjetas de foto y el título encima (al pasar el mouse aparece el resumen); cada tarjeta
       lleva a la página de la experiencia (/descubre/experiencias/<experiencia>/). Salas en blanco, exposiciones
       itinerantes en noche, cine en blanco con 2 tarjetas anchas.
    3. Franja amarilla «Planea tu visita» (nunca noche antes del footer).
@@ -19,9 +19,13 @@ import '../../../styles/descubre.css';
 const G = 'seleccion';
 const ruta = rutaPara(G);
 const tipos = d.experiencias.tipos;
-const grupos = tipos.map((t) => ({ ...t, items: xp.items.filter((x) => x.tipo === t.id) }));
+// Los laboratorios son una sola página con 4 talleres: en el listado cada taller es una tarjeta que baja a su parte
+const lab = xp.items.find((x) => x.tipo === 'laboratorio');
+const tarjetasLab = lab ? lab.talleres.map((t) => ({ slug: `${lab.slug}/#${t.ancla}`, titulo: t.titulo, imagen: t.imagen, resumen: t.edad })) : [];
+const grupos = tipos.map((t) => ({ ...t, items: t.id === 'laboratorio' ? tarjetasLab : xp.items.filter((x) => x.tipo === t.id) }));
 const TXT = {
   sala: { id: 'salas', titulo: 'Salas interactivas', texto: 'Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.', fondo: 'n-blanco', n: 3 },
+  laboratorio: { id: 'laboratorios', titulo: 'Laboratorios', texto: 'Talleres prácticos de una hora para cada edad, guiados por mediadores: se suman a tu entrada.', fondo: 'n-hueso', n: 4 },
   itinerante: { id: 'itinerantes', titulo: 'Exposiciones itinerantes', texto: 'Muestras temporales que viajan por el país y hoy están en Maloka.', fondo: 'n-noche', n: 4 },
   cine: { id: 'cine', titulo: 'Cine', texto: 'Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.', fondo: 'n-blanco', n: 2 }
 };

@@ -58,3 +58,6 @@ a:hover .n-zoom img { transform: scale(1.05); }
   a:hover .n-zoom img, .n-a:hover .mk-ic, .n-b:hover .mk-ic { transform: none; }
 }
 .nn [hidden] { display: none !important; }
+
+/* Listas de eventos vacías (sin próximos eventos): no dibujar su borde; se muestra el mensaje NSinEventos */
+.v13-ag:empty, .ag-filas:empty { display: none; }

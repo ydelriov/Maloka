@@ -34,7 +34,7 @@ const intro = e.intro.length ? e.intro : usaPrimera ? e.secciones[0].parrafos : 
 const zonas = usaPrimera ? e.secciones.slice(1) : e.secciones;
 const foto2 = e.galeria[0];
 const datos = e.datos.length ? e.datos : [
-  { valor: { sala: 'Sala interactiva', itinerante: 'Exposición itinerante', cine: 'Cine' }[e.tipo], label: 'Tipo de experiencia' },
+  { valor: { sala: 'Sala interactiva', itinerante: 'Exposición itinerante', cine: 'Cine', laboratorio: 'Laboratorio' }[e.tipo], label: 'Tipo de experiencia' },
   { valor: 'Incluida', label: 'en el recorrido exploratorio' },
   { valor: site.horarios.semana.texto.replace(' – ', '–'), label: 'Lunes a viernes' },
   { valor: site.horarios.finde.texto.replace(' – ', '–'), label: 'Sábados, domingos y festivos' }
@@ -60,7 +60,9 @@ const partir = (s) => {
         <h1 class="xi-h1" id="xi-h1">{e.titulo}</h1>
         <p class="xi-lead">{e.lead}</p>
         <div class="xi-acc">
-          {e.cartelera
+          {e.boton
+            ? <a class="xi-btn" href={ruta(e.boton.ruta)}>{e.boton.texto}<Icon name="arrow" /></a>
+            : e.cartelera
             ? <a class="xi-btn" href={ruta('Ver funciones')}>Ver la cartelera<Icon name="arrow" /></a>
             : <a class="xi-btn" href={site.entradas.url} {...nt}>Compra tus entradas<Icon name="ext" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>}
           <a class="n-a xi-a" href={ruta('Horarios y tarifas')}>Horarios y tarifas<Icon name="arrow" size="20" /></a>
@@ -90,12 +92,12 @@ const partir = (s) => {
     {zonas.length > 0 && (
       <section class="n-sec n-noche" aria-labelledby="xi-zo">
         <div class="mk-w">
-          <div class="n-head"><div><p class="n-ante">Qué vas a vivir</p><h2 class="n-titulo" id="xi-zo">{zonas.length > 1 ? `${zonas.length} momentos de la experiencia` : 'La experiencia'}</h2></div></div>
+          <div class="n-head"><div><p class="n-ante">Qué vas a vivir</p><h2 class="n-titulo" id="xi-zo">{e.tipo === 'laboratorio' ? `${zonas.length} talleres para cada edad` : zonas.length > 1 ? `${zonas.length} momentos de la experiencia` : 'La experiencia'}</h2></div></div>
           <ol class:list={['xi-zonas', zonas.length === 1 && 'xi-zonas--1']}>
             {zonas.map((s, i) => {
               const [antes, despues] = partir(s);
               return (
-                <li class:list={['xi-zona', s.nota && 'xi-zona--nota']}>
+                <li class:list={['xi-zona', s.nota && 'xi-zona--nota']} id={s.ancla}>
                   <span class="xi-n t-num">{s.nota ? '!' : String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.titulo}</h3>
                   {antes.map((p) => <p>{p}</p>)}
@@ -105,6 +107,7 @@ const partir = (s) => {
               );
             })}
           </ol>
+          {e.porValidar && <span class="n-ej">{e.porValidar}</span>}
         </div>
       </section>
     )}
@@ -112,7 +115,7 @@ const partir = (s) => {
     <!-- 5 · Planea tu visita -->
     <section class="xi-plan" aria-label="Planea tu visita">
       <div class="mk-w xi-plan-in">
-        <p class="xi-plan-t">{e.cartelera ? 'Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' : `${e.titulo} está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.`}</p>
+        <p class="xi-plan-t">{e.cartelera ? 'Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' : e.tipo === 'laboratorio' ? 'Compra el taller solo o en combo con el recorrido exploratorio en TuBoleta.' : `${e.titulo} está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.`}</p>
         <div class="xi-plan-acc">
           {e.cartelera
             ? <a class="n-b" href={ruta('Ver funciones')}>Ver funciones<Icon name="arrow" /></a>
@@ -182,7 +185,7 @@ const partir = (s) => {
   /* 4 · Zonas */
   .xi-zonas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; counter-reset: z; }
   .xi-zonas--1 { grid-template-columns: minmax(0, 860px); }
-  .xi-zona { display: grid; gap: 14px; align-content: start; padding: 32px; background: var(--n-carbon); border-top: 6px solid var(--c); }
+  .xi-zona { display: grid; gap: 14px; align-content: start; padding: 32px; background: var(--n-carbon); border-top: 6px solid var(--c); scroll-margin-top: 104px; }
   .xi-zona h3 { margin: 0; font-size: var(--n-sub); line-height: 1.2; font-weight: 700; color: #fff; }
   .xi-zona p { font-size: 16px; line-height: 1.65; color: var(--n-texto2-osc); }
   .xi-zona ul { display: grid; border-top: 1px solid rgba(255, 255, 255, .2); }

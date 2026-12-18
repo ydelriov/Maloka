@@ -97,7 +97,7 @@
     "titulo": "No te lo pierdas",
     "texto": "Lo que más disfrutan quienes nos visitan.",
     "items": [
-      { "id": "domo", "etiqueta": "Cine Domo", "color": "cielo", "titulo": "Levanta la mirada.", "texto": "El universo proyectado sobre toda la cúpula. Funciones todos los días.", "meta": "Entrada al Cine Domo", "imagen": "cine-domo-cupula.jpg", "alt": "Planeta proyectado en la cúpula del Cine Domo", "ruta": "Ver funciones" },
+      { "id": "domo", "etiqueta": "Cine Domo", "color": "cielo", "titulo": "Levanta la mirada.", "texto": "El universo proyectado sobre toda la cúpula. Funciones todos los días.", "meta": "Entrada al Cine Domo", "imagen": "cine-domo-cupula.jpg", "alt": "Planeta proyectado en la cúpula del Cine Domo", "ruta": "Cine Domo" },
       { "id": "salas", "etiqueta": "Salas interactivas", "color": "lavanda", "titulo": "Aquí está prohibido no tocar.", "texto": "Toca, prueba, equivócate y vuelve a intentar.", "meta": "Incluido con tu entrada", "imagen": "sala-alta-tension.jpg", "alt": "Público frente a la jaula de Faraday en la sala Alta Tensión", "ruta": "Salas interactivas" },
       { "id": "labs", "etiqueta": "Laboratorios", "color": "menta", "titulo": "Ponte la bata.", "texto": "Haz ciencia de verdad junto a nuestros mediadores.", "meta": "Costo adicional", "imagen": "laboratorio-microscopio.jpg", "alt": "Niñas de colegio observando por un microscopio", "ruta": "Laboratorios" },
       { "id": "digital", "etiqueta": "Sala Digital", "color": "salmon", "titulo": "Mundos que responden.", "texto": "Entra a experiencias que reaccionan a tus movimientos.", "meta": "Incluido con tu entrada", "imagen": "sala-digital.jpg", "alt": "Sala Digital de Maloka: pantalla gigante con tortugas marinas y sillas de colores", "ruta": "Sala Digital" }
@@ -129,9 +129,9 @@
     "texto": "La ciencia también transforma territorios, comunidades e ideas.",
     "cifras": [ { "valor": "+XX", "label": "personas impactadas" }, { "valor": "XX", "label": "territorios" } ],
     "items": [
+      { "titulo": "Conoce Maloka", "texto": "Quiénes somos y lo que nos mueve", "imagen": "panoramica-maloka.jpg", "alt": "Panorámica del edificio de Maloka con su domo" },
       { "titulo": "Experiencias", "clave": "Descubre experiencias", "texto": "Salas interactivas, exposiciones y cine", "imagen": "sala-experimenta.jpg", "alt": "Visitantes en la sala Experimenta de Maloka" },
       { "titulo": "Recursos educativos", "texto": "Materiales para el aula y la casa", "imagen": "laboratorio-sala.jpg", "alt": "Laboratorio de Maloka con mesas y bancos de colores" },
-      { "titulo": "Conoce Maloka", "texto": "Quiénes somos y lo que nos mueve", "imagen": "panoramica-maloka.jpg", "alt": "Panorámica del edificio de Maloka con su domo" },
       { "titulo": "Noticias", "texto": "Lo último que pasa en Maloka", "imagen": "sala-tic.jpg", "alt": "Sala TIC de Maloka" }
     ]
   },

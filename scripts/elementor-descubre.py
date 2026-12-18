@@ -285,6 +285,7 @@ site = json.loads((RAIZ / 'src/data/site.json').read_text())
 tipos = {t['id']: t for t in d['experiencias']['tipos']}
 GRUPO = {'sala': ('salas', 'Salas interactivas', 'Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.', BLANCO, 3, 240),
          'itinerante': ('itinerantes', 'Exposiciones itinerantes', 'Muestras temporales que viajan por el país y hoy están en Maloka.', NOCHE, 4, 380),
+         'laboratorio': ('laboratorios', 'Laboratorios', 'Talleres prácticos de una hora para cada edad, guiados por mediadores: se suman a tu entrada.', HUESO, 4, 300),
          'cine': ('cine', 'Cine', 'Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.', BLANCO, 2, 340)}
 
 
@@ -299,9 +300,13 @@ def tarjeta_xp(it, alto):
                background_overlay_gradient_angle={'unit': 'deg', 'size': 180, 'sizes': []})
 
 
+lab = next((x for x in xp if x['tipo'] == 'laboratorio'), None)
+tarjetas_lab = [{'slug': f"{lab['slug']}/#{t_['ancla']}", 'titulo': t_['titulo'], 'imagen': t_['imagen'], 'tipo': 'laboratorio'} for t_ in lab['talleres']] if lab else []
+
+
 def cuenta(tid):
     g = GRUPO[tid]
-    return H(f"{sum(1 for x in xp if x['tipo'] == tid)}  {g[1]}", link=url(f'#{g[0]}'), _element_width='auto', _padding=dim(10, 14),
+    return H(f"{len(tarjetas_lab) if tid == 'laboratorio' else sum(1 for x in xp if x['tipo'] == tid)}  {g[1]}", link=url(f'#{g[0]}'), _element_width='auto', _padding=dim(10, 14),
              _background_background='classic', _background_color=PASTEL[tipos[tid]['color']], **T(14, '700', 1.3))
 
 
@@ -314,11 +319,11 @@ secs = [seccion([dos(
     HUESO, pad=32, padding=dim(32, 80, 56, 80), padding_tablet=dim(28, 40, 40, 40), padding_mobile=dim(24, 16, 36, 16))]
 for tid, (sid, titulo, texto, bg, n, alto) in GRUPO.items():
     color = PASTEL[tipos[tid]['color']]
-    cab = [H(f"{sum(1 for x in xp if x['tipo'] == tid)}", _element_width='auto', _padding=dim(6, 14), _background_background='classic', _background_color=color, **T(22, '700', 1.2)),
+    cab = [H(f"{len(tarjetas_lab) if tid == 'laboratorio' else sum(1 for x in xp if x['tipo'] == tid)}", _element_width='auto', _padding=dim(6, 14), _background_background='classic', _background_color=color, **T(22, '700', 1.2)),
            h2(titulo, BLANCO if bg == NOCHE else NOCHE)]
     secs.append(seccion([container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14), 'flex_align_items': 'center'}, cab),
                          lead(texto, TX2OSC if bg == NOCHE else TX2),
-                         grilla([tarjeta_xp(it, alto) for it in xp if it['tipo'] == tid], n, 2, 2, g=16, gm=10)]
+                         grilla([tarjeta_xp(it, alto) for it in (tarjetas_lab if tid == 'laboratorio' else [x for x in xp if x['tipo'] == tid])], n, 2, 2, g=16, gm=10)]
                         + ([enlace('Ver la cartelera →', '/visitanos/#funciones')] if tid == 'cine' else []), bg, sid))
 secs.append(container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
                        'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
@@ -333,7 +338,8 @@ for e in xp:
     # Diseño inmersivo: cabecera con foto de fondo, franja de datos, introducción, zonas numeradas sobre noche,
     # franja «Planea tu visita» en el color del tipo y otras experiencias en hueso.
     t = tipos[e['tipo']]; color = PASTEL[t['color']]
-    boton = (('Ver la cartelera →', '/visitanos/#funciones', False) if e['cartelera'] else (f"{site['entradas']['texto']} ↗", site['entradas']['url'], True))
+    boton = (((f"{e['boton']['texto']} →", '/visitanos/#tarifas', False)) if e.get('boton') else
+             ('Ver la cartelera →', '/visitanos/#funciones', False) if e['cartelera'] else (f"{site['entradas']['texto']} ↗", site['entradas']['url'], True))
     s_ = [container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'column', 'flex_justify_content': 'flex-end', 'flex_gap': gap(16),
                      'min_height': sz(680), 'min_height_tablet': sz(560), 'min_height_mobile': sz(520),
                      'padding': dim(120, 80, 56, 80), 'padding_tablet': dim(96, 40, 40, 40), 'padding_mobile': dim(80, 16, 32, 16),
@@ -347,7 +353,7 @@ for e in xp:
                                 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start'},
                                [H(boton[0], link=url(boton[1], external=boton[2]), _element_width='auto', _padding=dim(16, 24), _background_background='classic', _background_color=color, **T(18, '700', 1.3)),
                                 enlace('Horarios y tarifas →', '/visitanos/#horarios', BLANCO)])], inner=False)]
-    datos = e['datos'] or [{'valor': {'sala': 'Sala interactiva', 'itinerante': 'Exposición itinerante', 'cine': 'Cine'}[e['tipo']], 'label': 'Tipo de experiencia'},
+    datos = e['datos'] or [{'valor': {'sala': 'Sala interactiva', 'itinerante': 'Exposición itinerante', 'cine': 'Cine', 'laboratorio': 'Laboratorio'}[e['tipo']], 'label': 'Tipo de experiencia'},
                            {'valor': 'Incluida', 'label': 'en el recorrido exploratorio'},
                            {'valor': site['horarios']['semana']['texto'], 'label': 'Lunes a viernes'},
                            {'valor': site['horarios']['finde']['texto'], 'label': 'Sábados, domingos y festivos'}]
@@ -373,12 +379,14 @@ for e in xp:
             if sec['parrafos'][:c_]: b_.append(P(''.join(f'<p>{p_}</p>' for p_ in sec['parrafos'][:c_]), tx, **T(16, '400', 1.65)))
             if sec['items']: b_.append(lista([(x, ('check', 'fa-solid')) for x in sec['items']], color=NOCHE if nota else color, size=16, divider=True, fsize=15, txt=NOCHE if nota else BLANCO))
             if sec['parrafos'][c_:]: b_.append(P(''.join(f'<p>{p_}</p>' for p_ in sec['parrafos'][c_:]), tx, **T(16, '400', 1.65)))
-            return col(b_, gap_px=14, flex_align_items='flex-start', padding=dim(32), padding_mobile=dim(24), background_background='classic',
+            extra = {'_element_id': sec['ancla']} if sec.get('ancla') else {}
+            return col(b_, gap_px=14, flex_align_items='flex-start', padding=dim(32), padding_mobile=dim(24), background_background='classic', **extra,
                        background_color=PASTEL['salmon'] if nota else '#3A3242', border_border='solid', border_width=dim(6, 0, 0, 0), border_color=NOCHE if nota else color)
         s_.append(seccion([container({'flex_direction': 'column', 'content_width': 'full', 'flex_gap': gap(10)},
-                                     [ante('Qué vas a vivir', LAV), h2(f'{len(zonas)} momentos de la experiencia' if len(zonas) > 1 else 'La experiencia', BLANCO)]),
+                                     [ante('Qué vas a vivir', LAV), h2(f'{len(zonas)} talleres para cada edad' if e['tipo'] == 'laboratorio' else f'{len(zonas)} momentos de la experiencia' if len(zonas) > 1 else 'La experiencia', BLANCO)]),
                            grilla([zona(i, z) for i, z in enumerate(zonas)], 2 if len(zonas) > 1 else 1, 1, 1, g=20, gm=14)], NOCHE))
     plan_t = ('Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' if e['cartelera']
+              else 'Compra el taller solo o en combo con el recorrido exploratorio en TuBoleta.' if e['tipo'] == 'laboratorio'
               else f"{e['titulo']} está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.")
     s_.append(container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
                          'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
