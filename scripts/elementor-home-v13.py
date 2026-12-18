@@ -30,11 +30,13 @@ RUTAS = {
     'Programación': '/agendate/', 'Toda la programación': '/agendate/',
     'Colegios y universidades': '/ven-en-grupo/#colegios', 'Cumpleaños': '/ven-en-grupo/#cumpleanos',
     'Empresas y eventos': '/ven-en-grupo/#empresas', 'Maloka Puertas Abiertas': '/ven-en-grupo/#mpa',
-    'Programas y proyectos': '/descubre/#programas', 'Recursos educativos': '/descubre/#recursos',
+    'Descubre experiencias': '/descubre/#experiencias', 'Recursos educativos': '/descubre/#recursos',
     'Conoce Maloka': '/descubre/#conoce', 'Noticias': '/noticias/', 'Ver todas': '/noticias/',
-    'Patrocinios y alianzas': '/crea-con-maloka/#patrocinios', 'Experiencias museográficas': '/crea-con-maloka/#museografia',
-    'Acompañamiento pedagógico': '/crea-con-maloka/#pedagogia', 'Investigación y consultoría': '/crea-con-maloka/#investigacion',
-    'Maloka viajera': '/crea-con-maloka/#viajera', 'Hablemos de tu proyecto': '/crea-con-maloka/#contacto',
+    'Patrocinios y alianzas': '/crea-con-maloka/patrocinios-y-alianzas/',
+    'Experiencias museográficas': '/crea-con-maloka/experiencias-museograficas/',
+    'Acompañamiento pedagógico': '/crea-con-maloka/acompanamiento-pedagogico/',
+    'Investigación y consultoría': '/crea-con-maloka/investigacion-y-consultoria/',
+    'Maloka viajera': '/crea-con-maloka/maloka-viajera/', 'Hablemos de tu proyecto': '/crea-con-maloka/#contacto',
 }
 ruta = lambda t: RUTAS.get(t, '#')
 
@@ -346,7 +348,7 @@ for it in gr['items']:
             icono('fas fa-arrow-right', BLANCO, 26, css='selector .elementor-icon { transform: rotate(-45deg); transition: transform .3s; }\n'),
         ], flex_direction='row', flex_direction_mobile='row', flex_align_items='flex-end', flex_gap=gap(16), padding=caja(24),
             custom_css='selector { position: relative; z-index: 2; }\n'),
-    ], html_tag='a', link=enlace(ruta(it['titulo'])), flex_justify_content='flex-end',
+    ], html_tag='a', link=enlace(ruta(it.get('clave') or it['titulo'])), flex_justify_content='flex-end',
         background_background='classic', background_repeat='no-repeat', _css_classes='mk-carrusel-item',
         background_overlay_background='classic', background_overlay_color='rgba(35,27,43,0.42)',
         custom_css=('selector { aspect-ratio: 3 / 4; flex: none; width: min(340px, 26vw); scroll-snap-align: start; overflow: hidden; }\n'
@@ -454,7 +456,7 @@ for it in de['items']:
                         icono('fas fa-arrow-right', NOCHE, 18, css='selector .elementor-icon { transition: transform .15s; }\n')],
              flex_direction='row', flex_direction_mobile='row', flex_align_items='center', flex_gap=gap(8)),
         texto(it['texto'], NOCHE, 16, 1.45, mov=15),
-    ], html_tag='a', link=enlace(ruta(it['titulo'])), flex_gap=gap(8),
+    ], html_tag='a', link=enlace(ruta(it.get('clave') or it['titulo'])), flex_gap=gap(8),
         width=px(50, '%'), width_mobile=px(50, '%'),
         custom_css=('selector { width: calc(50% - 12px) !important; }\n'
                     'selector:hover .elementor-icon { transform: translateX(4px); }\n'

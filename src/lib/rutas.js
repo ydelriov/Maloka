@@ -40,8 +40,8 @@ const RUTAS = {
   'Cotiza tu visita': 'ven-en-grupo/#cotizar',
   // Descubre
   'Descubre': 'descubre/',
-  'Programas y proyectos': 'descubre/#programas',
   'Conoce Maloka': 'descubre/#conoce',
+  'Descubre experiencias': 'descubre/#experiencias',
   'Recursos educativos': 'descubre/#recursos',
   'Noticias': 'noticias/',
   // Crea con Maloka
@@ -62,4 +62,4 @@ export const pagina = (path) => (MOSTRAR_PAGINAS ? url(path) : '#');
 /** Para un grupo publicado (p. ej. «seleccion»): los enlaces de Visítanos, Agéndate, Noticias y Ven en grupo van a sus páginas dentro del
  *  grupo (/seleccion/visitanos/…, /seleccion/agendate/…); el resto sigue como `ruta`. Sin grupo, es igual a `ruta`. */
 export const rutaPara = (grupo) => (label) =>
-  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);
+  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka|descubre)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);

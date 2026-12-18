@@ -18,6 +18,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `hero-campanas-v13.json` | Banner de la home: tres frases sobre la foto, cada una con su botón | Plantillas › Importar, y se inserta arriba en la home |
 | `agenda-snippet.php` | Ordena la agenda por fecha, oculta los eventos pasados y formatea las fechas | Plugin Code Snippets |
 | `visitanos-v13-parte1.json`, `-parte2.json`, `-parte3.json` | Página Visítanos en 3 partes (10 secciones) | Se insertan en orden en la página Visítanos |
+| `descubre-v13-parte1/2/3.json` | Página Descubre: Conoce Maloka, Experiencias (salas, exposiciones y cine), Recursos educativos y Noticias | Se insertan en orden en la página Descubre |
 | `crea-con-maloka-v13.json` + `crea-<línea>-v13.json` (5) | Crea con Maloka: página general y una subpágina por línea del menú | Se inserta en cada página (ver la sección Crea con Maloka) |
 | `ven-en-grupo-v13.json` | Página Ven en grupo (colegios, cumpleaños, empresas y Maloka Puertas Abiertas) | Se inserta en la página Ven en grupo |
 | `loop-evento.json`, `loop-evento-destacado.json`, `loop-evento-texto.json`, `loop-evento-pasado.json` | Loop Items de la agenda: fila de Agéndate, destacado, fila de solo texto (home) y evento reciente | Plantillas › Theme Builder › Loop Item (tipo de contenido Eventos) |
@@ -103,7 +104,7 @@ Compáralo con https://ydelriov.github.io/Maloka/seleccion/:
 | Visítanos | Horarios y tarifas `/horarios-y-tarifas/` · Cómo llegar `/como-llegar/` · Servicios `/servicios/` · Accesibilidad `/accesibilidad/` · Experiencias `/experiencias/` · Preguntas frecuentes `/preguntas-frecuentes/` |
 | Agéndate | Programación `/programacion/` |
 | Ven en grupo | Colegios y universidades `/colegios-y-universidades/` · Cumpleaños `/cumpleanos/` · Empresas y eventos `/empresas-y-eventos/` · MPA `/mpa/` · recuadro **Cotiza tu evento** (formulario) |
-| Descubre | Programas y proyectos `/programas-y-proyectos/` · Experiencias `/experiencias/` · Conoce Maloka `/conoce-maloka/` · Recursos educativos `/recursos-educativos/` · Noticias `/noticias/` |
+| Descubre | Conoce Maloka `/descubre/#conoce` · Experiencias `/descubre/#experiencias` · Recursos educativos `/descubre/#recursos` · Noticias `/noticias/` (Programas y proyectos ya no va en el menú: está en Crea con Maloka) |
 | Crea con Maloka | Patrocinios y alianzas `/patrocinios-y-alianzas/` · Experiencias museográficas `/experiencias-museograficas/` · Acompañamiento pedagógico `/acompanamiento-pedagogico/` · Investigación y consultoría `/investigacion-y-consultoria/` · Maloka viajera `/maloka-viajera/` |
 
 Los paneles ya traen estos enlaces. Si las páginas del sitio usan otros slugs, cámbialos en cada enlace del panel.
@@ -185,6 +186,31 @@ en violeta `#6B5BD6` (no el rosado del tema). El mapa es el widget Google Maps (
 - Más adelante, los planes y las funciones pueden salir de tipos de contenido con **Loop Grid** (Pro), para que el
   equipo los actualice sin editar la página.
 
+## descubre-v13-parte1/2/3.json · Página Descubre
+
+Maqueta: https://ydelriov.github.io/Maloka/seleccion/descubre/ · datos en `src/data/descubre-v13.json` · generador
+`scripts/elementor-descubre.py`.
+
+| Parte | Sección | Contenedores y widgets |
+|---|---|---|
+| 1 | Cabecera y anclas | Migas, H1 y texto; anclas fijas a `#conoce`, `#experiencias`, `#recursos`, `#noticias` |
+| 1 | Conoce Maloka (`#conoce`) | Texto de «¿Qué es Maloka?», 3 cifras, 3 fotos, la presidenta, el libro «25 años inspirando mentes» y enlaces de gestión (prensa, informes, junta, SIG, trabaja con nosotros) |
+| 2 | Experiencias (`#experiencias`, noche) | Las 15 salas, exposiciones itinerantes y cines de «Vive la experiencia Maloka» de la home actual; cada tarjeta abre su página en maloka.org |
+| 3 | Recursos educativos (`#recursos`, hueso) | 34 materiales en 5 grupos: Prepara tu visita (bitácoras, tips, reglas), Guías para el aula (10 guías de Del museo al aula y 7 de Clubes de Ciencia al Barrio), Programas educativos (carpetas de Aprende en casa, Clubes STEM, Chicas STEAM, Mi Brújula), Informes y publicaciones, y el podcast |
+| 3 | Noticias (`#noticias`, blanco) | Loop Grid de Entradas con la plantilla `loop-noticia` (3 últimas) |
+
+**Recursos educativos:** hoy esos materiales están repartidos en las páginas de cada programa de maloka.org y en
+carpetas de Google Drive. La propuesta es reunirlos aquí. En la maqueta (y en este JSON) van escritos a mano; el
+siguiente paso en WordPress es un tipo de contenido **«recursos»** (título, archivo o enlace, formato, categoría y
+público) con un **Loop Grid** y filtro por categoría, para que el equipo suba un PDF nuevo sin tocar el diseño. En la
+maqueta el filtro es el de Agéndate (NFiltros); en Elementor Pro es el widget **Filtro de taxonomía**.
+
+**Cómo importarla:** página **Descubre** (slug `descubre`) › Elementor › carpeta › **Importar** las 3 partes en orden ›
+plantilla **Elementor ancho completo**. En el Loop Grid de Noticias elige la plantilla de noticia si no queda elegida.
+
+**Por validar:** la cifra «+1.200 visitantes al día» (viene de la página de patrocinios), que los enlaces de Drive
+sigan públicos y si «Sentipensar Bogotá» y «Latidos de Colombia» siguen en exhibición.
+
 ## Crea con Maloka · página general y 5 subpáginas
 
 Maquetas: https://ydelriov.github.io/Maloka/seleccion/crea-con-maloka/ y una subpágina por ítem del menú:
@@ -203,7 +229,8 @@ Textos de maloka.org/programas-proyectos/, /maloka-viajeras/, /maloka-airbus/ y 
 | `crea-investigacion-y-consultoria-v13.json` | `crea-con-maloka/investigacion-y-consultoria` | Qué hacemos · proyectos (financiamiento basal, Gente Convergente, estudio de públicos) |
 | `crea-maloka-viajera-v13.json` | `crea-con-maloka/maloka-viajera` | El valor incluye · 3 exposiciones · cómo funciona (4 pasos) · cotizar |
 
-Todas las subpáginas tienen la misma estructura: cabecera con foto cuadrada, anclas fijas, «Qué hacemos», proyectos
+Todas las subpáginas tienen la misma estructura: cabecera con una foto pequeña a la derecha (26 % del ancho en escritorio;
+en tablet y celular, una franja de 240 y 180 px de alto arriba del título), anclas fijas, «Qué hacemos», proyectos
 (tarjetas que abren la página del proyecto en maloka.org), «Otras formas de crear con nosotros» y «Hablemos», que abre
 un correo a info@maloka.org con el asunto de cada línea.
 

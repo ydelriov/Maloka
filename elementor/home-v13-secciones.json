@@ -4730,7 +4730,7 @@
            "id": "b76d454",
            "elType": "container",
            "settings": {
-            "_title": "Descubre · Programas y proyectos",
+            "_title": "Descubre · Experiencias",
             "content_width": "full",
             "flex_direction": "column",
             "padding": {
@@ -4743,7 +4743,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/descubre/#programas",
+             "url": "/descubre/#experiencias",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -4786,9 +4786,9 @@
               "background_background": "classic",
               "background_color": "#3A3242",
               "background_image": {
-               "id": 184,
-               "url": "https://pruebas.maloka.org/wp-content/uploads/2026/11/maloka-paramo.jpg",
-               "alt": "",
+               "id": "",
+               "url": "https://ydelriov.github.io/Maloka/elementor/img/sala-experimenta.jpg",
+               "alt": "Visitantes en la sala Experimenta de Maloka",
                "source": "library",
                "size": ""
               },
@@ -4831,7 +4831,7 @@
                "id": "da89152",
                "elType": "widget",
                "settings": {
-                "title": "Programas y proyectos",
+                "title": "Experiencias",
                 "header_size": "h3",
                 "title_color": "#231B2B",
                 "typography_typography": "custom",
@@ -5906,7 +5906,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/crea-con-maloka/#patrocinios",
+             "url": "/crea-con-maloka/patrocinios-y-alianzas/",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -6015,7 +6015,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/crea-con-maloka/#museografia",
+             "url": "/crea-con-maloka/experiencias-museograficas/",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -6124,7 +6124,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/crea-con-maloka/#pedagogia",
+             "url": "/crea-con-maloka/acompanamiento-pedagogico/",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -6233,7 +6233,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/crea-con-maloka/#investigacion",
+             "url": "/crea-con-maloka/investigacion-y-consultoria/",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""
@@ -6342,7 +6342,7 @@
             },
             "html_tag": "a",
             "link": {
-             "url": "/crea-con-maloka/#viajera",
+             "url": "/crea-con-maloka/maloka-viajera/",
              "is_external": "",
              "nofollow": "",
              "custom_attributes": ""

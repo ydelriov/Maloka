@@ -3046,290 +3046,6 @@
                                             },
                                             "elements": [
                                                 {
-                                                    "id": "cb9e4d7",
-                                                    "elType": "container",
-                                                    "settings": {
-                                                        "flex_direction": "row",
-                                                        "flex_direction_mobile": "row",
-                                                        "flex_wrap": "nowrap",
-                                                        "content_width": "full",
-                                                        "flex_gap": {
-                                                            "column": "14",
-                                                            "row": "14",
-                                                            "isLinked": true,
-                                                            "unit": "px",
-                                                            "size": 14
-                                                        },
-                                                        "flex_align_items": "center",
-                                                        "min_height": {
-                                                            "unit": "px",
-                                                            "size": 64,
-                                                            "sizes": []
-                                                        },
-                                                        "padding": {
-                                                            "unit": "px",
-                                                            "top": "8",
-                                                            "right": "12",
-                                                            "bottom": "8",
-                                                            "left": "8",
-                                                            "isLinked": false
-                                                        },
-                                                        "html_tag": "a",
-                                                        "link": {
-                                                            "url": "/programas-y-proyectos/",
-                                                            "is_external": "",
-                                                            "nofollow": "",
-                                                            "custom_attributes": ""
-                                                        },
-                                                        "background_hover_background": "classic",
-                                                        "background_hover_color": "#9FE8C8",
-                                                        "background_hover_transition": {
-                                                            "unit": "s",
-                                                            "size": 0.15,
-                                                            "sizes": []
-                                                        }
-                                                    },
-                                                    "elements": [
-                                                        {
-                                                            "id": "05d46fa",
-                                                            "elType": "widget",
-                                                            "settings": {
-                                                                "selected_icon": {
-                                                                    "value": "fas fa-globe-americas",
-                                                                    "library": "fa-solid"
-                                                                },
-                                                                "view": "stacked",
-                                                                "shape": "square",
-                                                                "primary_color": "#9FE8C8",
-                                                                "secondary_color": "#231B2B",
-                                                                "size": {
-                                                                    "unit": "px",
-                                                                    "size": 20,
-                                                                    "sizes": []
-                                                                },
-                                                                "icon_padding": {
-                                                                    "unit": "px",
-                                                                    "size": 12,
-                                                                    "sizes": []
-                                                                },
-                                                                "border_radius": {
-                                                                    "unit": "px",
-                                                                    "top": "0",
-                                                                    "right": "0",
-                                                                    "bottom": "0",
-                                                                    "left": "0",
-                                                                    "isLinked": true
-                                                                },
-                                                                "_element_width": "auto"
-                                                            },
-                                                            "elements": [],
-                                                            "widgetType": "icon"
-                                                        },
-                                                        {
-                                                            "id": "7888f68",
-                                                            "elType": "container",
-                                                            "settings": {
-                                                                "flex_direction": "column",
-                                                                "content_width": "full",
-                                                                "flex_gap": {
-                                                                    "column": "2",
-                                                                    "row": "2",
-                                                                    "isLinked": true,
-                                                                    "unit": "px",
-                                                                    "size": 2
-                                                                },
-                                                                "width": {
-                                                                    "unit": "%",
-                                                                    "size": 78,
-                                                                    "sizes": []
-                                                                },
-                                                                "width_mobile": {
-                                                                    "unit": "%",
-                                                                    "size": 78,
-                                                                    "sizes": []
-                                                                },
-                                                                "_flex_size": "grow",
-                                                                "padding": {
-                                                                    "unit": "px",
-                                                                    "top": "0",
-                                                                    "right": "0",
-                                                                    "bottom": "0",
-                                                                    "left": "0",
-                                                                    "isLinked": true
-                                                                }
-                                                            },
-                                                            "elements": [
-                                                                {
-                                                                    "id": "b17fd78",
-                                                                    "elType": "widget",
-                                                                    "settings": {
-                                                                        "title": "Programas y proyectos",
-                                                                        "header_size": "div",
-                                                                        "title_color": "#231B2B",
-                                                                        "typography_typography": "custom",
-                                                                        "typography_font_size": {
-                                                                            "unit": "px",
-                                                                            "size": 16,
-                                                                            "sizes": []
-                                                                        },
-                                                                        "typography_font_weight": "700",
-                                                                        "typography_line_height": {
-                                                                            "unit": "em",
-                                                                            "size": 1.3,
-                                                                            "sizes": []
-                                                                        },
-                                                                        "typography_font_family": "Montserrat"
-                                                                    },
-                                                                    "elements": [],
-                                                                    "widgetType": "heading"
-                                                                }
-                                                            ],
-                                                            "isInner": true
-                                                        }
-                                                    ],
-                                                    "isInner": true
-                                                },
-                                                {
-                                                    "id": "f56b2fe",
-                                                    "elType": "container",
-                                                    "settings": {
-                                                        "flex_direction": "row",
-                                                        "flex_direction_mobile": "row",
-                                                        "flex_wrap": "nowrap",
-                                                        "content_width": "full",
-                                                        "flex_gap": {
-                                                            "column": "14",
-                                                            "row": "14",
-                                                            "isLinked": true,
-                                                            "unit": "px",
-                                                            "size": 14
-                                                        },
-                                                        "flex_align_items": "center",
-                                                        "min_height": {
-                                                            "unit": "px",
-                                                            "size": 64,
-                                                            "sizes": []
-                                                        },
-                                                        "padding": {
-                                                            "unit": "px",
-                                                            "top": "8",
-                                                            "right": "12",
-                                                            "bottom": "8",
-                                                            "left": "8",
-                                                            "isLinked": false
-                                                        },
-                                                        "html_tag": "a",
-                                                        "link": {
-                                                            "url": "/visitanos/#experiencias",
-                                                            "is_external": "",
-                                                            "nofollow": "",
-                                                            "custom_attributes": ""
-                                                        },
-                                                        "background_hover_background": "classic",
-                                                        "background_hover_color": "#9FE8C8",
-                                                        "background_hover_transition": {
-                                                            "unit": "s",
-                                                            "size": 0.15,
-                                                            "sizes": []
-                                                        }
-                                                    },
-                                                    "elements": [
-                                                        {
-                                                            "id": "061ec1a",
-                                                            "elType": "widget",
-                                                            "settings": {
-                                                                "view": "stacked",
-                                                                "shape": "square",
-                                                                "primary_color": "#9FE8C8",
-                                                                "secondary_color": "#231B2B",
-                                                                "size": {
-                                                                    "unit": "px",
-                                                                    "size": 20,
-                                                                    "sizes": []
-                                                                },
-                                                                "icon_padding": {
-                                                                    "unit": "px",
-                                                                    "size": 12,
-                                                                    "sizes": []
-                                                                },
-                                                                "border_radius": {
-                                                                    "unit": "px",
-                                                                    "top": "0",
-                                                                    "right": "0",
-                                                                    "bottom": "0",
-                                                                    "left": "0",
-                                                                    "isLinked": true
-                                                                },
-                                                                "_element_width": "auto"
-                                                            },
-                                                            "elements": [],
-                                                            "widgetType": "icon"
-                                                        },
-                                                        {
-                                                            "id": "23f1fd7",
-                                                            "elType": "container",
-                                                            "settings": {
-                                                                "flex_direction": "column",
-                                                                "content_width": "full",
-                                                                "flex_gap": {
-                                                                    "column": "2",
-                                                                    "row": "2",
-                                                                    "isLinked": true,
-                                                                    "unit": "px",
-                                                                    "size": 2
-                                                                },
-                                                                "width": {
-                                                                    "unit": "%",
-                                                                    "size": 78,
-                                                                    "sizes": []
-                                                                },
-                                                                "width_mobile": {
-                                                                    "unit": "%",
-                                                                    "size": 78,
-                                                                    "sizes": []
-                                                                },
-                                                                "_flex_size": "grow",
-                                                                "padding": {
-                                                                    "unit": "px",
-                                                                    "top": "0",
-                                                                    "right": "0",
-                                                                    "bottom": "0",
-                                                                    "left": "0",
-                                                                    "isLinked": true
-                                                                }
-                                                            },
-                                                            "elements": [
-                                                                {
-                                                                    "id": "11c9722",
-                                                                    "elType": "widget",
-                                                                    "settings": {
-                                                                        "title": "Experiencias",
-                                                                        "header_size": "div",
-                                                                        "title_color": "#231B2B",
-                                                                        "typography_typography": "custom",
-                                                                        "typography_font_size": {
-                                                                            "unit": "px",
-                                                                            "size": 16,
-                                                                            "sizes": []
-                                                                        },
-                                                                        "typography_font_weight": "700",
-                                                                        "typography_line_height": {
-                                                                            "unit": "em",
-                                                                            "size": 1.3,
-                                                                            "sizes": []
-                                                                        },
-                                                                        "typography_font_family": "Montserrat"
-                                                                    },
-                                                                    "elements": [],
-                                                                    "widgetType": "heading"
-                                                                }
-                                                            ],
-                                                            "isInner": true
-                                                        }
-                                                    ],
-                                                    "isInner": true
-                                                },
-                                                {
                                                     "id": "3ca814f",
                                                     "elType": "container",
                                                     "settings": {
@@ -3360,7 +3076,7 @@
                                                         },
                                                         "html_tag": "a",
                                                         "link": {
-                                                            "url": "/conoce-maloka/",
+                                                            "url": "/descubre/#conoce",
                                                             "is_external": "",
                                                             "nofollow": "",
                                                             "custom_attributes": ""
@@ -3482,6 +3198,146 @@
                                                     "isInner": true
                                                 },
                                                 {
+                                                    "id": "f56b2fe",
+                                                    "elType": "container",
+                                                    "settings": {
+                                                        "flex_direction": "row",
+                                                        "flex_direction_mobile": "row",
+                                                        "flex_wrap": "nowrap",
+                                                        "content_width": "full",
+                                                        "flex_gap": {
+                                                            "column": "14",
+                                                            "row": "14",
+                                                            "isLinked": true,
+                                                            "unit": "px",
+                                                            "size": 14
+                                                        },
+                                                        "flex_align_items": "center",
+                                                        "min_height": {
+                                                            "unit": "px",
+                                                            "size": 64,
+                                                            "sizes": []
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "8",
+                                                            "right": "12",
+                                                            "bottom": "8",
+                                                            "left": "8",
+                                                            "isLinked": false
+                                                        },
+                                                        "html_tag": "a",
+                                                        "link": {
+                                                            "url": "/descubre/#experiencias",
+                                                            "is_external": "",
+                                                            "nofollow": "",
+                                                            "custom_attributes": ""
+                                                        },
+                                                        "background_hover_background": "classic",
+                                                        "background_hover_color": "#9FE8C8",
+                                                        "background_hover_transition": {
+                                                            "unit": "s",
+                                                            "size": 0.15,
+                                                            "sizes": []
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "061ec1a",
+                                                            "elType": "widget",
+                                                            "settings": {
+                                                                "view": "stacked",
+                                                                "shape": "square",
+                                                                "primary_color": "#9FE8C8",
+                                                                "secondary_color": "#231B2B",
+                                                                "size": {
+                                                                    "unit": "px",
+                                                                    "size": 20,
+                                                                    "sizes": []
+                                                                },
+                                                                "icon_padding": {
+                                                                    "unit": "px",
+                                                                    "size": 12,
+                                                                    "sizes": []
+                                                                },
+                                                                "border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": true
+                                                                },
+                                                                "_element_width": "auto"
+                                                            },
+                                                            "elements": [],
+                                                            "widgetType": "icon"
+                                                        },
+                                                        {
+                                                            "id": "23f1fd7",
+                                                            "elType": "container",
+                                                            "settings": {
+                                                                "flex_direction": "column",
+                                                                "content_width": "full",
+                                                                "flex_gap": {
+                                                                    "column": "2",
+                                                                    "row": "2",
+                                                                    "isLinked": true,
+                                                                    "unit": "px",
+                                                                    "size": 2
+                                                                },
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 78,
+                                                                    "sizes": []
+                                                                },
+                                                                "width_mobile": {
+                                                                    "unit": "%",
+                                                                    "size": 78,
+                                                                    "sizes": []
+                                                                },
+                                                                "_flex_size": "grow",
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": true
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "11c9722",
+                                                                    "elType": "widget",
+                                                                    "settings": {
+                                                                        "title": "Experiencias",
+                                                                        "header_size": "div",
+                                                                        "title_color": "#231B2B",
+                                                                        "typography_typography": "custom",
+                                                                        "typography_font_size": {
+                                                                            "unit": "px",
+                                                                            "size": 16,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_weight": "700",
+                                                                        "typography_line_height": {
+                                                                            "unit": "em",
+                                                                            "size": 1.3,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "typography_font_family": "Montserrat"
+                                                                    },
+                                                                    "elements": [],
+                                                                    "widgetType": "heading"
+                                                                }
+                                                            ],
+                                                            "isInner": true
+                                                        }
+                                                    ],
+                                                    "isInner": true
+                                                },
+                                                {
                                                     "id": "c024e0f",
                                                     "elType": "container",
                                                     "settings": {
@@ -3512,7 +3368,7 @@
                                                         },
                                                         "html_tag": "a",
                                                         "link": {
-                                                            "url": "/recursos-educativos/",
+                                                            "url": "/descubre/#recursos",
                                                             "is_external": "",
                                                             "nofollow": "",
                                                             "custom_attributes": ""

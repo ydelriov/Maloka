@@ -38,9 +38,8 @@
       "id": "descubre", "label": "Descubre", "icono": "compass",
       "intro": "La ciencia también transforma territorios, comunidades e ideas.",
       "links": [
-        { "label": "Programas y proyectos", "icono": "globe" },
-        { "label": "Experiencias", "icono": "dome" },
         { "label": "Conoce Maloka", "icono": "compass" },
+        { "label": "Experiencias", "clave": "Descubre experiencias", "icono": "dome", "desc": "Salas, exposiciones y cine" },
         { "label": "Recursos educativos", "icono": "book" },
         { "label": "Noticias", "icono": "news" }
       ]

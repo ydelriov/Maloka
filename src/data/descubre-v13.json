@@ -1,0 +1,546 @@
+{
+ "fuente": "maloka.org: ¿Qué es Maloka? (acerca-de), «Vive la experiencia Maloka» de la home y los recursos descargables de las páginas de programas y proyectos (diciembre de 2026).",
+ "hero": {
+  "titulo": "Descubre Maloka",
+  "lead": "Quiénes somos, las salas y exposiciones que puedes vivir, y material educativo gratuito para llevar la ciencia a tu aula y a tu casa."
+ },
+ "conoce": {
+  "titulo": "Aprender es una aventura que nos transforma.",
+  "parrafos": [
+   "Somos una entidad sin ánimo de lucro, con carácter privado, que desde hace más de dos décadas invita a vivir la ciencia, la tecnología y la innovación como parte de la vida cotidiana.",
+   "Nuestro centro interactivo es un espacio para explorar, preguntar y experimentar. Aquí las personas se acercan al conocimiento de manera activa: lo viven, lo transforman y lo convierten en ideas que impactan su entorno.",
+   "Maloka es punto de encuentro, diálogo y descubrimiento: un lugar donde la ciencia y la cultura se unen para inspirar soluciones, imaginar futuros posibles y construir juntos una sociedad más sostenible, incluyente y participativa."
+  ],
+  "fotos": [
+   {
+    "imagen": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_conoce_acercade_01_0.jpg",
+    "alt": "Edificio de Maloka con su domo"
+   },
+   {
+    "imagen": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_experimenta_experienciasinteractivas_04.jpg",
+    "alt": "Visitantes en una sala interactiva de Maloka"
+   },
+   {
+    "imagen": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_experimenta_domo_02.jpg",
+    "alt": "Proyección dentro del Cine Domo"
+   }
+  ],
+  "cifras": [
+   {
+    "valor": "+27",
+    "label": "años de trayectoria"
+   },
+   {
+    "valor": "+1.200",
+    "label": "visitantes al día"
+   },
+   {
+    "valor": "ISO 9001",
+    "label": "certificación ICONTEC e IQNet"
+   }
+  ],
+  "presidenta": {
+   "nombre": "María Cristina Díaz Velásquez",
+   "cargo": "Presidenta de Maloka",
+   "imagen": "https://maloka.org/wp-content/uploads/2024/04/maria-cristina-diaz-presidenta-maloka.jpg",
+   "texto": "Con más de dos décadas de experiencia en políticas públicas, planificación estratégica y dirección de proyectos culturales, fue coordinadora del Programa de Fortalecimiento de Museos del Ministerio de Cultura, subdirectora de Divulgación del Patrimonio en el IDPC y consultora de la OEI para Ibermuseos. Ha sido docente en la Universidad Javeriana, el Externado y la Fundación ILAM."
+  },
+  "libro": {
+   "titulo": "Maloka: 25 años inspirando mentes",
+   "texto": "Libro interactivo, en asocio con el diario La República, sobre cómo cada programa, sala y alianza de Maloka ha aportado a los Objetivos de Desarrollo Sostenible en Colombia.",
+   "imagen": "https://maloka.org/wp-content/uploads/2024/02/Libro-25-anos_-PE.jpg",
+   "url": "https://bit.ly/Maloka-25-Tomo-1"
+  },
+  "enlaces": [
+   {
+    "texto": "Sala de prensa",
+    "url": "https://maloka.org/sala-de-prensa/"
+   },
+   {
+    "texto": "Informes de gestión",
+    "url": "https://maloka.org/informes-de-gestion"
+   },
+   {
+    "texto": "Junta Directiva",
+    "url": "https://maloka.org/junta-directiva/"
+   },
+   {
+    "texto": "Sistema Integrado de Gestión",
+    "url": "https://maloka.org/sistema-integrado-de-gestion"
+   },
+   {
+    "texto": "Trabaja con nosotros",
+    "url": "https://maloka.org/trabaja-nosotros"
+   }
+  ]
+ },
+ "experiencias": {
+  "titulo": "Vive la experiencia Maloka.",
+  "texto": "Salas interactivas, exposiciones itinerantes y cine para explorar la ciencia con todos los sentidos.",
+  "tipos": [
+   {
+    "id": "sala",
+    "label": "Salas interactivas",
+    "color": "amarillo"
+   },
+   {
+    "id": "itinerante",
+    "label": "Exposiciones itinerantes",
+    "color": "salmon"
+   },
+   {
+    "id": "cine",
+    "label": "Cine",
+    "color": "cielo"
+   }
+  ],
+  "items": [
+   {
+    "titulo": "Latidos de Colombia",
+    "tipo": "sala",
+    "texto": "Una experiencia interactiva para conocer, conectar y cuidar la biodiversidad de nuestro país.",
+    "url": "https://maloka.org/latidos-de-colombia/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/10/exposicion-latidos-de-colombia-2025-1.jpg"
+   },
+   {
+    "titulo": "Cine Domo",
+    "tipo": "cine",
+    "texto": "Una experiencia visual única en su pantalla curva de 180 grados: cada proyección te transporta a nuevos mundos.",
+    "url": "https://maloka.org/cine-domo/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/cine-domo-maloka-1.jpg"
+   },
+   {
+    "titulo": "Sala Digital",
+    "tipo": "cine",
+    "texto": "Tecnología de vanguardia y sonido envolvente para proyecciones, presentaciones y lanzamientos.",
+    "url": "https://maloka.org/sala-cine-digital/",
+    "imagen": "https://maloka.org/wp-content/uploads/2021/12/maloka_galeria_seccion_experimenta_saladigital_0.jpg"
+   },
+   {
+    "titulo": "Migrar, un acto de valor",
+    "tipo": "itinerante",
+    "texto": "Acompaña a Manuelita en su recorrido migratorio hacia Colombia y mira la migración desde una perspectiva humana.",
+    "url": "https://maloka.org/noticias/sala-migrar-un-acto-de-valor/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-migrar-acto-valor-expo-maloka.jpg"
+   },
+   {
+    "titulo": "Guácala: la ciencia del asco",
+    "tipo": "itinerante",
+    "texto": "El asco como emoción esencial para la supervivencia: ¡lo que nos repugna también nos protege!",
+    "url": "https://maloka.org/sala-guacala-la-ciencia-del-asco/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-guacala-ciencia-asco-maloka.jpg"
+   },
+   {
+    "titulo": "Percepción: no todo es lo que parece",
+    "tipo": "sala",
+    "texto": "Ilusiones ópticas y fenómenos perceptivos que ponen a prueba a tu cerebro.",
+    "url": "https://maloka.org/sala-percepcion-nada-es-lo-que-parece/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-percepcion-maloka.jpg"
+   },
+   {
+    "titulo": "La ciencia de las emociones",
+    "tipo": "sala",
+    "texto": "Cómo la tristeza, la alegría y la ira han sido importantes para la supervivencia humana.",
+    "url": "https://maloka.org/la-ciencia-de-las-emociones/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/12/la-ciencia-del-amor-y-el-perdon-1.jpg"
+   },
+   {
+    "titulo": "Vida 360",
+    "tipo": "sala",
+    "texto": "Charlas que nos conectan con el universo, el cambio climático y la historia de nuestro planeta.",
+    "url": "https://maloka.org/vida-360/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-vida-360-maloka.jpg"
+   },
+   {
+    "titulo": "Evolución",
+    "tipo": "sala",
+    "texto": "El cerebro del T. Rex, la paleofauna colombiana, las eras geológicas y la evolución de los homínidos.",
+    "url": "https://maloka.org/sala-de-evolucion/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-evolucion-maloka.jpg"
+   },
+   {
+    "titulo": "Biodiversidad",
+    "tipo": "sala",
+    "texto": "La riqueza del bosque alto andino de la sabana de Bogotá y las especies que lo habitan.",
+    "url": "https://maloka.org/sala-de-biodiversidad/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-biodiversidad-maloka.jpg"
+   },
+   {
+    "titulo": "CiuLab: laboratorio de ciudad",
+    "tipo": "sala",
+    "texto": "Reflexión colectiva sobre participación, movilidad y sostenibilidad urbana.",
+    "url": "https://maloka.org/ciulab-laboratorio-de-ciudad/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/12/ciulab-laboratorio-de-ciudad-1.jpg"
+   },
+   {
+    "titulo": "Alta Tensión",
+    "tipo": "sala",
+    "texto": "Una experiencia electrizante: siente la fuerza de la electricidad como nunca antes.",
+    "url": "https://maloka.org/laboratorio-de-alta-tension/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/alta-tension-maloka.jpg"
+   },
+   {
+    "titulo": "Materia y Energía",
+    "tipo": "sala",
+    "texto": "Ondas, estados de la materia y energía: la física del mundo que nos rodea.",
+    "url": "https://maloka.org/sala-materia-y-energia/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/05/sala-materia-energia-maloka.jpg"
+   },
+   {
+    "titulo": "Cambio climático",
+    "tipo": "itinerante",
+    "texto": "Causas y consecuencias del cambio climático, y acciones que podemos emprender para mitigarlo.",
+    "url": "https://maloka.org/sala-cambio-climatico/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/12/sala-cambio-climatico-maloka.jpg"
+   },
+   {
+    "titulo": "Sentipensar Bogotá",
+    "tipo": "itinerante",
+    "texto": "Fotografías e ilustraciones hechas por la ciudadanía sobre nosotros en el ecosistema.",
+    "url": "https://maloka.org/sentipensar-bogota/",
+    "imagen": "https://maloka.org/wp-content/uploads/2025/10/sentipensar-bogota-nosotros-ecosistema-convocatoria-maloka-TERMINOS.jpg"
+   }
+  ]
+ },
+ "recursos": {
+  "titulo": "Material para llevar la ciencia a tu aula y a tu casa.",
+  "texto": "Guías, bitácoras, informes y publicaciones de Maloka, gratis para descargar.",
+  "categorias": [
+   {
+    "id": "visita",
+    "label": "Prepara tu visita",
+    "color": "amarillo"
+   },
+   {
+    "id": "aula",
+    "label": "Guías para el aula",
+    "color": "menta"
+   },
+   {
+    "id": "programas",
+    "label": "Programas educativos",
+    "color": "cielo"
+   },
+   {
+    "id": "publicaciones",
+    "label": "Informes y publicaciones",
+    "color": "lavanda"
+   },
+   {
+    "id": "escucha",
+    "label": "Escucha",
+    "color": "salmon"
+   }
+  ],
+  "colecciones": [
+   {
+    "id": "visita",
+    "items": [
+     {
+      "titulo": "Bitácora Primaria",
+      "categoria": "visita",
+      "formato": "PDF",
+      "texto": "Actividades sugeridas para niñas y niños de 6 a 11 años durante la visita.",
+      "url": "https://maloka.org/wp-content/uploads/2025/09/Bita%CC%81cora-Primaria-Maloka-A-comprimido.pdf",
+      "publico": "Docentes · 6 a 11 años"
+     },
+     {
+      "titulo": "Bitácora Secundaria",
+      "categoria": "visita",
+      "formato": "PDF",
+      "texto": "Actividades sugeridas para estudiantes de 11 años en adelante.",
+      "url": "https://maloka.org/wp-content/uploads/2025/09/Bita%CC%81cora-Secundaria-Maloka-A%20%281%29-comprimido.pdf",
+      "publico": "Docentes · 11 años en adelante"
+     },
+     {
+      "titulo": "Tips para tu visita a Maloka",
+      "categoria": "visita",
+      "formato": "PDF",
+      "texto": "Recomendaciones para preparar la salida antes de llegar al museo.",
+      "url": "https://maloka.org/wp-content/uploads/2026/01/2026_TIPS-PARA-VISITA-A-MALOKA_PRE_VISITA.pdf",
+      "publico": "Docentes y grupos"
+     },
+     {
+      "titulo": "Reglas de convivencia",
+      "categoria": "visita",
+      "formato": "PDF",
+      "texto": "Normas y recomendaciones para disfrutar la visita al museo.",
+      "url": "https://maloka.org/wp-content/uploads/2026/04/2026_REGLAS-DE-CONVIVENCIA-NORMAS-Y-RECOMENDACIONES-EN-SU-VISITA-AL-MUSEOmr-1.pdf",
+      "publico": "Todo público"
+     }
+    ]
+   },
+   {
+    "id": "aula",
+    "titulo": "Del museo al aula · 10 guías de ciencia para primaria",
+    "texto": "Recursos educativos abiertos creados por docentes de colegios oficiales con Maloka, la SED y el ICETEX, a partir de una pregunta investigable.",
+    "url": "https://maloka.org/del-museo-al-aula/",
+    "items": [
+     {
+      "titulo": "Guía 01: ¡Extra! Detectives eléctricos comprueban el paso de la electricidad",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-1.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 02: Pequeños y pequeñas científicas descubren con sus sentidos los secretos del suelo vivo",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-2.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 03: El misterio del color negro: tras el rastro de su huella",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-3.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 04: Manos a la mezcla: un reto para separar y descubrir",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-4.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 05: Plastilina eléctrica: ¿qué receta conduce mejor?",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-5.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 06: Los vecinos que nos aterrorizan: ¡tan diversos como nosotros!",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-6.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 07: ¡Azúcar a toda velocidad! Revelemos los secretos de la disolución",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-7.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 08: Construye y aprende: ¡a rodar y medir! El reto de los materiales",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-8.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 09: Arriba o abajo: la ciencia revela por qué flotan las cosas",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-9.pdf",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Guía 10: Detectives del color: el secreto de los marcadores negros",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Del museo al aula · primaria",
+      "url": "https://maloka.org/wp-content/uploads/2026/11/Guia_SED-10.pdf",
+      "publico": "Docentes de primaria"
+     }
+    ]
+   },
+   {
+    "id": "aula",
+    "titulo": "Clubes de Ciencia al Barrio · 7 guías de aeronáutica",
+    "texto": "Guías creadas con Airbus Foundation para replicar los talleres con niñas, niños y jóvenes de 10 a 14 años.",
+    "url": "https://maloka.org/maloka-airbus/",
+    "items": [
+     {
+      "titulo": "¿Cómo explorar el material?",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Introducción metodológica para usar los recursos del club.",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-0.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 1: Mi mapa de inteligencias",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Introducción al club y a las propias habilidades.",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-1.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 2: Ensayo/error",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "¿Tu avión de papel vuela o planea como esperabas?",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-2.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 3: Electrocutando el agua",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "¿Qué tiene que ver la electrólisis del agua con los cohetes?",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-3.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 4: Acción-reacción en acción",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "El principio de la física que permite lanzar cohetes.",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-4.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 5: Materiales compuestos en la aviación",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "Por qué modificar los materiales importa en la aviación.",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-5.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     },
+     {
+      "titulo": "Taller 6: Más sobre despegues y tu profesión del futuro",
+      "categoria": "aula",
+      "formato": "PDF",
+      "texto": "¿Cómo construir un cohete a reacción?",
+      "url": "https://maloka.org/wp-content/uploads/2026/06/Guia-6.pdf",
+      "publico": "Docentes, familias y líderes · 10 a 14 años"
+     }
+    ]
+   },
+   {
+    "id": "programas",
+    "items": [
+     {
+      "titulo": "Aprende en casa con Maloka",
+      "categoria": "programas",
+      "formato": "Carpeta",
+      "texto": "Guías impresas y digitales para explorar la ciencia en casa con niñas, niños y familias.",
+      "url": "https://drive.google.com/drive/folders/12RPioGK7g8rKUFH-v97M-CG0k5wxWhrG?usp=sharing",
+      "publico": "Familias y docentes"
+     },
+     {
+      "titulo": "Clubes STEM: documentos",
+      "categoria": "programas",
+      "formato": "Carpeta",
+      "texto": "Materiales de los clubes STEM para estudiantes de 4.º y 5.º de colegios oficiales.",
+      "url": "https://drive.google.com/drive/folders/12DYpet92dkHvb2po-XjR6XUAGktFZaJK?usp=sharing",
+      "publico": "Docentes de primaria"
+     },
+     {
+      "titulo": "Chicas STEAM: documentos",
+      "categoria": "programas",
+      "formato": "Carpeta",
+      "texto": "Materiales del programa para niñas y adolescentes de 12 a 15 años.",
+      "url": "https://drive.google.com/drive/folders/12G71HjBUdA-V5DGbpYeHLy8XHQaIwgQl?usp=sharing",
+      "publico": "Docentes · 12 a 15 años"
+     },
+     {
+      "titulo": "Mi Brújula hacia el Futuro: catálogo",
+      "categoria": "programas",
+      "formato": "PDF",
+      "texto": "Catálogo de industrias creativas y artes escénicas para orientar el proyecto de vida.",
+      "url": "https://drive.google.com/file/d/1ICWdApnsg_kjHihBykLjC5htOE6eGDBI/view?usp=sharing",
+      "publico": "Jóvenes y orientadores"
+     },
+     {
+      "titulo": "Mi Brújula hacia el Futuro: guía de uso",
+      "categoria": "programas",
+      "formato": "PDF",
+      "texto": "Cómo usar el catálogo en el aula.",
+      "url": "https://drive.google.com/file/d/1IHfZwC2tZhf0x9hFPIbR9AvuqrlOfvdb/view?usp=sharing",
+      "publico": "Orientadores y docentes"
+     }
+    ]
+   },
+   {
+    "id": "publicaciones",
+    "items": [
+     {
+      "titulo": "Maloka: 25 años inspirando mentes",
+      "categoria": "publicaciones",
+      "formato": "Libro",
+      "texto": "Libro interactivo con La República sobre el aporte de Maloka a los ODS.",
+      "url": "https://bit.ly/Maloka-25-Tomo-1",
+      "publico": "Todo público"
+     },
+     {
+      "titulo": "Informe Chicas STEAM",
+      "categoria": "publicaciones",
+      "formato": "PDF",
+      "texto": "Resultados del programa en los 32 departamentos.",
+      "url": "https://drive.google.com/file/d/1Pptu2dKI_uZPxCE7NsEvU9QV0WaES-Lb/view?usp=sharing",
+      "publico": "Aliados e investigadores"
+     },
+     {
+      "titulo": "Informe Clubes STEM",
+      "categoria": "publicaciones",
+      "formato": "PDF",
+      "texto": "Resultados de los clubes en ocho colegios oficiales de Bogotá.",
+      "url": "https://drive.google.com/file/d/1Pcsq7GTsViCRD5VbWFU2LZQHMF6RTrjV/view?usp=sharing",
+      "publico": "Aliados e investigadores"
+     },
+     {
+      "titulo": "Informe CiuLab",
+      "categoria": "publicaciones",
+      "formato": "PDF",
+      "texto": "Laboratorio de ciudad y cultura ciudadana con el IDU.",
+      "url": "https://drive.google.com/file/d/1PalFfKAG2iWdTuKoiR4GFkxS67UpkuRA/view?usp=sharing",
+      "publico": "Aliados e investigadores"
+     },
+     {
+      "titulo": "Informe Gestión del Riesgo en Cundinamarca",
+      "categoria": "publicaciones",
+      "formato": "PDF",
+      "texto": "Exposición móvil y kits pedagógicos en 60 municipios.",
+      "url": "https://drive.google.com/file/d/1PoKsA_SjINioZnfCy1Gyt6gBwMAopt7J/view?usp=sharing",
+      "publico": "Aliados e investigadores"
+     },
+     {
+      "titulo": "Caja de herramientas Cenit",
+      "categoria": "publicaciones",
+      "formato": "Carpeta",
+      "texto": "Herramientas pedagógicas sobre gestión del riesgo en el transporte de hidrocarburos.",
+      "url": "https://drive.google.com/drive/folders/12KuS_lmS26t-DfNmqfKcvKKPWoGiWkw7?usp=sharing",
+      "publico": "Docentes y comunidades"
+     },
+     {
+      "titulo": "Museo Itinerante de Derechos Humanos",
+      "categoria": "publicaciones",
+      "formato": "Carpeta",
+      "texto": "Documentos del museo co-creado con la Defensoría del Pueblo.",
+      "url": "https://drive.google.com/drive/folders/12DVqSJzEm28RpBLUhWchO55fkpZI6GPS?usp=sharing",
+      "publico": "Docentes y comunidades"
+     }
+    ]
+   },
+   {
+    "id": "escucha",
+    "items": [
+     {
+      "titulo": "La Maloka, el podcast",
+      "categoria": "escucha",
+      "formato": "Spotify",
+      "texto": "Conversaciones para escuchar, pensar y actuar por el planeta y las personas.",
+      "url": "https://open.spotify.com/show/0o2l9bBw1Nr4dS9nyLGvKr",
+      "publico": "Todo público"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -106,7 +106,7 @@ const t = d.territorios;
         <ul class="v13-de-l">
           {d.descubre.items.map((it, i) => (
             <li data-rv style={`--d:${i}`}>
-              <a href={ruta(it.titulo)} class="v13-de-a">
+              <a href={ruta(it.clave || it.titulo)} class="v13-de-a">
                 <span class="n-foto n-zoom v13-de-f"><Picture src={img(it.imagen)} alt={it.alt} formats={['avif', 'webp']} widths={[342, 560]} sizes="(max-width: 767px) 45vw, 28vw" loading="lazy" /></span>
                 <h3 class="v13-de-t">{it.titulo}<Icon name="arrow" size="20" /></h3>
                 <span class="v13-de-x">{it.texto}</span>
