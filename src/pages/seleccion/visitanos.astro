@@ -31,43 +31,17 @@ const anclas = [
   { id: 'experiencias', label: 'Experiencias' }, { id: 'preguntas', label: 'Preguntas' }
 ];
 const ll = v.llegar;
-import dc from '../../data/descubre-v13.json';
-const foto = dc.conoce.fotos[0].imagen;
-// Línea de tiempo de 9:00 a 18:00 para dibujar las barras de la semana.
-const mins = (hm) => { const [hh, mm] = hm.split(':').map(Number); return hh * 60 + mm; };
-const T0 = 9 * 60, T1 = 18 * 60;
-const pos = (hm) => ((mins(hm) - T0) / (T1 - T0)).toFixed(4);
-const semana = [site.horarios.semana.abre, site.horarios.semana.cierra];
-const finde = [site.horarios.finde.abre, site.horarios.finde.cierra];
-const eje = [{ h: '09:00', t: '9 a. m.' }, { h: '12:00', t: '12 m.' }, { h: '15:00', t: '3 p. m.' }, { h: '18:00', t: '6 p. m.' }];
-const dias = [['Lun', 1], ['Mar', 2], ['Mié', 3], ['Jue', 4], ['Vie', 5], ['Sáb', 6], ['Dom', 0]].map(([c, n]) => ({ c, n, finde: n === 0 || n === 6 }));
-const ultima = (hm) => { const t = mins(hm) - 60; const hh = Math.floor(t / 60), mm = t % 60; return `${((hh + 11) % 12) + 1}:${String(mm).padStart(2, '0')} ${hh >= 12 ? 'p. m.' : 'a. m.'}`; };
-// Beneficios: «Quién: condición» → tarjeta con etiqueta Gratis o Descuento.
-const beneficios = v.beneficios.map((b) => {
-  const [quien, ...resto] = b.split(':');
-  const texto = resto.join(':').trim();
-  const gratis = /gratis/i.test(texto);
-  return { quien, texto: texto.charAt(0).toUpperCase() + texto.slice(1), chip: gratis ? 'Gratis' : 'Descuento', color: gratis ? 'menta' : 'lavanda' };
-});
 ---
 <Base variante="visitanos" grupo={G} title="Visítanos · Horarios, tarifas y cómo llegar · Maloka" description="Horarios de Maloka en Bogotá: lunes a viernes de 11:00 a. m. a 5:00 p. m.; sábados, domingos y festivos de 9:30 a. m. a 6:00 p. m. Tarifas y combos, Cine Domo, cómo llegar, servicios, accesibilidad y preguntas frecuentes." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <!-- 1 · Cabecera: noche, estado de hoy en vivo y foto del edificio -->
-    <section class="vi-hero n-noche" aria-labelledby="vi-h1">
-      <div class="vi-hero-t">
+    <!-- 1 · Cabecera -->
+    <section class="vi-hero n-hueso" aria-labelledby="vi-h1">
+      <div class="mk-w vi-hero-in">
         <nav class="vi-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">Visítanos</span></nav>
-        <h1 class="vi-h1" id="vi-h1">Visítanos.</h1>
+        <h1 class="vi-h1" id="vi-h1">Visítanos</h1>
         <p class="vi-lead">{v.hero.lead}</p>
-        <p class="vi-hoy" data-vi-hoy data-semana={`${site.horarios.semana.abre}-${site.horarios.semana.cierra}`} data-finde={`${site.horarios.finde.abre}-${site.horarios.finde.cierra}`}>
-          <span class="vi-hoy-dot" aria-hidden="true"></span><span data-vi-hoy-t>Hoy abrimos · {site.horarios.semana.texto}</span>
-        </p>
-        <div class="vi-hero-acc">
-          <a class="vi-hero-btn" href={site.entradas.url} target="_blank" rel="noopener">{site.entradas.texto}<Icon name="ext" size="20" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
-          <a class="n-a vi-hero-a" href="#llegar">Cómo llegar<Icon name="arrow" size="20" /></a>
-        </div>
       </div>
-      <div class="vi-hero-f"><img src={foto} alt="Edificio de Maloka con su domo, en Bogotá" width="1200" height="900" loading="eager" decoding="async" /></div>
     </section>
 
     <!-- 2 · Anclas -->
@@ -75,34 +49,19 @@ const beneficios = v.beneficios.map((b) => {
       <ul class="mk-w">{anclas.map((a) => <li><a href={`#${a.id}`}>{a.label}</a></li>)}</ul>
     </nav>
 
-    <!-- 3 · Horarios: semana con barras sobre una línea de tiempo (9 a. m. – 6 p. m.), hoy resaltado, y notas -->
+    <!-- 3 · Horarios -->
     <section class="n-sec n-blanco vi-sec" id="horarios" aria-labelledby="vi-ho">
       <div class="mk-w">
-        <div class="n-head"><div><p class="n-ante">Horarios</p><h2 class="n-titulo" id="vi-ho">¿Cuándo abrimos?</h2><p class="n-lead">Abrimos todos los días. Los festivos tienen el horario de fin de semana.</p></div></div>
+        <div class="n-head"><div><p class="n-ante">Horarios</p><h2 class="n-titulo" id="vi-ho">¿Cuándo abrimos?</h2></div></div>
         <div class="vi-ho">
-          <div class="vi-sem" role="img" aria-label={`Horario de la semana. ${site.horarios.semana.dias}: ${site.horarios.semana.texto}. ${site.horarios.finde.dias}: ${site.horarios.finde.texto}.`}>
-            <ol class="vi-sem-eje" aria-hidden="true">{eje.map((e) => <li style={`--y:${pos(e.h)}`}>{e.t}</li>)}</ol>
-            <ul class="vi-sem-dias" aria-hidden="true">
-              {dias.map((d) => (
-                <li data-dia={d.n} class={d.finde ? 'es-finde' : ''}>
-                  <span class="vi-sem-d">{d.c}</span>
-                  <span class="vi-sem-carril"><span class="vi-sem-bar" style={`--a:${pos(d.finde ? finde[0] : semana[0])};--b:${pos(d.finde ? finde[1] : semana[1])}`}></span></span>
-                  <span class="vi-sem-hoy">Hoy</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div class="vi-ho-txt">
-            <div class="vi-ho-b vi-ho-b--a"><p class="vi-ho-d"><span aria-hidden="true"></span>{site.horarios.semana.dias}</p><p class="vi-ho-h t-num">{site.horarios.semana.texto}</p><p class="vi-ho-v">Última entrada: {ultima(site.horarios.semana.cierra)}</p></div>
-            <div class="vi-ho-b vi-ho-b--b"><p class="vi-ho-d"><span aria-hidden="true"></span>{site.horarios.finde.dias}</p><p class="vi-ho-h t-num">{site.horarios.finde.texto}</p><p class="vi-ho-v">Última entrada: {ultima(site.horarios.finde.cierra)}</p></div>
-            <p class="vi-ho-nota"><Icon name="ticket" size="22" /><span><b>{site.horarios.ventaHasta}.</b> Compra en línea con anticipación: en taquilla las entradas pueden agotarse.</span></p>
-          </div>
+          <div class="vi-ho-b vi-ho-b--a"><p class="vi-ho-d">{site.horarios.semana.dias}</p><p class="vi-ho-h t-num">{site.horarios.semana.texto}</p></div>
+          <div class="vi-ho-b vi-ho-b--b"><p class="vi-ho-d">{site.horarios.finde.dias}</p><p class="vi-ho-h t-num">{site.horarios.finde.texto}</p></div>
+          <ul class="vi-ho-l">
+            <li><Icon name="ticket" size="22" /><span><b>{site.horarios.ventaHasta}</b> · Compra con anticipación: las entradas pueden agotarse en taquilla.</span></li>
+            {v.avisos.map((a) => <li class="vi-aviso"><Icon name="bolt" size="22" /><span><b>Cambio de horario · {a.fecha}:</b> {a.texto}</span></li>)}
+            {v.beneficios.map((b) => <li><Icon name="heart" size="22" /><span>{b}</span></li>)}
+          </ul>
         </div>
-        {v.avisos.map((a) => <p class="vi-aviso"><Icon name="bolt" size="22" /><span><b>Cambio de horario · {a.fecha}:</b> {a.texto}</span></p>)}
-        <h3 class="vi-ben-h">Entradas gratis y con descuento</h3>
-        <ul class="vi-ben">
-          {beneficios.map((b) => <li style={`--c:var(--n-${b.color})`}><span class="vi-ben-k">{b.chip}</span><b>{b.quien}</b><span>{b.texto}</span></li>)}
-        </ul>
       </div>
     </section>
 
@@ -293,45 +252,16 @@ const beneficios = v.beneficios.map((b) => {
   </main>
   <NFooter grupo={G} />
 </Base>
-<script>
-  // Hoy: resalta el día en la semana y dice si Maloka está abierto (hora de Bogotá; los festivos no se detectan).
-  const fmt = (hm: string) => { const [h, m] = hm.split(':').map(Number); return `${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h >= 12 ? 'p. m.' : 'a. m.'}`; };
-  const mins = (hm: string) => { const [h, m] = hm.split(':').map(Number); return h * 60 + m; };
-  const ahora = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Bogota' }));
-  const dia = ahora.getDay(), m = ahora.getHours() * 60 + ahora.getMinutes();
-  document.querySelector(`.vi-sem-dias li[data-dia="${dia}"]`)?.classList.add('es-hoy');
-  const el = document.querySelector<HTMLElement>('[data-vi-hoy]');
-  if (el) {
-    const [abre, cierra] = (dia === 0 || dia === 6 ? el.dataset.finde! : el.dataset.semana!).split('-');
-    const manana = (dia === 5 || dia === 6 ? el.dataset.finde! : el.dataset.semana!).split('-')[0];
-    const t = el.querySelector('[data-vi-hoy-t]')!;
-    if (m < mins(abre)) t.textContent = `Hoy abrimos de ${fmt(abre)} a ${fmt(cierra)}`;
-    else if (m < mins(cierra)) t.textContent = `Abierto ahora · hasta las ${fmt(cierra)}`;
-    else { el.dataset.estado = 'cerrado'; t.textContent = `Cerrado ahora · mañana abrimos a las ${fmt(manana)}`; }
-  }
-</script>
 
 <style>
-  /* Cabecera: texto sobre noche y foto a sangre */
-  .vi-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 520px; }
-  .vi-hero-t { display: grid; gap: 18px; align-content: end; justify-items: start; padding: 40px 64px 56px max(80px, calc((100vw - 1280px) / 2)); }
-  .vi-migas { display: flex; gap: 8px; margin-bottom: auto; font-size: 14px; font-weight: 600; color: rgba(255, 255, 255, .8); }
+  /* Cabecera */
+  .vi-hero { padding-block: 32px 36px; }
+  .vi-hero-in { display: grid; gap: 10px; justify-items: start; }
+  .vi-migas { display: flex; gap: 8px; font-size: 14px; font-weight: 600; color: var(--n-texto2); }
   .vi-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-  .vi-migas [aria-current] { color: #fff; }
-  .vi-h1 { margin: 32px 0 0; font-size: clamp(52px, 7vw, 104px); line-height: .95; font-weight: 700; letter-spacing: -0.035em; }
-  .vi-lead { max-width: 44ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2-osc); }
-  .vi-hoy { display: inline-flex; align-items: center; gap: 12px; padding: 12px 18px; background: var(--n-carbon); border-left: 6px solid var(--n-menta); font-size: 17px; font-weight: 700; }
-  .vi-hoy-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--n-menta); box-shadow: 0 0 0 0 rgba(159, 232, 200, .6); animation: vi-pulso 2s infinite; }
-  .vi-hoy[data-estado="cerrado"] { border-left-color: var(--n-salmon); }
-  .vi-hoy[data-estado="cerrado"] .vi-hoy-dot { background: var(--n-salmon); animation: none; }
-  @keyframes vi-pulso { 70% { box-shadow: 0 0 0 10px rgba(159, 232, 200, 0); } 100% { box-shadow: 0 0 0 0 rgba(159, 232, 200, 0); } }
-  @media (prefers-reduced-motion: reduce) { .vi-hoy-dot { animation: none; } }
-  .vi-hero-acc { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 8px; }
-  .vi-hero-btn { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 24px; background: var(--n-amarillo); color: var(--n-noche); font-size: 18px; font-weight: 700; transition: background-color var(--mk-t-rapida); }
-  .vi-hero-btn:hover { background: #fff; }
-  .vi-hero-a { color: #fff; }
-  .vi-hero-f { position: relative; min-height: 360px; background: var(--n-carbon); }
-  .vi-hero-f img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .vi-migas [aria-current] { color: var(--n-noche); }
+  .vi-h1 { margin: 0; font-size: var(--n-titulo); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; }
+  .vi-lead { font-size: 16px; line-height: 1.5; color: var(--n-texto2); max-width: 640px; }
 
   /* Anclas */
   .vi-anclas { position: sticky; top: 80px; z-index: 50; background: #fff; border-block: 1px solid rgba(35, 27, 43, .16); }
@@ -343,35 +273,15 @@ const beneficios = v.beneficios.map((b) => {
   .vi-sec { scroll-margin-top: 136px; }
 
   /* Horarios */
-  .vi-ho { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: stretch; }
-  .vi-sem { position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr); padding: 28px 28px 20px 12px; background: var(--n-noche); color: #fff; }
-  .vi-sem-eje { position: relative; margin: 44px 0 40px; }
-  .vi-sem-eje li { position: absolute; right: 12px; top: calc(var(--y) * 100%); transform: translateY(-50%); font-size: 12px; font-weight: 600; color: var(--n-texto2-osc); white-space: nowrap; }
-  .vi-sem-dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; min-height: 380px; }
-  .vi-sem-dias li { display: grid; grid-template-rows: 32px 1fr 28px; gap: 12px; justify-items: center; }
-  .vi-sem-d { align-self: center; font-size: 15px; font-weight: 700; }
-  .vi-sem-carril { position: relative; width: 100%; max-width: 56px; background: repeating-linear-gradient(180deg, rgba(255, 255, 255, .08) 0 1px, transparent 1px calc(100% / 3)); border-top: 1px solid rgba(255, 255, 255, .08); border-bottom: 1px solid rgba(255, 255, 255, .08); }
-  .vi-sem-bar { position: absolute; left: 0; right: 0; top: calc(var(--a) * 100%); bottom: calc((1 - var(--b)) * 100%); background: var(--n-amarillo); }
-  .es-finde .vi-sem-bar { background: var(--n-cielo); }
-  .vi-sem-hoy { align-self: center; padding: 2px 10px; background: #fff; color: var(--n-noche); font-size: 12px; font-weight: 700; visibility: hidden; }
-  .vi-sem-dias li.es-hoy .vi-sem-hoy { visibility: visible; }
-  .vi-sem-dias li.es-hoy .vi-sem-carril { outline: 2px solid #fff; outline-offset: 4px; }
-  .vi-ho-txt { display: grid; gap: 16px; align-content: start; }
-  .vi-ho-b { display: grid; gap: 6px; padding: 28px; color: var(--n-noche); }
+  .vi-ho { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .vi-ho-b { display: grid; gap: 8px; padding: 32px; color: var(--n-noche); }
   .vi-ho-b--a { background: var(--n-amarillo); } .vi-ho-b--b { background: var(--n-cielo); }
-  .vi-ho-d { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; }
-  .vi-ho-d span { width: 14px; height: 14px; background: var(--n-noche); }
+  .vi-ho-d { font-size: 18px; font-weight: 600; }
   .vi-ho-h { font-size: var(--n-titulo); line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; }
-  .vi-ho-v { font-size: 15px; font-weight: 600; }
-  .vi-ho-nota { display: flex; gap: 14px; align-items: flex-start; padding: 20px 4px 0; border-top: 2px solid var(--n-noche); font-size: 16px; line-height: 1.5; }
-  .vi-ho-nota :global(.mk-ic), .vi-aviso :global(.mk-ic) { flex: none; margin-top: 2px; }
-  .vi-aviso { display: flex; gap: 14px; align-items: flex-start; margin-top: 24px; padding: 18px 20px; background: var(--n-salmon); font-size: 17px; }
-  .vi-ben-h { margin: 56px 0 20px; font-size: var(--n-sub); line-height: 1.2; font-weight: 700; }
-  .vi-ben { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-  .vi-ben li { display: grid; gap: 8px; align-content: start; justify-items: start; padding: 24px; background: var(--mk-hueso); border-top: 6px solid var(--c); }
-  .vi-ben-k { padding: 4px 12px; background: var(--c); font-size: 14px; font-weight: 700; }
-  .vi-ben b { font-size: 20px; line-height: 1.25; }
-  .vi-ben li > span:last-child { font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
+  .vi-ho-l { grid-column: 1 / -1; display: grid; gap: 0; border-top: 2px solid var(--n-noche); }
+  .vi-ho-l li { display: flex; gap: 14px; align-items: flex-start; padding: 18px 4px; border-bottom: 1px solid rgba(35, 27, 43, .2); font-size: 17px; }
+  .vi-ho-l :global(.mk-ic) { flex: none; margin-top: 2px; }
+  .vi-aviso .n-ej { margin: 0 0 0 8px; }
 
   /* Guía digital */
   .vi-guia-a { display: block; padding-block: 40px; background: var(--n-menta); color: var(--n-noche); transition: background-color var(--mk-t) var(--mk-ease); }
@@ -505,15 +415,6 @@ const beneficios = v.beneficios.map((b) => {
     .vi-fun-par { grid-auto-flow: row; }
     .vi-mapa { position: static; aspect-ratio: 16 / 10; }
     .vi-anclas { top: 72px; } .vi-sec { scroll-margin-top: 128px; }
-    .vi-hero { grid-template-columns: 1fr; min-height: 0; }
-    .vi-hero-t { padding: 28px 40px 44px; }
-    .vi-hero-f { order: -1; min-height: 0; aspect-ratio: 16 / 7; }
-    .vi-migas { margin-bottom: 0; }
-    .vi-h1 { margin-top: 8px; }
-    .vi-ho { grid-template-columns: 1fr; gap: 24px; }
-    .vi-ho-txt { grid-template-columns: 1fr 1fr; }
-    .vi-ho-nota { grid-column: 1 / -1; }
-    .vi-ben { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 767px) {
     .vi-hero { padding-block: 24px 28px; }
@@ -522,18 +423,7 @@ const beneficios = v.beneficios.map((b) => {
     .vi-guia-ic :global(.mk-ic) { width: 28px; height: 28px; }
     .vi-guia-b { grid-column: auto; }
     .vi-ho-h { font-size: 24px; }
-    .vi-ho, .vi-se, .vi-pasos, .vi-ho-txt, .vi-ben { grid-template-columns: 1fr; }
-    .vi-hero-t { padding: 24px 16px 36px; gap: 14px; }
-    .vi-hero-f { aspect-ratio: 4 / 3; }
-    .vi-lead { font-size: 17px; }
-    .vi-hoy { font-size: 15px; padding: 10px 14px; }
-    .vi-hero-btn { min-height: 52px; font-size: 16px; padding: 0 18px; }
-    .vi-sem { grid-template-columns: 44px minmax(0, 1fr); padding: 20px 12px 16px 4px; }
-    .vi-sem-eje li { right: 6px; font-size: 10px; }
-    .vi-sem-dias { gap: 6px; min-height: 280px; }
-    .vi-sem-d { font-size: 13px; }
-    .vi-sem-hoy { padding: 2px 4px; font-size: 10px; }
-    .vi-ben li { padding: 20px; }
+    .vi-ho, .vi-se, .vi-pasos { grid-template-columns: 1fr; }
     .vi-planes, .vi-planes--5 { grid-template-columns: 1fr; gap: 12px; }
     .vi-plan { grid-template-columns: 128px 1fr; grid-template-rows: none; }
     .vi-plan-f { aspect-ratio: 1; align-self: start; }
