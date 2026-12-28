@@ -287,33 +287,53 @@ def ficha(img, ante_t, titulo, texto, bg, link=None, boton=None):
 
 
 def satisfaccion(sa):
-    """Resultados de satisfacción 2025 sobre noche: texto, cita y enlaces a la izquierda; 80 % en amarillo, notas de 1 a 5
-    con barra (widget Barra de progreso) y 96 % de proveedores a la derecha; franja con 4 cifras del público."""
-    notas = [col([container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16),
-                                       'flex_align_items': 'center'},
-                                      [H(n['valor'], color=PASTEL['salmon'], _element_width='auto', **T(34, '700', 1, m=28)),
-                                       col([widget('progress', {'title': '', 'percent': {'unit': '%', 'size': round(float(n['valor'].replace(',', '.')) / 5 * 100), 'sizes': []},
-                                                                'display_percentage': 'hide', 'bar_color': PASTEL['salmon'], 'bar_bg_color': 'rgba(255,255,255,0.12)',
-                                                                'bar_height': sz(8), 'bar_border_radius': dim(0)}),
-                                            H(n['label'], color=TX2OSC, **T(15, '400', 1.4))], gap_px=6, _flex_size='grow', width=sz(80, '%'), width_mobile=sz(75, '%'))])],
-                 gap_px=0, padding=dim(14, 0), border_border='solid', border_width=dim(0, 0, 1, 0), border_color='rgba(255,255,255,0.15)') for n in sa['notas']]
-    izq = [ante('Lo que dicen nuestros públicos', LAV), h2(sa['titulo'], BLANCO), tag(sa['corte'], PASTEL['salmon']),
-           P(f"<p>{sa['texto']}</p>", TX2OSC, **T(17, '400', 1.6, m=16)),
-           col([H(f"«{sa['cita']}»", 'p', BLANCO, **T(19, '600', 1.5, m=17)), H(sa['citaAutor'], color=TX2OSC, **T(14, '400', 1.4))], gap_px=10,
-               padding=dim(24, 24, 24, 28), background_background='classic', background_color=CARBON, border_border='solid', border_width=dim(0, 0, 0, 6),
-               border_color=PASTEL['amarillo']),
-           container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(28, 12)},
-                     [enlace('Leer la noticia ↗', sa['url'], BLANCO, 16, True), enlace('Ver la infografía ↗', sa['infografia'], BLANCO, 16, True)])]
-    der = [col([H(sa['destacado']['valor'], **T(104, '700', 0.95, m=72, ls=-0.04)), H(sa['destacado']['label'], **T(20, '700', 1.3))], gap_px=4, padding=dim(28),
-               background_background='classic', background_color=PASTEL['amarillo']),
-           col([H(sa['escala'], color=LAV, **T(14, '700', 1.3))] + notas, gap_px=4, padding=dim(24, 28), background_background='classic', background_color=CARBON),
-           container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14, 4),
-                      'flex_align_items': 'baseline', 'padding': dim(18, 28), 'background_background': 'classic', 'background_color': PASTEL['menta']},
-                     [H(sa['proveedores']['valor'], _element_width='auto', **T(40, '700', 1)), H(sa['proveedores']['label'], **T(16, '600', 1.4))])]
-    pub = grilla([col([H(p_['valor'], color=PASTEL['cielo'], **T(36, '700', 1.1, t=30, m=26)), H(p_['label'], color=TX2OSC, **T(15, '400', 1.4))], gap_px=4,
-                      padding=dim(24, 0, 0, 0), border_border='solid', border_width=dim(1, 0, 0, 0), border_color='rgba(255,255,255,0.25)') for p_ in sa['publico']],
-                 4, 2, 2, g=24)
-    return seccion([dos(izq, der, w=(48, 48), align='flex-start'), pub], NOCHE, flex_gap=gap(56))
+    """Resultados de satisfacción 2025 sobre noche, con widgets que se animan al entrar en pantalla:
+    Contador (80 %, notas de 1 a 5 y 96 %), Valoración de estrellas (notas) y Barra de progreso (público).
+    Arriba: texto a la izquierda y el 80 % en una tarjeta amarilla con sombra lavanda y 10 personas (8 llenas).
+    Centro: 3 tarjetas de nota. Abajo: «¿Quiénes nos visitan?» con barras de colores, cita en lavanda y 96 % en menta."""
+    contador = lambda v, suf, color, size, sizem, **kw: widget('counter', {
+        'starting_number': 0, 'ending_number': v, 'suffix': suf, 'duration': 1400, 'thousand_separator': '', 'title': '',
+        'number_color': color, **typo('typography_number', size=size, size_m=sizem, weight='700', lh=1, family=F), **kw})
+    persona = lambda llena: widget('icon', {'selected_icon': fa('user', 'fa-solid'), 'primary_color': NOCHE if llena else 'rgba(35,27,43,0.18)',
+                                            'size': sz(34), 'size_mobile': sz(22), 'align': 'center', '_element_width': 'auto'})
+    rec = float(sa['destacado']['valor'].split()[0].replace(',', '.'))
+    tarjeta_rec = col([contador(rec, '%', NOCHE, 128, 96),
+                       H(sa['destacado']['label'], **T(20, '700', 1.3)),
+                       container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(6),
+                                  '_animation': 'fadeInUp'}, [persona(k < round(rec / 10)) for k in range(10)]),
+                       H('8 de cada 10 personas recomiendan visitar Maloka.', **T(14, '600', 1.4))],
+                      gap_px=8, padding=dim(32), padding_mobile=dim(24), background_background='classic', background_color=PASTEL['amarillo'],
+                      box_shadow_box_shadow_type='yes', box_shadow_box_shadow={'horizontal': 12, 'vertical': 12, 'blur': 0, 'spread': 0, 'color': LAV},
+                      _animation='fadeInUp')
+    izq = [ante('Lo que dicen nuestros públicos', LAV), H(sa['titulo'], 'h2', BLANCO, **T(60, '700', 1.04, t=44, m=36, ls=-0.025)),
+           tag(sa['corte'], PASTEL['salmon']), P(f"<p>{sa['texto']}</p>", TX2OSC, **T(17, '400', 1.6, m=16))]
+    notas = [col([contador(float(n['valor'].replace(',', '.')), '', PASTEL['salmon'], 64, 44),
+                  widget('star-rating', {'rating_scale': '5', 'rating': float(n['valor'].replace(',', '.')), 'star_style': 'star_unicode', 'unmarked_star_style': 'solid',
+                                         'title': '', 'icon_size': sz(30), 'icon_size_mobile': sz(22), 'icon_space': sz(4), 'stars_color': PASTEL['amarillo'],
+                                         'stars_unmarked_color': 'rgba(255,255,255,0.15)'}),
+                  H(n['label'], color=BLANCO, **T(16, '400', 1.45))],
+                 gap_px=12, padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=CARBON,
+                 background_hover_background='classic', background_hover_color='#463D4F', border_border='solid', border_width=dim(6, 0, 0, 0),
+                 border_color=PASTEL['salmon'], _animation='fadeInUp', _animation_delay=k * 120) for k, n in enumerate(sa['notas'])]
+    colores = ['cielo', 'menta', 'lavanda', 'salmon']
+    barras = [col([container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full',
+                              'flex_justify_content': 'space-between', 'flex_align_items': 'flex-end', 'flex_gap': gap(16)},
+                             [H(p_['label'], color=TX2OSC, **T(16, '400', 1.4)), H(p_['valor'], color=PASTEL[colores[k]], _element_width='auto', **T(28, '700', 1))]),
+                   widget('progress', {'title': '', 'percent': {'unit': '%', 'size': round(float(p_['valor'].split()[0].replace(',', '.'))), 'sizes': []},
+                                       'display_percentage': 'hide', 'bar_color': PASTEL[colores[k]], 'bar_bg_color': 'rgba(255,255,255,0.1)',
+                                       'bar_height': sz(14), 'bar_border_radius': dim(0)})], gap_px=8) for k, p_ in enumerate(sa['publico'])]
+    prov = float(sa['proveedores']['valor'].split()[0].replace(',', '.'))
+    lado = [col([H('“', **T(120, '700', 0.6)), H(sa['cita'], 'p', **T(19, '600', 1.5, m=17)), H(f"— {sa['citaAutor']}", **T(14, '600', 1.4))], gap_px=10,
+                padding=dim(28), background_background='classic', background_color=LAV, _animation='fadeInUp'),
+            container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16),
+                       'flex_align_items': 'center', 'padding': dim(20, 24), 'background_background': 'classic', 'background_color': PASTEL['menta']},
+                      [contador(prov, ' %', NOCHE, 48, 40, _element_width='auto'), H(sa['proveedores']['label'], **T(16, '600', 1.35))]),
+            container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(28, 12)},
+                      [enlace('Leer la noticia ↗', sa['url'], BLANCO, 16, True), enlace('Ver la infografía ↗', sa['infografia'], BLANCO, 16, True)])]
+    return seccion([dos(izq, [tarjeta_rec], w=(52, 44), align='center'),
+                    col([H(sa['escala'].upper(), color=LAV, **T(14, '700', 1.3, ls=0.04)), grilla(notas, 3, 3, 1, g=16, gm=12)], gap_px=16),
+                    dos([H('¿Quiénes nos visitan?', 'h3', BLANCO, **T(24, '700', 1.2, m=20))] + barras, lado, w=(56, 40))],
+                   NOCHE, flex_gap=gap(72), flex_gap_mobile=gap(48))
 
 
 guardar('descubre-conoce-maloka-v13', 'Conoce Maloka V13', [
