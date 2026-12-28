@@ -4,7 +4,7 @@
  * Es una aplicación web interna: solo la abren cuentas @maloka.org (el equipo de comunicaciones). En ella:
  *  1. Firmar autorización: la persona fotografiada llena y firma en el celular o tableta del equipo. Se guarda en
  *     Google Sheets, la copia firmada en PDF y los soportes quedan en Drive, y le llega el correo con el PDF adjunto.
- *  2. Buscar por foto: reconocimiento facial en el navegador contra las huellas guardadas.
+ *  2. Buscar: por nombre o cédula, o por foto (reconocimiento facial en el navegador contra las huellas guardadas).
  *  3. Listado: ver el PDF y revocar.
  *
  * Archivos del proyecto: Codigo.gs (este), Compartido.gs y App.html (generados con `npm run apps-script`) y

@@ -437,34 +437,79 @@ export function iniciar() {
   }
   carasEl.addEventListener('click', (e) => { const b = e.target.closest('[data-ver]'); if (b) ver(b.dataset.ver); });
 
-  /* ---------- 3 · Listado ---------- */
+  /* ---------- Búsqueda por texto (pestaña 2) y listado (pestaña 3) ---------- */
   const filas = $('[data-filas]'), vacio = $('[data-vacio]'), filtro = $('[data-filtro]');
-  const sinTildes = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-  async function pintarLista() {
-    let todas;
-    try { todas = await almacen.todas(); }
-    catch (e) { vacio.hidden = false; vacio.textContent = `No se pudieron cargar las autorizaciones: ${e.message}`; return; }
-    const q = sinTildes(filtro.value.trim());
-    const lista = todas.filter((r) => !q || sinTildes([r.codigo, r.titular.nombre, r.titular.documento, r.titular.correo,
-      ...r.menores.flatMap((m) => [m.nombre, m.documento])].join(' ')).includes(q)).reverse();
-    filas.innerHTML = lista.map((r) => {
-      const est = estado(r), foto = r.caras.find((c) => c.miniatura)?.miniatura;
-      const imagen = personasConImagen(r);
-      return `<tr>
-        <td><div class="au-persona">${foto ? `<img src="${foto}" alt="">` : '<span class="au-sin"></span>'}
-          <div><b>${esc(r.titular.nombre)}</b><small>${esc(r.titular.tipoDoc)} ${esc(r.titular.documento)} · ${esc(r.titular.correo)}</small>${r.registradaPor ? `<small>Registró: ${esc(r.registradaPor)}</small>` : ''}</div></div></td>
+  const textoInput = $('[data-buscar-texto]'), textoEstado = $('[data-texto-estado]');
+  const textoRes = $('[data-texto-resultado]'), filasTexto = $('[data-filas-texto]');
+  const sinTildes = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const digitos = (t) => String(t || '').replace(/\D/g, '');
+  // Coincide si están todas las palabras (en cualquier orden) o, si se escribió un número, si el documento lo contiene
+  // sin importar puntos, espacios o guiones (1.020.304.050 = 1020304050).
+  function coincide(r, consulta) {
+    const q = sinTildes(consulta.trim());
+    if (!q) return true;
+    const texto = sinTildes([r.codigo, r.titular.nombre, r.titular.documento, r.titular.correo,
+      ...r.menores.flatMap((m) => [m.nombre, m.documento])].join(' '));
+    if (q.split(/\s+/).every((p) => texto.includes(p))) return true;
+    const n = digitos(q);
+    return n.length >= 4 && n.length === q.replace(/[\s.,-]/g, '').length
+      && [r.titular.documento, ...r.menores.map((m) => m.documento)].some((d) => digitos(d).includes(n));
+  }
+  function filaHTML(r) {
+    const est = estado(r), foto = r.caras.find((c) => c.miniatura)?.miniatura;
+    const imagen = personasConImagen(r);
+    return `<tr>
+        <td><div class="au-persona">${foto ? `<img src="${foto}" alt="">` : `<span class="au-sin" data-mini="${r.caras.length ? esc(`${r.codigo}|${r.caras[0].quien}`) : ''}"></span>`}
+          <div><b>${esc(r.titular.nombre)}</b><small>${esc(r.titular.tipoDoc)} ${esc(r.titular.documento)} · ${esc(r.titular.correo)}</small>${r.menores.length ? `<small>Menores: ${r.menores.map((m) => `${esc(m.nombre)} (${esc(m.tipoDoc)} ${esc(m.documento)})`).join(', ')}</small>` : ''}${r.registradaPor ? `<small>Registró: ${esc(r.registradaPor)}</small>` : ''}</div></div></td>
         <td><b>${esc(r.codigo)}</b></td>
         <td>${r.creado ? esc(fecha(r.creado)) : ''}</td>
         <td>${imagen.length ? imagen.map(esc).join('<br>') : '<i>Nadie: no autorizó uso de imagen</i>'}</td>
         <td><span class="au-est au-est--${est}">${ESTADO_TXT[est]}</span>${r.revocadaPor ? `<small>${esc(r.revocadaPor)}</small>` : ''}</td>
         <td><div class="au-acc"><button type="button" data-ver="${esc(r.codigo)}">${DEMO ? 'Ver' : 'Ver PDF'}</button>${r.revocada ? '' : `<button type="button" data-revocar="${esc(r.codigo)}">Revocar</button>`}</div></td>
       </tr>`;
-    }).join('');
+  }
+  // En Google las miniaturas no vienen con el listado: se piden solo las de las filas que se ven
+  const minisPedidas = {};
+  async function completarFotos(tbody) {
+    const huecos = $$('[data-mini]', tbody).filter((el) => el.dataset.mini);
+    const faltan = [...new Set(huecos.map((el) => el.dataset.mini))].filter((k) => !(k in minisPedidas)).slice(0, 50);
+    if (faltan.length) {
+      try { Object.assign(minisPedidas, Object.fromEntries(faltan.map((k) => [k, ''])), await almacen.miniaturas(faltan)); } catch { /* sin fotos */ }
+    }
+    huecos.forEach((el) => {
+      const src = minisPedidas[el.dataset.mini];
+      if (src && el.isConnected) { const img = new Image(); img.src = src; img.alt = ''; el.replaceWith(img); }
+    });
+  }
+  async function pintarLista() {
+    let todas;
+    try { todas = await almacen.todas(); }
+    catch (e) { vacio.hidden = false; vacio.textContent = `No se pudieron cargar las autorizaciones: ${e.message}`; return; }
+    const lista = todas.filter((r) => coincide(r, filtro.value)).reverse();
+    filas.innerHTML = lista.map(filaHTML).join('');
+    if (!DEMO) completarFotos(filas);
     vacio.hidden = lista.length > 0;
     vacio.textContent = todas.length ? 'Ninguna autorización coincide con la búsqueda.' : 'Todavía no hay autorizaciones. Registra la primera en la pestaña 1.';
   }
+  let turnoTexto = 0;
+  async function buscarTexto() {
+    const q = textoInput.value.trim(), turno = ++turnoTexto;
+    if (q.length < 3) { textoRes.hidden = true; decir(textoEstado, q ? 'Escribe al menos 3 letras o números.' : ''); return; }
+    decir(textoEstado, 'Buscando…');
+    let todas;
+    try { todas = await almacen.todas(); }
+    catch (e) { decir(textoEstado, `No se pudieron cargar las autorizaciones: ${e.message}`, 'mal'); return; }
+    if (turno !== turnoTexto) return; // llegó otra búsqueda mientras tanto
+    const lista = todas.filter((r) => coincide(r, q)).reverse();
+    filasTexto.innerHTML = lista.map(filaHTML).join('');
+    if (!DEMO) completarFotos(filasTexto);
+    textoRes.hidden = !lista.length;
+    if (!lista.length) decir(textoEstado, `No hay ninguna autorización para «${q}». Si la persona aparece en una foto, no se puede usar su imagen.`, 'mal');
+    else decir(textoEstado, lista.length === 1 ? '1 autorización encontrada.' : `${lista.length} autorizaciones encontradas.`, 'ok');
+  }
   filtro.addEventListener('input', pintarLista);
-  filas.addEventListener('click', async (e) => {
+  textoInput.addEventListener('input', buscarTexto);
+  async function accionFila(e) {
     const b = e.target.closest('[data-ver]');
     if (b) return ver(b.dataset.ver);
     const rev = e.target.closest('[data-revocar]');
@@ -478,9 +523,11 @@ export function iniciar() {
       if (!motivo) return;
     }
     rev.disabled = true;
-    try { await almacen.revocar(codigo, motivo); await pintarLista(); }
+    try { await almacen.revocar(codigo, motivo); await Promise.all([pintarLista(), buscarTexto()]); }
     catch (err) { alert(err.message); rev.disabled = false; }
-  });
+  }
+  filas.addEventListener('click', accionFila);
+  filasTexto.addEventListener('click', accionFila);
 
   if (DEMO) {
     $('[data-csv]').addEventListener('click', () => {

@@ -26,7 +26,7 @@ const hoy = new Date().toLocaleDateString('es-CO', { day: 'numeric', month: 'lon
           {!demo ? (
             <>
               <h1 class="au-h1">Autorizaciones de imagen</h1>
-              <p class="au-lead">Registra la autorización con la persona fotografiada: ella lee y firma en este dispositivo, y la copia le llega a su correo. Para comprobar una foto, usa «Buscar por foto».</p>
+              <p class="au-lead">Registra la autorización con la persona fotografiada: ella lee y firma en este dispositivo, y la copia le llega a su correo. Para saber si alguien autorizó, usa «Buscar»: por nombre, cédula o foto.</p>
             </>
           ) : (
             <>
@@ -36,7 +36,7 @@ const hoy = new Date().toLocaleDateString('es-CO', { day: 'numeric', month: 'lon
           )}
           <nav class="au-tabs" role="tablist" aria-label="Secciones">
             <button class="au-tab" role="tab" id="t-registro" aria-controls="p-registro" aria-selected="true">1 · Firmar autorización</button>
-            <button class="au-tab" role="tab" id="t-buscar" aria-controls="p-buscar" aria-selected="false" tabindex="-1">2 · Buscar por foto</button>
+            <button class="au-tab" role="tab" id="t-buscar" aria-controls="p-buscar" aria-selected="false" tabindex="-1">2 · Buscar</button>
             <button class="au-tab" role="tab" id="t-lista" aria-controls="p-lista" aria-selected="false" tabindex="-1">3 · Autorizaciones <span class="au-cuenta" data-cuenta>0</span></button>
           </nav>
         </div>
@@ -209,9 +209,22 @@ const hoy = new Date().toLocaleDateString('es-CO', { day: 'numeric', month: 'lon
         </div>
       </section>
 
-      <!-- 2 · BUSCAR POR FOTO -->
+      <!-- 2 · BUSCAR: por nombre o cédula, o por foto -->
       <section class="au-panel" id="p-buscar" role="tabpanel" aria-labelledby="t-buscar" hidden>
         <div class="au-wrap">
+          <h2 class="au-h3">Por nombre o cédula</h2>
+          <label class="au-campo au-buscar">Escribe el nombre, el número de documento (con o sin puntos), el código o el correo
+            <input type="search" autocomplete="off" data-buscar-texto />
+          </label>
+          <p class="au-estado" data-texto-estado role="status"></p>
+          <div class="au-tabla-wrap" data-texto-resultado hidden>
+            <table class="au-tabla">
+              <thead><tr><th>Quién firma</th><th>Código</th><th>Fecha</th><th>Imagen autorizada de</th><th>Estado</th><th><span class="au-sr">Acciones</span></th></tr></thead>
+              <tbody data-filas-texto></tbody>
+            </table>
+          </div>
+
+          <h2 class="au-h3 au-h3--foto">Por foto</h2>
           <label class="au-drop" data-drop>
             <input type="file" accept="image/*" data-foto />
             <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-6 6"/></svg>
@@ -356,6 +369,10 @@ const hoy = new Date().toLocaleDateString('es-CO', { day: 'numeric', month: 'lon
   .au-correo-h { display: flex; gap: 10px; align-items: center; font-weight: 700; }
   .au-ok-acc { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 
+  .au-h3 { margin: 0 0 16px; font-size: var(--n-sub); font-weight: 700; }
+  .au-h3--foto { margin-top: 48px; padding-top: 40px; border-top: 2px solid var(--n-noche); }
+  #p-buscar .au-buscar { display: grid; max-width: 640px; }
+  [data-texto-resultado] { margin-top: 16px; }
   .au-drop { display: grid; justify-items: center; gap: 8px; padding: 48px 24px; border: 2px dashed var(--n-noche); background: var(--mk-hueso); text-align: center; cursor: pointer; }
   .au-drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
   .au-drop b { font-size: var(--n-sub); }

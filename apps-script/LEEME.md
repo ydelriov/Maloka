@@ -8,8 +8,8 @@ Dentro de la aplicación hay tres pestañas:
 
 1. **Firmar autorización:** el texto completo de la *Autorización única v1.1*, las casillas, la firma y la foto
    opcional para el buscador. Al firmar, la persona recibe en su correo el resumen y la copia en PDF.
-2. **Buscar por foto:** se carga una foto y cada cara sale en verde (autorizada), amarillo (revisar) o rojo (no usar).
-   El reconocimiento facial corre en el navegador.
+2. **Buscar:** por nombre o número de cédula (con o sin puntos), o cargando una foto: cada cara sale en verde
+   (autorizada), amarillo (revisar) o rojo (no usar). El reconocimiento facial corre en el navegador.
 3. **Autorizaciones:** el listado, con el PDF firmado y el botón para revocar.
 
 Dónde queda todo:
@@ -96,7 +96,8 @@ lo deja entrar.
    - la fila nueva en *Autorizaciones*, con tu correo en *Registrada por*, y en *Bitácora*;
    - el PDF en la carpeta del año, con el texto completo, las [X] y **tu firma visible**;
    - el correo en tu bandeja, con el resumen y el PDF adjunto (revisa también Spam).
-4. En **2 · Buscar por foto**, carga una foto donde salgas y comprueba que aparezcas en verde.
+4. En **2 · Buscar**, escribe tu cédula y comprueba que aparezca tu autorización. Luego carga una foto donde salgas y
+   comprueba que aparezcas en verde.
 5. En **3 · Autorizaciones**, pulsa **Revocar** en tu prueba: el estado cambia a «Revocada» en la aplicación y en la hoja,
    y te llega el correo de confirmación.
 
