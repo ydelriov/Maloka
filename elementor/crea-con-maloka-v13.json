@@ -3840,33 +3840,42 @@
        },
        "elements": [
         {
-         "id": "d6be0873",
+         "id": "425a898e",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Vanti",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/vanti.png",
+           "id": 0,
+           "alt": "Vanti"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -3923,33 +3932,42 @@
        },
        "elements": [
         {
-         "id": "7fd1e1f0",
+         "id": "3e127f40",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Cenit",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/cenit.png",
+           "id": 0,
+           "alt": "Cenit"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4006,33 +4024,42 @@
        },
        "elements": [
         {
-         "id": "8237fbae",
+         "id": "675deb4b",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Fundación Grupo Social",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/fundacion-grupo-social.png",
+           "id": 0,
+           "alt": "Fundación Grupo Social"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4089,33 +4116,42 @@
        },
        "elements": [
         {
-         "id": "d0e5dd24",
+         "id": "74334885",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "MinTIC",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/mintic.png",
+           "id": 0,
+           "alt": "MinTIC"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4172,33 +4208,42 @@
        },
        "elements": [
         {
-         "id": "32d10552",
+         "id": "91b3449a",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Minciencias",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/minciencias.png",
+           "id": 0,
+           "alt": "Minciencias"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4255,33 +4300,42 @@
        },
        "elements": [
         {
-         "id": "c28be64e",
+         "id": "b4d329fc",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Ministerio de las Culturas",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/ministerio-de-las-culturas.png",
+           "id": 0,
+           "alt": "Ministerio de las Culturas"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4338,33 +4392,42 @@
        },
        "elements": [
         {
-         "id": "c6b1c9fe",
+         "id": "d81da80f",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "UNGRD",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/ungrd.png",
+           "id": 0,
+           "alt": "UNGRD"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4421,33 +4484,42 @@
        },
        "elements": [
         {
-         "id": "28a4493e",
+         "id": "58a7fe21",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Defensoría del Pueblo",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/defensoria-del-pueblo.png",
+           "id": 0,
+           "alt": "Defensoría del Pueblo"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4504,33 +4576,42 @@
        },
        "elements": [
         {
-         "id": "40536f23",
+         "id": "a15d2c34",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "IDU",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/idu.png",
+           "id": 0,
+           "alt": "IDU"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4587,33 +4668,42 @@
        },
        "elements": [
         {
-         "id": "7f4ad4ef",
+         "id": "749e62bf",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Gobernación de Cundinamarca",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/gobernacion-de-cundinamarca.png",
+           "id": 0,
+           "alt": "Gobernación de Cundinamarca"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4670,33 +4760,42 @@
        },
        "elements": [
         {
-         "id": "fce99c2b",
+         "id": "11f5f88f",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Secretaría de Educación de Bogotá",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/secretaria-de-educacion-bogota.png",
+           "id": 0,
+           "alt": "Secretaría de Educación de Bogotá"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4753,33 +4852,42 @@
        },
        "elements": [
         {
-         "id": "58238051",
+         "id": "1c2c6561",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "Secretaría de Cultura, Recreación y Deporte",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/secretaria-de-cultura-bogota.png",
+           "id": 0,
+           "alt": "Secretaría de Cultura, Recreación y Deporte"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }
@@ -4836,33 +4944,42 @@
        },
        "elements": [
         {
-         "id": "f07c1ccd",
+         "id": "8d5313e9",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "image",
          "isInner": false,
          "settings": {
-          "title": "ICETEX",
-          "header_size": "div",
-          "align": "center",
-          "title_color": "#4F4955",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "image": {
+           "url": "https://ydelriov.github.io/Maloka/elementor/img/aliados/icetex.png",
+           "id": 0,
+           "alt": "ICETEX"
+          },
+          "image_size": "full",
+          "caption_source": "none",
+          "link_to": "none",
+          "width": {
+           "unit": "%",
+           "size": 80,
+           "sizes": []
+          },
+          "height": {
            "unit": "px",
-           "size": 15,
+           "size": 64,
            "sizes": []
           },
-          "typography_font_size_mobile": {
+          "object-fit": "contain",
+          "css_filters_css_filter": "custom",
+          "css_filters_saturate": {
            "unit": "px",
-           "size": 13,
+           "size": 0,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.3,
+          "css_filters_hover_css_filter": "custom",
+          "css_filters_hover_saturate": {
+           "unit": "px",
+           "size": 100,
            "sizes": []
-          },
-          "typography_font_family": "Montserrat"
+          }
          },
          "elements": []
         }

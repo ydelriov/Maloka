@@ -247,10 +247,10 @@ y el texto · resultados numerados sobre noche · guías para descargar (Airbus:
 Experiencias museográficas, que ya es lavanda). Las secciones opcionales solo están en el JSON del proyecto que las tiene.
 Si prefieres un tipo de contenido «proyectos» con plantilla de Theme Builder, la estructura es la misma.
 
-**Aliados con logos:** «Han creado con nosotros» es un muro de logos (5 columnas, en gris y a color al pasar el mouse).
-Hoy solo el logo de Airbus Foundation está en maloka.org; los demás muestran el nombre del aliado hasta que el equipo
-suba sus logos (PNG o SVG con fondo transparente, unos 480 × 240 px): en Elementor, reemplaza el encabezado de cada
-recuadro por un widget **Imagen** con el mismo filtro (Saturación 0, y 100 al pasar el mouse).
+**Aliados con logos:** «Han creado con nosotros» es un muro con los 14 logos (5 columnas, en gris y a color al pasar
+el mouse). El de Airbus Foundation viene de maloka.org; los otros 13 los entregó el equipo y están en
+`public/elementor/img/aliados/` (PNG recortados, con fondo transparente). Al importar el JSON, Elementor los descarga a la
+Biblioteca de medios. Para cambiar un logo, reemplaza la imagen del recuadro; el filtro es Saturación 0, y 100 al pasar el mouse.
 
 **Por validar:** los 3 pasos de «Cómo trabajamos», las listas «Lo que podemos hacer contigo» y «Para» de cada línea
 (se dedujeron de los textos de maloka.org) y si conviene un formulario en lugar del correo para «Hablemos».
