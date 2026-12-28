@@ -222,12 +222,11 @@ const ll = v.llegar;
 
     <!-- 9 · Experiencias -->
     <section class="n-sec n-noche vi-sec" id="experiencias" aria-labelledby="vi-ex">
-      <div class="mk-w"><div class="n-head"><div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="vi-ex">Lo que vas a vivir.</h2><p class="n-lead">Salas para tocar, un domo para mirar el universo y laboratorios para preguntar.</p></div><a class="n-a" href="#">Todas las experiencias<Icon name="arrow" size="20" /></a></div></div>
+      <div class="mk-w"><div class="n-head"><div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="vi-ex">Lo que vas a vivir.</h2><p class="n-lead">Salas para tocar, un domo para mirar el universo y laboratorios para preguntar.</p></div><a class="n-a" href={ruta('Descubre experiencias')}>Todas las experiencias<Icon name="arrow" size="20" /></a></div></div>
       <div class="mk-w">
         <ul class="vi-ex">
-          {h.noTePierdas.items.map((it, i) => <li data-rv style={`--d:${i}`}><NCardFoto image={it.imagen} alt={it.alt} etiqueta={it.etiqueta} color={it.color} titulo={it.titulo} texto={it.meta} href="#" ratio="3 / 4" sizes="(max-width: 767px) 46vw, 23vw" /></li>)}
+          {h.noTePierdas.items.map((it, i) => <li data-rv style={`--d:${i}`}><NCardFoto image={it.imagen} alt={it.alt} etiqueta={it.etiqueta} color={it.color} titulo={it.titulo} texto={it.meta} href={ruta(it.ruta)} ratio="3 / 4" sizes="(max-width: 767px) 46vw, 23vw" /></li>)}
         </ul>
-        <span class="n-ej">«Todas las experiencias» lleva a la subpágina propuesta</span>
       </div>
     </section>
 
