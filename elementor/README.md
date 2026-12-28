@@ -9,7 +9,6 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `header-v13-megamenu.json` | Header ya armado con el widget Menú (mega menú) y sus 4 paneles, exportado de pruebas.maloka.org | Plantillas › Theme Builder › Header (reemplaza los pasos 1 y 2 de abajo) |
 | `menu-paneles-v13.json` | Los 4 paneles en hueso del mega menú (Visítanos, Ven en grupo, Descubre, Crea con Maloka) | Plantillas › Plantillas guardadas |
 | `logo-maloka.svg` / `.png` | Logo de las maquetas, por si el sitio aún no tiene uno | Apariencia › Personalizar › Identidad del sitio |
-| `popup-combos.json` | Modal de los combos de TuBoleta | Plantillas › Popups |
 | `acf-evento.json` | Campos de cada evento (tipo de contenido «eventos»): fecha, horario, lugar, acceso, enlace, destacado | ACF › Herramientas › Importar |
 | `acf-horarios.json` + `horarios-snippet.php` | Horarios y días especiales en un solo lugar (página de inicio) para menú, home y Visítanos | ACF › Importar y Code Snippets |
 | `evento-single-v13.json` | Ficha de cada evento (plantilla del Theme Builder para Eventos) | Plantillas › Theme Builder › Entrada individual |
@@ -109,38 +108,6 @@ Compáralo con https://ydelriov.github.io/Maloka/seleccion/:
 | Crea con Maloka | Patrocinios y alianzas `/patrocinios-y-alianzas/` · Experiencias museográficas `/experiencias-museograficas/` · Acompañamiento pedagógico `/acompanamiento-pedagogico/` · Investigación y consultoría `/investigacion-y-consultoria/` · Maloka viajera `/maloka-viajera/` |
 
 Los paneles ya traen estos enlaces. Si las páginas del sitio usan otros slugs, cámbialos en cada enlace del panel.
-
-## popup-combos.json · Modal de promoción de combos
-
-Modal con dos tarjetas que llevan a TuBoleta:
-
-| Tarjeta | Enlace | Imagen |
-|---|---|---|
-| Combo familiar | https://www.tuboleta.com/es/eventos/combo-familiar-1 | `…/35c88792-691f-42f6-bef8-28eba1898913_43.jpg` |
-| Esfera: un instante de vida | https://www.tuboleta.com/es/eventos/combo-esfera-un-instante-de-vida | `…/266aad39-4d10-452e-8473-1d2499e602c8_241.jpg` |
-
-Estilo de la V13: fondo hueso `#F4F1EC`, velo `rgba(20,10,31,.6)`, esquinas rectas, Montserrat, tarjetas blancas
-que se llenan de amarillo `#FFE25C` en hover. En celular las tarjetas se apilan.
-
-### Cómo importarla
-
-1. **Plantillas › Popups › Importar plantillas** y sube `popup-combos.json`. Al importar, Elementor descarga las dos
-   imágenes de TuBoleta a la Biblioteca de medios.
-2. Abre el popup con Elementor y revisa que las fotos estén en la tarjeta correcta.
-3. **Publicar** y configura (estos ajustes no viajan en el JSON):
-   - **Condiciones:** Incluir › Página de inicio (o Todo el sitio).
-   - **Disparadores:** Al cargar la página, con 1,5 s de retraso.
-   - **Reglas avanzadas:** Mostrar el popup hasta: 1 vez por sesión.
-4. En **Ajustes del popup › Avanzado**, deja activado "Cerrar con la tecla Esc" y "Cerrar al hacer clic fuera".
-
-### Pendiente de validar
-
-- Los textos de las tarjetas son provisionales: reemplázalos con la descripción y el precio reales de cada combo.
-- Si las imágenes no se importan (el servidor no alcanza tuboleta.com), descárgalas, súbelas a Medios y cámbialas en
-  cada tarjeta.
-
-La modal se quitó de la maqueta de la V13; el componente sigue en `src/components/n/NPromo.astro` por si se
-necesita otra vez.
 
 ## visitanos-v13-parte1/2/3.json · Página Visítanos
 
