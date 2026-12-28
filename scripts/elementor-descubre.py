@@ -286,6 +286,36 @@ def ficha(img, ante_t, titulo, texto, bg, link=None, boton=None):
                       col(cuerpo, gap_px=10, width=sz(68, '%'), width_mobile=sz(66, '%'), flex_align_items='flex-start')])
 
 
+def satisfaccion(sa):
+    """Resultados de satisfacción 2025 sobre noche: texto, cita y enlaces a la izquierda; 80 % en amarillo, notas de 1 a 5
+    con barra (widget Barra de progreso) y 96 % de proveedores a la derecha; franja con 4 cifras del público."""
+    notas = [col([container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16),
+                                       'flex_align_items': 'center'},
+                                      [H(n['valor'], color=PASTEL['salmon'], _element_width='auto', **T(34, '700', 1, m=28)),
+                                       col([widget('progress', {'title': '', 'percent': {'unit': '%', 'size': round(float(n['valor'].replace(',', '.')) / 5 * 100), 'sizes': []},
+                                                                'display_percentage': 'hide', 'bar_color': PASTEL['salmon'], 'bar_bg_color': 'rgba(255,255,255,0.12)',
+                                                                'bar_height': sz(8), 'bar_border_radius': dim(0)}),
+                                            H(n['label'], color=TX2OSC, **T(15, '400', 1.4))], gap_px=6, _flex_size='grow', width=sz(80, '%'), width_mobile=sz(75, '%'))])],
+                 gap_px=0, padding=dim(14, 0), border_border='solid', border_width=dim(0, 0, 1, 0), border_color='rgba(255,255,255,0.15)') for n in sa['notas']]
+    izq = [ante('Lo que dicen nuestros públicos', LAV), h2(sa['titulo'], BLANCO), tag(sa['corte'], PASTEL['salmon']),
+           P(f"<p>{sa['texto']}</p>", TX2OSC, **T(17, '400', 1.6, m=16)),
+           col([H(f"«{sa['cita']}»", 'p', BLANCO, **T(19, '600', 1.5, m=17)), H(sa['citaAutor'], color=TX2OSC, **T(14, '400', 1.4))], gap_px=10,
+               padding=dim(24, 24, 24, 28), background_background='classic', background_color=CARBON, border_border='solid', border_width=dim(0, 0, 0, 6),
+               border_color=PASTEL['amarillo']),
+           container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(28, 12)},
+                     [enlace('Leer la noticia ↗', sa['url'], BLANCO, 16, True), enlace('Ver la infografía ↗', sa['infografia'], BLANCO, 16, True)])]
+    der = [col([H(sa['destacado']['valor'], **T(104, '700', 0.95, m=72, ls=-0.04)), H(sa['destacado']['label'], **T(20, '700', 1.3))], gap_px=4, padding=dim(28),
+               background_background='classic', background_color=PASTEL['amarillo']),
+           col([H(sa['escala'], color=LAV, **T(14, '700', 1.3))] + notas, gap_px=4, padding=dim(24, 28), background_background='classic', background_color=CARBON),
+           container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14, 4),
+                      'flex_align_items': 'baseline', 'padding': dim(18, 28), 'background_background': 'classic', 'background_color': PASTEL['menta']},
+                     [H(sa['proveedores']['valor'], _element_width='auto', **T(40, '700', 1)), H(sa['proveedores']['label'], **T(16, '600', 1.4))])]
+    pub = grilla([col([H(p_['valor'], color=PASTEL['cielo'], **T(36, '700', 1.1, t=30, m=26)), H(p_['label'], color=TX2OSC, **T(15, '400', 1.4))], gap_px=4,
+                      padding=dim(24, 0, 0, 0), border_border='solid', border_width=dim(1, 0, 0, 0), border_color='rgba(255,255,255,0.25)') for p_ in sa['publico']],
+                 4, 2, 2, g=24)
+    return seccion([dos(izq, der, w=(48, 48), align='flex-start'), pub], NOCHE, flex_gap=gap(56))
+
+
 guardar('descubre-conoce-maloka-v13', 'Conoce Maloka V13', [
     cabecera(['Inicio', 'Descubre', 'Conoce Maloka'], 'Conoce Maloka', 'Somos el centro interactivo de ciencia y tecnología de Bogotá: más de 27 años invitando a explorar, preguntar y experimentar.'),
     seccion([
@@ -296,6 +326,7 @@ guardar('descubre-conoce-maloka-v13', 'Conoce Maloka V13', [
         grilla([ficha(co['presidenta']['imagen'], 'Nuestra presidenta', co['presidenta']['nombre'], co['presidenta']['texto'], HUESO),
                 ficha(co['libro']['imagen'], 'Nuestra historia', co['libro']['titulo'], co['libro']['texto'], PASTEL['amarillo'], co['libro']['url'], 'Leer el libro ↗')],
                2, 1, 1, g=24)], BLANCO),
+    satisfaccion(co['satisfaccion']),
     seccion([container({'flex_direction': 'column', 'content_width': 'full', 'flex_gap': gap(10)}, [ante('Transparencia y gestión'), h2('Así funciona Maloka por dentro.')]),
              grilla([tarjeta_pag(pg) for pg in cv['paginas']], 5, 2, 1, g=16)], HUESO)])
 

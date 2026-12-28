@@ -1,6 +1,6 @@
 ---
 /* Conoce Maloka (publicada en /seleccion/descubre/conoce-maloka/): qué es Maloka (texto, cifras, fotos), la presidenta,
-   el libro de 25 años y tarjetas a sus 4 páginas: Informes de gestión, Junta Directiva, Sistema Integrado de Gestión
+   el libro de 25 años, los resultados de satisfacción 2025 (noche) y tarjetas a sus 4 páginas: Informes de gestión, Junta Directiva, Sistema Integrado de Gestión
    y Trabaja con nosotros (Sala de prensa es la página de Noticias) (src/pages/seleccion/descubre/conoce-maloka/[slug].astro).
    Datos: src/data/descubre-v13.json (conoce) y src/data/conoce-v13.json. JSON: elementor/descubre-conoce-maloka-v13.json.
    Última sección en hueso (nunca noche). */
@@ -15,6 +15,7 @@ import '../../../styles/noche.css';
 import '../../../styles/descubre.css';
 const G = 'seleccion';
 const co = d.conoce;
+const sa = co.satisfaccion;
 ---
 <Base variante="descubre" grupo={G} title="Conoce Maloka · Quiénes somos" description="Maloka es una entidad sin ánimo de lucro que invita a vivir la ciencia, la tecnología y la innovación. Conoce su historia, su presidenta, sus informes de gestión, su junta directiva y cómo trabajar con nosotros." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
@@ -62,6 +63,42 @@ const co = d.conoce;
       </div>
     </section>
 
+    <!-- Resultados de satisfacción 2025 (maloka.org/noticias/encuesta-de-satisfaccion-2025/) -->
+    <section class="n-sec n-noche" aria-labelledby="de-sa">
+      <div class="mk-w">
+        <div class="sa">
+          <div class="sa-t">
+            <p class="n-ante">Lo que dicen nuestros públicos</p>
+            <h2 class="n-titulo" id="de-sa">{sa.titulo}</h2>
+            <p class="sa-corte">{sa.corte}</p>
+            <p class="sa-x">{sa.texto}</p>
+            <blockquote class="sa-cita"><p>«{sa.cita}»</p><footer>{sa.citaAutor}</footer></blockquote>
+            <div class="sa-acc">
+              <a class="n-a" href={sa.url} target="_blank" rel="noopener">Leer la noticia<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+              <a class="n-a" href={sa.infografia} target="_blank" rel="noopener">Ver la infografía<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+            </div>
+          </div>
+          <div class="sa-d">
+            <p class="sa-big"><b class="t-num">{sa.destacado.valor}</b><span>{sa.destacado.label}</span></p>
+            <div class="sa-notas">
+              <p class="sa-k">{sa.escala}</p>
+              <ul>
+                {sa.notas.map((n) => (
+                  <li>
+                    <b class="t-num">{n.valor}</b>
+                    <span class="sa-barra" aria-hidden="true"><i style={`--p:${(parseFloat(n.valor.replace(',', '.')) / 5 * 100).toFixed(1)}%`}></i></span>
+                    <span>{n.label}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p class="sa-prov"><b class="t-num">{sa.proveedores.valor}</b><span>{sa.proveedores.label}</span></p>
+          </div>
+        </div>
+        <ul class="sa-pub">{sa.publico.map((p) => <li><b class="t-num">{p.valor}</b><span>{p.label}</span></li>)}</ul>
+      </div>
+    </section>
+
     <section class="n-sec n-hueso" aria-labelledby="de-ge">
       <div class="mk-w">
         <div class="n-head"><div><p class="n-ante">Transparencia y gestión</p><h2 class="n-titulo" id="de-ge">Así funciona Maloka por dentro.</h2></div></div>
@@ -78,3 +115,52 @@ const co = d.conoce;
   </main>
   <NFooter grupo={G} />
 </Base>
+
+<style>
+  /* Resultados de satisfacción */
+  .sa { display: grid; grid-template-columns: 6fr 6fr; gap: 64px; align-items: start; }
+  .sa-t { display: grid; gap: 16px; justify-items: start; }
+  .sa-corte { padding: 4px 12px; background: var(--n-salmon); color: var(--n-noche); font-size: 14px; font-weight: 700; }
+  .sa-x { max-width: 56ch; font-size: 17px; line-height: 1.6; color: var(--n-texto2-osc); }
+  .sa-cita { margin: 8px 0 0; padding: 24px 24px 24px 28px; background: var(--n-carbon); border-left: 6px solid var(--n-amarillo); }
+  .sa-cita p { font-size: 19px; line-height: 1.5; font-weight: 600; }
+  .sa-cita footer { margin-top: 10px; font-size: 14px; color: var(--n-texto2-osc); }
+  .sa-acc { display: flex; flex-wrap: wrap; gap: 12px 28px; }
+  .sa-acc .n-a { color: #fff; }
+  .sa-d { display: grid; gap: 20px; }
+  .sa-big { display: grid; gap: 4px; padding: 28px; background: var(--n-amarillo); color: var(--n-noche); }
+  .sa-big b { font-size: 104px; line-height: .95; font-weight: 700; letter-spacing: -0.04em; }
+  .sa-big span { font-size: 20px; font-weight: 700; }
+  .sa-notas { padding: 24px 28px; background: var(--n-carbon); }
+  .sa-k { margin-bottom: 8px; font-size: 14px; font-weight: 700; color: var(--n-lavanda); }
+  .sa-notas li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 6px 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, .15); }
+  .sa-notas li:last-child { border-bottom: 0; }
+  .sa-notas b { grid-row: span 2; font-size: 34px; line-height: 1; font-weight: 700; color: var(--n-salmon); }
+  .sa-barra { display: block; height: 8px; background: rgba(255, 255, 255, .12); }
+  .sa-barra i { display: block; width: var(--p); height: 100%; background: var(--n-salmon); }
+  .sa-notas li > span:last-child { font-size: 15px; color: var(--n-texto2-osc); }
+  .sa-prov { display: flex; align-items: baseline; gap: 14px; padding: 18px 28px; background: var(--n-menta); color: var(--n-noche); }
+  .sa-prov b { font-size: 40px; line-height: 1; font-weight: 700; }
+  .sa-prov span { font-size: 16px; font-weight: 600; }
+  .sa-pub { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 56px; border-top: 1px solid rgba(255, 255, 255, .25); }
+  .sa-pub li { display: grid; gap: 4px; padding: 24px 24px 0; border-left: 1px solid rgba(255, 255, 255, .25); }
+  .sa-pub li:first-child { padding-left: 0; border-left: 0; }
+  .sa-pub b { font-size: var(--n-dato); line-height: 1.1; font-weight: 700; color: var(--n-cielo); }
+  .sa-pub span { font-size: 15px; color: var(--n-texto2-osc); }
+  @media (max-width: 1024px) {
+    .sa { grid-template-columns: 1fr; gap: 40px; }
+    .sa-pub { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sa-pub li:nth-child(3) { padding-left: 0; border-left: 0; }
+    .sa-pub li:nth-child(n+3) { margin-top: 24px; }
+  }
+  @media (max-width: 767px) {
+    .sa-big { padding: 22px; }
+    .sa-big b { font-size: 72px; }
+    .sa-notas, .sa-prov { padding-inline: 20px; }
+    .sa-notas li { grid-template-columns: 60px minmax(0, 1fr); }
+    .sa-notas b { font-size: 28px; }
+    .sa-prov { flex-direction: column; gap: 4px; }
+    .sa-cita p { font-size: 17px; }
+    .sa-pub li { padding: 18px 12px 0; }
+  }
+</style>
