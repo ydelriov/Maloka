@@ -1,7 +1,11 @@
 ---
-/* Recursos educativos (publicada en /seleccion/descubre/recursos-educativos/): los 34 materiales descargables que hoy
-   están repartidos en las páginas de programas de maloka.org y en carpetas de Google Drive, reunidos con filtro por
-   tipo: Prepara tu visita, Guías para el aula, Programas educativos, Informes y publicaciones, Escucha.
+/* Recursos educativos (publicada en /seleccion/descubre/recursos-educativos/): los 34 materiales descargables de Maloka
+   reunidos en una sola página.
+   1. Cabecera hueso: título grande, accesos de color por tipo (con su número) y mosaico de fotos
+   2. Para empezar: 3 destacados grandes (bitácora de visita, guías Del museo al aula y el pódcast)
+   3. Explorador: filtro por tipo y una grilla de tarjetas por tipo; las colecciones (Del museo al aula, Clubes de Ciencia
+      al Barrio) llevan una cabecera con foto que enlaza a la página del proyecto en Crea con Maloka
+   4. ¿Eres docente? (lavanda; nunca noche antes del footer)
    En WordPress: tipo de contenido «recursos» + Loop Grid con Filtro de taxonomía (ver elementor/README.md).
    Datos: src/data/descubre-v13.json (recursos). JSON: elementor/descubre-recursos-educativos-v13.json. */
 import Base from '../../../layouts/Base.astro';
@@ -10,55 +14,95 @@ import NFooter from '../../../components/n/NFooter.astro';
 import NFiltros from '../../../components/n/NFiltros.astro';
 import Icon from '../../../components/ui/Icon.astro';
 import d from '../../../data/descubre-v13.json';
+import agenda from '../../../data/n/agenda.json';
+import { rutaPara } from '../../../lib/rutas.js';
 import { url } from '../../../lib/url.js';
 import '../../../styles/noche.css';
 import '../../../styles/descubre.css';
 const G = 'seleccion';
+const ruta = rutaPara(G);
 const re = d.recursos;
 const nt = { target: '_blank', rel: 'noopener' };
 const accion = (r) => (r.formato === 'Carpeta' ? 'Abrir carpeta' : r.formato === 'Spotify' ? 'Escuchar' : r.formato === 'Libro' ? 'Leer' : 'Descargar');
-const icono = (r) => (r.formato === 'PDF' ? 'download' : 'ext');
-const totalRec = re.colecciones.reduce((n, c) => n + c.items.length, 0);
+const icono = (r) => (r.formato === 'PDF' ? 'download' : r.formato === 'Spotify' ? 'play' : 'ext');
+const todos = re.colecciones.flatMap((c) => c.items);
+const total = todos.length;
+const cats = re.categorias.map((c) => ({ ...c, n: todos.filter((r) => r.categoria === c.id).length }));
+const cat = Object.fromEntries(re.categorias.map((c) => [c.id, c]));
+const enlace = (u) => (u.startsWith('/') ? url(`${G}${u}`) : u);
+const delMuseo = re.colecciones.find((c) => c.titulo && c.titulo.startsWith('Del museo'));
+const destacados = [
+  { ...todos.find((r) => r.categoria === 'visita'), k: 'Antes de venir', txt: 'Actividades para que los niños vivan la visita como exploradores.' },
+  { titulo: 'Del museo al aula', categoria: 'aula', formato: '10 guías', url: delMuseo?.url, interno: true, k: 'Para docentes de primaria', txt: 'Diez guías de ciencia creadas por docentes para docentes, a partir de una pregunta investigable.' },
+  { ...todos.find((r) => r.categoria === 'escucha'), k: 'Para escuchar', txt: 'Conversaciones para pensar y actuar por el planeta y las personas.' }
+];
+const fotos = [delMuseo?.imagen, re.colecciones.find((c) => c.titulo && c.titulo.startsWith('Clubes'))?.imagen, d.conoce.fotos[1].imagen].filter(Boolean);
 ---
 <Base variante="descubre" grupo={G} title="Recursos educativos · Maloka" description="Descarga gratis guías, bitácoras, informes y publicaciones de Maloka para el aula y la casa." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <section class="de-hero n-hueso" aria-labelledby="de-h1">
-      <div class="mk-w de-hero-in">
-        <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Recursos educativos</span></nav>
-        <h1 class="de-h1" id="de-h1">Recursos educativos</h1>
-        <p class="de-lead">{re.titulo} {re.texto}</p>
+    <!-- 1 · Cabecera -->
+    <section class="re-hero n-hueso" aria-labelledby="re-h1">
+      <div class="mk-w re-hero-in">
+        <div class="re-hero-t">
+          <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Recursos educativos</span></nav>
+          <h1 class="re-h1" id="re-h1">Recursos <span>educativos.</span></h1>
+          <p class="re-lead">{re.titulo} <b class="t-num">{total}</b> guías, bitácoras, informes y publicaciones, gratis para descargar.</p>
+          <ul class="re-tipos" aria-label="Ir a un tipo de recurso">
+            {cats.map((c) => <li><a href={`#tipo-${c.id}`} style={`--c:var(--n-${c.color})`}><b class="t-num">{c.n}</b>{c.label}</a></li>)}
+          </ul>
+        </div>
+        <div class="re-mosaico" aria-hidden="true">
+          {fotos.map((f) => <span><img src={f} alt="" width="800" height="800" loading="eager" decoding="async" /></span>)}
+          <i class="re-sello"><b class="t-num">{total}</b>gratis</i>
+        </div>
       </div>
     </section>
 
-    <!-- 5 · Recursos educativos -->
-    <section class="n-sec n-blanco" aria-labelledby="de-re">
+    <!-- 2 · Para empezar -->
+    <section class="n-sec n-blanco" aria-labelledby="re-pe">
       <div class="mk-w">
-        <div class="n-head">
-          <div><p class="n-ante">{totalRec} materiales gratis</p><h2 class="n-titulo" id="de-re">Encuentra tu material.</h2></div>
-        </div>
-        <NFiltros filtros={[{ id: 'todo', label: 'Todos' }, ...re.categorias]} objetivo="de-re-l" etiqueta="Filtrar recursos" unidad="recursos" />
-        <div class="de-re" id="de-re-l">
-          {re.categorias.map((c) => (
-            <section class="de-re-g" data-filtro={c.id} aria-labelledby={`de-re-${c.id}`} style={`--c:var(--n-${c.color})`}>
-              <h3 class="de-re-gt" id={`de-re-${c.id}`}><span class="de-re-c" aria-hidden="true"></span>{c.label}</h3>
+        <div class="n-head"><div><p class="n-ante">Para empezar</p><h2 class="n-titulo" id="re-pe">Los más usados.</h2></div></div>
+        <ul class="re-dest">
+          {destacados.map((x) => (
+            <li><a class="re-dest-a" href={x.interno ? enlace(x.url) : x.url} {...(x.interno ? {} : nt)} style={`--c:var(--n-${cat[x.categoria].color})`}>
+              <span class="re-dest-k">{x.k}</span>
+              <b>{x.titulo}</b>
+              <span class="re-dest-x">{x.txt}</span>
+              <span class="re-dest-f"><span class="re-fmt">{x.formato}</span><span class="re-dest-l">{x.interno ? 'Ver las guías' : accion(x)}<Icon name={x.interno ? 'arrow' : icono(x)} size="20" /></span></span>
+              {!x.interno && <span class="sr-only"> (abre en una pestaña nueva)</span>}
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · Explorador -->
+    <section class="n-sec n-hueso" aria-labelledby="re-ex">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">{total} materiales</p><h2 class="n-titulo" id="re-ex">Encuentra tu material.</h2></div></div>
+        <div class="re-filtros"><NFiltros filtros={[{ id: 'todo', label: 'Todos' }, ...re.categorias]} objetivo="re-lista" etiqueta="Filtrar recursos" unidad="recursos" /></div>
+        <div class="re-lista" id="re-lista">
+          {cats.map((c) => (
+            <section class="re-grupo" id={`tipo-${c.id}`} data-filtro={c.id} aria-labelledby={`re-g-${c.id}`} style={`--c:var(--n-${c.color})`}>
+              <h3 class="re-grupo-t" id={`re-g-${c.id}`}><span class="re-grupo-n t-num">{c.n}</span>{c.label}</h3>
               {re.colecciones.filter((col) => col.id === c.id).map((col) => (
-                <div class="de-re-col">
+                <div class="re-col">
                   {col.titulo && (
-                    <div class="de-re-ch">
-                      <p class="de-re-ct">{col.titulo}</p>
-                      <p class="de-re-cx">{col.texto} <a href={col.url} {...nt}>Conoce el proyecto<Icon name="ext" size="16" /></a></p>
-                    </div>
+                    <a class="re-col-h" href={enlace(col.url)}>
+                      {col.imagen && <span class="re-col-f"><img src={col.imagen} alt="" width="480" height="360" loading="lazy" decoding="async" /></span>}
+                      <span class="re-col-t"><span class="re-col-k">Colección · {col.items.length} materiales</span><b>{col.titulo.split(' · ')[0]}</b><span>{col.texto}</span><span class="re-col-l">Conoce el proyecto<Icon name="arrow" size="18" /></span></span>
+                    </a>
                   )}
-                  <ul class="de-re-l">
+                  <ul class="re-cards">
                     {col.items.map((r) => (
-                      <li>
-                        <a class="de-re-a" href={r.url} {...nt}>
-                          <span class="de-re-fmt">{r.formato}</span>
-                          <span class="de-re-tx"><b>{r.titulo}</b>{!col.titulo && <span>{r.texto}</span>}<small>{r.publico}</small></span>
-                          <span class="de-re-acc">{accion(r)}<Icon name={icono(r)} size="20" /><span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
-                        </a>
-                      </li>
+                      <li><a class="re-card" href={r.url} {...nt}>
+                        <span class="re-card-top"><span class="re-fmt">{r.formato}</span><Icon name={icono(r)} size="22" /></span>
+                        <b>{r.titulo}</b>
+                        {!col.titulo && <span class="re-card-x">{r.texto}</span>}
+                        <span class="re-card-p">{r.publico}</span>
+                        <span class="re-card-l">{accion(r)}<span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
+                      </a></li>
                     ))}
                   </ul>
                 </div>
@@ -66,9 +110,118 @@ const totalRec = re.colecciones.reduce((n, c) => n + c.items.length, 0);
             </section>
           ))}
         </div>
-        <p class="de-fuente"><Icon name="info" size="18" /><span>Hoy estos materiales están repartidos en las páginas de cada programa y en carpetas de Google Drive. En WordPress cada uno sería un «recurso» (archivo o enlace, tipo y público), así el equipo los agrega sin tocar el diseño.</span></p>
+      </div>
+    </section>
+
+    <!-- 4 · Cierre (lavanda) -->
+    <section class="n-sec re-cierre" aria-labelledby="re-ci">
+      <div class="mk-w re-cierre-in">
+        <div class="re-cierre-t">
+          <p class="n-ante">¿Eres docente?</p>
+          <h2 class="n-display" id="re-ci">Lleva a tu grupo a vivir la ciencia.</h2>
+        </div>
+        <div class="re-cierre-acc">
+          <a class="n-b" href={ruta('Ven en grupo')}>Planea la visita de tu colegio<Icon name="arrow" /></a>
+          <a class="n-a" href={agenda.boletin.url} {...nt}>Recibe nuevos recursos en el boletín<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+        </div>
       </div>
     </section>
   </main>
   <NFooter grupo={G} />
 </Base>
+
+<style>
+  /* 1 · Cabecera */
+  .re-hero { padding-block: 32px 64px; overflow: hidden; }
+  .re-hero-in { display: grid; grid-template-columns: 6fr 5fr; gap: 40px 64px; align-items: center; }
+  .re-hero-t { display: grid; gap: 18px; justify-items: start; }
+  .re-h1 { margin: 24px 0 0; font-size: clamp(48px, 6.4vw, 96px); line-height: .95; font-weight: 700; letter-spacing: -0.035em; }
+  .re-h1 span { display: block; color: var(--n-lavanda-osc); }
+  .re-lead { max-width: 46ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2); }
+  .re-lead b { color: var(--n-noche); }
+  .re-tipos { display: flex; flex-wrap: wrap; gap: 8px; }
+  .re-tipos a { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px 0 6px; background: var(--c); color: var(--n-noche); font-size: 15px; font-weight: 700; transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .re-tipos b { display: grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; background: var(--n-noche); color: var(--c); font-size: 15px; }
+  .re-tipos a:hover { transform: translateY(-3px); box-shadow: 0 5px 0 var(--n-noche); }
+  .re-mosaico { position: relative; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; height: 460px; }
+  .re-mosaico span { overflow: hidden; background: var(--n-carbon); }
+  .re-mosaico span:first-child { grid-row: 1 / -1; }
+  .re-mosaico img { width: 100%; height: 100%; object-fit: cover; }
+  .re-sello { position: absolute; left: -24px; bottom: -20px; display: grid; place-items: center; align-content: center; width: 128px; height: 128px; border-radius: 50%; background: var(--n-amarillo); color: var(--n-noche); font-style: normal; font-size: 15px; font-weight: 700; transform: rotate(-10deg); box-shadow: 6px 6px 0 var(--n-noche); }
+  .re-sello b { font-size: 44px; line-height: 1; }
+
+  /* 2 · Destacados */
+  .re-dest { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .re-dest-a { display: grid; grid-template-rows: auto auto 1fr auto; gap: 12px; height: 100%; padding: 32px; background: var(--c); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .re-dest-a:hover { transform: translateY(-6px); box-shadow: 0 10px 0 var(--n-noche); }
+  .re-dest-k { font-size: 14px; font-weight: 700; }
+  .re-dest-a > b { font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1; letter-spacing: -0.015em; }
+  .re-dest-x { font-size: 16px; line-height: 1.5; }
+  .re-dest-f { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 2px solid var(--n-noche); }
+  .re-dest-l { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+  .re-fmt { display: inline-grid; place-items: center; height: 28px; padding: 0 10px; background: var(--n-noche); color: var(--c, var(--n-amarillo)); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+
+  /* 3 · Explorador */
+  .re-filtros { position: sticky; top: 80px; z-index: 5; margin: 0 calc(var(--mk-margen, 80px) * -1) 32px; padding: 12px var(--mk-margen, 80px); background: var(--mk-hueso); }
+  .re-lista { display: grid; gap: 64px; }
+  .re-grupo { scroll-margin-top: 160px; }
+  .re-grupo[hidden] { display: none; }
+  .re-grupo-t { display: flex; align-items: center; gap: 14px; margin: 0 0 20px; font-size: var(--n-sub); line-height: 1.2; font-weight: 700; }
+  .re-grupo-n { display: grid; place-items: center; min-width: 44px; height: 44px; padding: 0 8px; background: var(--c); font-size: 20px; }
+  .re-col + .re-col { margin-top: 40px; }
+  .re-col-h { display: grid; grid-template-columns: 240px minmax(0, 1fr); margin-bottom: 16px; background: var(--n-noche); color: #fff; transition: box-shadow var(--mk-t-rapida); }
+  .re-col-h:hover { box-shadow: 8px 8px 0 var(--c); }
+  .re-col-f { overflow: hidden; }
+  .re-col-f img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--mk-ease); }
+  .re-col-h:hover .re-col-f img { transform: scale(1.05); }
+  .re-col-t { display: grid; gap: 6px; align-content: center; justify-items: start; padding: 24px 28px; }
+  .re-col-k { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--c); }
+  .re-col-t b { font-size: 24px; line-height: 1.2; }
+  .re-col-t > span:not(.re-col-k):not(.re-col-l) { max-width: 70ch; font-size: 15px; line-height: 1.5; color: var(--n-texto2-osc); }
+  .re-col-l { display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-weight: 700; }
+  .re-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .re-card { display: grid; grid-template-rows: auto auto 1fr auto auto; gap: 8px; height: 100%; padding: 20px; background: #fff; color: var(--n-noche); border-top: 6px solid var(--c); transition: background-color var(--mk-t-rapida), transform var(--mk-t-rapida) var(--mk-ease); }
+  .re-card:hover { background: var(--c); transform: translateY(-4px); }
+  .re-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+  .re-card > b { font-size: 17px; line-height: 1.3; }
+  .re-card-x { font-size: 14px; line-height: 1.5; color: var(--n-texto2); }
+  .re-card:hover .re-card-x { color: var(--n-noche); }
+  .re-card-p { font-size: 13px; font-weight: 600; color: var(--n-lavanda-osc); }
+  .re-card:hover .re-card-p { color: var(--n-noche); }
+  .re-card-l { justify-self: start; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-size: 14px; font-weight: 700; }
+
+  /* 4 · Cierre */
+  .re-cierre { background: var(--n-lavanda); color: var(--n-noche); }
+  .re-cierre .n-ante { color: var(--n-noche); }
+  .re-cierre-in { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; }
+  .re-cierre-t { display: grid; gap: 12px; }
+  .re-cierre-acc { display: grid; gap: 18px; justify-items: start; }
+  .re-cierre .n-b, .re-cierre .n-a { color: var(--n-noche); }
+
+  @media (max-width: 1024px) {
+    .re-hero-in, .re-cierre-in { grid-template-columns: 1fr; }
+    .re-mosaico { height: 340px; margin-left: 24px; }
+    .re-dest { grid-template-columns: 1fr 1fr; }
+    .re-dest li:last-child { grid-column: 1 / -1; }
+    .re-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .re-filtros { top: 72px; margin-inline: -40px; padding-inline: 40px; }
+  }
+  @media (max-width: 767px) {
+    .re-hero { padding-block: 24px 48px; }
+    .re-h1 { margin-top: 12px; }
+    .re-lead { font-size: 17px; }
+    .re-mosaico { height: 240px; gap: 8px; margin-left: 20px; }
+    .re-sello { width: 96px; height: 96px; left: -20px; font-size: 13px; }
+    .re-sello b { font-size: 32px; }
+    .re-dest { grid-template-columns: 1fr; }
+    .re-dest-a { padding: 24px; }
+    .re-filtros { margin-inline: -16px; padding-inline: 16px; }
+    .re-col-h { grid-template-columns: 1fr; }
+    .re-col-f { height: 160px; }
+    .re-col-t { padding: 20px; }
+    .re-cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .re-card { padding: 16px 14px; }
+    .re-card > b { font-size: 15px; }
+    .re-card-x { display: none; }
+  }
+</style>

@@ -547,35 +547,75 @@ for e in xp:
     guardar(f"experiencia-{e['slug']}-v13", f"Experiencia V13 · {e['titulo']}", s_)
 
 # ---------- Recursos educativos ----------
+# Cabecera hueso con accesos por tipo y mosaico · 3 destacados en color · explorador por tipo (tarjetas; las colecciones
+# llevan una cabecera noche con foto que enlaza a su proyecto en Crea con Maloka) · cierre lavanda para docentes.
 re_ = d['recursos']
-accion = lambda r: {'Carpeta': 'Abrir carpeta ↗', 'Spotify': 'Escuchar ↗', 'Libro': 'Leer ↗'}.get(r['formato'], 'Descargar ↓')
+agenda_ = json.loads((RAIZ / 'src/data/n/agenda.json').read_text())
+todos_ = [r_ for c_ in re_['colecciones'] for r_ in c_['items']]
+total = len(todos_)
+catc = {c_['id']: c_ for c_ in re_['categorias']}
+accion = lambda r: {'Carpeta': 'Abrir carpeta ↗', 'Spotify': 'Escuchar ▶', 'Libro': 'Leer ↗'}.get(r['formato'], 'Descargar ↓')
+fmt = lambda t, color: H(t.upper(), color, _element_width='auto', _padding=dim(6, 10), _background_background='classic', _background_color=NOCHE, **T(12, '700', 1.2, ls=0.04))
 
 
-def fila(r, color, corto=False):
-    textos = [H(r['titulo'], **T(16, '700', 1.35))] + ([] if corto else [H(r['texto'], color=TX2, **T(14, '400', 1.45))]) + [H(r['publico'], color=LAV_OSC, **T(13, '600', 1.4))]
-    return container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16),
-                      'flex_gap_mobile': gap(12), 'flex_align_items': 'center', 'padding': dim(16, 8), 'padding_mobile': dim(14, 4),
-                      'border_border': 'solid', 'border_width': dim(0, 0, 1, 0), 'border_color': 'rgba(35,27,43,0.25)',
-                      'background_hover_background': 'classic', 'background_hover_color': color, 'html_tag': 'a', 'link': url(r['url'], external=True)},
-                     [H(r['formato'].upper(), color, align='center', _element_width='initial', _element_custom_width=sz(76), _element_custom_width_mobile=sz(72),
-                        _padding=dim(8, 4), _background_background='classic', _background_color=NOCHE, **T(12, '700', 1.2)),
-                      col(textos, gap_px=2, width=sz(70, '%'), width_mobile=sz(72, '%'), _flex_size='grow'),
-                      H(accion(r), _element_width='auto', hide_mobile='hidden-mobile', **T(14, '700', 1.3))])
+def tarjeta_rec(r, color, corto=False):
+    return col([fmt(r['formato'], color), H(r['titulo'], 'h4', **T(17, '700', 1.3, m=15))]
+               + ([] if corto else [H(r['texto'], color=TX2, **T(14, '400', 1.5))])
+               + [H(r['publico'], color=LAV_OSC, **T(13, '600', 1.4)), H(accion(r), _element_width='auto', _padding=dim(0, 0, 2, 0), _border_border='solid',
+                                                                         _border_width=dim(0, 0, 2, 0), _border_color=NOCHE, **T(14, '700', 1.3))],
+               gap_px=8, flex_align_items='flex-start', html_tag='a', link=url(r['url'], external=True), padding=dim(20), padding_mobile=dim(16, 14),
+               background_background='classic', background_color=BLANCO, background_hover_background='classic', background_hover_color=color,
+               border_border='solid', border_width=dim(6, 0, 0, 0), border_color=color)
 
 
-bloques = [container({'flex_direction': 'column', 'content_width': 'full', 'flex_gap': gap(10)}, [ante(f'{total} materiales gratis'), h2('Encuentra tu material.')])]
-for c in re_['categorias']:
-    color = PASTEL[c['color']]
-    grupo = [H(c['label'], 'h3', _padding=dim(0, 0, 0, 14), _border_border='solid', _border_width=dim(0, 0, 0, 8), _border_color=color, **T(24, '700', 1.2, t=22, m=20))]
-    for colc in [x for x in re_['colecciones'] if x['id'] == c['id']]:
+delm = next(c_ for c_ in re_['colecciones'] if c_.get('titulo', '').startswith('Del museo'))
+dest = [(next(r_ for r_ in todos_ if r_['categoria'] == 'visita'), 'Antes de venir', 'Actividades para que los niños vivan la visita como exploradores.', False),
+        ({'titulo': 'Del museo al aula', 'categoria': 'aula', 'formato': '10 guías', 'url': delm['url']}, 'Para docentes de primaria',
+         'Diez guías de ciencia creadas por docentes para docentes, a partir de una pregunta investigable.', True),
+        (next(r_ for r_ in todos_ if r_['categoria'] == 'escucha'), 'Para escuchar', 'Conversaciones para pensar y actuar por el planeta y las personas.', False)]
+destacadas = [col([H(k_, **T(14, '700', 1.3)), H(r['titulo'], 'h3', **T(34, '700', 1.1, t=28, m=26, ls=-0.015)), P(f'<p>{tx}</p>', NOCHE, **T(16, '400', 1.5)),
+                   container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_justify_content': 'space-between',
+                              'flex_align_items': 'center', 'padding': dim(16, 0, 0, 0), 'border_border': 'solid', 'border_width': dim(2, 0, 0, 0), 'border_color': NOCHE},
+                             [fmt(r['formato'], PASTEL[catc[r['categoria']]['color']]), H('Ver las guías →' if interno else accion(r), _element_width='auto', **T(16, '700', 1.3))])],
+                  gap_px=12, html_tag='a', link=url(r['url'], external=not interno), padding=dim(32), padding_mobile=dim(24), flex_justify_content='space-between',
+                  background_background='classic', background_color=PASTEL[catc[r['categoria']]['color']], _animation='fadeInUp')
+              for r, k_, tx, interno in dest]
+cuenta_t = lambda c_: H(f"{sum(1 for r_ in todos_ if r_['categoria'] == c_['id'])}  {c_['label']}", link=url(f"#tipo-{c_['id']}"), _element_width='auto',
+                        _padding=dim(10, 14), _background_background='classic', _background_color=PASTEL[c_['color']], **T(15, '700', 1.3))
+fotos_ = [delm['imagen'], next(c_ for c_ in re_['colecciones'] if c_.get('titulo', '').startswith('Clubes'))['imagen'], d['conoce']['fotos'][1]['imagen']]
+grupos_ = [col([ante(f'{total} materiales'), h2('Encuentra tu material.')], gap_px=10),
+           P('<p>Para filtrar por tipo en WordPress: tipo de contenido «recursos» + Loop Grid con Filtro de taxonomía (ver README). '
+             'Mientras tanto, los accesos de la cabecera bajan a cada tipo.</p>', **T(14, '400', 1.5))]
+for c_ in re_['categorias']:
+    color = PASTEL[c_['color']]
+    n_ = sum(1 for r_ in todos_ if r_['categoria'] == c_['id'])
+    g_ = [container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14), 'flex_align_items': 'center'},
+                    [H(str(n_), align='center', _element_width='initial', _element_custom_width=sz(44), _padding=dim(10, 0), _background_background='classic',
+                       _background_color=color, **T(20, '700', 1.2)), H(c_['label'], 'h3', **T(24, '700', 1.2, m=20))])]
+    for colc in [x for x in re_['colecciones'] if x['id'] == c_['id']]:
         if colc.get('titulo'):
-            grupo += [H(colc['titulo'], **T(18, '700', 1.3)),
-                      P(f"<p>{colc['texto']} <a href=\"{colc['url']}\" target=\"_blank\" rel=\"noopener\"><strong>Conoce el proyecto ↗</strong></a></p>", **T(15, '400', 1.5))]
-        grupo.append(grilla([fila(r, color, corto=bool(colc.get('titulo'))) for r in colc['items']], 2, 1, 1, g=32, gr=0, gm=0,
-                            border_border='solid', border_width=dim(2, 0, 0, 0), border_color=NOCHE))
-    bloques.append(col(grupo, gap_px=14, _element_id=f"recursos-{c['id']}"))
-bloques.append(P('<p>En WordPress cada material es un «recurso» (archivo o enlace, tipo y público). Esta sección puede pasar a un Loop Grid '
-                 'del tipo de contenido «recursos» con Filtro de taxonomía, para que el equipo los agregue sin tocar el diseño.</p>', **T(14, '400', 1.5)))
+            g_.append(container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(0),
+                                 'html_tag': 'a', 'link': url(colc['url']), 'background_background': 'classic', 'background_color': NOCHE},
+                                [col([foto(colc['imagen'], '', 200, 160)], gap_px=0, width=sz(22, '%'), width_mobile=sz(100, '%')),
+                                 col([H(f"COLECCIÓN · {len(colc['items'])} MATERIALES", color=color, **T(13, '700', 1.3, ls=0.04)),
+                                      H(colc['titulo'].split(' · ')[0], 'h4', BLANCO, **T(24, '700', 1.2)), P(f"<p>{colc['texto']}</p>", TX2OSC, **T(15, '400', 1.5)),
+                                      enlace('Conoce el proyecto →', colc['url'], BLANCO, 16)],
+                                     gap_px=6, flex_justify_content='center', flex_align_items='flex-start', padding=dim(24, 28), padding_mobile=dim(20),
+                                     width=sz(78, '%'), width_mobile=sz(100, '%'))]))
+        g_.append(grilla([tarjeta_rec(r, color, corto=bool(colc.get('titulo'))) for r in colc['items']], 4, 2, 2, g=12, gm=8))
+    grupos_.append(col(g_, gap_px=16, _element_id=f"tipo-{c_['id']}"))
 guardar('descubre-recursos-educativos-v13', 'Descubre V13 · Recursos educativos', [
-    cabecera(['Inicio', 'Descubre', 'Recursos educativos'], 'Recursos educativos', f"{re_['titulo']} {re_['texto']}"),
-    seccion(bloques, BLANCO, flex_gap=gap(48))])
+    seccion([dos([H('Inicio / Descubre / Recursos educativos', color=TX2, **T(14, '600', 1.4)),
+                  H('Recursos <span style="color:#6B5BD6;display:block">educativos.</span>', 'h1', **T(96, '700', 0.95, t=64, m=48, ls=-0.035)),
+                  P(f"<p>{re_['titulo']} <strong>{total}</strong> guías, bitácoras, informes y publicaciones, gratis para descargar.</p>", **T(19, '400', 1.55, m=17)),
+                  container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(8)},
+                            [cuenta_t(c_) for c_ in re_['categorias']])],
+                 [grilla([foto(fotos_[0], '', 460, 240), col([foto(fotos_[1], '', 224, 116), foto(fotos_[2], '', 224, 116)], gap_px=12)], 2, 2, 2, g=12)],
+                 w=(52, 44), align='center')],
+            HUESO, pad=32, padding=dim(32, 80, 64, 80), padding_tablet=dim(28, 40, 48, 40), padding_mobile=dim(24, 16, 40, 16)),
+    seccion([col([ante('Para empezar'), h2('Los más usados.')], gap_px=10), grilla(destacadas, 3, 2, 1)], BLANCO),
+    seccion(grupos_, HUESO, flex_gap=gap(56)),
+    seccion([dos([ante('¿Eres docente?', NOCHE), H('Lleva a tu grupo a vivir la ciencia.', 'h2', **T(64, '700', 1.05, t=48, m=38, ls=-0.025))],
+                 [H('Planea la visita de tu colegio →', link=url('/ven-en-grupo/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid',
+                    _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(24, '700', 1.2, m=20)),
+                  enlace('Recibe nuevos recursos en el boletín ↗', agenda_['boletin']['url'], ext=True)], w=(56, 40), align='flex-end')], PASTEL['lavanda'])])
