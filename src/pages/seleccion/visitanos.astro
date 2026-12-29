@@ -237,6 +237,7 @@ const ll = v.llegar;
           <p class="n-ante">Preguntas frecuentes</p>
           <h2 class="n-titulo" id="vi-pr">Resolvemos tus dudas.</h2>
           <p class="n-lead">¿No encuentras lo que buscas? Llámanos al <a href={`tel:${site.telefonoHref}`}>{site.telefono}</a>.</p>
+          <a class="vi-contacto" href={ruta('Contacto')}><span><b>¿Aún tienes dudas?</b>Escríbenos por WhatsApp, correo o teléfono.</span><span class="vi-contacto-a">Contáctanos<Icon name="arrow" size="20" /></span></a>
         </div>
         <div class="vi-faq">
           {v.preguntas.map((q, i) => (
@@ -253,6 +254,12 @@ const ll = v.llegar;
 </Base>
 
 <style>
+  /* Preguntas: acceso a Contacto */
+  .vi-contacto { display: grid; gap: 12px; justify-items: start; margin-top: 12px; padding: 24px; background: var(--n-lavanda); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .vi-contacto:hover { transform: translateY(-4px); box-shadow: 0 8px 0 var(--n-noche); }
+  .vi-contacto > span:first-child { display: grid; gap: 4px; font-size: 15px; line-height: 1.45; }
+  .vi-contacto b { font-size: 20px; }
+  .vi-contacto-a { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-weight: 700; }
   /* Cabecera */
   .vi-hero { padding-block: 32px 36px; }
   .vi-hero-in { display: grid; gap: 10px; justify-items: start; }
