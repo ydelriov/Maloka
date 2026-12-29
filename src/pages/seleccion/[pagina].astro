@@ -1,0 +1,354 @@
+---
+/* Páginas institucionales del footer (publicadas en /seleccion/<página>/): Contacto, Contratación, ESAL y Tratamiento de
+   datos, con el contenido de maloka.org (src/data/institucional-v13.json). Misma cabecera hueso que las demás páginas;
+   la última sección nunca va en noche. JSON de Elementor: elementor/institucional-<página>-v13.json. */
+import Base from '../../layouts/Base.astro';
+import NHeader from '../../components/n/NHeader.astro';
+import NFooter from '../../components/n/NFooter.astro';
+import Icon from '../../components/ui/Icon.astro';
+import d from '../../data/institucional-v13.json';
+import site from '../../data/site.json';
+import { rutaPara } from '../../lib/rutas.js';
+import { url } from '../../lib/url.js';
+import '../../styles/noche.css';
+
+export function getStaticPaths() {
+  return [
+    { params: { pagina: 'contacto' }, props: { k: 'contacto' } },
+    { params: { pagina: 'contratacion' }, props: { k: 'contratacion' } },
+    { params: { pagina: 'esal' }, props: { k: 'esal' } },
+    { params: { pagina: 'tratamiento-de-datos' }, props: { k: 'datos' } }
+  ];
+}
+const { k } = Astro.props;
+const p = d[k];
+const G = 'seleccion';
+const ruta = rutaPara(G);
+const nt = { target: '_blank', rel: 'noopener' };
+const desc = { contacto: 'Teléfono, WhatsApp y correos de Maloka, horario de atención y cómo llegar.', contratacion: 'Procesos de contratación y convocatorias de la Corporación Maloka.', esal: 'Información de Maloka como entidad sin ánimo de lucro (Decreto 2150 de 2017).', datos: 'Política y aviso de tratamiento de datos personales de Maloka.' }[k];
+const tag = { contacto: 'Estamos para ayudarte', contratacion: 'Transparencia', esal: 'Transparencia', datos: 'Tus datos' }[k];
+const abiertas = k === 'contratacion' ? p.procesos.filter((x) => x.estado !== 'Cerrada') : [];
+const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+<Base variante="institucional" grupo={G} title={`${p.titulo} · Maloka`} description={desc} clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <!-- Cabecera -->
+    <section class="in-hero n-hueso" aria-labelledby="in-h1">
+      <div class="mk-w in-hero-in">
+        <nav class="in-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">{p.titulo}</span></nav>
+        <span class="in-tag">{tag}</span>
+        <h1 class="in-h1" id="in-h1">{p.titulo}{p.subtitulo && <span>{p.subtitulo}</span>}</h1>
+        <p class="in-lead">{p.lead}</p>
+      </div>
+    </section>
+
+    {k === 'contacto' && (
+      <>
+        <!-- Canales -->
+        <section class="n-sec n-blanco" aria-labelledby="in-ca">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Canales de atención</p><h2 class="n-titulo" id="in-ca">Elige cómo hablar con nosotros.</h2></div></div>
+            <ul class="in-canales">
+              {p.canales.map((c) => (
+                <li><a class="in-canal" href={c.href} style={`--c:var(--n-${c.color})`} {...(c.href.startsWith('http') ? nt : {})}>
+                  <span class="in-canal-ic">{c.icono === 'whatsapp'
+                    ? <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z" /></svg>
+                    : <Icon name={c.icono} size="26" />}</span>
+                  <span class="in-canal-k">{c.titulo}</span>
+                  <b class="in-canal-v t-num">{c.valor}</b>
+                  <span class="in-canal-x">{c.texto}</span>
+                  <span class="in-canal-a" aria-hidden="true"><Icon name="arrow" size="22" /></span>
+                  {c.href.startsWith('http') && <span class="sr-only"> (abre en una pestaña nueva)</span>}
+                </a></li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <!-- Horario y PQRSF -->
+        <section class="in-franja n-noche" aria-label="Horario de atención">
+          <div class="mk-w in-franja-in">
+            <div><span class="in-k">Horario de atención</span><b>{p.horario}</b></div>
+            <div><span class="in-k">Tiempo de respuesta</span><b>{p.respuesta}</b></div>
+            <a class="in-pqrsf" href={p.pqrsf.url} {...nt}><span><b>PQRSF</b>{p.pqrsf.texto}</span><Icon name="ext" size="22" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+          </div>
+        </section>
+
+        <!-- Áreas -->
+        <section class="n-sec n-hueso" aria-labelledby="in-ar">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Correos por área</p><h2 class="n-titulo" id="in-ar">Escríbele al área indicada.</h2></div></div>
+            <ul class="in-areas">
+              {p.areas.map((a) => <li><a href={`mailto:${a.correo}`}><b>{a.titulo}</b><span>{a.texto}</span><span class="in-areas-m"><Icon name="mail" size="20" />{a.correo}</span></a></li>)}
+            </ul>
+          </div>
+        </section>
+
+        <!-- Visítanos (lavanda: nunca noche antes del footer) -->
+        <section class="n-sec in-cierre" aria-labelledby="in-vi">
+          <div class="mk-w in-cierre-in">
+            <div class="in-col">
+              <p class="n-ante">Ven a Maloka</p>
+              <h2 class="n-display" id="in-vi">También te esperamos en persona.</h2>
+            </div>
+            <div class="in-col">
+              <p class="in-dir"><Icon name="pin" size="24" /><span><b>{p.direccion}</b>Museo abierto todos los días · {site.horarios.semana.dias}: {site.horarios.semana.texto} · {site.horarios.finde.dias}: {site.horarios.finde.texto}</span></p>
+              <div class="in-acc">
+                <a class="n-a" href={ruta('Cómo llegar')}>Cómo llegar<Icon name="arrow" size="20" /></a>
+                <a class="n-a" href={p.mapa} {...nt}>Abrir en Google Maps<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </>
+    )}
+
+    {k === 'contratacion' && (
+      <>
+        <section class="n-sec n-blanco" aria-labelledby="in-pr">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Procesos de contratación</p><h2 class="n-titulo" id="in-pr">Convocatorias.</h2><p class="n-lead">{p.intro}</p></div></div>
+            {abiertas.length === 0 && (
+              <div class="in-aviso"><span class="in-aviso-ic" aria-hidden="true"><Icon name="cal" size="28" /></span><div><b>Por ahora no hay convocatorias abiertas.</b><span>Cuando abramos un proceso lo publicaremos aquí, con sus términos de referencia y plazos. Mientras tanto, inscríbete como proveedor para que te tengamos en cuenta.</span></div></div>
+            )}
+            <h3 class="in-sub">Procesos anteriores</h3>
+            <ul class="in-procesos">
+              {p.procesos.map((x) => (
+                <li>
+                  <div class="in-proc-h"><b>{x.numero}</b><span class={`in-chip ${x.estado === 'Cerrada' ? 'in-chip--cerrada' : 'in-chip--abierta'}`}>{x.estado}</span></div>
+                  <dl class="in-proc-d"><div><dt>Tipo de proceso</dt><dd>{x.tipo}</dd></div><div><dt>Año</dt><dd>{x.anio}</dd></div></dl>
+                  <p class="in-proc-o"><span>Objeto</span>{x.objeto}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+        <section class="n-sec n-hueso" aria-labelledby="in-pv">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Proveedores</p><h2 class="n-titulo" id="in-pv">¿Quieres ser proveedor de Maloka?</h2></div></div>
+            <ul class="in-areas in-areas--2">
+              <li><a href={p.proveedores.url} {...nt} style="--c:var(--n-menta)"><b>Registro de proveedores</b><span>{p.proveedores.texto}: diligencia el formulario y te tendremos en cuenta en los próximos procesos.</span><span class="in-areas-m"><Icon name="ext" size="20" />Abrir el formulario</span><span class="sr-only"> (abre en una pestaña nueva)</span></a></li>
+              <li><a href={`mailto:${p.correo}`} style="--c:var(--n-amarillo)"><b>Compras</b><span>Cotizaciones, órdenes de compra y facturación.</span><span class="in-areas-m"><Icon name="mail" size="20" />{p.correo}</span></a></li>
+            </ul>
+          </div>
+        </section>
+      </>
+    )}
+
+    {k === 'esal' && (
+      <>
+        <section class="n-sec n-blanco" aria-labelledby="in-qe">
+          <div class="mk-w in-dos">
+            <div class="in-col">
+              <p class="n-ante">¿Qué es una ESAL?</p>
+              <h2 class="n-titulo" id="in-qe">Todo lo que recibimos vuelve a la ciencia.</h2>
+              {p.que.map((t, i) => <p class={i === 0 ? 'n-lead' : 'in-p'}>{t}</p>)}
+            </div>
+            <div class="in-col">
+              <span class="in-chip in-chip--corte">{p.corte}</span>
+              <ul class="in-cifras">{p.cifras.map((c, i) => <li style={`--c:var(--n-${['amarillo', 'menta', 'cielo'][i]})`}><b class="t-num">{c.valor}</b><span>{c.label}</span></li>)}</ul>
+            </div>
+          </div>
+        </section>
+        <section class="n-sec n-noche" aria-labelledby="in-14">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">Decreto 2150 de 2017</p><h2 class="n-titulo" id="in-14">Los 14 puntos, uno por uno.</h2><p class="n-lead">Lo que dice cada punto y, cuando aplica, el documento que lo respalda.</p></div></div>
+            <ol class="in-puntos">
+              {p.puntos.map((x) => (
+                <li class={x.doc ? 'con-doc' : ''}>
+                  <span class="in-pn t-num">{String(x.n).padStart(2, '0')}</span>
+                  <h3>{x.titulo}</h3>
+                  {x.texto && <p>{x.texto}</p>}
+                  {x.doc && <a class="in-doc" href={x.doc} {...nt}><Icon name="download" size="18" />Descargar PDF<span class="sr-only"> (abre en una pestaña nueva)</span></a>}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+        <section class="n-sec n-hueso" aria-labelledby="in-mas">
+          <div class="mk-w in-cierre-in">
+            <div class="in-col"><p class="n-ante">Transparencia</p><h2 class="n-titulo" id="in-mas">Conoce más de nuestra gestión.</h2></div>
+            <div class="in-acc">
+              <a class="n-a" href={ruta('Informes de gestión')}>Informes de gestión<Icon name="arrow" size="20" /></a>
+              <a class="n-a" href={ruta('Junta Directiva')}>Junta Directiva<Icon name="arrow" size="20" /></a>
+              <a class="n-a" href={ruta('Contacto')}>Contacto<Icon name="arrow" size="20" /></a>
+            </div>
+          </div>
+        </section>
+      </>
+    )}
+
+    {k === 'datos' && (
+      <>
+        <section class="n-sec n-blanco" aria-labelledby="in-re">
+          <div class="mk-w">
+            <div class="n-head"><div><p class="n-ante">En resumen</p><h2 class="n-titulo" id="in-re">Lo que debes saber.</h2></div></div>
+            <ul class="in-resumen">
+              {p.resumen.map((r) => <li style={`--c:var(--n-${r.color})`}><span class="in-resumen-ic"><Icon name={r.icono} size="24" /></span><h3>{r.titulo}</h3><p>{r.texto}</p></li>)}
+            </ul>
+          </div>
+        </section>
+        <section class="n-sec n-hueso" aria-labelledby="in-tx">
+          <div class="mk-w in-legal">
+            <nav class="in-indice" aria-label="Contenido">
+              <p class="in-k">Contenido</p>
+              <ol>{p.secciones.map((s) => <li><a href={`#${ancla(s.titulo)}`}>{s.titulo}</a></li>)}</ol>
+              <a class="in-doc in-doc--claro" href={p.politica.url} {...nt}><Icon name="file" size="18" />Política completa (PDF)<span class="sr-only"> (abre en una pestaña nueva)</span></a>
+            </nav>
+            <div class="in-texto">
+              <h2 class="n-titulo" id="in-tx">Autorización y aviso de privacidad</h2>
+              {p.secciones.map((s, i) => (
+                <section class="in-texto-s" id={ancla(s.titulo)} aria-labelledby={`in-s${i}`}>
+                  <h3 id={`in-s${i}`}><span class="t-num">{i + 1}.</span> {s.titulo}</h3>
+                  {s.parrafos.map((t) => <p>{t}</p>)}
+                </section>
+              ))}
+            </div>
+          </div>
+        </section>
+        <section class="n-sec in-cierre" aria-labelledby="in-po">
+          <div class="mk-w in-cierre-in">
+            <div class="in-col"><p class="n-ante">Documento oficial</p><h2 class="n-display" id="in-po">¿Dudas sobre tus datos?</h2></div>
+            <div class="in-col">
+              <a class="n-b" href={p.politica.url} {...nt}>{p.politica.texto}<Icon name="ext" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+              <a class="in-mail" href={`mailto:${p.correo}`}><Icon name="mail" size="22" />Escríbenos a {p.correo}</a>
+            </div>
+          </div>
+        </section>
+      </>
+    )}
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  /* Cabecera */
+  .in-hero { padding-block: 32px 48px; }
+  .in-hero-in { display: grid; gap: 14px; justify-items: start; }
+  .in-migas { display: flex; gap: 8px; font-size: 14px; font-weight: 600; color: var(--n-texto2); }
+  .in-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .in-migas [aria-current] { color: var(--n-noche); }
+  .in-tag { margin-top: 8px; padding: 4px 12px; background: var(--n-lavanda); font-size: 14px; font-weight: 700; }
+  .in-h1 { margin: 0; font-size: var(--n-display); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; }
+  .in-h1 span { display: block; margin-top: 6px; font-size: var(--n-sub); line-height: 1.3; letter-spacing: 0; color: var(--n-texto2); }
+  .in-lead { max-width: 60ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2); }
+  .in-col { display: grid; gap: 16px; align-content: start; justify-items: start; }
+  .in-k { display: block; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+  .in-acc { display: flex; flex-wrap: wrap; gap: 14px 32px; }
+  .in-p { font-size: 17px; line-height: 1.65; color: var(--n-texto2); }
+  .in-sub { margin: 48px 0 16px; font-size: var(--n-sub); font-weight: 700; }
+  .in-dos { display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: start; }
+  .in-chip { display: inline-flex; padding: 4px 12px; font-size: 14px; font-weight: 700; color: var(--n-noche); }
+  .in-chip--cerrada { background: var(--n-salmon); } .in-chip--abierta { background: var(--n-menta); } .in-chip--corte { background: var(--n-lavanda); }
+
+  /* Contacto: canales */
+  .in-canales { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .in-canal { position: relative; display: grid; gap: 8px; align-content: start; height: 100%; padding: 28px 28px 72px; background: var(--c); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .in-canal:hover { transform: translateY(-6px); box-shadow: 0 10px 0 var(--n-noche); }
+  .in-canal-ic { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 12px; background: var(--n-noche); color: var(--c); }
+  .in-canal-k { font-size: 15px; font-weight: 700; }
+  .in-canal-v { font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+  .in-canal-x { font-size: 15px; line-height: 1.45; }
+  .in-canal-a { position: absolute; left: 28px; bottom: 24px; transition: transform var(--mk-t-rapida) var(--mk-ease); }
+  .in-canal:hover .in-canal-a { transform: translateX(6px); }
+  .in-franja { padding-block: 40px; }
+  .in-franja-in { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 24px 48px; align-items: center; }
+  .in-franja-in > div { display: grid; gap: 6px; }
+  .in-franja .in-k { color: var(--n-lavanda); }
+  .in-franja b { font-size: 22px; line-height: 1.3; }
+  .in-pqrsf { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; border: 2px solid rgba(255, 255, 255, .3); color: #fff; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida), border-color var(--mk-t-rapida); }
+  .in-pqrsf span { display: grid; gap: 2px; font-size: 14px; color: var(--n-texto2-osc); }
+  .in-pqrsf b { font-size: 20px; color: #fff; }
+  .in-pqrsf:hover { background: var(--n-amarillo); border-color: var(--n-amarillo); color: var(--n-noche); }
+  .in-pqrsf:hover span, .in-pqrsf:hover b { color: var(--n-noche); }
+  .in-areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .in-areas--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .in-areas a { display: grid; gap: 8px; align-content: start; height: 100%; padding: 28px; background: #fff; color: var(--n-noche); border-top: 6px solid var(--c, var(--n-lavanda)); transition: background-color var(--mk-t-rapida); }
+  .in-areas a:hover { background: var(--c, var(--n-lavanda)); }
+  .in-areas b { font-size: 22px; line-height: 1.2; }
+  .in-areas a > span:not(.in-areas-m):not(.sr-only) { font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
+  .in-areas-m { display: inline-flex; align-items: center; gap: 8px; justify-self: start; margin-top: 8px; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-weight: 700; overflow-wrap: anywhere; }
+  .in-cierre { background: var(--n-lavanda); color: var(--n-noche); }
+  .in-cierre .n-ante { color: var(--n-noche); }
+  .in-cierre-in { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; }
+  .in-cierre .n-b { color: var(--n-noche); }
+  .in-dir { display: flex; gap: 12px; align-items: flex-start; }
+  .in-dir span { display: grid; gap: 6px; font-size: 15px; line-height: 1.5; }
+  .in-dir b { font-size: 20px; }
+  .in-mail { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 600; color: var(--n-noche); }
+  .in-mail:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Contratación */
+  .in-aviso { display: grid; grid-template-columns: auto 1fr; gap: 20px; align-items: start; padding: 28px; background: var(--n-lavanda); }
+  .in-aviso-ic { display: grid; place-items: center; width: 56px; height: 56px; background: var(--n-noche); color: var(--n-lavanda); }
+  .in-aviso div { display: grid; gap: 6px; }
+  .in-aviso b { font-size: var(--n-sub); line-height: 1.25; }
+  .in-aviso span { max-width: 70ch; font-size: 16px; line-height: 1.55; }
+  .in-procesos { display: grid; gap: 16px; }
+  .in-procesos > li { display: grid; gap: 16px; padding: 28px; background: var(--mk-hueso); border-left: 6px solid var(--n-noche); }
+  .in-proc-h { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .in-proc-h b { font-size: 22px; }
+  .in-proc-d { display: flex; flex-wrap: wrap; gap: 8px 40px; }
+  .in-proc-d dt, .in-proc-o span { display: block; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--n-texto2); }
+  .in-proc-d dd { margin: 2px 0 0; font-size: 17px; font-weight: 600; }
+  .in-proc-o { max-width: 80ch; font-size: 17px; line-height: 1.6; }
+
+  /* ESAL */
+  .in-cifras { display: grid; gap: 12px; width: 100%; }
+  .in-cifras li { display: grid; gap: 4px; padding: 20px 24px; background: var(--c); }
+  .in-cifras b { font-size: 30px; line-height: 1.1; font-weight: 700; letter-spacing: -0.01em; }
+  .in-cifras span { font-size: 15px; font-weight: 600; }
+  .in-puntos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .in-puntos li { display: grid; gap: 10px; align-content: start; padding: 24px; background: var(--n-carbon); border-top: 4px solid rgba(255, 255, 255, .2); transition: border-color var(--mk-t-rapida), background-color var(--mk-t-rapida); }
+  .in-puntos li:hover { border-top-color: var(--n-amarillo); background: #463d4f; }
+  .in-puntos li.con-doc { border-top-color: var(--n-menta); }
+  .in-pn { font-size: 32px; line-height: 1; font-weight: 700; color: var(--n-amarillo); }
+  .in-puntos h3 { margin: 0; font-size: 18px; line-height: 1.3; font-weight: 700; color: #fff; }
+  .in-puntos p { font-size: 15px; line-height: 1.55; color: var(--n-texto2-osc); }
+  .in-doc { display: inline-flex; align-items: center; gap: 8px; justify-self: start; margin-top: 4px; padding: 8px 14px; background: var(--n-menta); color: var(--n-noche); font-size: 15px; font-weight: 700; transition: background-color var(--mk-t-rapida); }
+  .in-doc:hover { background: #fff; }
+  .in-doc--claro { background: var(--n-noche); color: #fff; margin-top: 16px; }
+  .in-doc--claro:hover { background: var(--n-lavanda-osc); }
+
+  /* Tratamiento de datos */
+  .in-resumen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .in-resumen li { display: grid; gap: 10px; align-content: start; padding: 28px; background: var(--c); }
+  .in-resumen-ic { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 6px; background: var(--n-noche); color: var(--c); }
+  .in-resumen h3 { margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; }
+  .in-resumen p { font-size: 15px; line-height: 1.55; }
+  .in-legal { display: grid; grid-template-columns: 4fr 8fr; gap: 64px; align-items: start; }
+  .in-indice { position: sticky; top: 112px; display: grid; gap: 8px; justify-items: start; }
+  .in-indice ol { display: grid; width: 100%; border-top: 2px solid var(--n-noche); counter-reset: i; }
+  .in-indice li { counter-increment: i; }
+  .in-indice ol a { display: flex; gap: 10px; padding: 12px 4px; border-bottom: 1px solid rgba(35, 27, 43, .2); font-size: 15px; font-weight: 600; color: var(--n-noche); }
+  .in-indice ol a::before { content: counter(i) "."; color: var(--n-lavanda-osc); }
+  .in-indice ol a:hover { background: #fff; }
+  .in-texto { display: grid; gap: 8px; max-width: 760px; }
+  .in-texto .n-titulo { margin-bottom: 16px; }
+  .in-texto-s { display: grid; gap: 12px; padding: 24px 0; border-top: 1px solid rgba(35, 27, 43, .2); scroll-margin-top: 104px; }
+  .in-texto-s h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; }
+  .in-texto-s h3 span { color: var(--n-lavanda-osc); }
+  .in-texto-s p { font-size: 17px; line-height: 1.7; color: var(--n-texto2); }
+
+  @media (max-width: 1024px) {
+    .in-canales, .in-resumen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .in-franja-in { grid-template-columns: 1fr 1fr; }
+    .in-pqrsf { grid-column: 1 / -1; }
+    .in-dos, .in-cierre-in, .in-legal { grid-template-columns: 1fr; gap: 40px; }
+    .in-puntos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .in-indice { position: static; }
+  }
+  @media (max-width: 767px) {
+    .in-hero { padding-block: 24px 32px; }
+    .in-lead { font-size: 17px; }
+    .in-canales, .in-resumen, .in-areas, .in-areas--2, .in-puntos, .in-franja-in { grid-template-columns: 1fr; gap: 12px; }
+    .in-canal { padding: 22px 22px 60px; }
+    .in-canal-v { font-size: 22px; }
+    .in-canal-a { left: 22px; bottom: 18px; }
+    .in-franja-in { gap: 20px; }
+    .in-aviso { grid-template-columns: 1fr; padding: 22px; }
+    .in-procesos > li, .in-areas a, .in-resumen li { padding: 22px; }
+    .in-texto-s p { font-size: 16px; }
+  }
+</style>

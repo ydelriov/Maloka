@@ -1,0 +1,270 @@
+{
+ "fuente": "maloka.org: /contacto/, /contratacion/, /esal/ y /tratamiento-de-datos/ (diciembre de 2026).",
+ "contacto": {
+  "titulo": "Contacto",
+  "lead": "Escríbenos, llámanos o mándanos un WhatsApp: te respondemos de 24 a 72 horas hábiles.",
+  "horario": "Lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
+  "respuesta": "De 24 a 72 horas hábiles",
+  "canales": [
+   {
+    "id": "whatsapp",
+    "titulo": "WhatsApp",
+    "valor": "310 223 7548",
+    "href": "https://wa.me/573102237548",
+    "texto": "Escríbenos y te respondemos en horario de atención.",
+    "color": "menta",
+    "icono": "whatsapp"
+   },
+   {
+    "id": "telefono",
+    "titulo": "Teléfono",
+    "valor": "(601) 427 2707",
+    "href": "tel:+576014272707",
+    "texto": "Línea fija de Maloka en Bogotá.",
+    "color": "amarillo",
+    "icono": "phone"
+   },
+   {
+    "id": "celular",
+    "titulo": "Celular",
+    "valor": "310 223 7548",
+    "href": "tel:+573102237548",
+    "texto": "Llámanos desde cualquier celular.",
+    "color": "cielo",
+    "icono": "phone"
+   },
+   {
+    "id": "correo",
+    "titulo": "Correo",
+    "valor": "info@maloka.org",
+    "href": "mailto:info@maloka.org",
+    "texto": "Para preguntas, solicitudes y sugerencias.",
+    "color": "lavanda",
+    "icono": "mail"
+   }
+  ],
+  "areas": [
+   {
+    "titulo": "Minimalokas",
+    "texto": "Celebraciones y planes para los más pequeños.",
+    "correo": "info@maloka.org"
+   },
+   {
+    "titulo": "Compras",
+    "texto": "Cotizaciones y facturación de proveedores.",
+    "correo": "compras@maloka.org"
+   },
+   {
+    "titulo": "Trabaja con nosotros",
+    "texto": "Hojas de vida para las ofertas vigentes.",
+    "correo": "procesoseleccion@maloka.org"
+   }
+  ],
+  "pqrsf": {
+   "texto": "Peticiones, quejas, reclamos, sugerencias y felicitaciones",
+   "url": "https://forms.gle/iPLFZxvPBK9UqYjJA"
+  },
+  "direccion": "Cra. 68D # 24A - 51, Bogotá, Colombia",
+  "mapa": "https://maps.google.com/?q=Maloka+Bogot%C3%A1"
+ },
+ "contratacion": {
+  "titulo": "Contratación",
+  "lead": "La información de la gestión contractual, las convocatorias y los procesos jurídicos de la Corporación Maloka, a disposición del público.",
+  "intro": "Aquí publicamos los procesos de contratación del Museo Interactivo Maloka. ¡Atento al siguiente proceso!",
+  "procesos": [
+   {
+    "numero": "Convocatoria 001-2024",
+    "tipo": "Convocatoria",
+    "estado": "Cerrada",
+    "anio": "2024",
+    "objeto": "Prestar con plena autonomía técnica, administrativa y financiera los servicios de mantenimiento correctivo de impermeabilización, estructura y acabados del domo del Centro Interactivo Maloka."
+   }
+  ],
+  "proveedores": {
+   "texto": "Inscríbete como proveedor de Maloka",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd7E3X6LplIo857p7fMVeWIKH9iTN2laRzKQm2ncDGJqciuvQ/viewform"
+  },
+  "correo": "compras@maloka.org"
+ },
+ "esal": {
+  "titulo": "ESAL",
+  "subtitulo": "Entidad sin ánimo de lucro",
+  "lead": "Cómo Maloka cumple con lo que pide la DIAN en el Decreto 2150 de 2017: los 14 puntos que publica toda entidad sin ánimo de lucro.",
+  "que": [
+   "Las entidades sin ánimo de lucro (ESAL) son personas jurídicas legalmente constituidas cuyos aportes, utilidades o excedentes no se reembolsan ni se distribuyen bajo ninguna modalidad, ni durante su existencia ni al disolverse, porque persiguen un fin social o comunitario.",
+   "Los rendimientos o aportes que obtiene una ESAL se reinvierten en mejorar sus procesos o en actividades que fortalecen su objeto social."
+  ],
+  "corte": "Información a 31 de diciembre de 2025",
+  "cifras": [
+   {
+    "valor": "830.040.745-0",
+    "label": "NIT de la Corporación Maloka"
+   },
+   {
+    "valor": "$118.054,7 millones",
+    "label": "de patrimonio a 31 de diciembre de 2025"
+   },
+   {
+    "valor": "$0",
+    "label": "de excedente neto en 2025"
+   }
+  ],
+  "puntos": [
+   {
+    "n": 1,
+    "titulo": "Denominación, identificación y domicilio",
+    "texto": "Corporación Maloka de Ciencia, Tecnología e Innovación, NIT 830.040.745-0. Carrera 68D # 24A - 51, barrio Ciudad Salitre, Bogotá."
+   },
+   {
+    "n": 2,
+    "titulo": "Actividad meritoria",
+    "texto": "Enmarcada en las actividades culturales de la Ley 397 de 1997, Maloka fomenta y estimula la creación, la investigación y la actividad artística y cultural."
+   },
+   {
+    "n": 3,
+    "titulo": "Reinversión del beneficio o excedente neto",
+    "texto": "En 2025 no hubo beneficio o excedente neto."
+   },
+   {
+    "n": 4,
+    "titulo": "Asignaciones permanentes",
+    "texto": "Maloka no tiene inversiones vigentes a 31 de diciembre de 2025."
+   },
+   {
+    "n": 5,
+    "titulo": "Cargos gerenciales, directivos o de control",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/Certificacion-Pagina-WEB-Numeral.-5.-Los-nombres-e-identificacion-de-las-personas-que-ocupan-cargos-gerenciales-directivos-o-de-control.pdf"
+   },
+   {
+    "n": 6,
+    "titulo": "Pagos salariales a los cuerpos directivos",
+    "texto": "La remuneración total de los cargos directivos y gerenciales fue de $1.272.763.000 a 31 de diciembre de 2025."
+   },
+   {
+    "n": 7,
+    "titulo": "Fundadores",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/Certificacion-Pagina-WEB-Numeral.-7.-Los-nombres-e-identificacion-de-los-fundadores.pdf"
+   },
+   {
+    "n": 8,
+    "titulo": "Patrimonio",
+    "texto": "$118.054.696 miles de pesos a 31 de diciembre de 2025."
+   },
+   {
+    "n": 9,
+    "titulo": "Donaciones y subvenciones",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/Certificacion-Pagina-WEB-Numeral.-9.-Donaciones-yo-Subvenciones.pdf"
+   },
+   {
+    "n": 10,
+    "titulo": "Informe anual de resultados",
+    "texto": "Proyectos en curso y finalizados, ingresos, contratos, subsidios y aportes, y metas logradas en beneficio de la comunidad.",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/1.%20Informe%20anual%20de%20resultados%20o%20de%20gestio%CC%81n%20An%CC%83o%202025.pdf"
+   },
+   {
+    "n": 11,
+    "titulo": "Estados financieros",
+    "texto": "Estados financieros 2025-2024.",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/2.%20Estados%20Financieros%202025-2024.pdf"
+   },
+   {
+    "n": 12,
+    "titulo": "Certificado y declaración de renta",
+    "texto": "Certificado del representante legal o revisor fiscal, con la declaración de renta del año gravable 2025.",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/Declaracion-de-Renta-AG2025.pdf"
+   },
+   {
+    "n": 13,
+    "titulo": "Cooperación internacional no reembolsable",
+    "texto": "Maloka no recibió recursos de cooperación internacional vigentes a 31 de diciembre de 2025."
+   },
+   {
+    "n": 14,
+    "titulo": "Memoria económica",
+    "texto": "Memoria económica del año 2025.",
+    "doc": "https://maloka.org/wp-content/uploads/2026/06/Memoria-Economica-Ano-2025.pdf"
+   }
+  ]
+ },
+ "datos": {
+  "titulo": "Tratamiento de datos personales",
+  "lead": "Cómo cuida Maloka tus datos personales, para qué los usa y cuáles son tus derechos, según la Ley 1581 de 2012 y el Decreto 1377 de 2013.",
+  "resumen": [
+   {
+    "titulo": "Para qué los usamos",
+    "texto": "Para fines de la misión de Maloka: enviarte comunicaciones, convocatorias, invitaciones y encuestas; adelantar procesos administrativos, contractuales o de selección, y hacer estadísticas, investigación y mejora de nuestros servicios.",
+    "color": "amarillo",
+    "icono": "bulb"
+   },
+   {
+    "titulo": "Qué datos recolectamos",
+    "texto": "Nombre, documento de identidad, correo electrónico, imagen y voz, con base en tu consentimiento.",
+    "color": "cielo",
+    "icono": "file"
+   },
+   {
+    "titulo": "Tus derechos",
+    "texto": "Conocer, acceder, actualizar, rectificar y pedir la supresión de tus datos; revocar la autorización; pedir prueba de ella, y presentar consultas, reclamos o quejas ante la Superintendencia de Industria y Comercio.",
+    "color": "menta",
+    "icono": "check"
+   },
+   {
+    "titulo": "Cómo revocar tu autorización",
+    "texto": "En cualquier momento, con una solicitud escrita a info@maloka.org. La revocatoria no afecta los tratamientos hechos antes ni el material ya producido o divulgado.",
+    "color": "salmon",
+    "icono": "mail"
+   }
+  ],
+  "secciones": [
+   {
+    "titulo": "Responsable del tratamiento",
+    "parrafos": [
+     "En cumplimiento de la Ley 1581 de 2012 y del Decreto 1377 de 2013, y de las normas que los modifiquen, sustituyan o deroguen, la Corporación Maloka de Ciencia, Tecnología e Innovación (Maloka) informa cómo trata los datos personales que recibe."
+    ]
+   },
+   {
+    "titulo": "Finalidades",
+    "parrafos": [
+     "Los datos personales se usarán para fines relacionados con la misión de Maloka, entre otros: el envío de comunicaciones, convocatorias, invitaciones y encuestas, y el desarrollo de procesos administrativos, contractuales o de selección.",
+     "También podrán usarse para actividades estadísticas, de investigación, de evaluación y de mejora de los servicios y actividades de la Corporación."
+    ]
+   },
+   {
+    "titulo": "Autorización",
+    "parrafos": [
+     "El titular, de manera libre, previa, expresa e informada, autoriza a Maloka para recolectar, almacenar, usar, consultar, procesar, actualizar, circular y, en general, tratar los datos personales que suministre por medio de formularios, documentos o cualquier medio físico o digital.",
+     "Maloka se compromete a garantizar la seguridad, la confidencialidad y el adecuado tratamiento de esos datos, conforme a la normativa vigente."
+    ]
+   },
+   {
+    "titulo": "Derechos del titular",
+    "parrafos": [
+     "Como titular tienes los derechos del artículo 8 de la Ley 1581 de 2012: conocer, acceder, actualizar y rectificar tus datos; solicitar prueba de la autorización; revocarla o pedir la supresión del dato cuando proceda; presentar consultas o reclamos, y presentar quejas ante la Superintendencia de Industria y Comercio."
+    ]
+   },
+   {
+    "titulo": "Aviso de privacidad",
+    "parrafos": [
+     "Como responsable del tratamiento, Maloka recolecta datos como nombre, documento de identidad, correo electrónico, imagen y voz, con base en el consentimiento otorgado y para las finalidades aquí descritas. Los datos se conservan durante el tiempo necesario para cumplirlas o hasta que el titular revoque su autorización."
+    ]
+   },
+   {
+    "titulo": "Vigencia y alcance",
+    "parrafos": [
+     "La autorización se concede sin limitación territorial, por lo que puede ejercerse en cualquier país, y por un término de diez (10) años; se entiende vigente mientras el material objeto de la autorización pueda usarse."
+    ]
+   },
+   {
+    "titulo": "Revocatoria",
+    "parrafos": [
+     "El titular puede revocar la autorización en cualquier momento con una solicitud escrita a info@maloka.org. La revocatoria no afecta los tratamientos realizados antes ni los materiales que ya se hayan producido, editado o divulgado conforme a la autorización."
+    ]
+   }
+  ],
+  "politica": {
+   "texto": "Política de Tratamiento de Datos Personales (PL02-GTI)",
+   "url": "https://drive.google.com/file/d/1YHIDkrGzMYKdHl8qJ_6_uwOZ_YYBp91k/view?usp=drive_link"
+  },
+  "correo": "info@maloka.org"
+ }
+}

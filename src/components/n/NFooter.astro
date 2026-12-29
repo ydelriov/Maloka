@@ -57,7 +57,7 @@ const enl = (l) => (ruta(l.texto) !== '#' ? ruta(l.texto) : l.url);
     <div class="nf-legal">
       <span>{f.legal.nit}</span>
       <span>{f.legal.copy}</span>
-      {f.legal.links.map((l) => <a href={l.url}>{l.texto}</a>)}
+      {f.legal.links.map((l) => <a href={enl(l)}>{l.texto}</a>)}
     </div>
   </div>
 </footer>
