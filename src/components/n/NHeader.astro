@@ -44,6 +44,7 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
                     <p class="nmm-h"><b>{site.horarios.finde.dias}</b><span>{site.horarios.finde.texto}</span></p>
                     <p class="nmm-venta">{site.horarios.ventaHasta}</p>
                     <a class="n-a" href={ruta('Cómo llegar')}>Cómo llegar<Icon name="arrow" size="20" /></a>
+                    <a class="nmm-contacto" href={ruta('Contacto')}>¿Tienes dudas? <b>Contáctanos</b></a>
                   </aside>
                 ) : it.cta ? (
                   <aside class="nmm-card" aria-label={it.cta.titulo}>
@@ -79,6 +80,7 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
                 </button>
                 <ul class="nh-dd-sub" id={`ndd-${it.id}`} style={`--c:var(--n-${COLOR[it.id] || 'lavanda'})`} hidden>
                   {it.links.map((l) => <li><a href={ruta(l.clave || l.label)}><span class="nmm-ib nmm-ib--s"><Icon name={l.icono} size="18" /></span>{l.label}</a></li>)}
+                  {it.horarioHoy && <li><a href={ruta('Contacto')}><span class="nmm-ib nmm-ib--s"><Icon name="phone" size="18" /></span>Contacto</a></li>}
                   {it.cta && <li><a class="nh-dd-cta" href={it.cta.url} target="_blank" rel="noopener"><span class="nmm-ib nmm-ib--s nmm-ib--noche"><Icon name="ext" size="18" /></span>{it.cta.enlace}<span class="sr-only"> (formulario, abre en una pestaña nueva)</span></a></li>}
                 </ul>
               </>
@@ -148,6 +150,9 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
   .nh-dd-sub .nh-dd-cta { font-weight: 700; }
   .nmm-ib--noche { background: var(--n-noche); color: var(--n-amarillo); }
   .nmm-card .n-a { color: var(--n-amarillo); }
+  .nmm-contacto { margin-top: 6px; padding-top: 12px; width: 100%; border-top: 1px solid rgba(255, 255, 255, .2); font-size: 14px; color: var(--n-texto2-osc); }
+  .nmm-contacto b { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .nmm-contacto:hover b { color: var(--n-amarillo); }
 
   /* Panel del menú desplegado en hueso (V13), como el fondo de «Imperdibles» */
   .nh--panel-hueso .nmm, .nh--panel-hueso .nh-dd { background: var(--mk-hueso); }
