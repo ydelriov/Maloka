@@ -498,8 +498,10 @@ for e in xp:
                                 enlace('Horarios y tarifas →', '/visitanos/#horarios', BLANCO)])], inner=False)]
     datos = e['datos'] or [{'valor': {'sala': 'Sala interactiva', 'itinerante': 'Exposición itinerante', 'cine': 'Cine', 'laboratorio': 'Laboratorio'}[e['tipo']], 'label': 'Tipo de experiencia'},
                            {'valor': 'Incluida', 'label': 'en el recorrido exploratorio'},
-                           {'valor': site['horarios']['semana']['texto'], 'label': 'Lunes a viernes'},
-                           {'valor': site['horarios']['finde']['texto'], 'label': 'Sábados, domingos y festivos'}]
+                           ] + ([{'valor': site['horarios']['todos']['texto'], 'label': f"{site['horarios']['todos']['dias']} · público general"}]
+                                if site['horarios']['semana']['texto'] == site['horarios']['finde']['texto'] else
+                                [{'valor': site['horarios']['semana']['texto'], 'label': 'Lunes a viernes'},
+                                 {'valor': site['horarios']['finde']['texto'], 'label': 'Sábados, domingos y festivos'}])
     s_.append(seccion([grilla([col([H(x['valor'], **T(26 if e['datos'] else 20, '700', 1.15, m=17)), H(x['label'], **T(14, '600', 1.4, m=13))], gap_px=4) for x in datos],
                               len(datos), 2, 2, g=24)], color, pad=26, padding_tablet=dim(24, 40), padding_mobile=dim(18, 16)))
     usa = not e['intro'] and len(e['secciones']) > 1 and not e['secciones'][0]['items']

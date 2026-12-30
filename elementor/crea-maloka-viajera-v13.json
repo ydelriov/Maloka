@@ -1140,17 +1140,6 @@
             "link": {
              "url": ""
             }
-           },
-           {
-            "_id": "9h4bspy",
-            "text": "Espacio cubierto de unos 450 m²",
-            "selected_icon": {
-             "value": "fas fa-check",
-             "library": "fa-solid"
-            },
-            "link": {
-             "url": ""
-            }
            }
           ],
           "view": "traditional",
@@ -1194,6 +1183,105 @@
           "divider_color": "rgba(35,27,43,0.25)"
          },
          "elements": []
+        },
+        {
+         "id": "a1b2c3d4",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px",
+           "size": 10
+          },
+          "padding": {
+           "unit": "px",
+           "top": "20",
+           "right": "24",
+           "bottom": "20",
+           "left": "24",
+           "isLinked": false
+          },
+          "margin": {
+           "unit": "px",
+           "top": "28",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "background_background": "classic",
+          "background_color": "#F4A39A"
+         },
+         "elements": [
+          {
+           "id": "a1b2c3d5",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Lo que necesitas tener",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_family": "Montserrat",
+            "typography_font_weight": "700",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "a1b2c3d6",
+           "elType": "widget",
+           "widgetType": "icon-list",
+           "isInner": false,
+           "settings": {
+            "view": "traditional",
+            "icon_list": [
+             {
+              "_id": "r450aa1",
+              "text": "Un espacio cubierto de unos 450 m² para el montaje (lo pone quien contrata)",
+              "selected_icon": {
+               "value": "fas fa-info-circle",
+               "library": "fa-solid"
+              },
+              "link": {
+               "url": ""
+              }
+             }
+            ],
+            "icon_color": "#231B2B",
+            "text_color": "#231B2B",
+            "icon_size": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "text_indent": {
+             "unit": "px",
+             "size": 10,
+             "sizes": []
+            },
+            "icon_typography_typography": "custom",
+            "icon_typography_font_family": "Montserrat",
+            "icon_typography_font_weight": "600",
+            "icon_typography_font_size": {
+             "unit": "px",
+             "size": 17,
+             "sizes": []
+            }
+           },
+           "elements": []
+          }
+         ]
         }
        ]
       }

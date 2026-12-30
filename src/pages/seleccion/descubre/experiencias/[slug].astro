@@ -36,8 +36,9 @@ const foto2 = e.galeria[0];
 const datos = e.datos.length ? e.datos : [
   { valor: { sala: 'Sala interactiva', itinerante: 'Exposición itinerante', cine: 'Cine', laboratorio: 'Laboratorio' }[e.tipo], label: 'Tipo de experiencia' },
   { valor: 'Incluida', label: 'en el recorrido exploratorio' },
-  { valor: site.horarios.semana.texto.replace(' – ', '–'), label: 'Lunes a viernes' },
-  { valor: site.horarios.finde.texto.replace(' – ', '–'), label: 'Sábados, domingos y festivos' }
+  ...(site.horarios.semana.texto === site.horarios.finde.texto
+    ? [{ valor: site.horarios.todos.texto.replace(' – ', '–'), label: `${site.horarios.todos.dias} · público general` }]
+    : [{ valor: site.horarios.semana.texto.replace(' – ', '–'), label: 'Lunes a viernes' }, { valor: site.horarios.finde.texto.replace(' – ', '–'), label: 'Sábados, domingos y festivos' }])
 ];
 const otras = xp.items.filter((x) => x.tipo === e.tipo && x.slug !== e.slug).slice(0, 3);
 const mas = otras.length < 3 ? xp.items.filter((x) => x.tipo !== e.tipo).slice(0, 3 - otras.length) : [];

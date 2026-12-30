@@ -140,8 +140,8 @@ guardar('institucional-contacto-v13', 'Institucional V13 · Contacto', [
              grilla([tarjeta_correo(a['titulo'], a['texto'], f"✉ {a['correo']}", f"mailto:{a['correo']}", LAV) for a in c['areas']], 3, 3, 1)], HUESO),
     cierre('Ven a Maloka', 'También te esperamos en persona.',
            [H(f"📍 {c['direccion']}", **T(20, '700', 1.3)),
-            P(f"<p>Museo abierto todos los días · {site['horarios']['semana']['dias']}: {site['horarios']['semana']['texto']} · "
-              f"{site['horarios']['finde']['dias']}: {site['horarios']['finde']['texto']}</p>", NOCHE, **T(15, '400', 1.5)),
+            P(f"<p>Museo abierto {site['horarios']['todos']['dias'].lower()}, de {site['horarios']['todos']['texto'].replace(' – ', ' a ')}. "
+              f"{site['horarios']['ventaHasta']}.</p>", NOCHE, **T(15, '400', 1.5)),
             container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(32, 14)},
                       [enlace('Cómo llegar →', '/visitanos/#llegar'), enlace('Abrir en Google Maps ↗', c['mapa'], ext=True)])])])
 

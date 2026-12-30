@@ -7,11 +7,11 @@
  * puestos en Elementor con la etiqueta dinámica «Shortcode»:
  *
  *   [maloka_dias dia="semana"]      → «Lunes a viernes»            (dia="finde" → «Sábados, domingos y festivos»)
- *   [maloka_horario dia="semana"]   → «11:00 a. m. – 5:00 p. m.»   (dia="finde" → «9:30 a. m. – 6:00 p. m.»)
- *   [maloka_venta]                  → «Venta de entradas hasta una hora antes del cierre» (menú, Visítanos)
+ *   [maloka_horario dia="semana"]   → «9:30 a. m. – 6:00 p. m.»    (hoy el mismo horario todos los días)
+ *   [maloka_venta]                  → «Venta de entradas hasta las 5:00 p. m.» (una hora antes del cierre; menú, Visítanos)
  *   [maloka_venta dia="hoy"]        → «Venta de entradas hasta las 4:00 p. m.» con el cierre de hoy (fin de semana o
  *                                     día especial incluidos), o nada si hoy está cerrado (hero de Inicio)
- *   [maloka_horario_hoy]            → «Hoy: 11:00 a. m. – 5:00 p. m.» según el día (los festivos no se detectan)
+ *   [maloka_horario_hoy]            → «Hoy: 9:30 a. m. – 6:00 p. m.» según el día (los festivos no se detectan)
  *   [maloka_aviso]                  → los próximos días especiales en texto, o nada si no hay
  *   [maloka_aviso etiqueta="Cambio de horario"] → una línea por día: «<b>Cambio de horario · jueves 26 de noviembre:</b>
  *                                     Cerrado todo el día.» (Visítanos)
@@ -34,8 +34,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 function maloka_horario_campo( $campo ) {
 	$respaldo = array(
 		'semana_dias'   => 'Lunes a viernes',
-		'semana_abre'   => '11:00',
-		'semana_cierra' => '17:00',
+		'semana_abre'   => '09:30',
+		'semana_cierra' => '18:00',
 		'finde_dias'    => 'Sábados, domingos y festivos',
 		'finde_abre'    => '09:30',
 		'finde_cierra'  => '18:00',
@@ -100,7 +100,7 @@ add_shortcode(
 	function ( $atts ) {
 		$atts = shortcode_atts( array( 'dia' => '' ), $atts );
 		if ( 'hoy' !== $atts['dia'] ) {
-			return esc_html( 'Venta de entradas hasta una hora antes del cierre' );
+			return esc_html( 'Venta de entradas hasta las ' . maloka_hora( maloka_venta_hasta( maloka_horario_campo( 'semana_cierra' ) ) ) );
 		}
 		$h = maloka_horario_hoy();
 		if ( $h['cerrado'] ) {

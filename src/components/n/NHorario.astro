@@ -13,9 +13,10 @@ const s = site.horarios.semana;
 <aside class:list={['nhr n-noche', cls]} aria-label="Horario de hoy" data-nhr data-semana={`${s.abre}-${s.cierra}`} data-finde={`${site.horarios.finde.abre}-${site.horarios.finde.cierra}`}>
   <div class="nhr-hoy">
     <p class="nhr-t">{d.horario.titulo}</p>
-    <p class="nhr-estado" data-nhr-estado><span class="nhr-dot" aria-hidden="true"></span><span data-nhr-txt>Hoy abrimos</span></p>
-    <p class="nhr-horas t-num"><span data-nhr-abre>11:00 a. m.</span><Icon name="arrow" size="20" /><span data-nhr-cierra>5:00 p. m.</span></p>
+    <p class="nhr-estado" data-nhr-estado><span class="nhr-dot" aria-hidden="true"></span><span data-nhr-txt>Hoy abrimos al público</span></p>
+    <p class="nhr-horas t-num"><span data-nhr-abre>{s.texto.split(' – ')[0]}</span><Icon name="arrow" size="20" /><span data-nhr-cierra>{s.texto.split(' – ')[1]}</span></p>
     <p class="nhr-venta">{site.horarios.ventaHasta}</p>
+    <p class="nhr-pub">{site.horarios.publico}</p>
   </div>
   <ul class="nhr-links">
     {d.horario.enlaces.map((l) => <li><a href={ruta(l.ruta)}><span>{l.texto}</span><Icon name="arrow" size="20" /></a></li>)}
@@ -32,6 +33,7 @@ const s = site.horarios.semana;
   .nhr-horas { display: flex; align-items: center; gap: 12px; font-size: 28px; font-weight: 700; white-space: nowrap; }
   .nhr-horas :global(.mk-ic) { color: var(--n-amarillo); }
   .nhr-venta { font-size: 13px; color: var(--n-texto2-osc); }
+  .nhr-pub { max-width: 30ch; margin-top: 4px; padding-top: 8px; border-top: 1px solid var(--n-linea); font-size: 13px; line-height: 1.4; color: var(--n-texto2-osc); }
   .nhr-links { display: grid; align-content: center; gap: 4px; min-width: 210px; }
   .nhr-links a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; border-bottom: 1px solid var(--n-linea); font-weight: 700; color: #fff; }
   .nhr-links a:hover { color: var(--n-amarillo); }
@@ -55,7 +57,7 @@ const s = site.horarios.semana;
     el.querySelector('[data-nhr-abre]').textContent = fmt(abre);
     el.querySelector('[data-nhr-cierra]').textContent = fmt(cierra);
     const txt = el.querySelector('[data-nhr-txt]');
-    if (m < min(abre)) txt.textContent = 'Hoy abrimos';
+    if (m < min(abre)) txt.textContent = 'Hoy abrimos al público';
     else if (m < min(cierra)) txt.textContent = 'Abierto ahora';
     else { txt.textContent = 'Cerrado ahora · Así abrimos hoy'; el.setAttribute('data-cerrado', ''); }
   });

@@ -40,9 +40,10 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
                 {it.horarioHoy ? (
                   <aside class="nmm-card" aria-label="Horarios">
                     <p class="nmm-card-t">Horarios</p>
-                    <p class="nmm-h"><b>{site.horarios.semana.dias}</b><span>{site.horarios.semana.texto}</span></p>
-                    <p class="nmm-h"><b>{site.horarios.finde.dias}</b><span>{site.horarios.finde.texto}</span></p>
-                    <p class="nmm-venta">{site.horarios.ventaHasta}</p>
+                    {site.horarios.semana.texto === site.horarios.finde.texto
+                      ? <p class="nmm-h"><b>{site.horarios.todos.dias}</b><span>{site.horarios.todos.texto}</span></p>
+                      : <><p class="nmm-h"><b>{site.horarios.semana.dias}</b><span>{site.horarios.semana.texto}</span></p><p class="nmm-h"><b>{site.horarios.finde.dias}</b><span>{site.horarios.finde.texto}</span></p></>}
+                    <p class="nmm-venta">{site.horarios.ventaHasta}. Público general; los grupos, según su reserva.</p>
                     <a class="n-a" href={ruta('Cómo llegar')}>Cómo llegar<Icon name="arrow" size="20" /></a>
                     <a class="nmm-contacto" href={ruta('Contacto')}>¿Tienes dudas? <b>Contáctanos</b></a>
                   </aside>
@@ -91,7 +92,7 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
         ))}
       </ul>
       <div class="nh-dd-datos">
-        <p><Icon name="clock" size="20" /><span>L–V {site.horarios.semana.texto} · Fines de semana y festivos {site.horarios.finde.texto}</span></p>
+        <p><Icon name="clock" size="20" /><span>{site.horarios.semana.texto === site.horarios.finde.texto ? `${site.horarios.todos.dias}: ${site.horarios.todos.texto}` : `L–V ${site.horarios.semana.texto} · Fines de semana y festivos ${site.horarios.finde.texto}`}</span></p>
         <p><Icon name="pin" size="20" /><span>{site.direccion}</span></p>
         <p><Icon name="phone" size="20" /><a href={`tel:${site.telefonoHref}`}>{site.telefono}</a></p>
       </div>

@@ -68,6 +68,10 @@
 .cr-paso > span b { font-size: 20px; line-height: 1.25; color: var(--n-noche); }
 
 /* Qué hacemos / para quién */
+.cr-req { display: grid; gap: 10px; width: 100%; margin-top: 28px; padding: 20px 24px; background: var(--c, var(--n-salmon)); }
+.cr-req ul { display: grid; gap: 8px; }
+.cr-req li { display: flex; gap: 12px; align-items: flex-start; font-size: 17px; font-weight: 600; }
+.cr-req .mk-ic { flex: none; margin-top: 2px; }
 .cr-hace { display: grid; border-top: 2px solid var(--n-noche); width: 100%; }
 .cr-hace li { display: flex; gap: 12px; align-items: center; padding: 16px 4px; border-bottom: 1px solid rgba(35, 27, 43, .25); font-size: 17px; font-weight: 600; }
 .cr-hace .mk-ic { flex: none; }

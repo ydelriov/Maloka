@@ -65,6 +65,12 @@ const anclas = [
         <div>
           <ul class="cr-hace">{l.hacemos.map((h) => <li><Icon name="check" size="22" />{h}</li>)}</ul>
           {!l.exposiciones && <span class="n-ej">Lista por validar con el equipo</span>}
+          {l.requisitos && (
+            <div class="cr-req">
+              <p class="cr-k">Lo que necesitas tener</p>
+              <ul>{l.requisitos.map((r) => <li><Icon name="info" size="22" />{r}</li>)}</ul>
+            </div>
+          )}
         </div>
       </div>
     </section>

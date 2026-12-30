@@ -93,7 +93,7 @@ const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
               <h2 class="n-display" id="in-vi">También te esperamos en persona.</h2>
             </div>
             <div class="in-col">
-              <p class="in-dir"><Icon name="pin" size="24" /><span><b>{p.direccion}</b>Museo abierto todos los días · {site.horarios.semana.dias}: {site.horarios.semana.texto} · {site.horarios.finde.dias}: {site.horarios.finde.texto}</span></p>
+              <p class="in-dir"><Icon name="pin" size="24" /><span><b>{p.direccion}</b>Museo abierto {site.horarios.todos.dias.toLowerCase()}, de {site.horarios.todos.texto.replace(' – ', ' a ')}. {site.horarios.ventaHasta}.</span></p>
               <div class="in-acc">
                 <a class="n-a" href={ruta('Cómo llegar')}>Cómo llegar<Icon name="arrow" size="20" /></a>
                 <a class="n-a" href={p.mapa} {...nt}>Abrir en Google Maps<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
