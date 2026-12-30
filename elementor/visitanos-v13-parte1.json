@@ -1355,7 +1355,7 @@
       "icon_list": [
        {
         "_id": "ov16kxe",
-        "text": "Menores de 4 años: entran gratis al recorrido exploratorio.",
+        "text": "Menores de 4 años: entran gratis al recorrido guiado.",
         "selected_icon": {
          "value": "far fa-heart",
          "library": "fa-regular"
@@ -1366,7 +1366,7 @@
        },
        {
         "_id": "ktfykaq",
-        "text": "Mayores de 60 años: entran gratis al recorrido exploratorio.",
+        "text": "Mayores de 60 años: entran gratis al recorrido guiado.",
         "selected_icon": {
          "value": "far fa-heart",
          "library": "fa-regular"
@@ -1671,7 +1671,7 @@
        "widgetType": "text-editor",
        "isInner": false,
        "settings": {
-        "editor": "<p>Descarga gratis la app Bloomberg Connects y recorre Maloka a tu ritmo desde tu celular, antes y durante tu visita.</p>",
+        "editor": "<p>Descarga gratis la app Bloomberg Connects y complementa tu visita desde el celular, antes y durante el recorrido.</p>",
         "text_color": "#231B2B",
         "typography_typography": "custom",
         "typography_font_size": {
@@ -2070,7 +2070,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Recorrido exploratorio",
+            "title": "Recorrido guiado",
             "header_size": "div",
             "title_color": "#231B2B",
             "typography_typography": "custom",
@@ -2095,7 +2095,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Explora las salas a tu ritmo.</p>",
+            "editor": "<p>Recorre las salas con un mediador de Maloka.</p>",
             "text_color": "#231B2B",
             "typography_typography": "custom",
             "typography_font_size": {
@@ -2508,7 +2508,7 @@
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "Para recorrer Maloka a tu ritmo.",
+        "title": "Para recorrer Maloka con guía.",
         "header_size": "div",
         "title_color": "#4F4955",
         "_element_width": "auto",
@@ -2632,7 +2632,7 @@
           "image": {
            "url": "https://www.tuboleta.com/sites/default/files/imported-images/content-comar-prod-secutix-hm3xd8p3/images/catalog/product/xlarge/3e20cfb5-bda5-49ed-b932-d59565866cbe.jpg",
            "id": 0,
-           "alt": "Pieza del Recorrido exploratorio: niño con un telescopio"
+           "alt": "Pieza del Recorrido guiado: niño con un telescopio"
           },
           "image_size": "full",
           "caption_source": "none",
@@ -2692,7 +2692,7 @@
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "Recorrido exploratorio",
+            "title": "Recorrido guiado",
             "header_size": "h4",
             "title_color": "#231B2B",
             "typography_typography": "custom",
@@ -2747,7 +2747,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido libre por salas de ciencia, naturaleza, sociedad y emociones</p>",
+            "editor": "<p>Recorrido guiado por salas de ciencia, naturaleza, sociedad y emociones</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",
@@ -4450,7 +4450,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido exploratorio y proyección en el Cine Domo</p>",
+            "editor": "<p>Recorrido guiado y proyección en el Cine Domo</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",
@@ -4900,7 +4900,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido exploratorio y taller en el laboratorio Bio</p>",
+            "editor": "<p>Recorrido guiado y taller en el laboratorio Bio</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",
@@ -5350,7 +5350,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido exploratorio y taller en el laboratorio Inventores</p>",
+            "editor": "<p>Recorrido guiado y taller en el laboratorio Inventores</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",
@@ -5800,7 +5800,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido exploratorio y taller en el laboratorio TIC</p>",
+            "editor": "<p>Recorrido guiado y taller en el laboratorio TIC</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",
@@ -6250,7 +6250,7 @@
            "widgetType": "text-editor",
            "isInner": false,
            "settings": {
-            "editor": "<p>Recorrido exploratorio y experiencia de realidad virtual</p>",
+            "editor": "<p>Recorrido guiado y experiencia de realidad virtual</p>",
             "text_color": "#231B2B",
             "_margin": {
              "unit": "px",

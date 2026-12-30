@@ -62,18 +62,18 @@
       {
         "id": "recorrido",
         "grupos": "recorrido",
-        "titulo": "Recorrido exploratorio",
+        "titulo": "Recorrido guiado",
         "categoria": "experiencia",
         "categoriaLabel": "Salas interactivas",
         "imagen": "sala-experimenta.jpg",
         "alt": "Sala Experimenta con mesas y módulos de colores",
-        "descripcion": "Recorrido libre por las salas interactivas: ciencia, naturaleza, sociedad y emociones.",
+        "descripcion": "Recorrido guiado por las salas interactivas: ciencia, naturaleza, sociedad y emociones.",
         "dirigido": [
           "Entrada paga desde los 4 años",
           "Gratis para menores de 4 años y adultos mayores"
         ],
         "incluye": [
-          "Recorrido libre por las salas interactivas"
+          "Recorrido guiado por las salas interactivas"
         ],
         "duracion": "2 a 3 horas",
         "precio": "Desde $42.700",
@@ -113,7 +113,7 @@
           "Válido para 4 personas"
         ],
         "incluye": [
-          "Recorrido exploratorio",
+          "Recorrido guiado",
           "Una proyección en el Cine Domo"
         ],
         "duracion": "4 horas aproximadamente",
@@ -155,7 +155,7 @@
           "Mayores de 7 años"
         ],
         "incluye": [
-          "Recorrido libre por las salas interactivas",
+          "Recorrido guiado por las salas interactivas",
           "Taller en el laboratorio Bio (1 hora aproximadamente)"
         ],
         "url": "https://www.tuboleta.com/es/venue/maloka"
@@ -174,7 +174,7 @@
           "Niñas y niños con adultos"
         ],
         "incluye": [
-          "Recorrido libre por las salas interactivas",
+          "Recorrido guiado por las salas interactivas",
           "Taller en el laboratorio TIC (1 hora aproximadamente)"
         ],
         "url": "https://www.tuboleta.com/es/venue/maloka"
@@ -400,12 +400,12 @@
   "preguntas": [
     {
       "p": "¿Desde qué edad se paga la entrada?",
-      "r": "La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido exploratorio presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años.",
+      "r": "La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido guiado presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años.",
       "real": true
     },
     {
       "p": "¿Cuánto dura la visita?",
-      "r": "El recorrido exploratorio dura de 2 a 3 horas. Con una función del Cine Domo, unas 4 horas.",
+      "r": "El recorrido guiado dura de 2 a 3 horas. Con una función del Cine Domo, unas 4 horas.",
       "real": true
     },
     {
@@ -415,7 +415,7 @@
     },
     {
       "p": "¿La visita es guiada?",
-      "r": "No: recorres las salas a tu ritmo, según tus intereses y tu tiempo. En distintos puntos hay mediadores que te orientan sobre las salas y sus contenidos, y la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.",
+      "r": "Sí. El recorrido por las salas es guiado: mediadores de Maloka acompañan a cada grupo y te cuentan los contenidos de cada sala. Además, la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.",
       "real": true,
       "enlace": {
         "texto": "Abrir la guía de Maloka",
@@ -445,15 +445,15 @@
       "texto": "Cerrado todo el día."
     }
   ],
-  "gratis": "Entran gratis al recorrido exploratorio los menores de 4 años y los adultos mayores.",
+  "gratis": "Entran gratis al recorrido guiado los menores de 4 años y los adultos mayores.",
   "planes": {
     "titulo": "Arma tu plan.",
     "texto": "Elige cómo quieres vivir Maloka. Compra en línea antes de venir: en taquilla las entradas pueden agotarse.",
     "pasos": [
       {
         "n": "1",
-        "titulo": "Recorrido exploratorio",
-        "texto": "Explora las salas a tu ritmo."
+        "titulo": "Recorrido guiado",
+        "texto": "Recorre las salas con un mediador de Maloka."
       },
       {
         "n": "2",
@@ -471,18 +471,18 @@
       {
         "id": "entradas",
         "titulo": "Entradas",
-        "texto": "Para recorrer Maloka a tu ritmo.",
+        "texto": "Para recorrer Maloka con guía.",
         "items": [
           {
-            "titulo": "Recorrido exploratorio",
+            "titulo": "Recorrido guiado",
             "imagen": "https://www.tuboleta.com/sites/default/files/imported-images/content-comar-prod-secutix-hm3xd8p3/images/catalog/product/xlarge/3e20cfb5-bda5-49ed-b932-d59565866cbe.jpg",
-            "alt": "Pieza del Recorrido exploratorio: niño con un telescopio",
+            "alt": "Pieza del Recorrido guiado: niño con un telescopio",
             "url": "https://www.tuboleta.com/es/eventos/entrada-recorrido-exploratorio",
             "precio": "$49.000",
             "datos": [
               [
                 "Incluye",
-                "Recorrido libre por salas de ciencia, naturaleza, sociedad y emociones"
+                "Recorrido guiado por salas de ciencia, naturaleza, sociedad y emociones"
               ],
               [
                 "Edades",
@@ -553,7 +553,7 @@
             "datos": [
               [
                 "Incluye",
-                "Recorrido exploratorio y proyección en el Cine Domo"
+                "Recorrido guiado y proyección en el Cine Domo"
               ],
               [
                 "Para",
@@ -574,7 +574,7 @@
             "datos": [
               [
                 "Incluye",
-                "Recorrido exploratorio y taller en el laboratorio Bio"
+                "Recorrido guiado y taller en el laboratorio Bio"
               ],
               [
                 "Edades",
@@ -595,7 +595,7 @@
             "datos": [
               [
                 "Incluye",
-                "Recorrido exploratorio y taller en el laboratorio Inventores"
+                "Recorrido guiado y taller en el laboratorio Inventores"
               ],
               [
                 "Edades",
@@ -616,7 +616,7 @@
             "datos": [
               [
                 "Incluye",
-                "Recorrido exploratorio y taller en el laboratorio TIC"
+                "Recorrido guiado y taller en el laboratorio TIC"
               ],
               [
                 "Edades",
@@ -637,7 +637,7 @@
             "datos": [
               [
                 "Incluye",
-                "Recorrido exploratorio y experiencia de realidad virtual"
+                "Recorrido guiado y experiencia de realidad virtual"
               ],
               [
                 "Edades",
@@ -723,15 +723,15 @@
     "aviso": "Los shows láser no son aptos para personas fotosensibles: tienen luces intermitentes y efectos visuales intensos."
   },
   "beneficios": [
-    "Menores de 4 años: entran gratis al recorrido exploratorio.",
-    "Mayores de 60 años: entran gratis al recorrido exploratorio.",
+    "Menores de 4 años: entran gratis al recorrido guiado.",
+    "Mayores de 60 años: entran gratis al recorrido guiado.",
     "Estudiantes: descuento en el recorrido presentando el carné vigente en taquilla.",
     "Personas con discapacidad: recorrido gratis con un acompañante y 25 % de descuento en el cine ($14.700), con certificado médico en taquilla."
   ],
   "guia": {
     "ante": "Guía digital gratuita",
     "titulo": "Lleva la guía de Maloka en tu celular.",
-    "texto": "Descarga gratis la app Bloomberg Connects y recorre Maloka a tu ritmo desde tu celular, antes y durante tu visita.",
+    "texto": "Descarga gratis la app Bloomberg Connects y complementa tu visita desde el celular, antes y durante el recorrido.",
     "enlace": "Abrir la guía de Maloka",
     "url": "https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter"
   }
