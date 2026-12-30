@@ -99,7 +99,7 @@ const ll = v.llegar;
         {v.planes.grupos.map((g) => (
           <div class="vi-grupo">
             <div class="vi-grupo-h"><h3>{g.titulo}</h3><p>{g.texto}</p></div>
-            <ul class:list={['vi-planes', `vi-planes--${g.items.length + (g.id === 'entradas' ? 1 : 0)}`]}>
+            <ul class:list={['vi-planes', g.id === 'combos' ? 'vi-planes--h' : `vi-planes--${g.items.length + (g.id === 'entradas' ? 1 : 0)}`]}>
               {g.items.map((p, i) => (
                 <li data-rv style={`--d:${i % 4}`}>
                   <a class="vi-plan" href={p.url} target="_blank" rel="noopener">
@@ -107,7 +107,7 @@ const ll = v.llegar;
                     <span class="vi-plan-c">
                       {p.ahorro && <span class="n-tag n-tag--menta vi-plan-ahorro">{p.ahorro}</span>}
                       <h4 class="vi-plan-t">{p.titulo}</h4>
-                      <dl class="vi-plan-d">{p.datos.map(([k, x]) => <div><dt>{k}</dt><dd>{x}</dd></div>)}</dl>
+                      <dl class="vi-plan-d">{(g.id === 'combos' ? p.datos.slice(0, 1) : p.datos).map(([k, x]) => <div><dt>{k}</dt><dd>{x}</dd></div>)}</dl>
                       <span class="vi-plan-pie">
                         <span class="vi-plan-precio"><b class="t-num">{p.precio}</b></span>
                         <span class="vi-plan-a">Comprar<Icon name="ext" size="18" /><span class="sr-only"> {p.titulo} en TuBoleta (abre en una pestaña nueva)</span></span>
@@ -339,6 +339,17 @@ const ll = v.llegar;
   .vi-planes--5 .vi-plan-c { padding: 16px; }
   .vi-planes--5 .vi-plan-t { font-size: 18px; }
   .vi-planes--6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* Combos compactos: tarjeta horizontal (foto cuadrada a la izquierda), 2 columnas */
+  .vi-planes--h { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .vi-planes--h .vi-plan { grid-template-columns: 168px minmax(0, 1fr); grid-template-rows: none; }
+  .vi-planes--h .vi-plan-f { width: 100%; height: 100%; min-height: 168px; aspect-ratio: auto; align-self: stretch; }
+  .vi-planes--h .vi-plan-c { gap: 8px; padding: 16px 20px; }
+  .vi-planes--h .vi-plan-t { font-size: 19px; }
+  .vi-planes--h .vi-plan-d dt { display: none; }
+  .vi-planes--h .vi-plan-d { font-size: 14px; line-height: 1.45; color: var(--n-texto2); }
+  .vi-planes--h .vi-plan-pie { padding-top: 10px; }
+  .vi-planes--h .vi-plan-precio b { font-size: 20px; }
+  .vi-planes--h .vi-plan-ahorro { align-self: flex-start; }
   .vi-plan-ahorro { height: 26px; font-size: 12px; padding: 0 8px; }
   .vi-plan { display: grid; grid-template-rows: auto 1fr; height: 100%; background: #fff; color: inherit; transition: background-color var(--mk-t) var(--mk-ease); }
   .vi-plan:hover { background: #FFF3B0; }
@@ -438,6 +449,7 @@ const ll = v.llegar;
     .vi-guia-in { grid-template-columns: auto 1fr; }
     .vi-guia-b { grid-column: 2; justify-self: start; }
     .vi-planes, .vi-planes--5, .vi-planes--6, .vi-ex { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .vi-planes--h { grid-template-columns: 1fr; }
     .vi-planes--5 { gap: 24px; }
     .vi-fun { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .vi-fun-par { grid-auto-flow: row; }
@@ -452,7 +464,12 @@ const ll = v.llegar;
     .vi-guia-b { grid-column: auto; }
     .vi-ho-h { font-size: 24px; }
     .vi-ho, .vi-se, .vi-pasos { grid-template-columns: 1fr; }
-    .vi-planes, .vi-planes--5, .vi-planes--6 { grid-template-columns: 1fr; gap: 12px; }
+    .vi-planes, .vi-planes--5, .vi-planes--6, .vi-planes--h { grid-template-columns: 1fr; gap: 12px; }
+    .vi-planes--h .vi-plan { grid-template-columns: 112px minmax(0, 1fr); align-items: start; }
+    .vi-planes--h .vi-plan-f { width: 112px; height: 112px; min-height: 0; aspect-ratio: 1; align-self: start; }
+    .vi-planes--h .vi-plan-c { padding: 12px 14px; }
+    .vi-planes--h .vi-plan-t { font-size: 16px; }
+    .vi-planes--h .vi-plan-d { font-size: 13px; }
     .vi-plan { grid-template-columns: 128px 1fr; grid-template-rows: none; }
     .vi-plan-f { aspect-ratio: 1; align-self: start; }
     .vi-plan-c, .vi-planes--5 .vi-plan-c { padding: 14px; gap: 8px; }
