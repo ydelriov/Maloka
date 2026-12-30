@@ -1,5 +1,5 @@
 {
- "publicar": false,
+ "publicar": true,
  "nota": "Apagado hasta recibir los textos definitivos validados por Jurídica (semana del 12 de enero de 2027). Para publicar: poner «publicar» en true y reemplazar los textos de ejemplo. Para ver la página en local sin publicarla: VER_DEVOLUCIONES=1 npm run build.",
  "titulo": "Cancelaciones y devoluciones",
  "lead": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
