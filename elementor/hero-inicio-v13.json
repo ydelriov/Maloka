@@ -62,7 +62,7 @@
                             "id": "756c7386",
                             "elType": "container",
                             "settings": {
-                                "_title": "Diapositiva 1",
+                                "_title": "Diapositiva · Vacaciones",
                                 "content_width": "full",
                                 "flex_direction": "column",
                                 "flex_justify_content": "flex-end",
@@ -84,11 +84,9 @@
                                 "background_background": "classic",
                                 "background_color": "#231B2B",
                                 "background_image": {
-                                    "id": 150,
-                                    "url": "https://pruebas.maloka.org/wp-content/uploads/2026/11/hero-slide-1.jpg",
-                                    "alt": "",
-                                    "source": "library",
-                                    "size": ""
+                                    "url": "https://maloka.org/wp-content/uploads/2026/12/1920-Vacaciones.jpg",
+                                    "id": 0,
+                                    "alt": "¡Vive unas vacaciones llenas de ciencia en Maloka!"
                                 },
                                 "background_position": "initial",
                                 "background_xpos": {
@@ -113,7 +111,6 @@
                                     "sizes": []
                                 },
                                 "background_size": "cover",
-                                "background_repeat": "no-repeat",
                                 "background_overlay_background": "gradient",
                                 "background_overlay_color": "rgba(20,10,31,0)",
                                 "background_overlay_color_stop": {
@@ -188,7 +185,7 @@
                                             "id": "d8b5ef4",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "Centro interactivo de ciencia y tecnología · Bogotá",
+                                                "title": "Vacaciones",
                                                 "header_size": "p",
                                                 "title_color": "#B4A5F5",
                                                 "typography_typography": "custom",
@@ -217,7 +214,7 @@
                                             "id": "18b3484d",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "Atrévete a vivir la ciencia.",
+                                                "title": "¡Vacaciones llenas de ciencia!",
                                                 "header_size": "h1",
                                                 "title_color": "#FFFFFF",
                                                 "typography_typography": "custom",
@@ -267,7 +264,7 @@
                                             "id": "13c9be3b",
                                             "elType": "widget",
                                             "settings": {
-                                                "editor": "<p>Salas para tocar, un domo para mirar el universo y laboratorios para preguntar.</p>",
+                                                "editor": "<p>Por temporada de vacaciones te esperamos de 9:30 a. m. a 6:00 p. m. Compra en línea y evita filas.</p>",
                                                 "text_color": "#D9D3E0",
                                                 "typography_typography": "custom",
                                                 "typography_font_family": "Montserrat",
@@ -378,7 +375,7 @@
                             "id": "3e4fb263",
                             "elType": "container",
                             "settings": {
-                                "_title": "Diapositiva 2",
+                                "_title": "Diapositiva · Podcast",
                                 "content_width": "full",
                                 "flex_direction": "column",
                                 "flex_justify_content": "flex-end",
@@ -400,13 +397,11 @@
                                 "background_background": "classic",
                                 "background_color": "#231B2B",
                                 "background_image": {
-                                    "id": 160,
-                                    "url": "https://pruebas.maloka.org/wp-content/uploads/2026/11/Banner_22_11.jpg",
-                                    "alt": "",
-                                    "source": "library",
-                                    "size": ""
+                                    "url": "https://maloka.org/wp-content/uploads/2026/10/PE-100.jpg",
+                                    "id": 0,
+                                    "alt": "La Maloka: todo tiene su ciencia."
                                 },
-                                "background_position": "initial",
+                                "background_position": "center right",
                                 "background_xpos": {
                                     "unit": "%",
                                     "size": 50,
@@ -428,7 +423,7 @@
                                     "size": 40,
                                     "sizes": []
                                 },
-                                "background_size": "cover",
+                                "background_size": "contain",
                                 "background_repeat": "no-repeat",
                                 "background_overlay_background": "gradient",
                                 "background_overlay_color": "rgba(20,10,31,0)",
@@ -504,7 +499,7 @@
                                             "id": "778f22bd",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "Centro interactivo de ciencia y tecnología · Bogotá",
+                                                "title": "Podcast",
                                                 "header_size": "p",
                                                 "title_color": "#B4A5F5",
                                                 "typography_typography": "custom",
@@ -533,7 +528,7 @@
                                             "id": "673127a3",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "El universo, sobre tu cabeza.",
+                                                "title": "La Maloka: todo tiene su ciencia.",
                                                 "header_size": "p",
                                                 "title_color": "#FFFFFF",
                                                 "typography_typography": "custom",
@@ -583,7 +578,7 @@
                                             "id": "1f08e5ab",
                                             "elType": "widget",
                                             "settings": {
-                                                "editor": "<p>En el Cine Domo las estrellas y los planetas se proyectan sobre toda la cúpula.</p>",
+                                                "editor": "<p>Escucha «Tonalidades humanas», el último episodio de la temporada, sobre la genética del color de la piel.</p>",
                                                 "text_color": "#D9D3E0",
                                                 "typography_typography": "custom",
                                                 "typography_font_family": "Montserrat",
@@ -624,15 +619,15 @@
                                             "elType": "widget",
                                             "settings": {
                                                 "_title": "Botón de la frase",
-                                                "text": "Ver funciones del Cine Domo",
+                                                "text": "Escuchar en Spotify",
                                                 "link": {
-                                                    "url": "/visitanos/#funciones",
-                                                    "is_external": "",
+                                                    "url": "https://open.spotify.com/episode/2UP73QswKPyTR8sbBByvlF",
+                                                    "is_external": "on",
                                                     "nofollow": "",
                                                     "custom_attributes": ""
                                                 },
                                                 "selected_icon": {
-                                                    "value": "fas fa-globe-americas",
+                                                    "value": "fas fa-play",
                                                     "library": "fa-solid"
                                                 },
                                                 "icon_align": "row",
@@ -694,7 +689,7 @@
                             "id": "a328366",
                             "elType": "container",
                             "settings": {
-                                "_title": "Diapositiva 3",
+                                "_title": "Diapositiva · Boletín",
                                 "content_width": "full",
                                 "flex_direction": "column",
                                 "flex_justify_content": "flex-end",
@@ -716,11 +711,9 @@
                                 "background_background": "classic",
                                 "background_color": "#231B2B",
                                 "background_image": {
-                                    "id": 161,
-                                    "url": "https://pruebas.maloka.org/wp-content/uploads/2026/11/Combo-Madres_Banner.jpg",
-                                    "alt": "",
-                                    "source": "library",
-                                    "size": ""
+                                    "url": "https://pruebas.maloka.org/wp-content/uploads/2026/11/hero-slide-1.jpg",
+                                    "id": 0,
+                                    "alt": "Que no se te pase nada."
                                 },
                                 "background_position": "initial",
                                 "background_xpos": {
@@ -745,7 +738,6 @@
                                     "sizes": []
                                 },
                                 "background_size": "cover",
-                                "background_repeat": "no-repeat",
                                 "background_overlay_background": "gradient",
                                 "background_overlay_color": "rgba(20,10,31,0)",
                                 "background_overlay_color_stop": {
@@ -820,7 +812,7 @@
                                             "id": "19f62932",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "Centro interactivo de ciencia y tecnología · Bogotá",
+                                                "title": "Boletín",
                                                 "header_size": "p",
                                                 "title_color": "#B4A5F5",
                                                 "typography_typography": "custom",
@@ -849,7 +841,7 @@
                                             "id": "16b3a9fd",
                                             "elType": "widget",
                                             "settings": {
-                                                "title": "Aquí está prohibido no tocar.",
+                                                "title": "Que no se te pase nada.",
                                                 "header_size": "p",
                                                 "title_color": "#FFFFFF",
                                                 "typography_typography": "custom",
@@ -899,7 +891,7 @@
                                             "id": "73287a96",
                                             "elType": "widget",
                                             "settings": {
-                                                "editor": "<p>En las salas interactivas las preguntas se responden con las manos.</p>",
+                                                "editor": "<p>Recibe cada mes la agenda, las novedades y los descuentos de Maloka en tu correo.</p>",
                                                 "text_color": "#D9D3E0",
                                                 "typography_typography": "custom",
                                                 "typography_font_family": "Montserrat",
@@ -940,15 +932,15 @@
                                             "elType": "widget",
                                             "settings": {
                                                 "_title": "Botón de la frase",
-                                                "text": "Conoce las experiencias",
+                                                "text": "Suscríbete al boletín",
                                                 "link": {
-                                                    "url": "/visitanos/#experiencias",
-                                                    "is_external": "",
+                                                    "url": "https://maloka.ipzmarketing.com/f/57LlRORGSBE",
+                                                    "is_external": "on",
                                                     "nofollow": "",
                                                     "custom_attributes": ""
                                                 },
                                                 "selected_icon": {
-                                                    "value": "far fa-compass",
+                                                    "value": "far fa-envelope",
                                                     "library": "fa-regular"
                                                 },
                                                 "icon_align": "row",
