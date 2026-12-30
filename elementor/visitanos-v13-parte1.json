@@ -4291,7 +4291,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -4315,14 +4315,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
@@ -4702,7 +4702,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -4726,14 +4726,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
@@ -5077,7 +5077,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -5101,14 +5101,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
@@ -5452,7 +5452,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -5476,14 +5476,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
@@ -5827,7 +5827,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -5851,14 +5851,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
@@ -6202,7 +6202,7 @@
         "flex_direction_tablet": "row",
         "flex_direction_mobile": "row",
         "flex_wrap": "nowrap",
-        "flex_align_items": "stretch"
+        "flex_align_items": "flex-start"
        },
        "elements": [
         {
@@ -6226,14 +6226,14 @@
           },
           "height": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "hover_animation": "grow",
           "_element_width": "initial",
           "_element_custom_width": {
            "unit": "px",
-           "size": 168,
+           "size": 208,
            "sizes": []
           },
           "_element_custom_width_mobile": {
