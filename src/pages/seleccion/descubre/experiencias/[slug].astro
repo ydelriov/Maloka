@@ -35,7 +35,7 @@ const zonas = usaPrimera ? e.secciones.slice(1) : e.secciones;
 const foto2 = e.galeria[0];
 const datos = e.datos.length ? e.datos : [
   { valor: { sala: 'Sala interactiva', itinerante: 'Exposición itinerante', cine: 'Cine', laboratorio: 'Laboratorio' }[e.tipo], label: 'Tipo de experiencia' },
-  { valor: 'Incluida', label: 'en el recorrido exploratorio' },
+  { valor: 'Incluida', label: 'en el recorrido guiado' },
   ...(site.horarios.semana.texto === site.horarios.finde.texto
     ? [{ valor: site.horarios.todos.texto.replace(' – ', '–'), label: `${site.horarios.todos.dias} · público general` }]
     : [{ valor: site.horarios.semana.texto.replace(' – ', '–'), label: 'Lunes a viernes' }, { valor: site.horarios.finde.texto.replace(' – ', '–'), label: 'Sábados, domingos y festivos' }])
@@ -116,7 +116,7 @@ const partir = (s) => {
     <!-- 5 · Planea tu visita -->
     <section class="xi-plan" aria-label="Planea tu visita">
       <div class="mk-w xi-plan-in">
-        <p class="xi-plan-t">{e.cartelera ? 'Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' : e.tipo === 'laboratorio' ? 'Compra el taller solo o en combo con el recorrido exploratorio en TuBoleta.' : `${e.titulo} está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.`}</p>
+        <p class="xi-plan-t">{e.cartelera ? 'Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' : e.tipo === 'laboratorio' ? 'Compra el taller solo o en combo con el recorrido guiado en TuBoleta.' : `${e.titulo} está incluida en el recorrido guiado. Súmale un taller o una función de cine.`}</p>
         <div class="xi-plan-acc">
           {e.cartelera
             ? <a class="n-b" href={ruta('Ver funciones')}>Ver funciones<Icon name="arrow" /></a>

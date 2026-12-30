@@ -426,7 +426,7 @@ for pg in cv['paginas']:
 xp = json.loads((RAIZ / 'src/data/experiencias-v13.json').read_text())['items']
 site = json.loads((RAIZ / 'src/data/site.json').read_text())
 tipos = {t['id']: t for t in d['experiencias']['tipos']}
-GRUPO = {'sala': ('salas', 'Salas interactivas', 'Para tocar, probar y preguntar: están incluidas en el recorrido exploratorio.', BLANCO, 3, 240),
+GRUPO = {'sala': ('salas', 'Salas interactivas', 'Para tocar, probar y preguntar: están incluidas en el recorrido guiado.', BLANCO, 3, 240),
          'itinerante': ('itinerantes', 'Exposiciones itinerantes', 'Muestras temporales que viajan por el país y hoy están en Maloka.', NOCHE, 4, 380),
          'laboratorio': ('laboratorios', 'Laboratorios', 'Talleres prácticos de una hora para cada edad, guiados por mediadores: se suman a tu entrada.', HUESO, 4, 300),
          'cine': ('cine', 'Cine', 'Funciones en el Cine Domo y la Sala Digital: revisa la cartelera y compra tu entrada.', BLANCO, 2, 340)}
@@ -471,7 +471,7 @@ for tid, (sid, titulo, texto, bg, n, alto) in GRUPO.items():
 secs.append(container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
                        'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
                        'padding': dim(48, 80), 'padding_tablet': dim(40, 40), 'padding_mobile': dim(36, 16), 'background_background': 'classic', 'background_color': PASTEL['amarillo']},
-                      [H('Todas las salas están incluidas en el recorrido exploratorio. Arma tu plan con talleres y cine.', 'p', _element_width='initial',
+                      [H('Todas las salas están incluidas en el recorrido guiado. Arma tu plan con talleres y cine.', 'p', _element_width='initial',
                          _element_custom_width=sz(60, '%'), _element_custom_width_mobile=sz(100, '%'), **T(24, '700', 1.25, m=20)),
                        H('Planea tu visita →', link=url('/visitanos/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
                          _border_color=NOCHE, **T(24, '700', 1.2, m=20))], inner=False))
@@ -497,7 +497,7 @@ for e in xp:
                                [H(boton[0], link=url(boton[1], external=boton[2]), _element_width='auto', _padding=dim(16, 24), _background_background='classic', _background_color=color, **T(18, '700', 1.3)),
                                 enlace('Horarios y tarifas →', '/visitanos/#horarios', BLANCO)])], inner=False)]
     datos = e['datos'] or [{'valor': {'sala': 'Sala interactiva', 'itinerante': 'Exposición itinerante', 'cine': 'Cine', 'laboratorio': 'Laboratorio'}[e['tipo']], 'label': 'Tipo de experiencia'},
-                           {'valor': 'Incluida', 'label': 'en el recorrido exploratorio'},
+                           {'valor': 'Incluida', 'label': 'en el recorrido guiado'},
                            ] + ([{'valor': site['horarios']['todos']['texto'], 'label': f"{site['horarios']['todos']['dias']} · público general"}]
                                 if site['horarios']['semana']['texto'] == site['horarios']['finde']['texto'] else
                                 [{'valor': site['horarios']['semana']['texto'], 'label': 'Lunes a viernes'},
@@ -531,8 +531,8 @@ for e in xp:
                                      [ante('Qué vas a vivir', LAV), h2(f'{len(zonas)} talleres para cada edad' if e['tipo'] == 'laboratorio' else f'{len(zonas)} momentos de la experiencia' if len(zonas) > 1 else 'La experiencia', BLANCO)]),
                            grilla([zona(i, z) for i, z in enumerate(zonas)], 2 if len(zonas) > 1 else 1, 1, 1, g=20, gm=14)], NOCHE))
     plan_t = ('Funciones todos los días: elige tu película y compra tu entrada en TuBoleta.' if e['cartelera']
-              else 'Compra el taller solo o en combo con el recorrido exploratorio en TuBoleta.' if e['tipo'] == 'laboratorio'
-              else f"{e['titulo']} está incluida en el recorrido exploratorio. Súmale un taller o una función de cine.")
+              else 'Compra el taller solo o en combo con el recorrido guiado en TuBoleta.' if e['tipo'] == 'laboratorio'
+              else f"{e['titulo']} está incluida en el recorrido guiado. Súmale un taller o una función de cine.")
     s_.append(container({'content_width': 'boxed', 'boxed_width': sz(1280), 'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap',
                          'flex_justify_content': 'space-between', 'flex_align_items': 'center', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(48, 16),
                          'padding': dim(56, 80), 'padding_tablet': dim(48, 40), 'padding_mobile': dim(40, 16), 'background_background': 'classic', 'background_color': color},
