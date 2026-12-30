@@ -604,7 +604,20 @@ for c_ in re_['categorias']:
                                       enlace('Conoce el proyecto →', colc['url'], BLANCO, 16)],
                                      gap_px=6, flex_justify_content='center', flex_align_items='flex-start', padding=dim(24, 28), padding_mobile=dim(20),
                                      width=sz(78, '%'), width_mobile=sz(100, '%'))]))
-        g_.append(grilla([tarjeta_rec(r, color, corto=bool(colc.get('titulo'))) for r in colc['items']], 4, 2, 2, g=12, gm=8))
+        # Recursos destacados con imagen (pódcast, libro de los 25 años): tarjeta horizontal al 50 % antes de la grilla
+        for r in [r_ for r_ in colc['items'] if r_.get('imagen')]:
+            tr = tarjeta_rec(r, color)
+            tr['settings'].update({'padding': dim(24), 'padding_mobile': dim(14), 'flex_justify_content': 'center'})
+            g_.append(container({'flex_direction': 'row', 'flex_direction_tablet': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full',
+                                 'flex_gap': gap(0), 'width': sz(50, '%'), 'width_tablet': sz(100, '%'), 'width_mobile': sz(100, '%'), 'flex_align_items': 'stretch',
+                                 'html_tag': 'a', 'link': url(r['url'], external=True), 'background_background': 'classic', 'background_color': BLANCO},
+                                [col([widget('image', {'image': media(r['imagen'], alt=r['alt']), 'image_size': 'full', 'width': sz(100, '%'),
+                                                       'height': sz(288), 'height_mobile': sz(128), 'object-fit': 'cover'})],
+                                     gap_px=0, width=sz(45, '%'), width_mobile=sz(128)),
+                                 dict(tr, settings={**tr['settings'], 'html_tag': 'div', 'link': {}, 'width': sz(55, '%'), 'width_mobile': sz(60, '%')})]))
+        resto_ = [r for r in colc['items'] if not r.get('imagen')]
+        if resto_:
+            g_.append(grilla([tarjeta_rec(r, color, corto=bool(colc.get('titulo'))) for r in resto_], 4, 2, 2, g=12, gm=8))
     grupos_.append(col(g_, gap_px=16, _element_id=f"tipo-{c_['id']}"))
 guardar('descubre-recursos-educativos-v13', 'Descubre V13 · Recursos educativos', [
     seccion([dos([H('Inicio / Descubre / Recursos educativos', color=TX2, **T(14, '600', 1.4)),

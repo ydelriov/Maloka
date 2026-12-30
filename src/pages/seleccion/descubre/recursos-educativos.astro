@@ -96,6 +96,18 @@ const fotos = [delMuseo?.imagen, re.colecciones.find((c) => c.titulo && c.titulo
                   )}
                   <ul class="re-cards">
                     {col.items.map((r) => (
+                      r.imagen ? (
+                        <li class="re-card-li--img"><a class="re-card re-card--img" href={r.url} {...nt}>
+                          <span class="re-card-f"><img src={r.imagen} alt={r.alt} width="768" height="768" loading="lazy" decoding="async" /></span>
+                          <span class="re-card-c">
+                            <span class="re-card-top"><span class="re-fmt">{r.formato}</span><Icon name={icono(r)} size="22" /></span>
+                            <b>{r.titulo}</b>
+                            <span class="re-card-x">{r.texto}</span>
+                            <span class="re-card-p">{r.publico}</span>
+                            <span class="re-card-l">{accion(r)}<span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
+                          </span>
+                        </a></li>
+                      ) : (
                       <li><a class="re-card" href={r.url} {...nt}>
                         <span class="re-card-top"><span class="re-fmt">{r.formato}</span><Icon name={icono(r)} size="22" /></span>
                         <b>{r.titulo}</b>
@@ -103,6 +115,7 @@ const fotos = [delMuseo?.imagen, re.colecciones.find((c) => c.titulo && c.titulo
                         <span class="re-card-p">{r.publico}</span>
                         <span class="re-card-l">{accion(r)}<span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
                       </a></li>
+                      )
                     ))}
                   </ul>
                 </div>
@@ -189,6 +202,15 @@ const fotos = [delMuseo?.imagen, re.colecciones.find((c) => c.titulo && c.titulo
   .re-card-p { font-size: 13px; font-weight: 600; color: var(--n-lavanda-osc); }
   .re-card:hover .re-card-p { color: var(--n-noche); }
   .re-card-l { justify-self: start; padding-bottom: 2px; border-bottom: 2px solid currentColor; font-size: 14px; font-weight: 700; }
+  /* Recurso destacado con imagen (pódcast, libro de los 25 años): ocupa 2 columnas, portada cuadrada a la izquierda */
+  .re-card-li--img { grid-column: span 2; }
+  .re-card--img { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: none; gap: 0; padding: 0; }
+  .re-card-f { display: block; aspect-ratio: 1; overflow: hidden; background: var(--n-noche); }
+  .re-card-f img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--mk-ease); }
+  .re-card--img:hover .re-card-f img { transform: scale(1.04); }
+  .re-card-c { display: grid; grid-template-rows: auto auto 1fr auto auto; gap: 8px; padding: 24px; }
+  .re-card--img b { font-size: 22px; line-height: 1.2; }
+  .re-card--img .re-card-x { display: block; font-size: 15px; }
 
   /* 4 · Cierre */
   .re-cierre { background: var(--n-lavanda); color: var(--n-noche); }
@@ -223,5 +245,11 @@ const fotos = [delMuseo?.imagen, re.colecciones.find((c) => c.titulo && c.titulo
     .re-card { padding: 16px 14px; }
     .re-card > b { font-size: 15px; }
     .re-card-x { display: none; }
+    .re-card-li--img { grid-column: 1 / -1; }
+    .re-card--img { grid-template-columns: 128px minmax(0, 1fr); }
+    .re-card-f { align-self: start; }
+    .re-card-c { padding: 14px; }
+    .re-card--img b { font-size: 17px; }
+    .re-card--img .re-card-x { display: none; }
   }
 </style>
