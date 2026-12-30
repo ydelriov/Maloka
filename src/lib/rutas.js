@@ -13,7 +13,7 @@ const RUTAS = {
   'Servicios y accesibilidad': 'visitanos/#servicios',
   'Accesibilidad': 'visitanos/#accesibilidad',
   'Experiencias': 'visitanos/#experiencias',
-  'Preguntas frecuentes': 'visitanos/#preguntas',
+  'Preguntas frecuentes': 'preguntas-frecuentes/',
   'Guía digital': 'visitanos/#servicios',
   'Planea tu visita': 'visitanos/',
   'Todas las experiencias': 'visitanos/#experiencias',
@@ -75,4 +75,4 @@ export const pagina = (path) => (MOSTRAR_PAGINAS ? url(path) : '#');
 /** Para un grupo publicado (p. ej. «seleccion»): los enlaces de Visítanos, Agéndate, Noticias y Ven en grupo van a sus páginas dentro del
  *  grupo (/seleccion/visitanos/…, /seleccion/agendate/…); el resto sigue como `ruta`. Sin grupo, es igual a `ruta`. */
 export const rutaPara = (grupo) => (label) =>
-  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka|descubre|contacto|contratacion|esal|tratamiento-de-datos)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);
+  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka|descubre|contacto|contratacion|esal|tratamiento-de-datos|preguntas-frecuentes)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);

@@ -240,12 +240,13 @@ const ll = v.llegar;
           <a class="vi-contacto" href={ruta('Contacto')}><span><b>¿Aún tienes dudas?</b>Escríbenos por WhatsApp, correo o teléfono.</span><span class="vi-contacto-a">Contáctanos<Icon name="arrow" size="20" /></span></a>
         </div>
         <div class="vi-faq">
-          {v.preguntas.map((q, i) => (
+          {v.preguntas.slice(0, 4).map((q, i) => (
             <details class="vi-q" open={i === 0}>
               <summary><span>{q.p}</span><Icon name="down" size="22" /></summary>
               <p>{q.r}{q.enlace && <> <a href={q.enlace.url} target="_blank" rel="noopener">{q.enlace.texto} ↗</a></>}{q.porValidar && <span class="n-ej vi-q-ej">Por validar con el equipo</span>}</p>
             </details>
           ))}
+          <a class="n-a vi-faq-todas" href={ruta('Preguntas frecuentes')}>Ver todas las preguntas<Icon name="arrow" size="20" /></a>
         </div>
       </div>
     </section>
@@ -255,6 +256,7 @@ const ll = v.llegar;
 
 <style>
   .vi-q-ej { display: table; margin-top: 10px; }
+  .vi-faq-todas { margin-top: 24px; }
   /* Preguntas: acceso a Contacto */
   .vi-contacto { display: grid; gap: 12px; justify-items: start; margin-top: 12px; padding: 24px; background: var(--n-lavanda); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
   .vi-contacto:hover { transform: translateY(-4px); box-shadow: 0 8px 0 var(--n-noche); }

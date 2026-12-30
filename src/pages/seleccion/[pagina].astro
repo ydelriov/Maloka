@@ -85,27 +85,6 @@ const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
           </div>
         </section>
 
-        <!-- Otros trámites (de las preguntas frecuentes de maloka.org) -->
-        <section class="n-sec n-blanco" aria-labelledby="in-tr">
-          <div class="mk-w">
-            <div class="n-head"><div><p class="n-ante">Otros trámites</p><h2 class="n-titulo" id="in-tr">Trabajo, donaciones y denuncias.</h2></div></div>
-            <ul class="in-tramites">
-              {p.tramites.map((t, i) => (
-                <li style={`--c:var(--n-${['menta', 'amarillo', 'salmon'][i % 3]})`}>
-                  <h3>{t.titulo}</h3>
-                  <p>{t.texto}</p>
-                  <div class="in-acc">
-                    {t.correo && <a class="n-a" href={`mailto:${t.correo}`}><Icon name="mail" size="18" />{t.correo}</a>}
-                    {t.enlace && <a class="n-a" href={ruta(t.enlace.ruta)}>{t.enlace.texto}<Icon name="arrow" size="18" /></a>}
-                    {t.url && <a class="n-a" href={t.url} {...nt}>{t.enlaceTexto}<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>}
-                  </div>
-                  {t.porValidar && <span class="n-ej">Por validar con el equipo</span>}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
         <!-- Visítanos (lavanda: nunca noche antes del footer) -->
         <section class="n-sec in-cierre" aria-labelledby="in-vi">
           <div class="mk-w in-cierre-in">
@@ -187,14 +166,6 @@ const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
             </ol>
           </div>
         </section>
-        <section class="n-sec n-blanco" aria-labelledby="in-de">
-          <div class="mk-w">
-            <div class="in-denuncia">
-              <span class="in-aviso-ic" aria-hidden="true"><Icon name="info" size="28" /></span>
-              <div><h2 class="in-denuncia-t" id="in-de">{p.denuncias.titulo}</h2><p>{p.denuncias.texto}</p><a class="n-a" href={`mailto:${p.denuncias.correo}`}><Icon name="mail" size="18" />{p.denuncias.correo}</a></div>
-            </div>
-          </div>
-        </section>
         <section class="n-sec n-hueso" aria-labelledby="in-mas">
           <div class="mk-w in-cierre-in">
             <div class="in-col"><p class="n-ante">Transparencia</p><h2 class="n-titulo" id="in-mas">Conoce más de nuestra gestión.</h2></div>
@@ -202,6 +173,7 @@ const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
               <a class="n-a" href={ruta('Informes de gestión')}>Informes de gestión<Icon name="arrow" size="20" /></a>
               <a class="n-a" href={ruta('Junta Directiva')}>Junta Directiva<Icon name="arrow" size="20" /></a>
               <a class="n-a" href={ruta('Contacto')}>Contacto<Icon name="arrow" size="20" /></a>
+              <a class="n-a" href={`${ruta('Preguntas frecuentes')}#maloka`}>Línea de denuncias<Icon name="arrow" size="20" /></a>
             </div>
           </div>
         </section>

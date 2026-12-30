@@ -1,0 +1,2132 @@
+{
+ "title": "Preguntas frecuentes V13",
+ "type": "page",
+ "version": "0.4",
+ "page_settings": {},
+ "content": [
+  {
+   "id": "6411ba6b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "18",
+     "row": "18",
+     "isLinked": true,
+     "unit": "px",
+     "size": 18
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "32",
+     "right": "80",
+     "bottom": "56",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "28",
+     "right": "40",
+     "bottom": "48",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "24",
+     "right": "16",
+     "bottom": "40",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#F4F1EC",
+    "flex_align_items": "flex-start"
+   },
+   "elements": [
+    {
+     "id": "64102e09",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Inicio / Preguntas frecuentes",
+      "header_size": "div",
+      "title_color": "#4F4955",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      },
+      "typography_font_weight": "600",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.4,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "ef386451",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "¿En qué te <span style=\"color:#6B5BD6\">ayudamos?</span>",
+      "header_size": "h1",
+      "title_color": "#231B2B",
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 88,
+       "sizes": []
+      },
+      "typography_font_size_tablet": {
+       "unit": "px",
+       "size": 64,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 44,
+       "sizes": []
+      },
+      "typography_font_weight": "700",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 0.98,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "em",
+       "size": -0.03,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "b1d8ccc9",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Todo lo que nos preguntan sobre la visita, los grupos, los eventos y Maloka, en un solo lugar.</p>",
+      "text_color": "#4F4955",
+      "_element_width": "initial",
+      "_element_custom_width": {
+       "unit": "px",
+       "size": 640,
+       "sizes": []
+      },
+      "_element_custom_width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "typography_typography": "custom",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 19,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 17,
+       "sizes": []
+      },
+      "typography_font_weight": "400",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.55,
+       "sizes": []
+      },
+      "typography_font_family": "Montserrat"
+     },
+     "elements": []
+    },
+    {
+     "id": "3de70d5a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "wrap",
+      "content_width": "full",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px",
+       "size": 10
+      }
+     },
+     "elements": [
+      {
+       "id": "4f893429",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Tu visita  ·  9",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "#visita",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "12",
+         "right": "16",
+         "bottom": "12",
+         "left": "16",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#FFE25C",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "07bd8104",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Grupos y colegios  ·  5",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "#grupos",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "12",
+         "right": "16",
+         "bottom": "12",
+         "left": "16",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#9FE8C8",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "6e61d42f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Cumpleaños y eventos  ·  2",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "#eventos",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "12",
+         "right": "16",
+         "bottom": "12",
+         "left": "16",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#9CCBF2",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      },
+      {
+       "id": "ac998ea9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Maloka  ·  5",
+        "header_size": "div",
+        "title_color": "#231B2B",
+        "link": {
+         "url": "#maloka",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "_element_width": "auto",
+        "_padding": {
+         "unit": "px",
+         "top": "12",
+         "right": "16",
+         "bottom": "12",
+         "left": "16",
+         "isLinked": false
+        },
+        "_background_background": "classic",
+        "_background_color": "#B4A5F5",
+        "typography_typography": "custom",
+        "typography_font_size": {
+         "unit": "px",
+         "size": 16,
+         "sizes": []
+        },
+        "typography_font_weight": "700",
+        "typography_line_height": {
+         "unit": "em",
+         "size": 1.3,
+         "sizes": []
+        },
+        "typography_font_family": "Montserrat"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3b458ae0",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "64",
+     "row": "64",
+     "isLinked": true,
+     "unit": "px",
+     "size": 64
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FFFFFF"
+   },
+   "elements": [
+    {
+     "id": "9f62d290",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
+       "unit": "px",
+       "size": 64
+      },
+      "flex_gap_tablet": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "flex_align_items": "flex-start",
+      "_element_id": "visita"
+     },
+     "elements": [
+      {
+       "id": "6789a4b6",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "6908e683",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "flex",
+          "flex_direction": "column",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "flex_align_items": "flex-start",
+          "padding": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#FFE25C",
+          "sticky": "top",
+          "sticky_on": [
+           "desktop"
+          ],
+          "sticky_offset": 104,
+          "sticky_parent": "yes"
+         },
+         "elements": [
+          {
+           "id": "a1c7c33f",
+           "elType": "widget",
+           "widgetType": "icon",
+           "isInner": false,
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-ticket",
+             "library": "fa-solid"
+            },
+            "view": "stacked",
+            "shape": "square",
+            "primary_color": "#231B2B",
+            "secondary_color": "#FFE25C",
+            "size": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "icon_padding": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "border_radius": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "align": "left"
+           },
+           "elements": []
+          },
+          {
+           "id": "31cf74e4",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Tu visita",
+            "header_size": "h2",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 32,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.015,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "126c6307",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "9 preguntas",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "0e6e248a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "63eda763",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "isInner": false,
+         "settings": {
+          "tabs": [
+           {
+            "_id": "2bdnkvh",
+            "tab_title": "¿Cuál es el horario de Maloka?",
+            "tab_content": "<p>Abrimos todos los días. Lunes a viernes: 11:00 a. m. – 5:00 p. m. Sábados, domingos y festivos: 9:30 a. m. – 6:00 p. m. Venta de entradas hasta una hora antes del cierre.</p><p><a href=\"/visitanos/#horarios\"><strong>Horarios y tarifas →</strong></a></p>"
+           },
+           {
+            "_id": "gb43xme",
+            "tab_title": "¿Dónde queda Maloka?",
+            "tab_content": "<p>En Bogotá, en el barrio Ciudad Salitre: Carrera 68D # 24A - 51.</p><p><a href=\"/visitanos/#llegar\"><strong>Cómo llegar →</strong></a></p>"
+           },
+           {
+            "_id": "9ecwrva",
+            "tab_title": "¿Desde qué edad se paga la entrada?",
+            "tab_content": "<p>La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido exploratorio presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años.</p>"
+           },
+           {
+            "_id": "bw0zi9s",
+            "tab_title": "¿Cuánto dura la visita?",
+            "tab_content": "<p>El recorrido exploratorio dura de 2 a 3 horas. Con una función del Cine Domo, unas 4 horas.</p>"
+           },
+           {
+            "_id": "e4qgolx",
+            "tab_title": "¿Dónde compro las entradas?",
+            "tab_content": "<p>En línea en TuBoleta; es lo recomendable, porque en taquilla las entradas pueden agotarse. En taquilla recibimos efectivo, tarjeta débito y crédito. Si vienes con un grupo de 20 personas o más, cotiza tu visita en Ven en grupo.</p>"
+           },
+           {
+            "_id": "ctctc3z",
+            "tab_title": "¿La visita es guiada?",
+            "tab_content": "<p>No: recorres las salas a tu ritmo, según tus intereses y tu tiempo. En distintos puntos hay mediadores que te orientan sobre las salas y sus contenidos, y la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.</p><p><a href=\"https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter\" target=\"_blank\" rel=\"noopener\"><strong>Abrir la guía de Maloka ↗</strong></a></p>"
+           },
+           {
+            "_id": "3670vvs",
+            "tab_title": "¿Maloka tiene parqueadero?",
+            "tab_content": "<p>Sí. Está al respaldo del museo, con entrada por la Calle 25, y tiene espacios para carros, motos y bicicletas. El parqueadero tiene costo; consulta las tarifas en Cómo llegar.</p>"
+           },
+           {
+            "_id": "7immt9m",
+            "tab_title": "¿Hay dónde comer?",
+            "tab_content": "<p>Sí. Maloka tiene restaurante, confitería y puntos de comida para recargar energía durante la visita.</p><p><em>Por validar con el equipo.</em></p>"
+           },
+           {
+            "_id": "m32bvcm",
+            "tab_title": "¿Puedo ir con mi mascota?",
+            "tab_content": "<p>No. El ingreso de mascotas no está permitido.</p>"
+           }
+          ],
+          "faq_schema": "yes",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "title_html_tag": "h3",
+          "border_width": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "title_background": "rgba(0,0,0,0)",
+          "tab_active_color": "#6B5BD6",
+          "title_color": "#231B2B",
+          "icon_color": "#231B2B",
+          "icon_active_color": "#6B5BD6",
+          "icon_align": "right",
+          "content_background_color": "rgba(0,0,0,0)",
+          "content_color": "#4F4955",
+          "title_padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "4",
+           "bottom": "22",
+           "left": "4",
+           "isLinked": false
+          },
+          "content_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "56",
+           "bottom": "24",
+           "left": "4",
+           "isLinked": false
+          },
+          "title_typography_typography": "custom",
+          "title_typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "title_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "title_typography_font_weight": "700",
+          "title_typography_line_height": {
+           "unit": "em",
+           "size": 1.35,
+           "sizes": []
+          },
+          "title_typography_font_family": "Montserrat",
+          "content_typography_typography": "custom",
+          "content_typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "content_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "content_typography_font_weight": "400",
+          "content_typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "content_typography_font_family": "Montserrat",
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "8e5bd337",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
+       "unit": "px",
+       "size": 64
+      },
+      "flex_gap_tablet": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "flex_align_items": "flex-start",
+      "_element_id": "grupos"
+     },
+     "elements": [
+      {
+       "id": "e7b3719a",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "43ffd548",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "flex",
+          "flex_direction": "column",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "flex_align_items": "flex-start",
+          "padding": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#9FE8C8",
+          "sticky": "top",
+          "sticky_on": [
+           "desktop"
+          ],
+          "sticky_offset": 104,
+          "sticky_parent": "yes"
+         },
+         "elements": [
+          {
+           "id": "60b0b60d",
+           "elType": "widget",
+           "widgetType": "icon",
+           "isInner": false,
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-school",
+             "library": "fa-solid"
+            },
+            "view": "stacked",
+            "shape": "square",
+            "primary_color": "#231B2B",
+            "secondary_color": "#9FE8C8",
+            "size": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "icon_padding": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "border_radius": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "align": "left"
+           },
+           "elements": []
+          },
+          {
+           "id": "84e3a7d1",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Grupos y colegios",
+            "header_size": "h2",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 32,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.015,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "a7753380",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "5 preguntas",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "8ea359e4",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "609c1399",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "isInner": false,
+         "settings": {
+          "tabs": [
+           {
+            "_id": "5mvlov3",
+            "tab_title": "¿Desde cuántas personas se considera un grupo?",
+            "tab_content": "<p>Desde 20 personas reservamos y cotizamos como grupo: llena el formulario de cotización o escríbenos a info@maloka.org. Para Maloka Puertas Abiertas, cada grupo es de máximo 30 personas con al menos un adulto a cargo.</p>"
+           },
+           {
+            "_id": "h1x9njr",
+            "tab_title": "¿Tienen tarifas especiales para grupos?",
+            "tab_content": "<p>Sí. Colegios, cumpleaños y empresas tienen tarifas especiales. Llena el formulario de cotización o escríbenos a info@maloka.org.</p><p><a href=\"/ven-en-grupo/\"><strong>Cotiza tu visita →</strong></a></p>"
+           },
+           {
+            "_id": "cdvljw7",
+            "tab_title": "¿Qué incluye una salida escolar?",
+            "tab_content": "<p>Recorrido por las salas interactivas, actividades y talleres. Descarga la bitácora de actividades sugeridas para la edad de tus estudiantes y revisa los tips para preparar la visita.</p>"
+           },
+           {
+            "_id": "vx66hup",
+            "tab_title": "¿Mi colegio oficial puede venir gratis?",
+            "tab_content": "<p>Sí, si está en Bogotá o Cundinamarca, con el programa Maloka Puertas Abiertas. Escribe a gratuidad@maloka.org para conocer el proceso.</p>"
+           },
+           {
+            "_id": "yt6hl7r",
+            "tab_title": "¿Cuántas personas pueden ingresar al día con Maloka Puertas Abiertas?",
+            "tab_content": "<p>Hay 80 cupos diarios, con registro previo y aprobación. Las reservas se hacen con mínimo 72 horas de anticipación y se activan a inicios de cada mes.</p>"
+           }
+          ],
+          "faq_schema": "yes",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "title_html_tag": "h3",
+          "border_width": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "title_background": "rgba(0,0,0,0)",
+          "tab_active_color": "#6B5BD6",
+          "title_color": "#231B2B",
+          "icon_color": "#231B2B",
+          "icon_active_color": "#6B5BD6",
+          "icon_align": "right",
+          "content_background_color": "rgba(0,0,0,0)",
+          "content_color": "#4F4955",
+          "title_padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "4",
+           "bottom": "22",
+           "left": "4",
+           "isLinked": false
+          },
+          "content_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "56",
+           "bottom": "24",
+           "left": "4",
+           "isLinked": false
+          },
+          "title_typography_typography": "custom",
+          "title_typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "title_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "title_typography_font_weight": "700",
+          "title_typography_line_height": {
+           "unit": "em",
+           "size": 1.35,
+           "sizes": []
+          },
+          "title_typography_font_family": "Montserrat",
+          "content_typography_typography": "custom",
+          "content_typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "content_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "content_typography_font_weight": "400",
+          "content_typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "content_typography_font_family": "Montserrat",
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a91f17a9",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
+       "unit": "px",
+       "size": 64
+      },
+      "flex_gap_tablet": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "flex_align_items": "flex-start",
+      "_element_id": "eventos"
+     },
+     "elements": [
+      {
+       "id": "0b49243c",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "4eb453b9",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "flex",
+          "flex_direction": "column",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "flex_align_items": "flex-start",
+          "padding": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#9CCBF2",
+          "sticky": "top",
+          "sticky_on": [
+           "desktop"
+          ],
+          "sticky_offset": 104,
+          "sticky_parent": "yes"
+         },
+         "elements": [
+          {
+           "id": "9f7b9f6e",
+           "elType": "widget",
+           "widgetType": "icon",
+           "isInner": false,
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-cake-candles",
+             "library": "fa-solid"
+            },
+            "view": "stacked",
+            "shape": "square",
+            "primary_color": "#231B2B",
+            "secondary_color": "#9CCBF2",
+            "size": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "icon_padding": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "border_radius": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "align": "left"
+           },
+           "elements": []
+          },
+          {
+           "id": "bf69f9ae",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Cumpleaños y eventos",
+            "header_size": "h2",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 32,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.015,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "d4f356d5",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "2 preguntas",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "3592561d",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "f7df68ac",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "isInner": false,
+         "settings": {
+          "tabs": [
+           {
+            "_id": "tgtw73s",
+            "tab_title": "¿Puedo armar el cumpleaños a mi medida?",
+            "tab_content": "<p>Sí. Puedes combinar recorrido por el museo, talleres en los laboratorios BIO, Inventores y Pequeños Inventores, proyecciones en el Cine Domo, salón decorado y souvenirs. Todo está en el brochure de cumpleaños.</p><p><a href=\"/ven-en-grupo/\"><strong>Ven en grupo →</strong></a></p>"
+           },
+           {
+            "_id": "w66jp9t",
+            "tab_title": "¿Qué servicios ofrecen para eventos corporativos?",
+            "tab_content": "<p>Acompañamiento logístico, asesoría en producción, mobiliario, sonido, catering y parqueadero, en el Domo, las salas digitales, las aulas o con recorridos exclusivos.</p>"
+           }
+          ],
+          "faq_schema": "yes",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "title_html_tag": "h3",
+          "border_width": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "title_background": "rgba(0,0,0,0)",
+          "tab_active_color": "#6B5BD6",
+          "title_color": "#231B2B",
+          "icon_color": "#231B2B",
+          "icon_active_color": "#6B5BD6",
+          "icon_align": "right",
+          "content_background_color": "rgba(0,0,0,0)",
+          "content_color": "#4F4955",
+          "title_padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "4",
+           "bottom": "22",
+           "left": "4",
+           "isLinked": false
+          },
+          "content_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "56",
+           "bottom": "24",
+           "left": "4",
+           "isLinked": false
+          },
+          "title_typography_typography": "custom",
+          "title_typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "title_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "title_typography_font_weight": "700",
+          "title_typography_line_height": {
+           "unit": "em",
+           "size": 1.35,
+           "sizes": []
+          },
+          "title_typography_font_family": "Montserrat",
+          "content_typography_typography": "custom",
+          "content_typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "content_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "content_typography_font_weight": "400",
+          "content_typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "content_typography_font_family": "Montserrat",
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2168c762",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
+       "unit": "px",
+       "size": 64
+      },
+      "flex_gap_tablet": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px",
+       "size": 20
+      },
+      "flex_align_items": "flex-start",
+      "_element_id": "maloka"
+     },
+     "elements": [
+      {
+       "id": "1733a1b8",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 32,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "51e71ae8",
+         "elType": "container",
+         "isInner": true,
+         "settings": {
+          "container_type": "flex",
+          "flex_direction": "column",
+          "content_width": "full",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px",
+           "size": 12
+          },
+          "flex_align_items": "flex-start",
+          "padding": {
+           "unit": "px",
+           "top": "28",
+           "right": "28",
+           "bottom": "28",
+           "left": "28",
+           "isLinked": true
+          },
+          "padding_mobile": {
+           "unit": "px",
+           "top": "20",
+           "right": "20",
+           "bottom": "20",
+           "left": "20",
+           "isLinked": true
+          },
+          "background_background": "classic",
+          "background_color": "#B4A5F5",
+          "sticky": "top",
+          "sticky_on": [
+           "desktop"
+          ],
+          "sticky_offset": 104,
+          "sticky_parent": "yes"
+         },
+         "elements": [
+          {
+           "id": "5870d764",
+           "elType": "widget",
+           "widgetType": "icon",
+           "isInner": false,
+           "settings": {
+            "selected_icon": {
+             "value": "far fa-building",
+             "library": "fa-regular"
+            },
+            "view": "stacked",
+            "shape": "square",
+            "primary_color": "#231B2B",
+            "secondary_color": "#B4A5F5",
+            "size": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "icon_padding": {
+             "unit": "px",
+             "size": 16,
+             "sizes": []
+            },
+            "border_radius": {
+             "unit": "px",
+             "top": "0",
+             "right": "0",
+             "bottom": "0",
+             "left": "0",
+             "isLinked": true
+            },
+            "align": "left"
+           },
+           "elements": []
+          },
+          {
+           "id": "cef8eadf",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "Maloka",
+            "header_size": "h2",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 40,
+             "sizes": []
+            },
+            "typography_font_size_tablet": {
+             "unit": "px",
+             "size": 32,
+             "sizes": []
+            },
+            "typography_font_size_mobile": {
+             "unit": "px",
+             "size": 26,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.1,
+             "sizes": []
+            },
+            "typography_letter_spacing": {
+             "unit": "em",
+             "size": -0.015,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          },
+          {
+           "id": "9f2fe8fb",
+           "elType": "widget",
+           "widgetType": "heading",
+           "isInner": false,
+           "settings": {
+            "title": "5 preguntas",
+            "header_size": "div",
+            "title_color": "#231B2B",
+            "typography_typography": "custom",
+            "typography_font_size": {
+             "unit": "px",
+             "size": 15,
+             "sizes": []
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+             "unit": "em",
+             "size": 1.3,
+             "sizes": []
+            },
+            "typography_font_family": "Montserrat"
+           },
+           "elements": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "550ba92f",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "width": {
+         "unit": "%",
+         "size": 64,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        }
+       },
+       "elements": [
+        {
+         "id": "00136550",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "isInner": false,
+         "settings": {
+          "tabs": [
+           {
+            "_id": "gv2smv2",
+            "tab_title": "¿Cómo puedo trabajar en Maloka?",
+            "tab_content": "<p>Revisa las ofertas vigentes y envía tu hoja de vida a procesoseleccion@maloka.org.</p><p><a href=\"/descubre/conoce-maloka/trabaja-con-nosotros/\"><strong>Trabaja con nosotros →</strong></a></p><p><em>Por validar con el equipo.</em></p>"
+           },
+           {
+            "_id": "mjauq58",
+            "tab_title": "¿Maloka hace proyectos fuera del museo o en otras ciudades?",
+            "tab_content": "<p>¡Claro que sí! Con Maloka viajera llevamos exposiciones a cualquier municipio del país, y con Crea con Maloka diseñamos proyectos a la medida con empresas, entidades y colegios.</p><p><a href=\"/crea-con-maloka/maloka-viajera/\"><strong>Maloka viajera →</strong></a></p>"
+           },
+           {
+            "_id": "enhgznf",
+            "tab_title": "¿Puedo apoyar económicamente a Maloka?",
+            "tab_content": "<p>Sí: puedes hacer tu donación y «abrazar a Maloka» para que siga con su misión.</p><p><a href=\"https://maloka.org/compra-tus-entradas\" target=\"_blank\" rel=\"noopener\"><strong>Hacer una donación ↗</strong></a></p><p><em>Por validar con el equipo.</em></p>"
+           },
+           {
+            "_id": "wmjolck",
+            "tab_title": "¿Qué hago si conozco una situación de lavado de activos o financiación del terrorismo relacionada con Maloka?",
+            "tab_content": "<p>Escríbenos a denunciaslaft@maloka.org para proceder con las investigaciones y verificaciones correspondientes.</p><p><a href=\"mailto:denunciaslaft@maloka.org\"><strong>denunciaslaft@maloka.org</strong></a></p>"
+           },
+           {
+            "_id": "ljh7jra",
+            "tab_title": "¿Dónde están los informes y la información de transparencia?",
+            "tab_content": "<p>En Conoce Maloka encuentras los informes de gestión, la Junta Directiva y el Sistema Integrado de Gestión; la información como entidad sin ánimo de lucro está en ESAL.</p><p><a href=\"/esal/\"><strong>ESAL →</strong></a></p>"
+           }
+          ],
+          "faq_schema": "yes",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "title_html_tag": "h3",
+          "border_width": {
+           "unit": "px",
+           "size": 0,
+           "sizes": []
+          },
+          "title_background": "rgba(0,0,0,0)",
+          "tab_active_color": "#6B5BD6",
+          "title_color": "#231B2B",
+          "icon_color": "#231B2B",
+          "icon_active_color": "#6B5BD6",
+          "icon_align": "right",
+          "content_background_color": "rgba(0,0,0,0)",
+          "content_color": "#4F4955",
+          "title_padding": {
+           "unit": "px",
+           "top": "22",
+           "right": "4",
+           "bottom": "22",
+           "left": "4",
+           "isLinked": false
+          },
+          "content_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "56",
+           "bottom": "24",
+           "left": "4",
+           "isLinked": false
+          },
+          "title_typography_typography": "custom",
+          "title_typography_font_size": {
+           "unit": "px",
+           "size": 19,
+           "sizes": []
+          },
+          "title_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "title_typography_font_weight": "700",
+          "title_typography_line_height": {
+           "unit": "em",
+           "size": 1.35,
+           "sizes": []
+          },
+          "title_typography_font_family": "Montserrat",
+          "content_typography_typography": "custom",
+          "content_typography_font_size": {
+           "unit": "px",
+           "size": 17,
+           "sizes": []
+          },
+          "content_typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "content_typography_font_weight": "400",
+          "content_typography_line_height": {
+           "unit": "em",
+           "size": 1.65,
+           "sizes": []
+          },
+          "content_typography_font_family": "Montserrat",
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "92a00d6d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "container_type": "flex",
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1280,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px",
+     "size": 40
+    },
+    "flex_gap_mobile": {
+     "column": "28",
+     "row": "28",
+     "isLinked": true,
+     "unit": "px",
+     "size": 28
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "80",
+     "bottom": "96",
+     "left": "80",
+     "isLinked": false
+    },
+    "padding_tablet": {
+     "unit": "px",
+     "top": "80",
+     "right": "40",
+     "bottom": "80",
+     "left": "40",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "16",
+     "bottom": "64",
+     "left": "16",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#B4A5F5"
+   },
+   "elements": [
+    {
+     "id": "2927db55",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "container_type": "flex",
+      "flex_direction": "row",
+      "content_width": "full",
+      "flex_wrap": "nowrap",
+      "flex_direction_tablet": "column",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "64",
+       "row": "64",
+       "isLinked": true,
+       "unit": "px",
+       "size": 64
+      },
+      "flex_gap_tablet": {
+       "column": "40",
+       "row": "40",
+       "isLinked": true,
+       "unit": "px",
+       "size": 40
+      },
+      "flex_align_items": "flex-end"
+     },
+     "elements": [
+      {
+       "id": "3c2545a0",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "width": {
+         "unit": "%",
+         "size": 56,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_align_items": "flex-start"
+       },
+       "elements": [
+        {
+         "id": "18198fed",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "21 respuestas y contando",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "600",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.4,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "f4bfc592",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "¿No encontraste tu respuesta?",
+          "header_size": "h2",
+          "title_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 64,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 48,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 38,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.05,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "em",
+           "size": -0.025,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "331393d8",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "container_type": "flex",
+        "flex_direction": "column",
+        "content_width": "full",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px",
+         "size": 16
+        },
+        "width": {
+         "unit": "%",
+         "size": 40,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_align_items": "flex-start"
+       },
+       "elements": [
+        {
+         "id": "18dfde48",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Contáctanos →",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "link": {
+           "url": "/contacto/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_element_width": "auto",
+          "_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "4",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "3",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 24,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 20,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "9b313f65",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>WhatsApp, teléfono o correo: te respondemos de 24 a 72 horas hábiles.</p>",
+          "text_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

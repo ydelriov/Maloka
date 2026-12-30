@@ -6476,21 +6476,6 @@
             "_id": "6xgy6g6",
             "tab_title": "¿Puedo armar el cumpleaños a mi medida?",
             "tab_content": "<p>Sí. Puedes combinar recorrido por el museo, talleres en los laboratorios BIO, Inventores y Pequeños Inventores, proyecciones en el Cine Domo, salón decorado y souvenirs. Todo está en el brochure de cumpleaños.</p>"
-           },
-           {
-            "_id": "i8gx1ea",
-            "tab_title": "¿Qué servicios ofrecen para eventos corporativos?",
-            "tab_content": "<p>Acompañamiento logístico, asesoría en producción, mobiliario, sonido, catering y parqueadero, en el Domo, las salas digitales, las aulas o con recorridos exclusivos.</p>"
-           },
-           {
-            "_id": "2eqd0a0",
-            "tab_title": "¿Mi colegio oficial puede venir gratis?",
-            "tab_content": "<p>Sí, si está en Bogotá o Cundinamarca, con el programa Maloka Puertas Abiertas. Escribe a gratuidad@maloka.org para conocer el proceso.</p>"
-           },
-           {
-            "_id": "6wley0p",
-            "tab_title": "¿Cuántas personas pueden ingresar al día con Maloka Puertas Abiertas?",
-            "tab_content": "<p>Hay 80 cupos diarios, con registro previo y aprobación. Las reservas se hacen con mínimo 72 horas de anticipación y se activan a inicios de cada mes.</p>"
            }
           ],
           "selected_icon": {
@@ -6568,6 +6553,64 @@
            "sizes": []
           },
           "content_typography_font_family": "Montserrat"
+         },
+         "elements": []
+        },
+        {
+         "id": "0346b64d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Ver todas las preguntas →",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "link": {
+           "url": "/preguntas-frecuentes/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_element_width": "auto",
+          "_margin": {
+           "unit": "px",
+           "top": "24",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "2",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "2",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
          "elements": []
         }

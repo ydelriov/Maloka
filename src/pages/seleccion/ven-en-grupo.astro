@@ -17,9 +17,11 @@ import NFooter from '../../components/n/NFooter.astro';
 import Icon from '../../components/ui/Icon.astro';
 import g from '../../data/grupos-v13.json';
 import site from '../../data/site.json';
+import { rutaPara } from '../../lib/rutas.js';
 import { url } from '../../lib/url.js';
 import '../../styles/noche.css';
 const G = 'seleccion';
+const ruta = rutaPara(G);
 const P = Object.fromEntries(g.publicos.map((p) => [p.id, p]));
 const anclas = [
   { id: 'colegios', label: 'Colegios' }, { id: 'cumpleanos', label: 'Cumpleaños' }, { id: 'empresas', label: 'Empresas' },
@@ -188,12 +190,13 @@ const ante = (id) => P[id].ante;
           <a class="n-a" href={g.hero.tips.url} {...nt}><Icon name="download" size="18" />{g.hero.tips.texto} (PDF)</a>
         </div>
         <div class="vg-faq">
-          {g.preguntas.map((q, i) => (
+          {g.preguntas.slice(0, 4).map((q, i) => (
             <details class="vg-q" open={i === 0}>
               <summary><span>{q.p}</span><Icon name="down" size="22" /></summary>
               <p>{q.r}</p>
             </details>
           ))}
+          <a class="n-a vg-faq-todas" href={ruta('Preguntas frecuentes')}>Ver todas las preguntas<Icon name="arrow" size="20" /></a>
         </div>
       </div>
     </section>
@@ -318,6 +321,7 @@ const ante = (id) => P[id].ante;
   .vg-pr { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
   .vg-pr .n-lead a { color: inherit; font-weight: 700; }
   .vg-faq { border-top: 2px solid var(--n-noche); }
+  .vg-faq-todas { margin-top: 24px; }
   .vg-q { border-bottom: 2px solid var(--n-noche); }
   .vg-q summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 4px; font-size: 19px; font-weight: 700; cursor: pointer; list-style: none; }
   .vg-q summary::-webkit-details-marker { display: none; }

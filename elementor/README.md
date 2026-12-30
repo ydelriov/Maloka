@@ -7,6 +7,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `header-v13.json` | Header: logo, menú y botón «Compra tus entradas» | Plantillas › Theme Builder › Header |
 | `footer-v13.json` | Footer con la información de maloka.org: boletín, redes, Maloka, ubicación, Corporación Maloka (enlaces en 2 columnas, 3 en tableta), certificaciones y NIT | Plantillas › Theme Builder › Footer |
 | `institucional-<página>-v13.json` (4) | Páginas del footer: Contacto, Contratación, ESAL y Tratamiento de datos | Una página cada una (ver «Páginas institucionales del footer») |
+| `preguntas-frecuentes-v13.json` | Preguntas frecuentes: las 21 preguntas en 4 categorías, con Acordeón y FAQ schema | Página `preguntas-frecuentes` (ver «Preguntas frecuentes») |
 | `header-v13-megamenu.json` | Header ya armado con el widget Menú (mega menú) y sus 4 paneles, exportado de pruebas.maloka.org | Plantillas › Theme Builder › Header (reemplaza los pasos 1 y 2 de abajo) |
 | `menu-paneles-v13.json` | Los 4 paneles en hueso del mega menú (Visítanos, Ven en grupo, Descubre, Crea con Maloka) | Plantillas › Plantillas guardadas |
 | `logo-maloka.svg` / `.png` | Logo de las maquetas, por si el sitio aún no tiene uno | Apariencia › Personalizar › Identidad del sitio |
@@ -340,6 +341,17 @@ Maquetas: https://ydelriov.github.io/Maloka/seleccion/contacto/, `/contratacion/
 **Cómo importarlas:** crea cada página con su slug; Elementor › carpeta › **Importar** › su JSON › **Insertar**; plantilla
 **Elementor ancho completo**. **Al abrir una convocatoria nueva:** duplica la tarjeta del proceso, cambia el estado a «Abierta»
 (fondo menta) y elimina el aviso de «no hay convocatorias». **Cada año:** actualiza las cifras, los textos y los PDF de ESAL.
+
+## Preguntas frecuentes
+
+Maqueta: https://ydelriov.github.io/Maloka/seleccion/preguntas-frecuentes/ · datos en `src/data/faq-v13.json` (a partir de
+maloka.org/preguntas-frecuentes/ y de las preguntas de Visítanos, Ven en grupo y Contacto). Se genera con
+`python3 scripts/elementor-institucional.py`.
+
+- **Estructura:** cabecera con accesos a las 4 categorías (Tu visita, Grupos y colegios, Cumpleaños y eventos, Maloka). Cada categoría lleva una tarjeta de color fija a la izquierda y un widget **Acordeón** con **FAQ Schema** activado (Google puede mostrar las preguntas en los resultados). Cierra con «¿No encontraste tu respuesta?», que lleva a Contacto, en lavanda.
+- **Buscador:** la maqueta tiene un buscador que filtra las preguntas mientras se escribe. Elementor no lo trae de forma nativa: se puede omitir o agregar con un widget HTML que filtre los títulos del acordeón.
+- **Slug:** `preguntas-frecuentes`, la misma ruta de maloka.org, para no perder enlaces ni posicionamiento.
+- **Enlaces:** el footer y el menú de Visítanos llevan a esta página. Visítanos y Ven en grupo muestran solo sus 4 preguntas principales, con «Ver todas las preguntas».
 
 ## Agéndate · una agenda que se actualiza sola
 

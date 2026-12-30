@@ -65,31 +65,7 @@
    "url": "https://forms.gle/iPLFZxvPBK9UqYjJA"
   },
   "direccion": "Cra. 68D # 24A - 51, Bogotá, Colombia",
-  "mapa": "https://maps.google.com/?q=Maloka+Bogot%C3%A1",
-  "tramites": [
-   {
-    "titulo": "Trabajar en Maloka",
-    "texto": "Envía tu hoja de vida para las ofertas vigentes.",
-    "correo": "procesoseleccion@maloka.org",
-    "enlace": {
-     "texto": "Ver ofertas",
-     "ruta": "Trabaja con nosotros"
-    },
-    "porValidar": true
-   },
-   {
-    "titulo": "Donaciones",
-    "texto": "Apoya la misión de Maloka con tu donación: «Abraza a Maloka».",
-    "url": "https://maloka.org/compra-tus-entradas",
-    "enlaceTexto": "Hacer una donación",
-    "porValidar": true
-   },
-   {
-    "titulo": "Denuncias de lavado de activos o financiación del terrorismo",
-    "texto": "Si conoces una situación que atente contra el buen nombre de Maloka relacionada con estos delitos, escríbenos para investigarla.",
-    "correo": "denunciaslaft@maloka.org"
-   }
-  ]
+  "mapa": "https://maps.google.com/?q=Maloka+Bogot%C3%A1"
  },
  "contratacion": {
   "titulo": "Contratación",
@@ -208,12 +184,7 @@
     "texto": "Memoria económica del año 2025.",
     "doc": "https://maloka.org/wp-content/uploads/2026/06/Memoria-Economica-Ano-2025.pdf"
    }
-  ],
-  "denuncias": {
-   "titulo": "Línea de denuncias",
-   "texto": "Si conoces alguna situación de lavado de activos o financiación del terrorismo relacionada con Maloka, escríbenos para proceder con las investigaciones y verificaciones correspondientes.",
-   "correo": "denunciaslaft@maloka.org"
-  }
+  ]
  },
  "datos": {
   "titulo": "Tratamiento de datos personales",

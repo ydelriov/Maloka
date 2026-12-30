@@ -9,6 +9,7 @@ Escribe en elementor/:
   institucional-contratacion-v13.json          Aviso sin convocatorias abiertas, procesos anteriores, proveedores (hueso)
   institucional-esal-v13.json                  Qué es una ESAL y cifras, los 14 puntos del Decreto 2150 (noche), más gestión (hueso)
   institucional-tratamiento-de-datos-v13.json  Resumen en 4 tarjetas, texto legal con índice, política (lavanda)
+  preguntas-frecuentes-v13.json                Preguntas frecuentes: accesos por categoría y un Acordeón con FAQ schema por categoría
 La última sección nunca va en noche. Solo widgets nativos.
 """
 import glob, json, pathlib, sys
@@ -137,14 +138,6 @@ guardar('institucional-contacto-v13', 'Institucional V13 · Contacto', [
     franja,
     seccion([cabeza('Correos por área', 'Escríbele al área indicada.'),
              grilla([tarjeta_correo(a['titulo'], a['texto'], f"✉ {a['correo']}", f"mailto:{a['correo']}", LAV) for a in c['areas']], 3, 3, 1)], HUESO),
-    seccion([cabeza('Otros trámites', 'Trabajo, donaciones y denuncias.'),
-             grilla([col([H(t_['titulo'], 'h3', **T(20, '700', 1.25)), P(f"<p>{t_['texto']}</p>", **T(15, '400', 1.55))]
-                         + ([enlace(f"✉ {t_['correo']}", f"mailto:{t_['correo']}", NOCHE, 15)] if t_.get('correo') else [])
-                         + ([enlace(f"{t_['enlace']['texto']} →", '/descubre/conoce-maloka/trabaja-con-nosotros/', NOCHE, 15)] if t_.get('enlace') else [])
-                         + ([enlace(f"{t_['enlaceTexto']} ↗", t_['url'], NOCHE, 15, True)] if t_.get('url') else []),
-                         gap_px=12, flex_align_items='flex-start', padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=HUESO,
-                         border_border='solid', border_width=dim(6, 0, 0, 0), border_color=PASTEL[['menta', 'amarillo', 'salmon'][i % 3]])
-                     for i, t_ in enumerate(c['tramites'])], 3, 2, 1)], BLANCO),
     cierre('Ven a Maloka', 'También te esperamos en persona.',
            [H(f"📍 {c['direccion']}", **T(20, '700', 1.3)),
             P(f"<p>Museo abierto todos los días · {site['horarios']['semana']['dias']}: {site['horarios']['semana']['texto']} · "
@@ -198,16 +191,10 @@ guardar('institucional-esal-v13', 'Institucional V13 · ESAL', [
                                             for i, cf in enumerate(e['cifras'])])], BLANCO),
     seccion([cabeza('Decreto 2150 de 2017', 'Los 14 puntos, uno por uno.', 'Lo que dice cada punto y, cuando aplica, el documento que lo respalda.', True),
              grilla(puntos, 3, 2, 1)], NOCHE),
-    seccion([container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(20),
-                        'padding': dim(28), 'padding_mobile': dim(22), 'background_background': 'classic', 'background_color': PASTEL['salmon']},
-                       [icono('circle-info', NOCHE, PASTEL['salmon'], 26),
-                        col([H(e['denuncias']['titulo'], 'h2', **T(24, '700', 1.25, m=20)), P(f"<p>{e['denuncias']['texto']}</p>", NOCHE, **T(16, '400', 1.55)),
-                             enlace(f"✉ {e['denuncias']['correo']}", f"mailto:{e['denuncias']['correo']}", NOCHE, 16)],
-                            gap_px=8, flex_align_items='flex-start', _flex_size='grow', width=sz(85, '%'), width_mobile=sz(100, '%'))])], BLANCO),
     seccion([dos([ante('Transparencia'), h2('Conoce más de nuestra gestión.')],
                  [container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(32, 14)},
                             [enlace('Informes de gestión →', '/descubre/conoce-maloka/informes-de-gestion/'), enlace('Junta Directiva →', '/descubre/conoce-maloka/junta-directiva/'),
-                             enlace('Contacto →', '/contacto/')])], align='flex-end')], HUESO)])
+                             enlace('Contacto →', '/contacto/'), enlace('Línea de denuncias →', '/preguntas-frecuentes/#maloka')])], align='flex-end')], HUESO)])
 
 # ---------- Tratamiento de datos ----------
 t = d['datos']
@@ -238,3 +225,56 @@ guardar('institucional-tratamiento-de-datos-v13', 'Institucional V13 · Tratamie
            [H(f"{t['politica']['texto']} ↗", link=url(t['politica']['url'], external=True), _padding=dim(0, 0, 4, 0), _border_border='solid',
               _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(22, '700', 1.25, m=19)),
             H(f"✉  Escríbenos a {t['correo']}", link=url(f"mailto:{t['correo']}"), **T(18, '600', 1.4))])])
+
+# ---------- Preguntas frecuentes ----------
+fq = json.loads((RAIZ / 'src/data/faq-v13.json').read_text())
+RUTA_FQ = {'Horarios y tarifas': '/visitanos/#horarios', 'Cómo llegar': '/visitanos/#llegar', 'Ven en grupo': '/ven-en-grupo/', 'Maloka viajera': '/crea-con-maloka/maloka-viajera/',
+           'Trabaja con nosotros': '/descubre/conoce-maloka/trabaja-con-nosotros/', 'ESAL': '/esal/'}
+ICONO.update({'ticket': ('ticket', 'fa-solid'), 'school': ('school', 'fa-solid'), 'cake': ('cake-candles', 'fa-solid'), 'building': ('building', 'fa-regular')})
+
+
+def respuesta(q_):
+    h_ = f"<p>{q_['r']}</p>"
+    if q_.get('enlace'):
+        e_ = q_['enlace']
+        u_ = RUTA_FQ.get(e_.get('ruta'), e_.get('url'))
+        h_ += f"<p><a href=\"{u_}\"{' target=\"_blank\" rel=\"noopener\"' if e_.get('url') else ''}><strong>{e_['texto']} {'↗' if e_.get('url') else '→'}</strong></a></p>"
+    if q_.get('correo'):
+        h_ += f"<p><a href=\"mailto:{q_['correo']}\"><strong>{q_['correo']}</strong></a></p>"
+    if q_.get('porValidar'):
+        h_ += '<p><em>Por validar con el equipo.</em></p>'
+    return h_
+
+
+bloques_fq = []
+for c_ in fq['categorias']:
+    color = PASTEL[c_['color']]
+    tarjeta = col([icono(c_['icono'], NOCHE, color, 26), H(c_['label'], 'h2', **T(40, '700', 1.1, t=32, m=26, ls=-0.015)), H(f"{len(c_['preguntas'])} preguntas", **T(15, '700', 1.3))],
+                  gap_px=12, flex_align_items='flex-start', padding=dim(28), padding_mobile=dim(20), background_background='classic', background_color=color,
+                  sticky='top', sticky_on=['desktop'], sticky_offset=104, sticky_parent='yes')
+    acordeon = widget('accordion', {'tabs': [{'_id': rid(), 'tab_title': q_['p'], 'tab_content': respuesta(q_)} for q_ in c_['preguntas']], 'faq_schema': 'yes',
+                                    'selected_icon': fa('plus', 'fa-solid'), 'selected_active_icon': fa('minus', 'fa-solid'), 'title_html_tag': 'h3',
+                                    'border_width': sz(0), 'title_background': 'rgba(0,0,0,0)', 'tab_active_color': LAV_OSC, 'title_color': NOCHE, 'icon_color': NOCHE,
+                                    'icon_active_color': LAV_OSC, 'icon_align': 'right', 'content_background_color': 'rgba(0,0,0,0)', 'content_color': TX2,
+                                    'title_padding': dim(22, 4), 'content_padding': dim(0, 56, 24, 4),
+                                    **typo('title_typography', size=19, size_m=17, weight='700', lh=1.35, family=F),
+                                    **typo('content_typography', size=17, size_m=16, weight='400', lh=1.65, family=F),
+                                    '_border_border': 'solid', '_border_width': dim(2, 0, 0, 0), '_border_color': NOCHE})
+    bloques_fq.append(container({'flex_direction': 'row', 'content_width': 'full', 'flex_wrap': 'nowrap', 'flex_direction_tablet': 'column', 'flex_direction_mobile': 'column',
+                                 'flex_gap': gap(64), 'flex_gap_tablet': gap(20), 'flex_align_items': 'flex-start', '_element_id': c_['id']},
+                                [col([tarjeta], gap_px=0, width=sz(32, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%')),
+                                 col([acordeon], gap_px=0, width=sz(64, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'))]))
+accesos = [H(f"{c_['label']}  ·  {len(c_['preguntas'])}", link=url(f"#{c_['id']}"), _element_width='auto', _padding=dim(12, 16), _background_background='classic',
+             _background_color=PASTEL[c_['color']], **T(16, '700', 1.3)) for c_ in fq['categorias']]
+total_fq = sum(len(c_['preguntas']) for c_ in fq['categorias'])
+guardar('preguntas-frecuentes-v13', 'Preguntas frecuentes V13', [
+    seccion([H('Inicio / Preguntas frecuentes', color=TX2, **T(14, '600', 1.4)),
+             H('¿En qué te <span style="color:#6B5BD6">ayudamos?</span>', 'h1', **T(88, '700', 0.98, t=64, m=44, ls=-0.03)),
+             P(f"<p>{fq['lead']}</p>", _element_width='initial', _element_custom_width=sz(640), _element_custom_width_mobile=sz(100, '%'), **T(19, '400', 1.55, m=17)),
+             container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(10)}, accesos)],
+            HUESO, flex_gap=gap(18), padding=dim(32, 80, 56, 80), padding_tablet=dim(28, 40, 48, 40), padding_mobile=dim(24, 16, 40, 16), flex_align_items='flex-start'),
+    seccion(bloques_fq, BLANCO, flex_gap=gap(64)),
+    cierre(f'{total_fq} respuestas y contando', '¿No encontraste tu respuesta?',
+           [H('Contáctanos →', link=url('/contacto/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
+              _border_color=NOCHE, **T(24, '700', 1.2, m=20)),
+            P('<p>WhatsApp, teléfono o correo: te respondemos de 24 a 72 horas hábiles.</p>', NOCHE, **T(16, '400', 1.5))])])

@@ -1,0 +1,163 @@
+{
+ "fuente": "maloka.org/preguntas-frecuentes/ (diciembre de 2026), complementada con Visítanos, Ven en grupo y Contacto.",
+ "titulo": "Preguntas frecuentes",
+ "lead": "Todo lo que nos preguntan sobre la visita, los grupos, los eventos y Maloka, en un solo lugar.",
+ "categorias": [
+  {
+   "id": "visita",
+   "label": "Tu visita",
+   "color": "amarillo",
+   "icono": "ticket",
+   "preguntas": [
+    {
+     "p": "¿Cuál es el horario de Maloka?",
+     "r": "Abrimos todos los días. Lunes a viernes: 11:00 a. m. – 5:00 p. m. Sábados, domingos y festivos: 9:30 a. m. – 6:00 p. m. Venta de entradas hasta una hora antes del cierre.",
+     "enlace": {
+      "texto": "Horarios y tarifas",
+      "ruta": "Horarios y tarifas"
+     }
+    },
+    {
+     "p": "¿Dónde queda Maloka?",
+     "r": "En Bogotá, en el barrio Ciudad Salitre: Carrera 68D # 24A - 51.",
+     "enlace": {
+      "texto": "Cómo llegar",
+      "ruta": "Cómo llegar"
+     }
+    },
+    {
+     "p": "¿Desde qué edad se paga la entrada?",
+     "r": "La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido exploratorio presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años."
+    },
+    {
+     "p": "¿Cuánto dura la visita?",
+     "r": "El recorrido exploratorio dura de 2 a 3 horas. Con una función del Cine Domo, unas 4 horas."
+    },
+    {
+     "p": "¿Dónde compro las entradas?",
+     "r": "En línea en TuBoleta; es lo recomendable, porque en taquilla las entradas pueden agotarse. En taquilla recibimos efectivo, tarjeta débito y crédito. Si vienes con un grupo de 20 personas o más, cotiza tu visita en Ven en grupo."
+    },
+    {
+     "p": "¿La visita es guiada?",
+     "r": "No: recorres las salas a tu ritmo, según tus intereses y tu tiempo. En distintos puntos hay mediadores que te orientan sobre las salas y sus contenidos, y la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.",
+     "enlace": {
+      "texto": "Abrir la guía de Maloka",
+      "url": "https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter"
+     }
+    },
+    {
+     "p": "¿Maloka tiene parqueadero?",
+     "r": "Sí. Está al respaldo del museo, con entrada por la Calle 25, y tiene espacios para carros, motos y bicicletas. El parqueadero tiene costo; consulta las tarifas en Cómo llegar."
+    },
+    {
+     "p": "¿Hay dónde comer?",
+     "r": "Sí. Maloka tiene restaurante, confitería y puntos de comida para recargar energía durante la visita.",
+     "porValidar": true
+    },
+    {
+     "p": "¿Puedo ir con mi mascota?",
+     "r": "No. El ingreso de mascotas no está permitido."
+    }
+   ]
+  },
+  {
+   "id": "grupos",
+   "label": "Grupos y colegios",
+   "color": "menta",
+   "icono": "school",
+   "preguntas": [
+    {
+     "p": "¿Desde cuántas personas se considera un grupo?",
+     "r": "Desde 20 personas reservamos y cotizamos como grupo: llena el formulario de cotización o escríbenos a info@maloka.org. Para Maloka Puertas Abiertas, cada grupo es de máximo 30 personas con al menos un adulto a cargo."
+    },
+    {
+     "p": "¿Tienen tarifas especiales para grupos?",
+     "r": "Sí. Colegios, cumpleaños y empresas tienen tarifas especiales. Llena el formulario de cotización o escríbenos a info@maloka.org.",
+     "enlace": {
+      "texto": "Cotiza tu visita",
+      "ruta": "Ven en grupo"
+     }
+    },
+    {
+     "p": "¿Qué incluye una salida escolar?",
+     "r": "Recorrido por las salas interactivas, actividades y talleres. Descarga la bitácora de actividades sugeridas para la edad de tus estudiantes y revisa los tips para preparar la visita."
+    },
+    {
+     "p": "¿Mi colegio oficial puede venir gratis?",
+     "r": "Sí, si está en Bogotá o Cundinamarca, con el programa Maloka Puertas Abiertas. Escribe a gratuidad@maloka.org para conocer el proceso."
+    },
+    {
+     "p": "¿Cuántas personas pueden ingresar al día con Maloka Puertas Abiertas?",
+     "r": "Hay 80 cupos diarios, con registro previo y aprobación. Las reservas se hacen con mínimo 72 horas de anticipación y se activan a inicios de cada mes."
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "label": "Cumpleaños y eventos",
+   "color": "cielo",
+   "icono": "cake",
+   "preguntas": [
+    {
+     "p": "¿Puedo armar el cumpleaños a mi medida?",
+     "r": "Sí. Puedes combinar recorrido por el museo, talleres en los laboratorios BIO, Inventores y Pequeños Inventores, proyecciones en el Cine Domo, salón decorado y souvenirs. Todo está en el brochure de cumpleaños.",
+     "enlace": {
+      "texto": "Ven en grupo",
+      "ruta": "Ven en grupo"
+     }
+    },
+    {
+     "p": "¿Qué servicios ofrecen para eventos corporativos?",
+     "r": "Acompañamiento logístico, asesoría en producción, mobiliario, sonido, catering y parqueadero, en el Domo, las salas digitales, las aulas o con recorridos exclusivos."
+    }
+   ]
+  },
+  {
+   "id": "maloka",
+   "label": "Maloka",
+   "color": "lavanda",
+   "icono": "building",
+   "preguntas": [
+    {
+     "p": "¿Cómo puedo trabajar en Maloka?",
+     "r": "Revisa las ofertas vigentes y envía tu hoja de vida a procesoseleccion@maloka.org.",
+     "enlace": {
+      "texto": "Trabaja con nosotros",
+      "ruta": "Trabaja con nosotros"
+     },
+     "porValidar": true
+    },
+    {
+     "p": "¿Maloka hace proyectos fuera del museo o en otras ciudades?",
+     "r": "¡Claro que sí! Con Maloka viajera llevamos exposiciones a cualquier municipio del país, y con Crea con Maloka diseñamos proyectos a la medida con empresas, entidades y colegios.",
+     "enlace": {
+      "texto": "Maloka viajera",
+      "ruta": "Maloka viajera"
+     }
+    },
+    {
+     "p": "¿Puedo apoyar económicamente a Maloka?",
+     "r": "Sí: puedes hacer tu donación y «abrazar a Maloka» para que siga con su misión.",
+     "enlace": {
+      "texto": "Hacer una donación",
+      "url": "https://maloka.org/compra-tus-entradas"
+     },
+     "porValidar": true
+    },
+    {
+     "p": "¿Qué hago si conozco una situación de lavado de activos o financiación del terrorismo relacionada con Maloka?",
+     "r": "Escríbenos a denunciaslaft@maloka.org para proceder con las investigaciones y verificaciones correspondientes.",
+     "correo": "denunciaslaft@maloka.org"
+    },
+    {
+     "p": "¿Dónde están los informes y la información de transparencia?",
+     "r": "En Conoce Maloka encuentras los informes de gestión, la Junta Directiva y el Sistema Integrado de Gestión; la información como entidad sin ánimo de lucro está en ESAL.",
+     "enlace": {
+      "texto": "ESAL",
+      "ruta": "ESAL"
+     }
+    }
+   ]
+  }
+ ]
+}

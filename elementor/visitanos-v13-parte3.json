@@ -4267,21 +4267,6 @@
             "_id": "8c18a60",
             "tab_title": "¿La visita es guiada?",
             "tab_content": "<p>No: recorres las salas a tu ritmo, según tus intereses y tu tiempo. En distintos puntos hay mediadores que te orientan sobre las salas y sus contenidos, y la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects. <a href=\"https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter\" target=\"_blank\" rel=\"noopener\">Abrir la guía de Maloka ↗</a></p>"
-           },
-           {
-            "_id": "3d799b8",
-            "tab_title": "¿Maloka tiene parqueadero?",
-            "tab_content": "<p>Sí. Está al respaldo del museo, con entrada por la Calle 25, y tiene espacios para carros, motos y bicicletas. El parqueadero tiene costo; consulta las tarifas en Cómo llegar.</p>"
-           },
-           {
-            "_id": "33ed6c5",
-            "tab_title": "¿Hay dónde comer?",
-            "tab_content": "<p>Sí. Maloka tiene restaurante, confitería y puntos de comida para recargar energía durante la visita.</p><p><em>Por validar con el equipo.</em></p>"
-           },
-           {
-            "_id": "a1ff869",
-            "tab_title": "¿Puedo ir con mi mascota?",
-            "tab_content": "<p>No. El ingreso de mascotas no está permitido.</p>"
            }
           ],
           "selected_icon": {
@@ -4360,6 +4345,64 @@
           },
           "content_typography_font_family": "Montserrat",
           "custom_css": "selector .elementor-accordion { border-top: 2px solid #231B2B; }\nselector .elementor-accordion .elementor-accordion-item { border: 0 !important; border-bottom: 2px solid #231B2B !important; }\nselector .elementor-accordion .elementor-tab-title, selector .elementor-accordion .elementor-tab-content { border: 0 !important; }\nselector .elementor-accordion .elementor-tab-title:hover { background: #FFE25C; }\nselector .elementor-accordion-icon i { font-size: 16px; }\nselector .elementor-accordion-icon svg { width: 16px; height: 16px; }\nselector .elementor-tab-content p { max-width: 62ch; margin: 0; }\n"
+         },
+         "elements": []
+        },
+        {
+         "id": "0517e334",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Ver todas las preguntas →",
+          "header_size": "div",
+          "title_color": "#231B2B",
+          "link": {
+           "url": "/preguntas-frecuentes/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_element_width": "auto",
+          "_margin": {
+           "unit": "px",
+           "top": "24",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": false
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "2",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_border": "solid",
+          "_border_width": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "2",
+           "left": "0",
+           "isLinked": false
+          },
+          "_border_color": "#231B2B",
+          "typography_typography": "custom",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 16,
+           "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.3,
+           "sizes": []
+          },
+          "typography_font_family": "Montserrat"
          },
          "elements": []
         }
