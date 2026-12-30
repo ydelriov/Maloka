@@ -107,7 +107,12 @@ const ll = v.llegar;
                     <span class="vi-plan-c">
                       {p.ahorro && <span class="n-tag n-tag--menta vi-plan-ahorro">{p.ahorro}</span>}
                       <h4 class="vi-plan-t">{p.titulo}</h4>
-                      <dl class="vi-plan-d">{(g.id === 'combos' ? p.datos.slice(0, 1) : p.datos).map(([k, x]) => <div><dt>{k}</dt><dd>{x}</dd></div>)}</dl>
+                      {g.id === 'combos' ? (
+                        <>
+                          <p class="vi-plan-inc">{p.datos[0][1]}</p>
+                          <dl class="vi-plan-meta">{p.datos.slice(1).map(([k, x]) => <div><dt>{k}:</dt><dd>{x}</dd></div>)}</dl>
+                        </>
+                      ) : <dl class="vi-plan-d">{p.datos.map(([k, x]) => <div><dt>{k}</dt><dd>{x}</dd></div>)}</dl>}
                       <span class="vi-plan-pie">
                         <span class="vi-plan-precio"><b class="t-num">{p.precio}</b></span>
                         <span class="vi-plan-a">Comprar<Icon name="ext" size="18" /><span class="sr-only"> {p.titulo} en TuBoleta (abre en una pestaña nueva)</span></span>
@@ -345,8 +350,11 @@ const ll = v.llegar;
   .vi-planes--h .vi-plan-f { width: 100%; height: 100%; min-height: 168px; aspect-ratio: auto; align-self: stretch; }
   .vi-planes--h .vi-plan-c { gap: 8px; padding: 16px 20px; }
   .vi-planes--h .vi-plan-t { font-size: 19px; }
-  .vi-planes--h .vi-plan-d dt { display: none; }
-  .vi-planes--h .vi-plan-d { font-size: 14px; line-height: 1.45; color: var(--n-texto2); }
+  .vi-plan-inc { font-size: 14px; line-height: 1.45; color: var(--n-texto2); }
+  .vi-plan-meta { display: grid; gap: 2px; font-size: 13px; line-height: 1.4; }
+  .vi-plan-meta div { display: flex; flex-wrap: wrap; gap: 4px; }
+  .vi-plan-meta dt { font-weight: 700; color: var(--n-lavanda-osc); }
+  .vi-plan-meta dd { margin: 0; }
   .vi-planes--h .vi-plan-pie { padding-top: 10px; }
   .vi-planes--h .vi-plan-precio b { font-size: 20px; }
   .vi-planes--h .vi-plan-ahorro { align-self: flex-start; }
@@ -469,7 +477,7 @@ const ll = v.llegar;
     .vi-planes--h .vi-plan-f { width: 112px; height: 112px; min-height: 0; aspect-ratio: 1; align-self: start; }
     .vi-planes--h .vi-plan-c { padding: 12px 14px; }
     .vi-planes--h .vi-plan-t { font-size: 16px; }
-    .vi-planes--h .vi-plan-d { font-size: 13px; }
+    .vi-plan-inc, .vi-plan-meta { font-size: 13px; }
     .vi-plan { grid-template-columns: 128px 1fr; grid-template-rows: none; }
     .vi-plan-f { aspect-ratio: 1; align-self: start; }
     .vi-plan-c, .vi-planes--5 .vi-plan-c { padding: 14px; gap: 8px; }
