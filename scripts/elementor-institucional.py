@@ -281,8 +281,11 @@ guardar('cancelaciones-y-devoluciones-enlaces-v13', 'Cancelaciones y devolucione
 
 # ---------- Preguntas frecuentes ----------
 fq = json.loads((RAIZ / 'src/data/faq-v13.json').read_text())
+if dv.get('publicar'):  # «¿Cómo solicito una devolución?» en «Tu visita», igual que la maqueta
+    next(c_ for c_ in fq['categorias'] if c_['id'] == 'visita')['preguntas'].append(
+        {**dv['pregunta'], 'enlace': {'texto': 'Ver condiciones de cancelación y devolución', 'ruta': 'Cancelaciones y devoluciones'}})
 RUTA_FQ = {'Horarios y tarifas': '/visitanos/#horarios', 'Cómo llegar': '/visitanos/#llegar', 'Ven en grupo': '/ven-en-grupo/', 'Maloka viajera': '/crea-con-maloka/maloka-viajera/',
-           'Trabaja con nosotros': '/descubre/conoce-maloka/trabaja-con-nosotros/', 'ESAL': '/esal/'}
+           'Trabaja con nosotros': '/descubre/conoce-maloka/trabaja-con-nosotros/', 'ESAL': '/esal/', 'Cancelaciones y devoluciones': '/cancelaciones-y-devoluciones/'}
 ICONO.update({'ticket': ('ticket', 'fa-solid'), 'school': ('school', 'fa-solid'), 'cake': ('cake-candles', 'fa-solid'), 'building': ('building', 'fa-regular')})
 
 

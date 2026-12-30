@@ -640,12 +640,13 @@ tiene **título**, **descripción**, **texto del botón** y **enlace**. Para cam
 ítem. El horario de hoy va en su propio contenedor debajo del banner. Slides usa puntos y se pausa al pasar el mouse
 o al tocarlo (no trae botón de pausa).
 
-## Cancelaciones y devoluciones (preparada, NO importar todavía)
+## Cancelaciones y devoluciones (página tipo, con textos de ejemplo)
 
 - `cancelaciones-y-devoluciones-v13.json`: página `/cancelaciones-y-devoluciones/` (cabecera con fecha de actualización, resumen
-  en 4 tarjetas, texto completo con índice fijo y cierre lavanda). Textos de ejemplo (lorem ipsum).
-- `cancelaciones-y-devoluciones-enlaces-v13.json`: piezas para pegar cuando se publique: línea corta en Visítanos (debajo de
-  Planes y tarifas y de Funciones), en Ven en grupo (Cotiza tu visita) y la pregunta «¿Cómo solicito una devolución?» del FAQ.
-  En el footer se suma el enlace «Cancelaciones y devoluciones» en la línea legal, junto a Tratamiento de datos.
-- No importar ni enlazar hasta recibir los textos definitivos de Jurídica (semana del 12 de enero de 2027). En la maqueta todo
-  está apagado con `"publicar": false` en `src/data/devoluciones-v13.json`; para revisarlo en local: `VER_DEVOLUCIONES=1 npm run build`.
+  en 4 tarjetas, texto completo con índice fijo y cierre lavanda). Textos de ejemplo hasta recibir los de Jurídica
+  (semana del 12 de enero de 2027).
+- Los enlaces ya están en los JSON: `footer-v13.json` (línea legal), `visitanos-v13-parte1.json` (debajo de los combos),
+  `visitanos-v13-parte2.json` (debajo de Funciones), `ven-en-grupo-v13.json` (Cotiza tu visita) y `preguntas-frecuentes-v13.json`
+  («¿Cómo solicito una devolución?» en Tu visita).
+- `cancelaciones-y-devoluciones-enlaces-v13.json`: las mismas piezas sueltas, por si se quieren pegar a mano.
+- En la maqueta se apaga todo con `"publicar": false` en `src/data/devoluciones-v13.json`.

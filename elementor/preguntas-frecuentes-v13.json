@@ -5,7 +5,7 @@
  "page_settings": {},
  "content": [
   {
-   "id": "c57e4b5b",
+   "id": "17e478b0",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -61,7 +61,7 @@
    },
    "elements": [
     {
-     "id": "5740f8bd",
+     "id": "1d4a1606",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -86,7 +86,7 @@
      "elements": []
     },
     {
-     "id": "ff468e68",
+     "id": "06160eab",
      "elType": "widget",
      "widgetType": "heading",
      "isInner": false,
@@ -126,7 +126,7 @@
      "elements": []
     },
     {
-     "id": "e8905f81",
+     "id": "ac1e8372",
      "elType": "widget",
      "widgetType": "text-editor",
      "isInner": false,
@@ -166,7 +166,7 @@
      "elements": []
     },
     {
-     "id": "871fbfb7",
+     "id": "c3c5ea32",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -185,12 +185,12 @@
      },
      "elements": [
       {
-       "id": "6c760de0",
+       "id": "a45a8bbb",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
        "settings": {
-        "title": "Tu visita  ·  9",
+        "title": "Tu visita  ·  10",
         "header_size": "div",
         "title_color": "#231B2B",
         "link": {
@@ -227,7 +227,7 @@
        "elements": []
       },
       {
-       "id": "82c4755c",
+       "id": "829adffd",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -269,7 +269,7 @@
        "elements": []
       },
       {
-       "id": "b5c6bf58",
+       "id": "509d0d6a",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -311,7 +311,7 @@
        "elements": []
       },
       {
-       "id": "acae561a",
+       "id": "8a5d954c",
        "elType": "widget",
        "widgetType": "heading",
        "isInner": false,
@@ -357,7 +357,7 @@
    ]
   },
   {
-   "id": "f4e99240",
+   "id": "43608af7",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -412,7 +412,7 @@
    },
    "elements": [
     {
-     "id": "9ea5f84e",
+     "id": "8586325a",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -441,7 +441,7 @@
      },
      "elements": [
       {
-       "id": "d94fa088",
+       "id": "8be15283",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -466,7 +466,7 @@
        },
        "elements": [
         {
-         "id": "fc7919c4",
+         "id": "d24519ad",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -508,7 +508,7 @@
          },
          "elements": [
           {
-           "id": "b34a1479",
+           "id": "fd5a07c2",
            "elType": "widget",
            "widgetType": "icon",
            "isInner": false,
@@ -544,7 +544,7 @@
            "elements": []
           },
           {
-           "id": "3a24ea8b",
+           "id": "23a93b89",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -584,12 +584,12 @@
            "elements": []
           },
           {
-           "id": "e5e4931a",
+           "id": "6aa32a2b",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
            "settings": {
-            "title": "9 preguntas",
+            "title": "10 preguntas",
             "header_size": "div",
             "title_color": "#231B2B",
             "typography_typography": "custom",
@@ -613,7 +613,7 @@
        ]
       },
       {
-       "id": "6275f316",
+       "id": "289c1119",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -638,56 +638,61 @@
        },
        "elements": [
         {
-         "id": "9bf57848",
+         "id": "d2a0264d",
          "elType": "widget",
          "widgetType": "accordion",
          "isInner": false,
          "settings": {
           "tabs": [
            {
-            "_id": "pw0os93",
+            "_id": "ytoywmz",
             "tab_title": "¿Cuál es el horario de Maloka?",
             "tab_content": "<p>Abrimos todos los días, de 9:30 a. m. a 6:00 p. m. La venta de entradas es hasta las 5:00 p. m. Este horario es para público general: los grupos, colegios y eventos ingresan según su reserva.</p><p><a href=\"/visitanos/#horarios\"><strong>Horarios y tarifas →</strong></a></p>"
            },
            {
-            "_id": "v8cwudn",
+            "_id": "x2fzs28",
             "tab_title": "¿Dónde queda Maloka?",
             "tab_content": "<p>En Bogotá, en el barrio Ciudad Salitre: Carrera 68D # 24A - 51.</p><p><a href=\"/visitanos/#llegar\"><strong>Cómo llegar →</strong></a></p>"
            },
            {
-            "_id": "q04fzrb",
+            "_id": "pnzq5h2",
             "tab_title": "¿Desde qué edad se paga la entrada?",
             "tab_content": "<p>La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido guiado presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años.</p>"
            },
            {
-            "_id": "lexob2c",
+            "_id": "e8gdr1r",
             "tab_title": "¿Cuánto dura la visita?",
             "tab_content": "<p>El recorrido guiado dura de 2 a 3 horas. Con una función del Cine Domo, unas 4 horas.</p>"
            },
            {
-            "_id": "j7eakdr",
+            "_id": "1n24p5l",
             "tab_title": "¿Dónde compro las entradas?",
             "tab_content": "<p>En línea en TuBoleta; es lo recomendable, porque en taquilla las entradas pueden agotarse. En taquilla recibimos efectivo, tarjeta débito y crédito. Si vienes con un grupo de 20 personas o más, cotiza tu visita en Ven en grupo.</p>"
            },
            {
-            "_id": "w791ewj",
+            "_id": "0oj9x5k",
             "tab_title": "¿La visita es guiada?",
             "tab_content": "<p>Sí. El recorrido por las salas es guiado: mediadores de Maloka acompañan a cada grupo y te cuentan los contenidos de cada sala. Además, la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.</p><p><a href=\"https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter\" target=\"_blank\" rel=\"noopener\"><strong>Abrir la guía de Maloka ↗</strong></a></p>"
            },
            {
-            "_id": "u8pctnw",
+            "_id": "ovmiq2m",
             "tab_title": "¿Maloka tiene parqueadero?",
             "tab_content": "<p>Sí. Está al respaldo del museo, con entrada por la Calle 25, y tiene espacios para carros, motos y bicicletas. El parqueadero tiene costo; consulta las tarifas en Cómo llegar.</p>"
            },
            {
-            "_id": "ozf61r8",
+            "_id": "iu0dq86",
             "tab_title": "¿Hay dónde comer?",
             "tab_content": "<p>Sí. Maloka tiene restaurante, confitería y puntos de comida para recargar energía durante la visita.</p><p><em>Por validar con el equipo.</em></p>"
            },
            {
-            "_id": "te07g0w",
+            "_id": "mn7oqbb",
             "tab_title": "¿Puedo ir con mi mascota?",
             "tab_content": "<p>No. El ingreso de mascotas no está permitido.</p>"
+           },
+           {
+            "_id": "30w4qna",
+            "tab_title": "¿Cómo solicito una devolución?",
+            "tab_content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p><a href=\"/cancelaciones-y-devoluciones/\"><strong>Ver condiciones de cancelación y devolución →</strong></a></p>"
            }
           ],
           "faq_schema": "yes",
@@ -783,7 +788,7 @@
      ]
     },
     {
-     "id": "663b90ef",
+     "id": "60adb8c0",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -812,7 +817,7 @@
      },
      "elements": [
       {
-       "id": "4f54d9dd",
+       "id": "0270598d",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -837,7 +842,7 @@
        },
        "elements": [
         {
-         "id": "24ee7e28",
+         "id": "0691bd5b",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -879,7 +884,7 @@
          },
          "elements": [
           {
-           "id": "ddc61a85",
+           "id": "33c58251",
            "elType": "widget",
            "widgetType": "icon",
            "isInner": false,
@@ -915,7 +920,7 @@
            "elements": []
           },
           {
-           "id": "4da9b2df",
+           "id": "25723e07",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -955,7 +960,7 @@
            "elements": []
           },
           {
-           "id": "5426a617",
+           "id": "658b409d",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -984,7 +989,7 @@
        ]
       },
       {
-       "id": "08cb97d4",
+       "id": "b2cc216d",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1009,34 +1014,34 @@
        },
        "elements": [
         {
-         "id": "7a8a0127",
+         "id": "6eee326d",
          "elType": "widget",
          "widgetType": "accordion",
          "isInner": false,
          "settings": {
           "tabs": [
            {
-            "_id": "f661xqd",
+            "_id": "1dtrebu",
             "tab_title": "¿Desde cuántas personas se considera un grupo?",
             "tab_content": "<p>Desde 20 personas reservamos y cotizamos como grupo: llena el formulario de cotización o escríbenos a info@maloka.org. Para Maloka Puertas Abiertas, cada grupo es de máximo 30 personas con al menos un adulto a cargo.</p>"
            },
            {
-            "_id": "1nox0ot",
+            "_id": "d7x9pob",
             "tab_title": "¿Tienen tarifas especiales para grupos?",
             "tab_content": "<p>Sí. Colegios, cumpleaños y empresas tienen tarifas especiales. Llena el formulario de cotización o escríbenos a info@maloka.org.</p><p><a href=\"/ven-en-grupo/\"><strong>Cotiza tu visita →</strong></a></p>"
            },
            {
-            "_id": "2a790qp",
+            "_id": "aovu6f7",
             "tab_title": "¿Qué incluye una salida escolar?",
             "tab_content": "<p>Recorrido por las salas interactivas, actividades y talleres. Descarga la bitácora de actividades sugeridas para la edad de tus estudiantes y revisa los tips para preparar la visita.</p>"
            },
            {
-            "_id": "li4om9x",
+            "_id": "df2gd2t",
             "tab_title": "¿Mi colegio oficial puede venir gratis?",
             "tab_content": "<p>Sí, si está en Bogotá o Cundinamarca, con el programa Maloka Puertas Abiertas. Escribe a gratuidad@maloka.org para conocer el proceso.</p>"
            },
            {
-            "_id": "bptrx11",
+            "_id": "ak1p9zj",
             "tab_title": "¿Cuántas personas pueden ingresar al día con Maloka Puertas Abiertas?",
             "tab_content": "<p>Hay 80 cupos diarios, con registro previo y aprobación. Las reservas se hacen con mínimo 72 horas de anticipación y se activan a inicios de cada mes.</p>"
            }
@@ -1134,7 +1139,7 @@
      ]
     },
     {
-     "id": "8e34eef6",
+     "id": "12120d85",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1163,7 +1168,7 @@
      },
      "elements": [
       {
-       "id": "142c3987",
+       "id": "d870f3ea",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1188,7 +1193,7 @@
        },
        "elements": [
         {
-         "id": "55be97f7",
+         "id": "b69756ed",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1230,7 +1235,7 @@
          },
          "elements": [
           {
-           "id": "abceb6c8",
+           "id": "45886d06",
            "elType": "widget",
            "widgetType": "icon",
            "isInner": false,
@@ -1266,7 +1271,7 @@
            "elements": []
           },
           {
-           "id": "ca5169cf",
+           "id": "71bc4879",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1306,7 +1311,7 @@
            "elements": []
           },
           {
-           "id": "70471e32",
+           "id": "05e08908",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1335,7 +1340,7 @@
        ]
       },
       {
-       "id": "f00956dd",
+       "id": "895b2764",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1360,19 +1365,19 @@
        },
        "elements": [
         {
-         "id": "5e196b23",
+         "id": "20acde31",
          "elType": "widget",
          "widgetType": "accordion",
          "isInner": false,
          "settings": {
           "tabs": [
            {
-            "_id": "apj6h3l",
+            "_id": "0sv13oc",
             "tab_title": "¿Puedo armar el cumpleaños a mi medida?",
             "tab_content": "<p>Sí. Puedes combinar recorrido por el museo, talleres en los laboratorios BIO, Inventores y Pequeños Inventores, proyecciones en el Cine Domo, salón decorado y souvenirs. Todo está en el brochure de cumpleaños.</p><p><a href=\"/ven-en-grupo/\"><strong>Ven en grupo →</strong></a></p>"
            },
            {
-            "_id": "acl9t1f",
+            "_id": "b1rup5q",
             "tab_title": "¿Qué servicios ofrecen para eventos corporativos?",
             "tab_content": "<p>Acompañamiento logístico, asesoría en producción, mobiliario, sonido, catering y parqueadero, en el Domo, las salas digitales, las aulas o con recorridos exclusivos.</p>"
            }
@@ -1470,7 +1475,7 @@
      ]
     },
     {
-     "id": "0f526372",
+     "id": "cd53903e",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1499,7 +1504,7 @@
      },
      "elements": [
       {
-       "id": "40276586",
+       "id": "021425e5",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1524,7 +1529,7 @@
        },
        "elements": [
         {
-         "id": "64d899db",
+         "id": "85dba82a",
          "elType": "container",
          "isInner": true,
          "settings": {
@@ -1566,7 +1571,7 @@
          },
          "elements": [
           {
-           "id": "cf8ddc40",
+           "id": "f8569c7c",
            "elType": "widget",
            "widgetType": "icon",
            "isInner": false,
@@ -1602,7 +1607,7 @@
            "elements": []
           },
           {
-           "id": "010ba421",
+           "id": "78004530",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1642,7 +1647,7 @@
            "elements": []
           },
           {
-           "id": "5b830cb7",
+           "id": "c059cef1",
            "elType": "widget",
            "widgetType": "heading",
            "isInner": false,
@@ -1671,7 +1676,7 @@
        ]
       },
       {
-       "id": "c30f3057",
+       "id": "8f19ca3a",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1696,34 +1701,34 @@
        },
        "elements": [
         {
-         "id": "248668de",
+         "id": "6866d9bd",
          "elType": "widget",
          "widgetType": "accordion",
          "isInner": false,
          "settings": {
           "tabs": [
            {
-            "_id": "ifi2aas",
+            "_id": "0nptwgn",
             "tab_title": "¿Cómo puedo trabajar en Maloka?",
             "tab_content": "<p>Revisa las ofertas vigentes y envía tu hoja de vida a procesoseleccion@maloka.org.</p><p><a href=\"/descubre/conoce-maloka/trabaja-con-nosotros/\"><strong>Trabaja con nosotros →</strong></a></p><p><em>Por validar con el equipo.</em></p>"
            },
            {
-            "_id": "t2zf3e1",
+            "_id": "5kbwdvb",
             "tab_title": "¿Maloka hace proyectos fuera del museo o en otras ciudades?",
             "tab_content": "<p>¡Claro que sí! Con Maloka viajera llevamos exposiciones a cualquier municipio del país, y con Crea con Maloka diseñamos proyectos a la medida con empresas, entidades y colegios.</p><p><a href=\"/crea-con-maloka/maloka-viajera/\"><strong>Maloka viajera →</strong></a></p>"
            },
            {
-            "_id": "2a2yzrp",
+            "_id": "cl9kd5w",
             "tab_title": "¿Puedo apoyar económicamente a Maloka?",
             "tab_content": "<p>Sí: puedes hacer tu donación y «abrazar a Maloka» para que siga con su misión.</p><p><a href=\"https://maloka.org/compra-tus-entradas\" target=\"_blank\" rel=\"noopener\"><strong>Hacer una donación ↗</strong></a></p><p><em>Por validar con el equipo.</em></p>"
            },
            {
-            "_id": "ug8umxq",
+            "_id": "pesswb2",
             "tab_title": "¿Qué hago si conozco una situación de lavado de activos o financiación del terrorismo relacionada con Maloka?",
             "tab_content": "<p>Escríbenos a denunciaslaft@maloka.org para proceder con las investigaciones y verificaciones correspondientes.</p><p><a href=\"mailto:denunciaslaft@maloka.org\"><strong>denunciaslaft@maloka.org</strong></a></p>"
            },
            {
-            "_id": "6qhll4y",
+            "_id": "y3i5evq",
             "tab_title": "¿Dónde están los informes y la información de transparencia?",
             "tab_content": "<p>En Conoce Maloka encuentras los informes de gestión, la Junta Directiva y el Sistema Integrado de Gestión; la información como entidad sin ánimo de lucro está en ESAL.</p><p><a href=\"/esal/\"><strong>ESAL →</strong></a></p>"
            }
@@ -1823,7 +1828,7 @@
    ]
   },
   {
-   "id": "dcfdcbeb",
+   "id": "bc7b5ac2",
    "elType": "container",
    "isInner": false,
    "settings": {
@@ -1878,7 +1883,7 @@
    },
    "elements": [
     {
-     "id": "4bc94dc2",
+     "id": "e1039cce",
      "elType": "container",
      "isInner": true,
      "settings": {
@@ -1906,7 +1911,7 @@
      },
      "elements": [
       {
-       "id": "3e6363a5",
+       "id": "6463242f",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -1939,12 +1944,12 @@
        },
        "elements": [
         {
-         "id": "744bae21",
+         "id": "bf48ec08",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
          "settings": {
-          "title": "21 respuestas y contando",
+          "title": "22 respuestas y contando",
           "header_size": "div",
           "title_color": "#231B2B",
           "typography_typography": "custom",
@@ -1969,7 +1974,7 @@
          "elements": []
         },
         {
-         "id": "788d83d8",
+         "id": "d113011b",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2011,7 +2016,7 @@
        ]
       },
       {
-       "id": "19735d77",
+       "id": "a7ad9d67",
        "elType": "container",
        "isInner": true,
        "settings": {
@@ -2044,7 +2049,7 @@
        },
        "elements": [
         {
-         "id": "8f57b71a",
+         "id": "b438c3ff",
          "elType": "widget",
          "widgetType": "heading",
          "isInner": false,
@@ -2099,7 +2104,7 @@
          "elements": []
         },
         {
-         "id": "e6e6b4b4",
+         "id": "710f6a9e",
          "elType": "widget",
          "widgetType": "text-editor",
          "isInner": false,
