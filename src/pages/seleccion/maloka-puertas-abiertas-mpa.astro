@@ -29,7 +29,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntit
           <span class="mp-tag">{m.tag}</span>
           <h1 class="mp-h1" id="mp-h1">Maloka <span>Puertas Abiertas.</span></h1>
           <p class="mp-lead">{m.lead}</p>
-          <div class="mp-aviso" role="status"><Icon name="bolt" size="24" /><span><b>{m.aviso.titulo}.</b> {m.aviso.texto}</span></div>
+          {m.aviso && <div class="mp-aviso" role="status"><Icon name="bolt" size="24" /><span><b>{m.aviso.titulo}.</b> {m.aviso.texto}</span></div>}
           <div class="mp-acc">
             <a class="n-a" href="#requisitos">¿Quién puede venir?<Icon name="arrow" size="20" /></a>
             <a class="n-a" href="#reservar">Cómo reservar<Icon name="arrow" size="20" /></a>
