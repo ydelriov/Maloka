@@ -185,7 +185,6 @@ const cierre = l.color === 'lavanda' ? 'var(--n-amarillo)' : 'var(--n-lavanda)';
         <div class="cr-cont">
           <a href={correo}><Icon name="mail" size="22" />{c.correo}</a>
           <a href={`tel:${site.telefonoHref}`}><Icon name="phone" size="22" />{site.telefono}</a>
-          <p class="pr-fuente">Fuente: <a href={p.fuente} {...nt}>la página del proyecto en maloka.org</a></p>
         </div>
       </div>
     </section>
@@ -266,8 +265,6 @@ const cierre = l.color === 'lavanda' ? 'var(--n-amarillo)' : 'var(--n-lavanda)';
   .pr-sobre-logo img { max-width: 100%; max-height: 120px; width: auto; height: auto; object-fit: contain; }
   .pr-sobre-x { max-width: 62ch; font-size: 18px; line-height: 1.65; color: var(--n-texto2); }
 
-  .pr-fuente { margin-top: 24px; font-size: 13px; color: var(--n-noche); }
-  .pr-fuente a { text-decoration: underline; }
 
   @media (max-width: 1024px) {
     .pr-hero { grid-template-columns: 1fr; min-height: 0; }

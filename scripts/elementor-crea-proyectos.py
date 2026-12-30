@@ -200,8 +200,7 @@ for p in pr:
                                        H('Hablemos de tu proyecto →', link=url(correo), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid',
                                          _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(24, '700', 1.2, m=20))],
                                       gap_px=16, width=sz(58, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'), flex_align_items='flex-start'),
-                                  col([H(f"✉  {c['correo']}", link=url(correo), **T(18, '600', 1.4)), H(f"☎  {site['telefono']}", link=url(f"tel:{site['telefonoHref']}"), **T(18, '600', 1.4)),
-                                       H('Fuente: la página del proyecto en maloka.org', link=url(p['fuente'], external=True), _padding=dim(16, 0, 0, 0), **T(13, '400', 1.4))],
+                                  col([H(f"✉  {c['correo']}", link=url(correo), **T(18, '600', 1.4)), H(f"☎  {site['telefono']}", link=url(f"tel:{site['telefonoHref']}"), **T(18, '600', 1.4))],
                                       gap_px=12, width=sz(36, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'))])],
                       PASTEL['amarillo'] if l['color'] == 'lavanda' else LAV, _element_id='contacto'))
     tpl = template(f"Proyecto V13 · {p['titulo']}", s_, ttype='page')
