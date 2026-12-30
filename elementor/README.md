@@ -8,6 +8,7 @@ Archivos JSON para importar en WordPress con **Elementor Pro**.
 | `footer-v13.json` | Footer con la información de maloka.org: boletín, redes, Maloka, ubicación, Corporación Maloka (enlaces en 2 columnas, 3 en tableta), certificaciones y NIT | Plantillas › Theme Builder › Footer |
 | `institucional-<página>-v13.json` (4) | Páginas del footer: Contacto, Contratación, ESAL y Tratamiento de datos | Una página cada una (ver «Páginas institucionales del footer») |
 | `preguntas-frecuentes-v13.json` | Preguntas frecuentes: las 21 preguntas en 4 categorías, con Acordeón y FAQ schema | Página `preguntas-frecuentes` (ver «Preguntas frecuentes») |
+| `maloka-puertas-abiertas-v13.json` | Maloka Puertas Abiertas: requisitos con las 4 piezas de cada beneficio, qué incluye, cómo reservar, documentos, condiciones, grupos y preguntas (FAQ schema) | Página `maloka-puertas-abiertas-mpa` (la misma ruta de maloka.org) |
 | `header-v13-megamenu.json` | Header ya armado con el widget Menú (mega menú) y sus 4 paneles, exportado de pruebas.maloka.org | Plantillas › Theme Builder › Header (reemplaza los pasos 1 y 2 de abajo) |
 | `menu-paneles-v13.json` | Los 4 paneles en hueso del mega menú (Visítanos, Ven en grupo, Descubre, Crea con Maloka) | Plantillas › Plantillas guardadas |
 | `logo-maloka.svg` / `.png` | Logo de las maquetas, por si el sitio aún no tiene uno | Apariencia › Personalizar › Identidad del sitio |

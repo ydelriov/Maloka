@@ -1,0 +1,133 @@
+{
+ "fuente": "maloka.org/maloka-puertas-abiertas-mpa/ (diciembre de 2026).",
+ "titulo": "Maloka Puertas Abiertas",
+ "tag": "Programa de gratuidad · Alcaldía Mayor de Bogotá",
+ "lead": "Si vives en Bogotá o Cundinamarca y cumples uno de los requisitos, vives Maloka gratis: las salas, las proyecciones digitales y un taller en los laboratorios.",
+ "imagen": "https://pruebas.maloka.org/wp-content/uploads/2022/05/Portada-externa-MPA-Alcaldia-1.jpg",
+ "aviso": {
+  "titulo": "Cupos 2026 agotados",
+  "texto": "Los cupos del programa para 2026 se agotaron. Cuando se habiliten los de 2027 lo anunciaremos en nuestros canales oficiales."
+ },
+ "requisitos": [
+  {
+   "titulo": "Sisbén A, B o C",
+   "texto": "Certificado del Sisbén de Bogotá o Cundinamarca.",
+   "icono": "file",
+   "color": "amarillo",
+   "docs": "Foto del documento de identidad y certificado del Sisbén categoría A, B o C de cada visitante.",
+   "imagen": "https://www.tuboleta.com/sites/default/files/2025-04/MPA_3-1080x1350.jpg"
+  },
+  {
+   "titulo": "Estratos 1 o 2",
+   "texto": "Un recibo de servicios públicos o de telefonía a tu nombre.",
+   "icono": "building",
+   "color": "menta",
+   "docs": "Foto del documento de identidad y un recibo de servicios públicos o de telefonía a tu nombre (agua, luz, gas…) con nombre, ciudad y estrato 1 o 2. Con un recibo se pueden reservar hasta 4 personas.",
+   "imagen": "https://www.tuboleta.com/sites/default/files/2025-04/MPA_2-1080x1350.jpg"
+  },
+  {
+   "titulo": "Personas con discapacidad",
+   "texto": "Con certificado médico que indique la categoría.",
+   "icono": "access",
+   "color": "cielo",
+   "docs": "Certificado médico que especifique la categoría de discapacidad y copia del documento de identidad.",
+   "imagen": "https://www.tuboleta.com/sites/default/files/2025-04/MPA_4-1080x1350.jpg"
+  },
+  {
+   "titulo": "Docentes de colegios oficiales",
+   "texto": "Con carné o certificado de vinculación.",
+   "icono": "school",
+   "color": "lavanda",
+   "docs": "Documento de identidad y carné de la institución o certificado que acredite la vinculación.",
+   "imagen": "https://www.tuboleta.com/sites/default/files/2025-04/MPA_1-1080x1350.jpg"
+  }
+ ],
+ "incluye": [
+  "Las salas interactivas del museo",
+  "Proyecciones digitales",
+  "Un taller en los laboratorios"
+ ],
+ "cifras": [
+  {
+   "valor": "80",
+   "label": "cupos cada día"
+  },
+  {
+   "valor": "72 h",
+   "label": "de anticipación mínima para reservar"
+  },
+  {
+   "valor": "$0",
+   "label": "para quienes cumplen un requisito"
+  }
+ ],
+ "pasos": [
+  {
+   "titulo": "Llena el formulario",
+   "texto": "En los términos y condiciones de tu beneficio, con los documentos de cada persona que va a ir. Hazlo con mínimo 72 horas de anticipación."
+  },
+  {
+   "titulo": "Espera la aprobación",
+   "texto": "Te llega al correo, con las instrucciones para agendar tu visita según la disponibilidad del museo."
+  },
+  {
+   "titulo": "Agenda tu visita",
+   "texto": "Las reservas se activan a inicios de cada mes y dependen del aforo disponible."
+  },
+  {
+   "titulo": "Presenta tu documento",
+   "texto": "El día de la visita, cada persona registrada muestra su documento de identidad, físico o digital, en la taquilla."
+  }
+ ],
+ "formulario": {
+  "texto": "Términos, condiciones y formulario",
+  "url": "https://www.tuboleta.com/images/Eventos/Maloka/Index.html"
+ },
+ "tener": [
+  "La entrada gratuita es solo para quienes reservan y cumplen las condiciones.",
+  "Envía documentos vigentes y legibles; si no, la solicitud no se aprueba.",
+  "Si no vives en Bogotá o Cundinamarca, no aplica el beneficio y pagas la entrada.",
+  "El ingreso a experiencias y funciones depende de la disponibilidad del museo.",
+  "Sin registro previo no se permite el ingreso."
+ ],
+ "fines": {
+  "texto": "Los fines de semana, el ingreso por el programa es de 9:30 a. m. a 4:00 p. m.",
+  "porValidar": true
+ },
+ "grupos": {
+  "titulo": "¿Vienes con tu colegio o tu organización?",
+  "texto": "La comunidad educativa de colegios oficiales y las entidades que trabajan con población vulnerable en Bogotá o Cundinamarca pueden venir gratis en grupo.",
+  "correo": "gratuidad@maloka.org"
+ },
+ "preguntas": [
+  {
+   "p": "¿Maloka tiene un programa de gratuidad?",
+   "r": "Sí: Maloka Puertas Abiertas, para población vulnerable de Bogotá o Cundinamarca, gracias a la Alcaldía Mayor de Bogotá."
+  },
+  {
+   "p": "¿Quiénes pueden entrar gratis?",
+   "r": "Quienes vivan en Bogotá o Cundinamarca y tengan Sisbén A, B o C; estén en estrato 1 o 2; tengan alguna discapacidad, o sean docentes de colegios oficiales. Basta con cumplir uno de los requisitos."
+  },
+  {
+   "p": "¿Qué categorías del Sisbén aplican?",
+   "r": "Las categorías A, B y C, de Bogotá o Cundinamarca."
+  },
+  {
+   "p": "¿Por dónde me registro?",
+   "r": "En el formulario de los términos y condiciones de tu beneficio. Adjunta los documentos que correspondan y espera la aprobación por correo.",
+   "enlace": true
+  },
+  {
+   "p": "¿Cuántas personas pueden entrar por día?",
+   "r": "Hay 80 cupos diarios, con registro previo y aprobación."
+  },
+  {
+   "p": "¿Qué experiencias incluye?",
+   "r": "El ingreso a las salas, las proyecciones digitales y un taller en los laboratorios."
+  },
+  {
+   "p": "¿Puedo llegar sin registrarme?",
+   "r": "No. Si no te registras antes de tu visita, no se permite el ingreso. Programa tu visita con anticipación."
+  }
+ ]
+}

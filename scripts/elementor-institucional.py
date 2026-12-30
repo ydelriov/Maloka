@@ -278,3 +278,72 @@ guardar('preguntas-frecuentes-v13', 'Preguntas frecuentes V13', [
            [H('Contáctanos →', link=url('/contacto/'), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
               _border_color=NOCHE, **T(24, '700', 1.2, m=20)),
             P('<p>WhatsApp, teléfono o correo: te respondemos de 24 a 72 horas hábiles.</p>', NOCHE, **T(16, '400', 1.5))])])
+
+# ---------- Maloka Puertas Abiertas ----------
+mp = json.loads((RAIZ / 'src/data/mpa-v13.json').read_text())
+ICONO.update({'access': ('universal-access', 'fa-solid'), 'users': ('users', 'fa-solid'), 'info': ('info-circle', 'fa-solid'), 'clock': ('clock', 'fa-regular')})
+FORM = mp['formulario']
+req = [col([widget('image', {'image': media(r['imagen'], alt=f"Pieza del beneficio {r['titulo']} de Maloka Puertas Abiertas"), 'image_size': 'full', 'width': sz(100, '%')}),
+            col([icono(r['icono'], NOCHE, PASTEL[r['color']], 22), H(r['titulo'], 'h3', **T(22, '700', 1.2, m=17)), P(f"<p>{r['texto']}</p>", NOCHE, **T(15, '400', 1.5, m=13))],
+                gap_px=8, flex_align_items='flex-start', padding=dim(0, 24, 24, 24), padding_mobile=dim(0, 14, 16, 14), margin=dim(-26, 0, 0, 0))],
+           gap_px=0, background_background='classic', background_color=PASTEL[r['color']], _animation='fadeInUp', _animation_delay=i * 100)
+       for i, r in enumerate(mp['requisitos'])]
+pasos = [col([H(str(i + 1), color=PASTEL['amarillo'], align='center', _element_width='initial', _element_custom_width=sz(56), _padding=dim(14, 0),
+                _background_background='classic', _background_color=NOCHE, **T(26, '700', 1)),
+              H(p_['titulo'], 'h3', **T(20, '700', 1.25)), P(f"<p>{p_['texto']}</p>", **T(15, '400', 1.55))],
+             gap_px=10, flex_align_items='flex-start', padding=dim(28, 24, 0, 0), border_border='solid', border_width=dim(2, 0, 0, 0), border_color=NOCHE)
+         for i, p_ in enumerate(mp['pasos'])]
+docs = widget('accordion', {'tabs': [{'_id': rid(), 'tab_title': r['titulo'], 'tab_content': f"<p>{r['docs']}</p>"} for r in mp['requisitos']],
+                            'selected_icon': fa('plus', 'fa-solid'), 'selected_active_icon': fa('minus', 'fa-solid'), 'icon_align': 'right', 'border_width': sz(0),
+                            'title_background': BLANCO, 'title_color': NOCHE, 'tab_active_color': LAV_OSC, 'content_background_color': BLANCO, 'content_color': TX2,
+                            'title_padding': dim(16, 18), 'content_padding': dim(0, 20, 20, 20), 'space_between': sz(8),
+                            **typo('title_typography', size=17, weight='700', lh=1.3, family=F), **typo('content_typography', size=15, weight='400', lh=1.6, family=F)})
+faq_mp = widget('accordion', {'tabs': [{'_id': rid(), 'tab_title': q_['p'], 'tab_content': f"<p>{q_['r']}</p>" + (f"<p><a href=\"{FORM['url']}\" target=\"_blank\" rel=\"noopener\"><strong>{FORM['texto']} ↗</strong></a></p>" if q_.get('enlace') else '')}
+                                       for q_ in mp['preguntas']], 'faq_schema': 'yes', 'selected_icon': fa('plus', 'fa-solid'), 'selected_active_icon': fa('minus', 'fa-solid'),
+                              'icon_align': 'right', 'border_width': sz(0), 'title_background': 'rgba(0,0,0,0)', 'title_color': NOCHE, 'tab_active_color': LAV_OSC,
+                              'content_background_color': 'rgba(0,0,0,0)', 'content_color': TX2, 'title_padding': dim(20, 4), 'content_padding': dim(0, 48, 20, 4),
+                              **typo('title_typography', size=18, size_m=16, weight='700', lh=1.35, family=F), **typo('content_typography', size=16, weight='400', lh=1.65, family=F),
+                              '_border_border': 'solid', '_border_width': dim(2, 0, 0, 0), '_border_color': NOCHE})
+tener = widget('icon-list', {'icon_list': [{'_id': rid(), 'text': t_, 'selected_icon': fa('info-circle', 'fa-solid'), 'link': {'url': ''}} for t_ in mp['tener']]
+                             + [{'_id': rid(), 'text': mp['fines']['texto'] + ' (por validar con el equipo)', 'selected_icon': fa('clock', 'fa-regular'), 'link': {'url': ''}}],
+                             'view': 'traditional', 'icon_color': LAV_OSC, 'text_color': NOCHE, 'icon_size': sz(18), 'text_indent': sz(12), 'divider': 'yes', 'divider_style': 'solid',
+                             'divider_weight': sz(1), 'divider_color': 'rgba(35,27,43,0.2)', 'space_between': sz(28), **T(16, '400', 1.5, prefix='icon_typography')})
+guardar('maloka-puertas-abiertas-v13', 'Maloka Puertas Abiertas V13', [
+    seccion([dos([H('Inicio / Ven en grupo / Maloka Puertas Abiertas', color=TX2, **T(14, '600', 1.4)), chip(mp['tag'], PASTEL['menta']),
+                  H('Maloka <span style="color:#6B5BD6;display:block">Puertas Abiertas.</span>', 'h1', **T(96, '700', 0.95, t=64, m=48, ls=-0.035)),
+                  P(f"<p>{mp['lead']}</p>", **T(19, '400', 1.55, m=17)),
+                  container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(14),
+                             'padding': dim(18, 20), 'background_background': 'classic', 'background_color': PASTEL['salmon']},
+                            [widget('icon', {'selected_icon': fa('bolt', 'fa-solid'), 'primary_color': NOCHE, 'size': sz(22), '_element_width': 'auto'}),
+                             P(f"<p><strong>{mp['aviso']['titulo']}.</strong> {mp['aviso']['texto']}</p>", NOCHE, _flex_size='grow', **T(16, '400', 1.5))]),
+                  container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(32, 12)},
+                            [enlace('¿Quién puede venir? →', '#requisitos'), enlace('Cómo reservar →', '#reservar')])],
+                 [widget('image', {'image': media(mp['imagen'], alt='Maloka Puertas Abiertas, con la Alcaldía Mayor de Bogotá'), 'image_size': 'full', 'width': sz(100, '%'),
+                                   '_box_shadow_box_shadow_type': 'yes', '_box_shadow_box_shadow': {'horizontal': 14, 'vertical': 14, 'blur': 0, 'spread': 0, 'color': PASTEL['menta']}})],
+                 w=(56, 40), align='center')],
+            HUESO, flex_gap=gap(14), padding=dim(32, 80, 64, 80), padding_tablet=dim(28, 40, 48, 40), padding_mobile=dim(24, 16, 40, 16)),
+    seccion([cabeza('¿Quién puede venir gratis?', 'Vives en Bogotá o Cundinamarca y cumples solo uno de estos requisitos.'), grilla(req, 4, 2, 2, gm=10)], BLANCO, _element_id='requisitos'),
+    seccion([dos([ante('Qué incluye', LAV), h2('Una visita completa, sin pagar la entrada.', BLANCO),
+                  widget('icon-list', {'icon_list': [{'_id': rid(), 'text': x, 'selected_icon': fa('check', 'fa-solid'), 'link': {'url': ''}} for x in mp['incluye']],
+                                       'view': 'traditional', 'icon_color': PASTEL['menta'], 'text_color': BLANCO, 'icon_size': sz(20), 'text_indent': sz(12), 'space_between': sz(10),
+                                       **T(19, '600', 1.4, prefix='icon_typography')})],
+                 [grilla([col([widget('counter', {'starting_number': 0, 'ending_number': int(''.join(ch for ch in c_['valor'] if ch.isdigit()) or 0),
+                                                  'prefix': '$' if c_['valor'].startswith('$') else '', 'suffix': ' h' if c_['valor'].endswith('h') else '', 'title': '',
+                                                  'thousand_separator': '', 'number_color': PASTEL['amarillo'], **typo('typography_number', size=48, weight='700', lh=1, family=F)}),
+                               H(c_['label'], color=TX2OSC, **T(14, '400', 1.4))], gap_px=6, padding=dim(24), background_background='classic', background_color=CARBON,
+                              border_border='solid', border_width=dim(6, 0, 0, 0), border_color=PASTEL['amarillo']) for c_ in mp['cifras']], 3, 3, 1, g=12)],
+                 w=(48, 48), align='center')], NOCHE),
+    seccion([container({'flex_direction': 'row', 'flex_wrap': 'nowrap', 'flex_direction_mobile': 'column', 'content_width': 'full', 'flex_justify_content': 'space-between',
+                        'flex_align_items': 'flex-end', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(16)},
+                       [col([ante('Cómo reservar'), h2('Cuatro pasos para tu visita gratis.')], gap_px=10, width=sz(70, '%'), width_mobile=sz(100, '%')),
+                        enlace(f"{FORM['texto']} ↗", FORM['url'], ext=True)]),
+             grilla(pasos, 4, 2, 1, g=24), H('Documentos según tu beneficio', 'h3', **T(24, '700', 1.2)), docs], HUESO, _element_id='reservar'),
+    seccion([dos([ante('Ten en cuenta'), h2('Antes de venir.'), tener],
+                 [col([icono('users', NOCHE, LAV, 26), H(mp['grupos']['titulo'], 'h3', **T(24, '700', 1.2)), P(f"<p>{mp['grupos']['texto']}</p>", NOCHE, **T(16, '400', 1.55)),
+                       enlace(f"✉ {mp['grupos']['correo']}", f"mailto:{mp['grupos']['correo']}"), enlace('Ver Ven en grupo →', '/ven-en-grupo/')],
+                      gap_px=12, flex_align_items='flex-start', padding=dim(32), background_background='classic', background_color=LAV)], w=(56, 40))], BLANCO),
+    seccion([dos([ante('Preguntas frecuentes'), h2('Resolvemos tus dudas.'), enlace('Todas las preguntas de Maloka →', '/preguntas-frecuentes/')], [faq_mp], w=(32, 64))], HUESO),
+    cierre('Maloka Puertas Abiertas', 'La ciencia es para todas las personas.',
+           [H(f"{FORM['texto']} ↗", link=url(FORM['url'], external=True), _element_width='auto', _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0),
+              _border_color=NOCHE, **T(22, '700', 1.25, m=19)),
+            H(f"✉  Escríbenos a {mp['grupos']['correo']}", link=url(f"mailto:{mp['grupos']['correo']}"), **T(18, '600', 1.4))])])

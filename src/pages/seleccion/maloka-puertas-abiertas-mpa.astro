@@ -1,0 +1,260 @@
+---
+/* Maloka Puertas Abiertas (publicada en /seleccion/maloka-puertas-abiertas-mpa/, la misma ruta de maloka.org): el programa de
+   gratuidad con la Alcaldía Mayor de Bogotá (src/data/mpa-v13.json).
+   1. Cabecera hueso con aviso de cupos y foto · 2. ¿Quién puede venir gratis? (4 requisitos) · 3. Qué incluye y cifras (noche)
+   4. Cómo reservar en 4 pasos y documentos por beneficio · 5. Ten en cuenta y grupos · 6. Preguntas · 7. Cierre lavanda.
+   JSON de Elementor: elementor/maloka-puertas-abiertas-v13.json. */
+import Base from '../../layouts/Base.astro';
+import NHeader from '../../components/n/NHeader.astro';
+import NFooter from '../../components/n/NFooter.astro';
+import Icon from '../../components/ui/Icon.astro';
+import m from '../../data/mpa-v13.json';
+import { rutaPara } from '../../lib/rutas.js';
+import { url } from '../../lib/url.js';
+import '../../styles/noche.css';
+const G = 'seleccion';
+const ruta = rutaPara(G);
+const nt = { target: '_blank', rel: 'noopener' };
+const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: m.preguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) };
+---
+<Base variante="mpa" grupo={G} title="Maloka Puertas Abiertas · Entrada gratis · Maloka" description={m.lead} clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <main id="contenido">
+    <!-- 1 · Cabecera -->
+    <section class="mp-hero n-hueso" aria-labelledby="mp-h1">
+      <div class="mk-w mp-hero-in">
+        <div class="mp-hero-t">
+          <nav class="mp-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={ruta('Ven en grupo')}>Ven en grupo</a><span aria-hidden="true">/</span><span aria-current="page">Maloka Puertas Abiertas</span></nav>
+          <span class="mp-tag">{m.tag}</span>
+          <h1 class="mp-h1" id="mp-h1">Maloka <span>Puertas Abiertas.</span></h1>
+          <p class="mp-lead">{m.lead}</p>
+          <div class="mp-aviso" role="status"><Icon name="bolt" size="24" /><span><b>{m.aviso.titulo}.</b> {m.aviso.texto}</span></div>
+          <div class="mp-acc">
+            <a class="n-a" href="#requisitos">¿Quién puede venir?<Icon name="arrow" size="20" /></a>
+            <a class="n-a" href="#reservar">Cómo reservar<Icon name="arrow" size="20" /></a>
+          </div>
+        </div>
+        <div class="mp-hero-f"><img src={m.imagen} alt="Maloka Puertas Abiertas, con la Alcaldía Mayor de Bogotá" width="800" height="800" loading="eager" decoding="async" /><b class="mp-sello t-num">Gratis</b></div>
+      </div>
+    </section>
+
+    <!-- 2 · Requisitos -->
+    <section class="n-sec n-blanco mp-sec" id="requisitos" aria-labelledby="mp-rq">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">¿Quién puede venir gratis?</p><h2 class="n-titulo" id="mp-rq">Vives en Bogotá o Cundinamarca y cumples solo uno de estos requisitos.</h2></div></div>
+        <ul class="mp-req">
+          {m.requisitos.map((r, i) => (
+            <li style={`--c:var(--n-${r.color})`}>
+              <span class="mp-req-f"><img src={r.imagen} alt={`Pieza del beneficio ${r.titulo} de Maloka Puertas Abiertas`} width="540" height="675" loading="lazy" decoding="async" /></span>
+              <span class="mp-req-c">
+                <span class="mp-req-ic"><Icon name={r.icono} size="24" /></span>
+                <h3>{r.titulo}</h3>
+                <p>{r.texto}</p>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · Qué incluye -->
+    <section class="n-sec n-noche" aria-labelledby="mp-in">
+      <div class="mk-w mp-in">
+        <div class="mp-in-t">
+          <p class="n-ante">Qué incluye</p>
+          <h2 class="n-titulo" id="mp-in">Una visita completa, sin pagar la entrada.</h2>
+          <ul class="mp-in-l">{m.incluye.map((x) => <li><Icon name="check" size="24" />{x}</li>)}</ul>
+        </div>
+        <ul class="mp-cifras">{m.cifras.map((c) => <li><b class="t-num">{c.valor}</b><span>{c.label}</span></li>)}</ul>
+      </div>
+    </section>
+
+    <!-- 4 · Cómo reservar -->
+    <section class="n-sec n-hueso mp-sec" id="reservar" aria-labelledby="mp-re">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Cómo reservar</p><h2 class="n-titulo" id="mp-re">Cuatro pasos para tu visita gratis.</h2></div><a class="n-a" href={m.formulario.url} {...nt}>{m.formulario.texto}<Icon name="ext" size="20" /><span class="sr-only"> (abre en una pestaña nueva)</span></a></div>
+        <ol class="mp-pasos">
+          {m.pasos.map((p, i) => <li><b class="mp-paso-n t-num">{i + 1}</b><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}
+        </ol>
+        <h3 class="mp-sub">Documentos según tu beneficio</h3>
+        <div class="mp-docs">
+          {m.requisitos.map((r, i) => (
+            <details class="mp-doc" style={`--c:var(--n-${r.color})`} open={i === 0}>
+              <summary><span class="mp-doc-ic"><Icon name={r.icono} size="20" /></span><span>{r.titulo}</span><span class="mp-mas" aria-hidden="true"></span></summary>
+              <p>{r.docs}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · Ten en cuenta y grupos -->
+    <section class="n-sec n-blanco" aria-labelledby="mp-tc">
+      <div class="mk-w mp-tc">
+        <div>
+          <p class="n-ante">Ten en cuenta</p>
+          <h2 class="n-titulo" id="mp-tc">Antes de venir.</h2>
+          <ul class="mp-tener">
+            {m.tener.map((t) => <li><Icon name="info" size="22" />{t}</li>)}
+            <li><Icon name="clock" size="22" /><span>{m.fines.texto}{m.fines.porValidar && <span class="n-ej mp-ej">Por validar con el equipo</span>}</span></li>
+          </ul>
+        </div>
+        <aside class="mp-grupo">
+          <span class="mp-grupo-ic"><Icon name="users" size="28" /></span>
+          <h3>{m.grupos.titulo}</h3>
+          <p>{m.grupos.texto}</p>
+          <a class="n-a" href={`mailto:${m.grupos.correo}`}><Icon name="mail" size="20" />{m.grupos.correo}</a>
+          <a class="n-a" href={ruta('Ven en grupo')}>Ver Ven en grupo<Icon name="arrow" size="20" /></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6 · Preguntas -->
+    <section class="n-sec n-hueso" aria-labelledby="mp-pr">
+      <div class="mk-w mp-pr">
+        <div class="mp-pr-t">
+          <p class="n-ante">Preguntas frecuentes</p>
+          <h2 class="n-titulo" id="mp-pr">Resolvemos tus dudas.</h2>
+          <a class="n-a" href={ruta('Preguntas frecuentes')}>Todas las preguntas de Maloka<Icon name="arrow" size="20" /></a>
+        </div>
+        <div class="mp-faq">
+          {m.preguntas.map((q, i) => (
+            <details class="mp-q" open={i === 0}>
+              <summary><span>{q.p}</span><span class="mp-mas" aria-hidden="true"></span></summary>
+              <p>{q.r}{q.enlace && <> <a href={m.formulario.url} {...nt}>{m.formulario.texto} ↗</a></>}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · Cierre (lavanda) -->
+    <section class="n-sec mp-cierre" aria-labelledby="mp-ci">
+      <div class="mk-w mp-cierre-in">
+        <div><p class="n-ante">Maloka Puertas Abiertas</p><h2 class="n-display" id="mp-ci">La ciencia es para todas las personas.</h2></div>
+        <div class="mp-cierre-acc">
+          <a class="n-b" href={m.formulario.url} {...nt}>{m.formulario.texto}<Icon name="ext" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+          <a class="n-a" href={`mailto:${m.grupos.correo}`}><Icon name="mail" size="20" />Escríbenos a {m.grupos.correo}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .mp-sec { scroll-margin-top: 80px; }
+  /* 1 · Cabecera */
+  .mp-hero { padding-block: 32px 64px; overflow: hidden; }
+  .mp-hero-in { display: grid; grid-template-columns: 7fr 5fr; gap: 40px 64px; align-items: center; }
+  .mp-hero-t { display: grid; gap: 18px; justify-items: start; }
+  .mp-migas { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; font-weight: 600; color: var(--n-texto2); }
+  .mp-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .mp-migas [aria-current] { color: var(--n-noche); }
+  .mp-tag { margin-top: 8px; padding: 4px 12px; background: var(--n-menta); font-size: 14px; font-weight: 700; }
+  .mp-h1 { margin: 0; font-size: clamp(48px, 6.4vw, 96px); line-height: .95; font-weight: 700; letter-spacing: -0.035em; }
+  .mp-h1 span { display: block; color: var(--n-lavanda-osc); }
+  .mp-lead { max-width: 52ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2); }
+  .mp-aviso { display: flex; gap: 14px; align-items: flex-start; max-width: 640px; padding: 18px 20px; background: var(--n-salmon); font-size: 16px; line-height: 1.5; }
+  .mp-aviso :global(.mk-ic) { flex: none; margin-top: 1px; }
+  .mp-acc { display: flex; flex-wrap: wrap; gap: 12px 32px; }
+  .mp-hero-f { position: relative; aspect-ratio: 1; background: var(--n-carbon); box-shadow: 14px 14px 0 var(--n-menta); }
+  .mp-hero-f img { width: 100%; height: 100%; object-fit: cover; }
+  .mp-sello { position: absolute; left: -28px; bottom: 28px; display: grid; place-items: center; width: 120px; height: 120px; border-radius: 50%; background: var(--n-amarillo); color: var(--n-noche); font-size: 26px; transform: rotate(-12deg); box-shadow: 6px 6px 0 var(--n-noche); }
+
+  /* 2 · Requisitos */
+  .mp-req { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .mp-req li { display: grid; grid-template-rows: auto 1fr; background: var(--c); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .mp-req li:hover { transform: translateY(-6px); box-shadow: 0 10px 0 var(--n-noche); }
+  .mp-req-f { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: var(--n-carbon); }
+  .mp-req-f img { width: 100%; height: 100%; object-fit: cover; transition: transform 600ms var(--mk-ease); }
+  .mp-req li:hover .mp-req-f img { transform: scale(1.04); }
+  .mp-req-c { position: relative; display: grid; gap: 8px; align-content: start; padding: 0 24px 24px; }
+  .mp-req-ic { display: grid; place-items: center; width: 52px; height: 52px; margin-top: -26px; margin-bottom: 4px; background: var(--n-noche); color: var(--c); }
+  .mp-req h3 { margin: 0; font-size: 22px; line-height: 1.2; font-weight: 700; }
+  .mp-req p { font-size: 15px; line-height: 1.5; }
+
+  /* 3 · Qué incluye */
+  .mp-in { display: grid; grid-template-columns: 6fr 6fr; gap: 40px 64px; align-items: center; }
+  .mp-in-t { display: grid; gap: 16px; }
+  .mp-in-l { display: grid; gap: 10px; margin-top: 8px; }
+  .mp-in-l li { display: flex; gap: 12px; align-items: center; font-size: 19px; font-weight: 600; }
+  .mp-in-l :global(.mk-ic) { flex: none; color: var(--n-menta); }
+  .mp-cifras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .mp-cifras li { display: grid; gap: 6px; align-content: start; padding: 24px; background: var(--n-carbon); border-top: 6px solid var(--n-amarillo); }
+  .mp-cifras b { font-size: 48px; line-height: 1; font-weight: 700; color: var(--n-amarillo); }
+  .mp-cifras span { font-size: 14px; line-height: 1.4; color: var(--n-texto2-osc); }
+
+  /* 4 · Cómo reservar */
+  .mp-pasos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; border-top: 2px solid var(--n-noche); counter-reset: p; }
+  .mp-pasos li { display: grid; gap: 10px; align-content: start; padding: 28px 24px 0 0; }
+  .mp-pasos li + li { padding-left: 24px; border-left: 1px solid rgba(35, 27, 43, .25); }
+  .mp-paso-n { display: grid; place-items: center; width: 56px; height: 56px; background: var(--n-noche); color: var(--n-amarillo); font-size: 26px; }
+  .mp-pasos h3 { margin: 4px 0 0; font-size: 20px; line-height: 1.25; font-weight: 700; }
+  .mp-pasos p { font-size: 15px; line-height: 1.55; color: var(--n-texto2); }
+  .mp-sub { margin: 56px 0 16px; font-size: var(--n-sub); font-weight: 700; }
+  .mp-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+  .mp-doc { background: #fff; border-left: 6px solid var(--c); }
+  .mp-doc summary { display: flex; align-items: center; gap: 14px; padding: 16px 18px; cursor: pointer; list-style: none; font-size: 17px; font-weight: 700; }
+  .mp-doc summary::-webkit-details-marker, .mp-q summary::-webkit-details-marker { display: none; }
+  .mp-doc summary > span:nth-child(2) { flex: 1; }
+  .mp-doc-ic { display: grid; place-items: center; width: 40px; height: 40px; background: var(--c); }
+  .mp-doc p { padding: 0 20px 20px 72px; font-size: 15px; line-height: 1.6; color: var(--n-texto2); }
+  .mp-mas { position: relative; flex: none; width: 28px; height: 28px; }
+  .mp-mas::before, .mp-mas::after { content: ""; position: absolute; left: 6px; right: 6px; top: 13px; height: 2px; background: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease); }
+  .mp-mas::after { transform: rotate(90deg); }
+  details[open] > summary .mp-mas::after { transform: rotate(0deg); }
+
+  /* 5 · Ten en cuenta */
+  .mp-tc { display: grid; grid-template-columns: 7fr 5fr; gap: 40px 64px; align-items: start; }
+  .mp-tc .n-titulo { margin: 10px 0 24px; }
+  .mp-tener { display: grid; border-top: 2px solid var(--n-noche); }
+  .mp-tener li { display: flex; gap: 14px; align-items: flex-start; padding: 16px 4px; border-bottom: 1px solid rgba(35, 27, 43, .2); font-size: 16px; line-height: 1.5; }
+  .mp-tener :global(.mk-ic) { flex: none; margin-top: 1px; color: var(--n-lavanda-osc); }
+  .mp-ej { display: table; margin-top: 8px; }
+  .mp-grupo { position: sticky; top: 104px; display: grid; gap: 12px; justify-items: start; padding: 32px; background: var(--n-lavanda); }
+  .mp-grupo-ic { display: grid; place-items: center; width: 56px; height: 56px; background: var(--n-noche); color: var(--n-lavanda); }
+  .mp-grupo h3 { margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; }
+  .mp-grupo p { font-size: 16px; line-height: 1.55; }
+
+  /* 6 · Preguntas */
+  .mp-pr { display: grid; grid-template-columns: 4fr 8fr; gap: 40px 64px; align-items: start; }
+  .mp-pr-t { display: grid; gap: 12px; justify-items: start; }
+  .mp-faq { border-top: 2px solid var(--n-noche); }
+  .mp-q { border-bottom: 1px solid rgba(35, 27, 43, .25); }
+  .mp-q summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 4px; cursor: pointer; list-style: none; font-size: 18px; line-height: 1.35; font-weight: 700; }
+  .mp-q p { max-width: 70ch; padding: 0 48px 20px 4px; font-size: 16px; line-height: 1.65; color: var(--n-texto2); }
+  .mp-q p a { font-weight: 700; color: var(--n-noche); text-decoration: underline; }
+
+  /* 7 · Cierre */
+  .mp-cierre { background: var(--n-lavanda); color: var(--n-noche); }
+  .mp-cierre .n-ante { color: var(--n-noche); }
+  .mp-cierre-in { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; }
+  .mp-cierre-acc { display: grid; gap: 18px; justify-items: start; }
+  .mp-cierre .n-b, .mp-cierre .n-a { color: var(--n-noche); }
+
+  @media (max-width: 1024px) {
+    .mp-hero-in, .mp-in, .mp-tc, .mp-pr, .mp-cierre-in { grid-template-columns: 1fr; }
+    .mp-hero-f { max-width: 520px; margin-left: 24px; }
+    .mp-req { grid-template-columns: 1fr 1fr; }
+    .mp-pasos { grid-template-columns: 1fr 1fr; }
+    .mp-pasos li:nth-child(3) { padding-left: 0; border-left: 0; }
+    .mp-pasos li:nth-child(n+3) { margin-top: 28px; border-top: 1px solid rgba(35, 27, 43, .25); }
+    .mp-grupo { position: static; }
+  }
+  @media (max-width: 767px) {
+    .mp-hero { padding-block: 24px 48px; }
+    .mp-lead { font-size: 17px; }
+    .mp-sello { width: 88px; height: 88px; font-size: 19px; left: -16px; }
+    .mp-pasos, .mp-docs, .mp-cifras { grid-template-columns: 1fr; }
+    .mp-req { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .mp-req-c { padding: 0 14px 16px; }
+    .mp-req h3 { font-size: 17px; }
+    .mp-req p { font-size: 13px; }
+    .mp-pasos li, .mp-pasos li + li { padding: 20px 0; margin-top: 0; border-left: 0; border-top: 0; border-bottom: 1px solid rgba(35, 27, 43, .25); }
+    .mp-doc p { padding-left: 20px; }
+    .mp-q summary { font-size: 16px; }
+    .mp-q p { padding-right: 8px; }
+  }
+</style>

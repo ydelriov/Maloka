@@ -157,7 +157,7 @@ const ante = (id) => P[id].ante;
           <ul class="vg-req">{g.mpa.requisitos.map((r) => <li><Icon name="check" size="22" />{r}</li>)}</ul>
           <div class="vg-datos">{g.mpa.datos.map((d) => <p><b class="t-num">{d.valor}</b><span>{d.label}</span></p>)}</div>
           <p class="vg-nota vg-nota--osc"><Icon name="school" size="20" /><span>{g.mpa.grupos} Escribe a <a href={`mailto:${g.mpa.correo}`}>{g.mpa.correo}</a></span></p>
-          <a class="n-a" href={g.mpa.enlace.url} {...nt}>{g.mpa.enlace.texto}<Icon name="ext" size="18" /></a>
+          <a class="n-a" href={ruta('Maloka Puertas Abiertas')}>Requisitos, documentos y cómo reservar<Icon name="arrow" size="18" /></a>
         </div>
       </div>
     </section>
