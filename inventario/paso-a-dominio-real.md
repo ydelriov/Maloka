@@ -31,11 +31,13 @@ Noticias donde el público **lee** «pruebas.maloka.org» en el texto: «Menjurj
 
 Dejarán de funcionar si la página no existe en el sitio nuevo:
 
-- Pie de página: Contacto, Contratación, ESAL y Tratamiento de datos.
 - Noticias: Trivia de la semana.
-- Ven en grupo: Requisitos, términos y condiciones.
-- Recursos educativos: «Conoce el proyecto» (Del museo al aula y Maloka Airbus).
+- Revisar de nuevo los enlaces a `maloka.org` el día del traslado (el pie, Ven en grupo y Recursos educativos ya van a páginas internas desde el 30 de diciembre de 2026).
 
 ## 4. Contenido por validar
 
 - Mapa del Inicio: lista real de departamentos y número 18; quitar el aviso «por validar».
+- Cancelaciones y devoluciones: tiene texto de muestra (lorem ipsum) y la fecha sin llenar. Falta el texto de Jurídica. **No pasar al dominio real así.**
+- Maloka Puertas Abiertas y Preguntas frecuentes: textos marcados «por validar con el equipo».
+- Horario: confirmar si 9:30 a. m. a 6:00 p. m. todos los días es permanente o solo de vacaciones.
+- Inicio: cambiar la diapositiva «Vacaciones» cuando termine la temporada.
