@@ -1,0 +1,123 @@
+---
+/* Cancelaciones y devoluciones (se publicará en /seleccion/cancelaciones-y-devoluciones/). APAGADA: la página solo se genera
+   cuando «publicar» es true en src/data/devoluciones-v13.json (textos de ejemplo hasta recibir los de Jurídica).
+   Para revisarla en local: VER_DEVOLUCIONES=1 npm run build.
+   1. Cabecera hueso con la fecha de actualización · 2. Resumen en 4 tarjetas · 3. Texto completo con índice fijo
+   4. ¿Necesitas ayuda? (lavanda; nunca noche antes del footer). JSON: elementor/cancelaciones-y-devoluciones-v13.json. */
+import Base from '../../../layouts/Base.astro';
+import NHeader from '../../../components/n/NHeader.astro';
+import NFooter from '../../../components/n/NFooter.astro';
+import Icon from '../../../components/ui/Icon.astro';
+import { devolucionesActivas, devoluciones as d } from '../../../lib/devoluciones.js';
+import { rutaPara } from '../../../lib/rutas.js';
+import { url } from '../../../lib/url.js';
+import '../../../styles/noche.css';
+
+export function getStaticPaths() {
+  return devolucionesActivas ? [{ params: { vacio: undefined } }] : [];
+}
+const G = 'seleccion';
+const ruta = rutaPara(G);
+const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+---
+<Base variante="institucional" grupo={G} title={`${d.titulo} · Maloka`} description={d.lead} clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="cd-hero n-hueso" aria-labelledby="cd-h1">
+      <div class="mk-w cd-hero-in">
+        <nav class="cd-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><span aria-current="page">{d.titulo}</span></nav>
+        <span class="cd-tag">Antes de comprar</span>
+        <h1 class="cd-h1" id="cd-h1">{d.titulo}</h1>
+        <p class="cd-lead">{d.lead}</p>
+        <p class="cd-fecha"><Icon name="cal" size="18" />Última actualización: <b>{d.actualizacion}</b></p>
+      </div>
+    </section>
+
+    <section class="n-sec n-blanco" aria-labelledby="cd-re">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">En resumen</p><h2 class="n-titulo" id="cd-re">Lo que debes saber.</h2></div></div>
+        <ul class="cd-resumen">
+          {d.resumen.map((r) => <li style={`--c:var(--n-${r.color})`}><span class="cd-resumen-ic"><Icon name={r.icono} size="24" /></span><h3>{r.titulo}</h3><p>{r.texto}</p></li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section class="n-sec n-hueso" aria-labelledby="cd-tx">
+      <div class="mk-w cd-legal">
+        <nav class="cd-indice" aria-label="Contenido">
+          <p class="cd-k">Contenido</p>
+          <ol>{d.secciones.map((s) => <li><a href={`#${ancla(s.titulo)}`}>{s.titulo}</a></li>)}</ol>
+        </nav>
+        <div class="cd-texto">
+          <h2 class="n-titulo" id="cd-tx">Condiciones completas</h2>
+          {d.secciones.map((s, i) => (
+            <section class="cd-texto-s" id={ancla(s.titulo)} aria-labelledby={`cd-s${i}`}>
+              <h3 id={`cd-s${i}`}><span class="t-num">{i + 1}.</span> {s.titulo}</h3>
+              {s.parrafos.map((t) => <p>{t}</p>)}
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="n-sec cd-cierre" aria-labelledby="cd-ay">
+      <div class="mk-w cd-cierre-in">
+        <div><p class="n-ante">¿Necesitas ayuda?</p><h2 class="n-display" id="cd-ay">Estamos para ayudarte.</h2></div>
+        <div class="cd-cierre-acc">
+          <a class="n-b" href={`mailto:${d.contacto.correo}?subject=${encodeURIComponent('Solicitud de devolución')}`}>Escríbenos a {d.contacto.correo}<Icon name="arrow" /></a>
+          <span>{d.contacto.texto}</span>
+          <a class="n-a" href={ruta('Contacto')}>Ver todos los canales de contacto<Icon name="arrow" size="20" /></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .cd-hero { padding-block: 32px 48px; }
+  .cd-hero-in { display: grid; gap: 14px; justify-items: start; }
+  .cd-migas { display: flex; gap: 8px; font-size: 14px; font-weight: 600; color: var(--n-texto2); }
+  .cd-migas a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .cd-migas [aria-current] { color: var(--n-noche); }
+  .cd-tag { margin-top: 8px; padding: 4px 12px; background: var(--n-salmon); font-size: 14px; font-weight: 700; }
+  .cd-h1 { margin: 0; font-size: var(--n-display); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; }
+  .cd-lead { max-width: 60ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2); }
+  .cd-fecha { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #fff; font-size: 15px; }
+  .cd-resumen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .cd-resumen li { display: grid; gap: 10px; align-content: start; padding: 28px; background: var(--c); }
+  .cd-resumen-ic { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 6px; background: var(--n-noche); color: var(--c); }
+  .cd-resumen h3 { margin: 0; font-size: 20px; line-height: 1.25; font-weight: 700; }
+  .cd-resumen p { font-size: 15px; line-height: 1.55; }
+  .cd-legal { display: grid; grid-template-columns: 4fr 8fr; gap: 64px; align-items: start; }
+  .cd-indice { position: sticky; top: 112px; display: grid; gap: 8px; }
+  .cd-k { font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+  .cd-indice ol { display: grid; border-top: 2px solid var(--n-noche); counter-reset: i; }
+  .cd-indice li { counter-increment: i; }
+  .cd-indice ol a { display: flex; gap: 10px; padding: 12px 4px; border-bottom: 1px solid rgba(35, 27, 43, .2); font-size: 15px; font-weight: 600; color: var(--n-noche); }
+  .cd-indice ol a::before { content: counter(i) "."; color: var(--n-lavanda-osc); }
+  .cd-indice ol a:hover { background: #fff; }
+  .cd-texto { display: grid; gap: 8px; max-width: 760px; }
+  .cd-texto .n-titulo { margin-bottom: 16px; }
+  .cd-texto-s { display: grid; gap: 12px; padding: 24px 0; border-top: 1px solid rgba(35, 27, 43, .2); scroll-margin-top: 104px; }
+  .cd-texto-s h3 { margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; }
+  .cd-texto-s h3 span { color: var(--n-lavanda-osc); }
+  .cd-texto-s p { font-size: 17px; line-height: 1.7; color: var(--n-texto2); }
+  .cd-cierre { background: var(--n-lavanda); color: var(--n-noche); }
+  .cd-cierre .n-ante { color: var(--n-noche); }
+  .cd-cierre-in { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: end; }
+  .cd-cierre-acc { display: grid; gap: 14px; justify-items: start; font-size: 16px; }
+  .cd-cierre .n-b, .cd-cierre .n-a { color: var(--n-noche); }
+  @media (max-width: 1024px) {
+    .cd-resumen { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cd-legal, .cd-cierre-in { grid-template-columns: 1fr; gap: 40px; }
+    .cd-indice { position: static; }
+  }
+  @media (max-width: 767px) {
+    .cd-hero { padding-block: 24px 32px; }
+    .cd-lead { font-size: 17px; }
+    .cd-resumen { grid-template-columns: 1fr; gap: 12px; }
+    .cd-resumen li { padding: 22px; }
+    .cd-texto-s p { font-size: 16px; }
+  }
+</style>

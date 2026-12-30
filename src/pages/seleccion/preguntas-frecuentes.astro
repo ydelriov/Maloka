@@ -9,11 +9,16 @@ import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NFooter from '../../components/n/NFooter.astro';
 import Icon from '../../components/ui/Icon.astro';
-import f from '../../data/faq-v13.json';
+import faq from '../../data/faq-v13.json';
+import { devolucionesActivas, devoluciones } from '../../lib/devoluciones.js';
 import { rutaPara } from '../../lib/rutas.js';
 import { url } from '../../lib/url.js';
 import '../../styles/noche.css';
 const G = 'seleccion';
+// «¿Cómo solicito una devolución?» se suma a «Tu visita» solo cuando la página de devoluciones está activa.
+const f = devolucionesActivas
+  ? { ...faq, categorias: faq.categorias.map((c) => (c.id === 'visita' ? { ...c, preguntas: [...c.preguntas, { ...devoluciones.pregunta, enlace: { texto: 'Ver condiciones de cancelación y devolución', ruta: 'Cancelaciones y devoluciones' } }] } : c)) }
+  : faq;
 const ruta = rutaPara(G);
 const total = f.categorias.reduce((n, c) => n + c.preguntas.length, 0);
 const href = (e) => (e.ruta ? ruta(e.ruta) : e.url);

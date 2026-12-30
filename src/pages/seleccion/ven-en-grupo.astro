@@ -14,6 +14,7 @@
 import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NFooter from '../../components/n/NFooter.astro';
+import NDevolucion from '../../components/n/NDevolucion.astro';
 import Icon from '../../components/ui/Icon.astro';
 import g from '../../data/grupos-v13.json';
 import site from '../../data/site.json';
@@ -169,6 +170,7 @@ const ante = (id) => P[id].ante;
           <h2 class="n-display" id="vg-ct">¿Listos para venir? Cotiza tu visita.</h2>
           <a class="n-b vg-am" href={g.cotizar} {...nt}>Cotiza tu evento en Maloka<Icon name="ext" /><span class="sr-only"> (formulario, abre en una pestaña nueva)</span></a>
           <p class="vg-cont"><a href={`mailto:${g.correo}`}><Icon name="mail" size="20" />{g.correo}</a><a href={`tel:${site.telefonoHref}`}><Icon name="phone" size="20" />{site.telefono}</a></p>
+          <NDevolucion grupo={G} tipo="cotizacion" tono="oscuro" />
         </div>
         <div>
           <ol class="vg-pasos">

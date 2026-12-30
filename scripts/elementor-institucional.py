@@ -28,7 +28,7 @@ NOCHE, CARBON, HUESO, BLANCO = '#231B2B', '#3A3242', '#F4F1EC', '#FFFFFF'
 LAV_OSC, LAV, TX2, TX2OSC = '#6B5BD6', '#B4A5F5', '#4F4955', '#D9D3E0'
 PASTEL = {'amarillo': '#FFE25C', 'cielo': '#9CCBF2', 'salmon': '#F4A39A', 'menta': '#9FE8C8', 'lavanda': LAV}
 ICONO = {'whatsapp': ('whatsapp', 'fa-brands'), 'phone': ('phone', 'fa-solid'), 'mail': ('envelope', 'fa-regular'), 'bulb': ('lightbulb', 'fa-regular'),
-         'file': ('file-lines', 'fa-regular'), 'check': ('check', 'fa-solid')}
+         'file': ('file-lines', 'fa-regular'), 'check': ('check', 'fa-solid'), 'clock': ('clock', 'fa-regular'), 'info': ('info-circle', 'fa-solid')}
 
 
 def T(size, weight='400', lh=None, prefix='typography', t=None, m=None, ls=None):
@@ -225,6 +225,59 @@ guardar('institucional-tratamiento-de-datos-v13', 'Institucional V13 · Tratamie
            [H(f"{t['politica']['texto']} ↗", link=url(t['politica']['url'], external=True), _padding=dim(0, 0, 4, 0), _border_border='solid',
               _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(22, '700', 1.25, m=19)),
             H(f"✉  Escríbenos a {t['correo']}", link=url(f"mailto:{t['correo']}"), **T(18, '600', 1.4))])])
+
+# ---------- Cancelaciones y devoluciones (APAGADA: no importar hasta tener los textos de Jurídica) ----------
+dv = json.loads((RAIZ / 'src/data/devoluciones-v13.json').read_text())
+res_dv = [col([icono(r['icono'], NOCHE, PASTEL[r['color']], 22), H(r['titulo'], 'h3', **T(20, '700', 1.25)), P(f"<p>{r['texto']}</p>", NOCHE, **T(15, '400', 1.55))],
+              gap_px=10, flex_align_items='flex-start', padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=PASTEL[r['color']])
+          for r in dv['resumen']]
+ind_dv = [H('CONTENIDO', **T(13, '700', 1.3, ls=0.05)),
+          widget('icon-list', {'icon_list': [{'_id': rid(), 'text': f"{i + 1}. {s_['titulo']}", 'selected_icon': {'value': '', 'library': ''}, 'link': url(f"#{anc(s_['titulo'])}")}
+                                             for i, s_ in enumerate(dv['secciones'])],
+                               'view': 'traditional', 'text_color': NOCHE, 'text_color_hover': LAV_OSC, 'divider': 'yes', 'divider_style': 'solid',
+                               'divider_weight': sz(1), 'divider_color': 'rgba(35,27,43,0.2)', 'space_between': sz(20), **T(15, '600', 1.4, prefix='icon_typography')})]
+tx_dv = [h2('Condiciones completas')] + [
+    col([H(f"{i + 1}. {s_['titulo']}", 'h3', **T(20, '700', 1.3)), P(''.join(f'<p>{x}</p>' for x in s_['parrafos']), **T(17, '400', 1.7, m=16))],
+        gap_px=12, padding=dim(24, 0), border_border='solid', border_width=dim(1, 0, 0, 0), border_color='rgba(35,27,43,0.2)', _element_id=anc(s_['titulo']))
+    for i, s_ in enumerate(dv['secciones'])]
+cab_dv = cabecera({'titulo': dv['titulo'], 'lead': dv['lead']}, 'Antes de comprar')
+cab_dv['elements'][1]['settings']['_background_color'] = PASTEL['salmon']
+cab_dv['elements'].append(H(f"🗓  Última actualización: {dv['actualizacion']}", _element_width='auto', _padding=dim(8, 14), _background_background='classic',
+                            _background_color=BLANCO, **T(15, '600', 1.4)))
+guardar('cancelaciones-y-devoluciones-v13', 'Cancelaciones y devoluciones V13', [
+    cab_dv,
+    seccion([cabeza('En resumen', 'Lo que debes saber.'), grilla(res_dv, 4, 2, 1)], BLANCO),
+    seccion([container({'flex_direction': 'row', 'content_width': 'full', 'flex_wrap': 'nowrap', 'flex_direction_tablet': 'column', 'flex_direction_mobile': 'column',
+                        'flex_gap': gap(64), 'flex_gap_tablet': gap(40), 'flex_align_items': 'flex-start'},
+                       [col(ind_dv, gap_px=10, width=sz(30, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'), flex_align_items='flex-start',
+                            sticky='top', sticky_on=['desktop'], sticky_offset=112, sticky_parent='yes'),
+                        col(tx_dv, gap_px=8, width=sz(64, '%'), width_tablet=sz(100, '%'), width_mobile=sz(100, '%'))])], HUESO),
+    cierre('¿Necesitas ayuda?', 'Estamos para ayudarte.',
+           [H(f"Escríbenos a {dv['contacto']['correo']} →", link=url(f"mailto:{dv['contacto']['correo']}?subject=Solicitud%20de%20devoluci%C3%B3n"), _element_width='auto',
+              _padding=dim(0, 0, 4, 0), _border_border='solid', _border_width=dim(0, 0, 3, 0), _border_color=NOCHE, **T(22, '700', 1.25, m=19)),
+            P(f"<p>{dv['contacto']['texto']}</p>", NOCHE, **T(16, '400', 1.5)),
+            enlace('Ver todos los canales de contacto →', '/contacto/')])])
+
+
+def aviso_dv(tipo, oscuro):
+    c_ = PASTEL['amarillo'] if oscuro else LAV_OSC
+    return container({'flex_direction': 'row', 'flex_direction_tablet': 'row', 'flex_direction_mobile': 'row', 'content_width': 'full', 'flex_wrap': 'nowrap', 'flex_gap': gap(10), 'flex_align_items': 'flex-start',
+                      'padding': dim(14, 18), 'background_background': 'classic', 'background_color': '#3A3242' if oscuro else BLANCO,
+                      'border_border': 'solid', 'border_width': dim(0, 0, 0, 4), 'border_color': c_}, [
+        widget('icon', {'selected_icon': fa('info-circle', 'fa-solid'), 'primary_color': c_, 'size': sz(20), 'align': 'left', '_flex_size': 'none'}),
+        P(f"<p>{dv['aviso'][tipo]} <a href=\"/cancelaciones-y-devoluciones/\"><strong>Ver condiciones de cancelación y devolución →</strong></a></p>",
+          BLANCO if oscuro else NOCHE, **T(15, '400', 1.5))])
+
+
+# Piezas sueltas para pegar en Visítanos (tarifas: claro; funciones: oscuro), Ven en grupo (cotiza: oscuro) y la pregunta del FAQ.
+guardar('cancelaciones-y-devoluciones-enlaces-v13', 'Cancelaciones y devoluciones V13 · Enlaces para Visítanos, Ven en grupo y FAQ', [
+    seccion([H('Visítanos · debajo de Planes y tarifas', color=TX2, **T(13, '700', 1.3)), aviso_dv('compra', False)], HUESO, pad=40),
+    seccion([H('Visítanos · debajo de Funciones (Cine Domo)  ·  Ven en grupo · Cotiza tu visita', color=TX2OSC, **T(13, '700', 1.3)),
+             aviso_dv('compra', True), aviso_dv('cotizacion', True)], NOCHE, pad=40),
+    seccion([H('Preguntas frecuentes · nueva pregunta en «Tu visita» (agregar al acordeón con FAQ schema)', color=TX2, **T(13, '700', 1.3)),
+             widget('accordion', {'tabs': [{'_id': rid(), 'tab_title': dv['pregunta']['p'],
+                                            'tab_content': f"<p>{dv['pregunta']['r']}</p><p><a href=\"/cancelaciones-y-devoluciones/\"><strong>Ver condiciones de cancelación y devolución →</strong></a></p>"}],
+                                  'faq_schema': 'yes', 'title_color': NOCHE, 'content_color': TX2})], BLANCO, pad=40)])
 
 # ---------- Preguntas frecuentes ----------
 fq = json.loads((RAIZ / 'src/data/faq-v13.json').read_text())

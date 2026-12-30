@@ -16,6 +16,7 @@ import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NCardFoto from '../../components/n/NCardFoto.astro';
 import NFooter from '../../components/n/NFooter.astro';
+import NDevolucion from '../../components/n/NDevolucion.astro';
 import Icon from '../../components/ui/Icon.astro';
 import v from '../../data/visitanos.json';
 import h from '../../data/n/home.json';
@@ -130,6 +131,7 @@ const ll = v.llegar;
             </ul>
           </div>
         ))}
+        <NDevolucion grupo={G} />
         <p class="vi-fuente"><Icon name="info" size="18" /><span>{v.planes.fuente}</span></p>
       </div>
     </section>
@@ -165,6 +167,7 @@ const ll = v.llegar;
           );
         })()}
         <p class="vi-fun-av"><Icon name="bolt" size="18" /><span>{v.funciones.aviso}</span></p>
+        <NDevolucion grupo={G} tono="oscuro" />
       </div>
     </section>
 

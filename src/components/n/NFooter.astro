@@ -11,6 +11,7 @@ import Logo from '../ui/Logo.astro';
 import Icon from '../ui/Icon.astro';
 import { rutaPara } from '../../lib/rutas.js';
 import { url } from '../../lib/url.js';
+import { devolucionesActivas } from '../../lib/devoluciones.js';
 const { grupo } = Astro.props;
 const ruta = rutaPara(grupo);
 const llegar = ruta('Cómo llegar') === '#' ? 'https://maloka.org/atrevete-y-visitanos-aqui-te-decimos-como-llegar/' : ruta('Cómo llegar');
@@ -58,6 +59,7 @@ const enl = (l) => (ruta(l.texto) !== '#' ? ruta(l.texto) : l.url);
       <span>{f.legal.nit}</span>
       <span>{f.legal.copy}</span>
       {f.legal.links.map((l) => <a href={enl(l)}>{l.texto}</a>)}
+      {devolucionesActivas && <a href={ruta('Cancelaciones y devoluciones')}>Cancelaciones y devoluciones</a>}
     </div>
   </div>
 </footer>

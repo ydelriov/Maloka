@@ -1,0 +1,24 @@
+---
+/* Línea corta «Antes de comprar, conoce nuestras condiciones de cancelación y devolución» con enlace a
+   /cancelaciones-y-devoluciones/. Solo aparece si la página está activa (src/data/devoluciones-v13.json · «publicar»).
+   En Elementor: widget Icon Box o Text Editor con enlace. */
+import Icon from '../ui/Icon.astro';
+import { devolucionesActivas, devoluciones as d } from '../../lib/devoluciones.js';
+import { rutaPara } from '../../lib/rutas.js';
+const { grupo = 'seleccion', tipo = 'compra', tono = 'claro' } = Astro.props;
+const href = rutaPara(grupo)('Cancelaciones y devoluciones');
+---
+{devolucionesActivas && (
+  <p class:list={['ndv', `ndv--${tono}`]}>
+    <Icon name="info" size="20" />
+    <span>{d.aviso[tipo]} <a href={href}>Ver condiciones de cancelación y devolución<Icon name="arrow" size="18" /></a></span>
+  </p>
+)}
+<style>
+  .ndv { display: flex; align-items: flex-start; gap: 10px; margin-top: 24px; padding: 14px 18px; background: #fff; border-left: 4px solid var(--n-lavanda-osc); font-size: 15px; line-height: 1.5; }
+  .ndv :global(.mk-ic) { flex: none; margin-top: 1px; color: var(--n-lavanda-osc); }
+  .ndv a { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: var(--n-noche); text-decoration: underline; text-underline-offset: 3px; }
+  .ndv a :global(.mk-ic) { margin: 0; color: currentColor; }
+  .ndv--oscuro { background: rgba(255, 255, 255, .08); border-left-color: var(--n-amarillo); color: #fff; }
+  .ndv--oscuro :global(.mk-ic), .ndv--oscuro a { color: var(--n-amarillo); }
+</style>

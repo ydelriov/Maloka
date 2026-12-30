@@ -64,7 +64,8 @@ const RUTAS = {
   'Contacto': 'contacto/',
   'Contratación': 'contratacion/',
   'ESAL': 'esal/',
-  'Tratamiento de datos': 'tratamiento-de-datos/'
+  'Tratamiento de datos': 'tratamiento-de-datos/',
+  'Cancelaciones y devoluciones': 'cancelaciones-y-devoluciones/'
 };
 
 export const ruta = (label) => (MOSTRAR_PAGINAS && RUTAS[label] ? url(RUTAS[label]) : '#');
@@ -75,4 +76,4 @@ export const pagina = (path) => (MOSTRAR_PAGINAS ? url(path) : '#');
 /** Para un grupo publicado (p. ej. «seleccion»): los enlaces de Visítanos, Agéndate, Noticias y Ven en grupo van a sus páginas dentro del
  *  grupo (/seleccion/visitanos/…, /seleccion/agendate/…); el resto sigue como `ruta`. Sin grupo, es igual a `ruta`. */
 export const rutaPara = (grupo) => (label) =>
-  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka|descubre|contacto|contratacion|esal|tratamiento-de-datos|preguntas-frecuentes|maloka-puertas-abiertas-mpa)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);
+  grupo && /^(visitanos|agendate|noticias|ven-en-grupo|crea-con-maloka|descubre|contacto|contratacion|esal|tratamiento-de-datos|preguntas-frecuentes|maloka-puertas-abiertas-mpa|cancelaciones-y-devoluciones)\//.test(RUTAS[label] || '') ? url(`${grupo}/${RUTAS[label]}`) : ruta(label);
