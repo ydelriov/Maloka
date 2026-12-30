@@ -137,6 +137,14 @@ guardar('institucional-contacto-v13', 'Institucional V13 · Contacto', [
     franja,
     seccion([cabeza('Correos por área', 'Escríbele al área indicada.'),
              grilla([tarjeta_correo(a['titulo'], a['texto'], f"✉ {a['correo']}", f"mailto:{a['correo']}", LAV) for a in c['areas']], 3, 3, 1)], HUESO),
+    seccion([cabeza('Otros trámites', 'Trabajo, donaciones y denuncias.'),
+             grilla([col([H(t_['titulo'], 'h3', **T(20, '700', 1.25)), P(f"<p>{t_['texto']}</p>", **T(15, '400', 1.55))]
+                         + ([enlace(f"✉ {t_['correo']}", f"mailto:{t_['correo']}", NOCHE, 15)] if t_.get('correo') else [])
+                         + ([enlace(f"{t_['enlace']['texto']} →", '/descubre/conoce-maloka/trabaja-con-nosotros/', NOCHE, 15)] if t_.get('enlace') else [])
+                         + ([enlace(f"{t_['enlaceTexto']} ↗", t_['url'], NOCHE, 15, True)] if t_.get('url') else []),
+                         gap_px=12, flex_align_items='flex-start', padding=dim(28), padding_mobile=dim(22), background_background='classic', background_color=HUESO,
+                         border_border='solid', border_width=dim(6, 0, 0, 0), border_color=PASTEL[['menta', 'amarillo', 'salmon'][i % 3]])
+                     for i, t_ in enumerate(c['tramites'])], 3, 2, 1)], BLANCO),
     cierre('Ven a Maloka', 'También te esperamos en persona.',
            [H(f"📍 {c['direccion']}", **T(20, '700', 1.3)),
             P(f"<p>Museo abierto todos los días · {site['horarios']['semana']['dias']}: {site['horarios']['semana']['texto']} · "
@@ -190,6 +198,12 @@ guardar('institucional-esal-v13', 'Institucional V13 · ESAL', [
                                             for i, cf in enumerate(e['cifras'])])], BLANCO),
     seccion([cabeza('Decreto 2150 de 2017', 'Los 14 puntos, uno por uno.', 'Lo que dice cada punto y, cuando aplica, el documento que lo respalda.', True),
              grilla(puntos, 3, 2, 1)], NOCHE),
+    seccion([container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(20),
+                        'padding': dim(28), 'padding_mobile': dim(22), 'background_background': 'classic', 'background_color': PASTEL['salmon']},
+                       [icono('circle-info', NOCHE, PASTEL['salmon'], 26),
+                        col([H(e['denuncias']['titulo'], 'h2', **T(24, '700', 1.25, m=20)), P(f"<p>{e['denuncias']['texto']}</p>", NOCHE, **T(16, '400', 1.55)),
+                             enlace(f"✉ {e['denuncias']['correo']}", f"mailto:{e['denuncias']['correo']}", NOCHE, 16)],
+                            gap_px=8, flex_align_items='flex-start', _flex_size='grow', width=sz(85, '%'), width_mobile=sz(100, '%'))])], BLANCO),
     seccion([dos([ante('Transparencia'), h2('Conoce más de nuestra gestión.')],
                  [container({'flex_direction': 'row', 'flex_direction_mobile': 'column', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(32, 14)},
                             [enlace('Informes de gestión →', '/descubre/conoce-maloka/informes-de-gestion/'), enlace('Junta Directiva →', '/descubre/conoce-maloka/junta-directiva/'),

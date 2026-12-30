@@ -243,7 +243,7 @@ const ll = v.llegar;
           {v.preguntas.map((q, i) => (
             <details class="vi-q" open={i === 0}>
               <summary><span>{q.p}</span><Icon name="down" size="22" /></summary>
-              <p>{q.r}{q.enlace && <> <a href={q.enlace.url} target="_blank" rel="noopener">{q.enlace.texto} ↗</a></>}</p>
+              <p>{q.r}{q.enlace && <> <a href={q.enlace.url} target="_blank" rel="noopener">{q.enlace.texto} ↗</a></>}{q.porValidar && <span class="n-ej vi-q-ej">Por validar con el equipo</span>}</p>
             </details>
           ))}
         </div>
@@ -254,6 +254,7 @@ const ll = v.llegar;
 </Base>
 
 <style>
+  .vi-q-ej { display: table; margin-top: 10px; }
   /* Preguntas: acceso a Contacto */
   .vi-contacto { display: grid; gap: 12px; justify-items: start; margin-top: 12px; padding: 24px; background: var(--n-lavanda); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
   .vi-contacto:hover { transform: translateY(-4px); box-shadow: 0 8px 0 var(--n-noche); }

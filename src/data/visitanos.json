@@ -400,7 +400,7 @@
   "preguntas": [
     {
       "p": "¿Desde qué edad se paga la entrada?",
-      "r": "La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores entran gratis al recorrido exploratorio.",
+      "r": "La entrada es paga desde los 4 años. Los menores de 4 años y los adultos mayores de 60 entran gratis al recorrido exploratorio presentando su documento de identidad (registro civil o tarjeta de identidad para los niños). El Domo en 3D se recomienda desde los 6 años, porque las gafas pueden afectar el desarrollo visual de los más pequeños, y los laboratorios desde los 4 años.",
       "real": true
     },
     {
@@ -410,17 +410,33 @@
     },
     {
       "p": "¿Dónde compro las entradas?",
-      "r": "En línea en Tuboleta. Compra con anticipación: las entradas pueden agotarse en taquilla.",
+      "r": "En línea en TuBoleta; es lo recomendable, porque en taquilla las entradas pueden agotarse. En taquilla recibimos efectivo, tarjeta débito y crédito. Si vienes con un grupo de 20 personas o más, cotiza tu visita en Ven en grupo.",
       "real": true
     },
     {
-      "p": "¿Hay guía para recorrer Maloka?",
-      "r": "Sí. La guía digital es gratuita y se usa desde el celular con la aplicación Bloomberg Connects.",
+      "p": "¿La visita es guiada?",
+      "r": "No: recorres las salas a tu ritmo, según tus intereses y tu tiempo. En distintos puntos hay mediadores que te orientan sobre las salas y sus contenidos, y la guía digital es gratuita desde el celular con la aplicación Bloomberg Connects.",
       "real": true,
       "enlace": {
         "texto": "Abrir la guía de Maloka",
         "url": "https://guides.bloombergconnects.org/es-US/guide/malokaScienceCenter"
       }
+    },
+    {
+      "p": "¿Maloka tiene parqueadero?",
+      "r": "Sí. Está al respaldo del museo, con entrada por la Calle 25, y tiene espacios para carros, motos y bicicletas. El parqueadero tiene costo; consulta las tarifas en Cómo llegar.",
+      "real": true
+    },
+    {
+      "p": "¿Hay dónde comer?",
+      "r": "Sí. Maloka tiene restaurante, confitería y puntos de comida para recargar energía durante la visita.",
+      "real": true,
+      "porValidar": true
+    },
+    {
+      "p": "¿Puedo ir con mi mascota?",
+      "r": "No. El ingreso de mascotas no está permitido.",
+      "real": true
     }
   ],
   "avisos": [
