@@ -1786,17 +1786,37 @@
         {
          "id": "f706162a",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉ info@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:info@maloka.org",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
+          "icon_list": [
+           {
+            "_id": "122b631",
+            "text": "info@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:info@maloka.org",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
           },
           "_element_width": "auto",
           "_padding": {
@@ -1817,19 +1837,19 @@
            "isLinked": false
           },
           "_border_color": "#231B2B",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
            "unit": "px",
            "size": 16,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
+          "icon_typography_font_weight": "700",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.3,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }
@@ -1935,17 +1955,37 @@
         {
          "id": "d22dfebf",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉ compras@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:compras@maloka.org",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
+          "icon_list": [
+           {
+            "_id": "bca1e38",
+            "text": "compras@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:compras@maloka.org",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
           },
           "_element_width": "auto",
           "_padding": {
@@ -1966,19 +2006,19 @@
            "isLinked": false
           },
           "_border_color": "#231B2B",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
            "unit": "px",
            "size": 16,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
+          "icon_typography_font_weight": "700",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.3,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }
@@ -2084,17 +2124,37 @@
         {
          "id": "a4035e0d",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉ procesoseleccion@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:procesoseleccion@maloka.org",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
+          "icon_list": [
+           {
+            "_id": "56bd395",
+            "text": "procesoseleccion@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:procesoseleccion@maloka.org",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
           },
           "_element_width": "auto",
           "_padding": {
@@ -2115,19 +2175,19 @@
            "isLinked": false
           },
           "_border_color": "#231B2B",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
            "unit": "px",
            "size": 16,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
+          "icon_typography_font_weight": "700",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.3,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }
@@ -2361,25 +2421,45 @@
         {
          "id": "ac926c5a",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "📍 Cra. 68D # 24A - 51, Bogotá, Colombia",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "e07f7be",
+            "text": "Cra. 68D # 24A - 51, Bogotá, Colombia",
+            "selected_icon": {
+             "value": "fas fa-map-marker-alt",
+             "library": "fa-solid"
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
            "unit": "px",
            "size": 20,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
+          "icon_typography_font_weight": "700",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.3,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         },

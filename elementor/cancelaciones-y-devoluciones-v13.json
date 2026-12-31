@@ -204,12 +204,32 @@
     {
      "id": "025a3e74",
      "elType": "widget",
-     "widgetType": "heading",
+     "widgetType": "icon-list",
      "isInner": false,
      "settings": {
-      "title": "🗓  Última actualización: [Fecha de actualización]",
-      "header_size": "div",
-      "title_color": "#231B2B",
+      "icon_list": [
+       {
+        "_id": "9b6ee2c",
+        "text": "Última actualización: [Fecha de actualización]",
+        "selected_icon": {
+         "value": "far fa-calendar-alt",
+         "library": "fa-regular"
+        }
+       }
+      ],
+      "view": "traditional",
+      "icon_color": "#231B2B",
+      "text_color": "#231B2B",
+      "icon_size": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "text_indent": {
+       "unit": "px",
+       "size": 10,
+       "sizes": []
+      },
       "_element_width": "auto",
       "_padding": {
        "unit": "px",
@@ -221,19 +241,19 @@
       },
       "_background_background": "classic",
       "_background_color": "#FFFFFF",
-      "typography_typography": "custom",
-      "typography_font_size": {
+      "icon_typography_typography": "custom",
+      "icon_typography_font_size": {
        "unit": "px",
        "size": 15,
        "sizes": []
       },
-      "typography_font_weight": "600",
-      "typography_line_height": {
+      "icon_typography_font_weight": "600",
+      "icon_typography_line_height": {
        "unit": "em",
        "size": 1.4,
        "sizes": []
       },
-      "typography_font_family": "Montserrat"
+      "icon_typography_font_family": "Montserrat"
      },
      "elements": []
     }

@@ -11,6 +11,7 @@ import Logo from '../ui/Logo.astro';
 import Icon from '../ui/Icon.astro';
 import { rutaPara } from '../../lib/rutas.js';
 import NBuscador from './NBuscador.astro';
+import { url } from '../../lib/url.js';
 const { variante = 'noche', inicio = '#', panel, grupo } = Astro.props;
 const ruta = rutaPara(grupo);
 const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descubre: 'menta', crea: 'lavanda' };
@@ -92,6 +93,7 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
             )}
           </li>
         ))}
+        <li><a class="nh-dd-trig nh-dd-buscar" href={url('seleccion/buscar/')}><span><Icon name="search" size="22" />Buscar</span></a></li>
       </ul>
       <div class="nh-dd-datos">
         <p><Icon name="clock" size="20" /><span>{site.horarios.semana.texto === site.horarios.finde.texto ? `${site.horarios.todos.dias}: ${site.horarios.todos.texto}` : `L–V ${site.horarios.semana.texto} · Fines de semana y festivos ${site.horarios.finde.texto}`}</span></p>
@@ -164,6 +166,8 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
   .nh-dd { position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100dvh - 72px); overflow-y: auto; background: var(--nh-bg); color: var(--nh-tx); border-top: 1px solid var(--nh-ln); box-shadow: 0 16px 32px rgba(35, 27, 43, .14); padding-bottom: 24px; }
   .nh-dd-list > li { border-bottom: 1px solid var(--nh-ln); }
   .nh-dd-trig { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 60px; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-size: 18px; font-weight: 700; text-align: left; cursor: pointer; }
+  /* En celular la búsqueda va al final del menú (como en pruebas.maloka.org); en el header solo en escritorio */
+  .nh-dd-buscar span { display: inline-flex; align-items: center; gap: 12px; }
   .nh-dd-sub { display: grid; padding: 0 0 12px; }
   .nh-dd-sub a { display: flex; align-items: center; gap: 12px; min-height: 48px; font-weight: 600; color: inherit; }
   .nh-dd-datos { display: grid; gap: 10px; padding-top: 20px; font-size: 14px; color: var(--nh-sub); }
@@ -174,6 +178,7 @@ const COLOR = { visitanos: 'amarillo', agendate: 'cielo', grupo: 'salmon', descu
     .nh-nav { display: none; }
     .nh-bar { height: 72px; }
     .nh-burger { display: inline-grid; }
+    .nh-acc :global(.nb-lupa) { display: none; }
   }
   @media (max-width: 479px) {
     .nh-btn { padding: 0 14px; font-size: 14px; }

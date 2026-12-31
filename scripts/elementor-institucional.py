@@ -20,6 +20,8 @@ if not ayuda:
     sys.exit('No encuentro elementor_helpers.py: pasa su ruta como primer argumento.')
 sys.path.insert(0, str(pathlib.Path(ayuda).parent))
 from elementor_helpers import *  # noqa: E402,F401
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from emoji_a_iconos import convertir  # noqa: E402
 
 d = json.loads((RAIZ / 'src/data/institucional-v13.json').read_text())
 site = json.loads((RAIZ / 'src/data/site.json').read_text())
@@ -115,6 +117,7 @@ def cierre(antet, titulo, der, bg=LAV):
 def guardar(nombre, titulo, secs):
     tpl = template(titulo, secs, ttype='page')
     print(nombre)
+    tpl = convertir(tpl)  # emojis (✉ ☎ 📍 🗓 📄) → íconos nativos (scripts/emoji_a_iconos.py)
     validate(tpl)
     save(tpl, RAIZ / f'elementor/{nombre}.json')
 

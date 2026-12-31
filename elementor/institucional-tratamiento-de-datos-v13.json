@@ -1184,17 +1184,37 @@
         {
          "id": "505cadfe",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "📄 Política completa (PDF) ↗",
-          "header_size": "#FFFFFF",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "https://drive.google.com/file/d/1YHIDkrGzMYKdHl8qJ_6_uwOZ_YYBp91k/view?usp=drive_link",
-           "is_external": "on",
-           "nofollow": "",
-           "custom_attributes": ""
+          "icon_list": [
+           {
+            "_id": "a4d6b93",
+            "text": "Política completa (PDF) ↗",
+            "selected_icon": {
+             "value": "far fa-file-alt",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "https://drive.google.com/file/d/1YHIDkrGzMYKdHl8qJ_6_uwOZ_YYBp91k/view?usp=drive_link",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
           },
           "_element_width": "auto",
           "_padding": {
@@ -1207,19 +1227,19 @@
           },
           "_background_background": "classic",
           "_background_color": "#231B2B",
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
            "unit": "px",
            "size": 15,
            "sizes": []
           },
-          "typography_font_weight": "700",
-          "typography_line_height": {
+          "icon_typography_font_weight": "700",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.3,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }
@@ -2225,31 +2245,51 @@
         {
          "id": "17eb1fe7",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉  Escríbenos a info@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:info@maloka.org",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "e74d04c",
+            "text": "Escríbenos a info@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:info@maloka.org",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }

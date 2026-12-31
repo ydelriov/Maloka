@@ -24,6 +24,8 @@ if not ayuda:
     sys.exit('No encuentro elementor_helpers.py: pasa su ruta como primer argumento.')
 sys.path.insert(0, str(pathlib.Path(ayuda).parent))
 from elementor_helpers import *  # noqa: E402,F401
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from emoji_a_iconos import convertir  # noqa: E402
 
 d = json.loads((RAIZ / 'src/data/descubre-v13.json').read_text())
 cv = json.loads((RAIZ / 'src/data/conoce-v13.json').read_text())
@@ -132,6 +134,7 @@ def cabecera(migas, titulo, lead_t):
 def guardar(nombre, titulo, secs):
     tpl = template(titulo, secs, ttype='page')
     print(nombre)
+    tpl = convertir(tpl)  # emojis (✉ ☎ 📍 🗓 📄) → íconos nativos (scripts/emoji_a_iconos.py)
     validate(tpl)
     save(tpl, RAIZ / f'elementor/{nombre}.json')
 
@@ -162,6 +165,7 @@ def tarjeta_pag(pg):
 # Cabecera noche con mosaico y cifras · «bento» con las 4 secciones · experiencias destacadas · Conoce Maloka sobre
 # noche con sus 4 páginas · recursos en menta (categorías y 3 destacados) · 3 últimas noticias (Loop Grid; blanco al final).
 xp_ = json.loads((RAIZ / 'src/data/experiencias-v13.json').read_text())['items']
+TOTAL_XP = len([x for x in xp_ if x['tipo'] != 'laboratorio']) + 4  # los laboratorios son 4 talleres: 19 experiencias
 tipos_ = {t['id']: t for t in d['experiencias']['tipos']}
 rec = [r_ for c_ in d['recursos']['colecciones'] for r_ in c_['items']]
 total = len(rec)
@@ -204,13 +208,13 @@ secs = [
              grilla([col([H(x['v'], color=PASTEL['amarillo'], **T(36, '700', 1.1, t=30, m=26)), H(x['l'], color=TX2OSC, **T(15, '400', 1.4, m=13))], gap_px=4,
                          padding=dim(24, 0, 0, 0), border_border='solid', border_width=dim(1, 0, 0, 0), border_color='rgba(255,255,255,0.25)')
                      for x in [{'v': d['conoce']['cifras'][0]['valor'], 'l': d['conoce']['cifras'][0]['label']},
-                               {'v': str(len(xp_)), 'l': 'salas, exposiciones, cines y laboratorios'},
+                               {'v': str(TOTAL_XP), 'l': 'salas, exposiciones, cines y laboratorios'},
                                {'v': str(total), 'l': 'recursos educativos gratis'},
                                {'v': d['conoce']['cifras'][2]['valor'], 'l': d['conoce']['cifras'][2]['label']}]], 4, 2, 2, g=24)],
             NOCHE, pad=32, flex_gap=gap(72), flex_gap_mobile=gap(48), padding=dim(32, 80, 40, 80), padding_tablet=dim(28, 40, 32, 40), padding_mobile=dim(24, 16, 28, 16)),
     # 2 · Bento
     seccion([col([ante('Elige por dónde empezar'), h2('Cuatro formas de descubrirnos.')], gap_px=10),
-             fila([baldosa_foto('Experiencias', '/descubre/experiencias/', xp_[0]['imagen'], 'salmon', f'{len(xp_)} experiencias', d['experiencias']['texto'], 576, True),
+             fila([baldosa_foto('Experiencias', '/descubre/experiencias/', xp_[0]['imagen'], 'salmon', f'{TOTAL_XP} experiencias', d['experiencias']['texto'], 576, True),
                    col([baldosa_foto('Conoce Maloka', '/descubre/conoce-maloka/', d['conoce']['fotos'][0]['imagen'], 'amarillo', 'Quiénes somos',
                                      'Qué es Maloka, quién la dirige y cómo rendimos cuentas.', 280),
                         fila([baldosa_color('Recursos educativos', '/descubre/recursos-educativos/', 'menta', H(str(total), **T(96, '700', 1, m=72, ls=-0.04)),
@@ -223,7 +227,7 @@ secs = [
     seccion([container({'flex_direction': 'row', 'flex_wrap': 'nowrap', 'flex_direction_mobile': 'column', 'content_width': 'full', 'flex_justify_content': 'space-between',
                         'flex_align_items': 'flex-end', 'flex_align_items_mobile': 'flex-start', 'flex_gap': gap(16)},
                        [col([ante('Experiencias'), h2('Para vivir en tu próxima visita.'), P(f"<p>{d['experiencias']['texto']}</p>", **T(18, '400', 1.55, m=16))], gap_px=10,
-                            width=sz(70, '%'), width_mobile=sz(100, '%')), enlace(f'Ver las {len(xp_)} →', '/descubre/experiencias/')]),
+                            width=sz(70, '%'), width_mobile=sz(100, '%')), enlace(f'Ver las {TOTAL_XP} →', '/descubre/experiencias/')]),
              grilla([col([tag(tipos_[e_['tipo']]['label'], PASTEL[tipos_[e_['tipo']]['color']]), H(e_['titulo'], 'h3', BLANCO, **T(22, '700', 1.15, m=16))],
                          gap_px=8, html_tag='a', link=url(f"/descubre/experiencias/{e_['slug']}/"), flex_justify_content='flex-end', flex_align_items='flex-start',
                          min_height=sz(400), min_height_mobile=sz(240), padding=dim(22), padding_mobile=dim(14),
@@ -327,9 +331,7 @@ def satisfaccion(sa):
                 padding=dim(28), background_background='classic', background_color=LAV, _animation='fadeInUp'),
             container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'nowrap', 'content_width': 'full', 'flex_gap': gap(16),
                        'flex_align_items': 'center', 'padding': dim(20, 24), 'background_background': 'classic', 'background_color': PASTEL['menta']},
-                      [contador(prov, ' %', NOCHE, 48, 40, _element_width='auto'), H(sa['proveedores']['label'], **T(16, '600', 1.35))]),
-            container({'flex_direction': 'row', 'flex_direction_mobile': 'row', 'flex_wrap': 'wrap', 'content_width': 'full', 'flex_gap': gap(28, 12)},
-                      [enlace('Leer la noticia ↗', sa['url'], BLANCO, 16, True), enlace('Ver la infografía ↗', sa['infografia'], BLANCO, 16, True)])]
+                      [contador(prov, ' %', NOCHE, 48, 40, _element_width='auto'), H(sa['proveedores']['label'], **T(16, '600', 1.35))])]
     return seccion([dos(izq, [tarjeta_rec], w=(52, 44), align='center'),
                     col([H(sa['escala'].upper(), color=LAV, **T(14, '700', 1.3, ls=0.04)), grilla(notas, 3, 3, 1, g=16, gm=12)], gap_px=16),
                     dos([H('¿Quiénes nos visitan?', 'h3', BLANCO, **T(24, '700', 1.2, m=20))] + barras, lado, w=(56, 40))],

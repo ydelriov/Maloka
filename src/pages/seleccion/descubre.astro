@@ -22,6 +22,8 @@ import '../../styles/descubre.css';
 const G = 'seleccion';
 const rec = d.recursos.colecciones.flatMap((c) => c.items);
 const totalRec = rec.length;
+// Experiencias: los laboratorios son 4 talleres (Pequeños Inventores, Bio, Inventores y TIC), como en el listado: 19 en total.
+const totalXp = xp.items.filter((x) => x.tipo !== 'laboratorio').length + 4;
 const cats = d.recursos.categorias.map((c) => ({ ...c, n: rec.filter((r) => r.categoria === c.id).length })).filter((c) => c.n);
 const catDe = (id) => d.recursos.categorias.find((c) => c.id === id);
 const destacados = ['visita', 'aula', 'escucha'].map((id) => rec.find((r) => r.categoria === id)).filter(Boolean);
@@ -41,7 +43,7 @@ const accesos = [
 ];
 const cifras = [
   { v: d.conoce.cifras[0].valor, l: d.conoce.cifras[0].label },
-  { v: String(xp.items.length), l: 'salas, exposiciones, cines y laboratorios' },
+  { v: String(totalXp), l: 'salas, exposiciones, cines y laboratorios' },
   { v: String(totalRec), l: 'recursos educativos gratis' },
   { v: d.conoce.cifras[2].valor, l: d.conoce.cifras[2].label }
 ];
@@ -79,7 +81,7 @@ const nt = { target: '_blank', rel: 'noopener' };
           <li class="ds-b ds-b--exp">
             <a href={r.exp} class="ds-b-foto" style="--c:var(--n-salmon)">
               <img src={xp.items[0].imagen} alt="" width="900" height="900" loading="lazy" decoding="async" />
-              <span class="ds-b-c"><span class="ds-tag">{xp.items.length} experiencias</span><h3>Experiencias</h3><span class="ds-b-x">{d.experiencias.texto}</span></span>
+              <span class="ds-b-c"><span class="ds-tag">{totalXp} experiencias</span><h3>Experiencias</h3><span class="ds-b-x">{d.experiencias.texto}</span></span>
               <Icon name="arrow" size="32" />
             </a>
           </li>
@@ -111,7 +113,7 @@ const nt = { target: '_blank', rel: 'noopener' };
     <!-- 3 · Experiencias -->
     <section class="n-sec n-blanco ds-sec" id="experiencias" aria-labelledby="ds-ex">
       <div class="mk-w">
-        <div class="n-head"><div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="ds-ex">Para vivir en tu próxima visita.</h2><p class="n-lead">{d.experiencias.texto}</p></div><a class="n-a" href={r.exp}>Ver las {xp.items.length}<Icon name="arrow" size="20" /></a></div>
+        <div class="n-head"><div><p class="n-ante">Experiencias</p><h2 class="n-titulo" id="ds-ex">Para vivir en tu próxima visita.</h2><p class="n-lead">{d.experiencias.texto}</p></div><a class="n-a" href={r.exp}>Ver las {totalXp}<Icon name="arrow" size="20" /></a></div>
       </div>
       <ul class="ds-rail" aria-label="Experiencias destacadas">
         {carrusel.map((e) => (

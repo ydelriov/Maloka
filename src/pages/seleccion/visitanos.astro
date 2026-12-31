@@ -100,7 +100,7 @@ const ll = v.llegar;
         {v.planes.grupos.map((g) => (
           <div class="vi-grupo">
             <div class="vi-grupo-h"><h3>{g.titulo}</h3><p>{g.texto}</p></div>
-            <ul class:list={['vi-planes', g.id === 'combos' ? 'vi-planes--h' : `vi-planes--${g.items.length + (g.id === 'entradas' ? 1 : 0)}`]}>
+            <ul class:list={['vi-planes', g.id === 'combos' ? 'vi-planes--h' : `vi-planes--${g.items.length + (g.id === 'entradas' ? 1 : 0)}`, g.id === 'entradas' && 'vi-planes--car']} data-vi-car={g.id === 'entradas' ? '' : undefined}>
               {g.items.map((p, i) => (
                 <li data-rv style={`--d:${i % 4}`}>
                   <a class="vi-plan" href={p.url} target="_blank" rel="noopener">
@@ -129,6 +129,9 @@ const ll = v.llegar;
                 </li>
               )}
             </ul>
+            {g.id === 'entradas' && (
+              <div class="vi-car-n" aria-hidden="true" data-vi-car-n><span class="vi-car-b">{[...g.items, null].map((_, i) => <i class:list={[i === 0 && 'is-on']}></i>)}</span><span class="vi-car-t t-num"><b data-vi-car-i>1</b> de {g.items.length + 1}</span></div>
+            )}
           </div>
         ))}
         <NDevolucion grupo={G} />
@@ -347,6 +350,7 @@ const ll = v.llegar;
   .vi-planes--5 .vi-plan-c { padding: 16px; }
   .vi-planes--5 .vi-plan-t { font-size: 18px; }
   .vi-planes--6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .vi-car-n { display: none; }
   /* Combos compactos: tarjeta horizontal (foto cuadrada a la izquierda), 2 columnas */
   .vi-planes--h { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .vi-planes--h .vi-plan { grid-template-columns: 208px minmax(0, 1fr); grid-template-rows: none; align-items: start; }
@@ -476,6 +480,17 @@ const ll = v.llegar;
     .vi-ho-h { font-size: 24px; }
     .vi-ho, .vi-se, .vi-pasos { grid-template-columns: 1fr; }
     .vi-planes, .vi-planes--5, .vi-planes--6, .vi-planes--h { grid-template-columns: 1fr; gap: 12px; }
+    /* Entradas en celular: carrusel deslizable con indicador «1 de 4» (como en pruebas.maloka.org) */
+    .vi-planes--car { display: grid; grid-auto-flow: column; grid-auto-columns: 86%; grid-template-columns: none; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
+    .vi-planes--car::-webkit-scrollbar { display: none; }
+    .vi-planes--car > li { scroll-snap-align: start; }
+    .vi-planes--car .vi-plan { grid-template-columns: none; grid-template-rows: auto 1fr; }
+    .vi-planes--car .vi-plan-f { aspect-ratio: 1; }
+    .vi-car-n { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
+    .vi-car-b { display: flex; gap: 6px; }
+    .vi-car-b i { width: 14px; height: 6px; background: rgba(35, 27, 43, .25); transition: width var(--mk-t-rapida), background-color var(--mk-t-rapida); }
+    .vi-car-b i.is-on { width: 32px; background: var(--n-noche); }
+    .vi-car-t { font-size: 15px; font-weight: 600; }
     .vi-planes--h .vi-plan { grid-template-columns: 112px minmax(0, 1fr); align-items: start; }
     .vi-planes--h .vi-plan-f { width: 112px; height: 112px; min-height: 0; aspect-ratio: 1; align-self: start; }
     .vi-planes--h .vi-plan-c { padding: 12px 14px; }
@@ -514,5 +529,18 @@ const ll = v.llegar;
         if (e.key === 'ArrowLeft') activar(tabs[(i - 1 + tabs.length) % tabs.length]);
       });
     });
+  });
+  // Carrusel de entradas en celular: actualiza las barras y el «1 de 4» al deslizar.
+  document.querySelectorAll('[data-vi-car]').forEach((l) => {
+    const n = l.parentElement.querySelector('[data-vi-car-n]');
+    if (!n) return;
+    const barras = [...n.querySelectorAll('i')];
+    const num = n.querySelector('[data-vi-car-i]');
+    l.addEventListener('scroll', () => {
+      const w = l.firstElementChild ? l.firstElementChild.getBoundingClientRect().width + 12 : 1;
+      const k = Math.min(barras.length - 1, Math.round(l.scrollLeft / w));
+      barras.forEach((b, j) => b.classList.toggle('is-on', j === k));
+      num.textContent = String(k + 1);
+    }, { passive: true });
   });
 </script>

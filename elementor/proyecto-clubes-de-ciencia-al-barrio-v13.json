@@ -1604,25 +1604,45 @@
             {
              "id": "ca25ac9b",
              "elType": "widget",
-             "widgetType": "heading",
+             "widgetType": "icon-list",
              "isInner": false,
              "settings": {
-              "title": "📍 Fontibón",
-              "header_size": "h3",
-              "title_color": "#231B2B",
-              "typography_typography": "custom",
-              "typography_font_size": {
+              "icon_list": [
+               {
+                "_id": "eb36787",
+                "text": "Fontibón",
+                "selected_icon": {
+                 "value": "fas fa-map-marker-alt",
+                 "library": "fa-solid"
+                }
+               }
+              ],
+              "view": "traditional",
+              "icon_color": "#231B2B",
+              "text_color": "#231B2B",
+              "icon_size": {
+               "unit": "px",
+               "size": 18,
+               "sizes": []
+              },
+              "text_indent": {
+               "unit": "px",
+               "size": 10,
+               "sizes": []
+              },
+              "icon_typography_typography": "custom",
+              "icon_typography_font_size": {
                "unit": "px",
                "size": 19,
                "sizes": []
               },
-              "typography_font_weight": "700",
-              "typography_line_height": {
+              "icon_typography_font_weight": "700",
+              "icon_typography_line_height": {
                "unit": "em",
                "size": 1.3,
                "sizes": []
               },
-              "typography_font_family": "Montserrat"
+              "icon_typography_font_family": "Montserrat"
              },
              "elements": []
             },
@@ -1692,25 +1712,45 @@
             {
              "id": "6cb0e58b",
              "elType": "widget",
-             "widgetType": "heading",
+             "widgetType": "icon-list",
              "isInner": false,
              "settings": {
-              "title": "📍 Engativá",
-              "header_size": "h3",
-              "title_color": "#231B2B",
-              "typography_typography": "custom",
-              "typography_font_size": {
+              "icon_list": [
+               {
+                "_id": "83433a5",
+                "text": "Engativá",
+                "selected_icon": {
+                 "value": "fas fa-map-marker-alt",
+                 "library": "fa-solid"
+                }
+               }
+              ],
+              "view": "traditional",
+              "icon_color": "#231B2B",
+              "text_color": "#231B2B",
+              "icon_size": {
+               "unit": "px",
+               "size": 18,
+               "sizes": []
+              },
+              "text_indent": {
+               "unit": "px",
+               "size": 10,
+               "sizes": []
+              },
+              "icon_typography_typography": "custom",
+              "icon_typography_font_size": {
                "unit": "px",
                "size": 19,
                "sizes": []
               },
-              "typography_font_weight": "700",
-              "typography_line_height": {
+              "icon_typography_font_weight": "700",
+              "icon_typography_line_height": {
                "unit": "em",
                "size": 1.3,
                "sizes": []
               },
-              "typography_font_family": "Montserrat"
+              "icon_typography_font_family": "Montserrat"
              },
              "elements": []
             },
@@ -5820,62 +5860,102 @@
         {
          "id": "61aa1e01",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉  info@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:info@maloka.org?subject=Crea%20con%20Maloka%3A%20un%20proyecto%20como%20Clubes%20de%20Ciencia%20al%20Barrio",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "c0c4d71",
+            "text": "info@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:info@maloka.org?subject=Crea%20con%20Maloka%3A%20un%20proyecto%20como%20Clubes%20de%20Ciencia%20al%20Barrio",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         },
         {
          "id": "21692e11",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "☎  (+57) 601 427 2707",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "tel:+576014272707",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "d75539a",
+            "text": "(+57) 601 427 2707",
+            "selected_icon": {
+             "value": "fas fa-phone",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "tel:+576014272707",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }

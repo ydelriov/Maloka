@@ -20,6 +20,8 @@ if not ayuda:
     sys.exit('No encuentro elementor_helpers.py: pasa su ruta como primer argumento.')
 sys.path.insert(0, str(pathlib.Path(ayuda).parent))
 from elementor_helpers import *  # noqa: E402,F401
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from emoji_a_iconos import convertir  # noqa: E402
 
 c = json.loads((RAIZ / 'src/data/crea-v13.json').read_text())
 pr = json.loads((RAIZ / 'src/data/proyectos-v13.json').read_text())['items']
@@ -205,5 +207,6 @@ for p in pr:
                       PASTEL['amarillo'] if l['color'] == 'lavanda' else LAV, _element_id='contacto'))
     tpl = template(f"Proyecto V13 · {p['titulo']}", s_, ttype='page')
     print(f"proyecto-{p['slug']}-v13")
+    tpl = convertir(tpl)  # emojis (✉ ☎ 📍 🗓 📄) → íconos nativos (scripts/emoji_a_iconos.py)
     validate(tpl)
     save(tpl, RAIZ / f"elementor/proyecto-{p['slug']}-v13.json")

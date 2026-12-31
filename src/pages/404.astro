@@ -1,0 +1,76 @@
+---
+/* Página de error 404 (GitHub Pages la sirve para cualquier dirección que no existe). Igual a la de pruebas.maloka.org:
+   ilustración del domo de Maloka flotando como un planeta entre las estrellas, mensaje, buscador y 4 accesos.
+   La parte del mensaje va en hueso para que la última sección no sea noche (el footer es noche).
+   En WordPress: plantilla «Error 404» del Theme Builder (elementor/error-404-v13.json en la sesión del traslado). */
+import Base from '../layouts/Base.astro';
+import NHeader from '../components/n/NHeader.astro';
+import NFooter from '../components/n/NFooter.astro';
+import Icon from '../components/ui/Icon.astro';
+import { url } from '../lib/url.js';
+import '../styles/noche.css';
+const G = 'seleccion';
+const accesos = [
+  { t: 'Inicio', u: url(`${G}/`) },
+  { t: 'Horarios y tarifas', u: url(`${G}/visitanos/`) },
+  { t: 'Agéndate', u: url(`${G}/agendate/`) },
+  { t: 'Descubre', u: url(`${G}/descubre/`) }
+];
+---
+<Base variante="404" grupo={G} title="Página no encontrada · Maloka" description="Esta página se nos perdió en el espacio. Busca lo que necesitas o sigue por aquí." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="e404-ilu n-noche" aria-hidden="true">
+      <div class="mk-w"><svg class="e404-svg" viewBox="0 0 800 400" role="img" aria-label="Error 404: el domo de Maloka flota como un planeta entre las estrellas">
+<g fill="#FFFFFF"><circle class="s s0" cx="341" cy="85" r="2.0"/><circle class="s s1" cx="676" cy="32" r="1.4"/><circle class="s s2" cx="558" cy="56" r="2.0"/><circle class="s s0" cx="606" cy="37" r="2.8"/><circle class="s s1" cx="229" cy="27" r="1.4"/><circle class="s s2" cx="454" cy="222" r="1.4"/><circle class="s s0" cx="256" cy="54" r="2.8"/><circle class="s s1" cx="444" cy="38" r="2.8"/><circle class="s s2" cx="136" cy="122" r="2.8"/><circle class="s s0" cx="652" cy="306" r="1.4"/><circle class="s s1" cx="600" cy="307" r="2.0"/><circle class="s s2" cx="60" cy="121" r="1.4"/><circle class="s s0" cx="580" cy="76" r="2.0"/><circle class="s s1" cx="439" cy="81" r="2.8"/><circle class="s s2" cx="130" cy="300" r="2.0"/><circle class="s s0" cx="583" cy="357" r="1.4"/><circle class="s s1" cx="115" cy="305" r="2.8"/><circle class="s s2" cx="664" cy="104" r="2.0"/><circle class="s s0" cx="109" cy="288" r="2.8"/><circle class="s s1" cx="74" cy="296" r="1.4"/><circle class="s s2" cx="643" cy="113" r="2.0"/><circle class="s s0" cx="706" cy="280" r="2.0"/><circle class="s s1" cx="331" cy="246" r="2.8"/><circle class="s s2" cx="474" cy="193" r="2.0"/><circle class="s s0" cx="264" cy="100" r="2.8"/><circle class="s s1" cx="259" cy="49" r="2.8"/><circle class="s s2" cx="317" cy="276" r="2.0"/><circle class="s s0" cx="361" cy="381" r="2.0"/><circle class="s s1" cx="304" cy="319" r="1.4"/><circle class="s s2" cx="130" cy="270" r="2.0"/><circle class="s s0" cx="178" cy="183" r="1.4"/><circle class="s s1" cx="510" cy="223" r="1.4"/><circle class="s s2" cx="694" cy="47" r="2.8"/><circle class="s s0" cx="596" cy="168" r="2.0"/><circle class="s s1" cx="721" cy="187" r="2.8"/><circle class="s s2" cx="518" cy="304" r="2.0"/><circle class="s s0" cx="80" cy="55" r="2.0"/><circle class="s s1" cx="495" cy="364" r="2.8"/><circle class="s s2" cx="76" cy="39" r="2.8"/><circle class="s s0" cx="728" cy="166" r="2.8"/><circle class="s s1" cx="601" cy="356" r="2.0"/><circle class="s s2" cx="301" cy="374" r="2.0"/><circle class="s s0" cx="694" cy="185" r="1.4"/><circle class="s s1" cx="482" cy="189" r="1.4"/><circle class="s s2" cx="635" cy="67" r="2.0"/><circle class="s s0" cx="70" cy="119" r="2.0"/></g>
+<g class="n n1"><text x="150" y="292" text-anchor="middle">4</text></g><g class="n n2"><text x="650" y="292" text-anchor="middle">4</text></g>
+<g class="pl"><path d="M222 262A190 46 -16 0 1 578 138" fill="none" stroke="#F4A39A" stroke-width="12" stroke-linecap="round"/>
+<circle cx="400" cy="200" r="120" fill="#B4A5F5"/><path d="M400 80a120 120 0 0 1 0 240a150 150 0 0 0 0-240z" fill="#6B5BD6" opacity=".45"/>
+<path d="M400 200L446 200M446 200L423 240M446 200L485 223M446 200L485 177M446 200L462 262M400 200L423 240M423 240L377 240M423 240L423 285M423 240L462 262M423 240L377 285M400 200L377 240M377 240L354 200M377 240L338 262M377 240L377 285M377 240L315 223M400 200L354 200M354 200L377 160M354 200L315 177M354 200L315 223M354 200L338 138M400 200L377 160M377 160L423 160M377 160L377 115M377 160L338 138M377 160L423 115M400 200L423 160M423 160L446 200M423 160L462 138M423 160L423 115M423 160L485 177M485 223L462 262M485 223L518 200M485 223L502 259M462 262L423 285M462 262L502 259M462 262L459 302M423 285L377 285M423 285L459 302M423 285L400 318M377 285L338 262M377 285L400 318M377 285L341 302M338 262L315 223M338 262L341 302M338 262L298 259M315 223L315 177M315 223L298 259M315 223L282 200M315 177L338 138M315 177L282 200M315 177L298 141M338 138L377 115M338 138L298 141M338 138L341 98M377 115L423 115M377 115L341 98M377 115L400 82M423 115L462 138M423 115L400 82M423 115L459 98M462 138L485 177M462 138L459 98M462 138L502 141M485 177L485 223M485 177L502 141M485 177L518 200" fill="none" stroke="#231B2B" stroke-width="2.4" stroke-linecap="round" opacity=".75"/><circle cx="400" cy="200" r="118" fill="none" stroke="#231B2B" stroke-width="3"/>
+<path d="M222 262A190 46 -16 0 0 578 138" fill="none" stroke="#F4A39A" stroke-width="12" stroke-linecap="round"/></g>
+<g class="co"><g transform="translate(560 62) rotate(52)"><path d="M0-34C15-20 17 0 13 20H-13C-17 0-15-20 0-34Z" fill="#FFFFFF"/><circle cy="-6" r="6.5" fill="#9CCBF2" stroke="#231B2B" stroke-width="2.5"/><path d="M-13 4L-25 24L-12 20ZM13 4L25 24L12 20Z" fill="#F4A39A"/><path class="f" d="M-8 23H8L0 46Z" fill="#FFE25C"/></g></g>
+<circle cx="262" cy="70" r="16" fill="#9FE8C8"/><circle cx="268" cy="65" r="4" fill="#231B2B" opacity=".25"/></svg></div>
+    </section>
+    <section class="n-sec n-hueso e404" aria-labelledby="e404-h1">
+      <div class="e404-in">
+        <p class="n-ante">Error 404</p>
+        <h1 class="e404-h1" id="e404-h1">Esta página se nos perdió en el espacio.</h1>
+        <p class="e404-x">Puede que el enlace haya cambiado o que la página ya no exista. Busca lo que necesitas o sigue por aquí.</p>
+        <form class="e404-form" role="search" action={url(`${G}/buscar/`)} method="get">
+          <label for="e404-q">Buscar en Maloka</label>
+          <div class="e404-campo"><input id="e404-q" name="s" type="search" placeholder="Ej.: cumpleaños" /><button type="submit">Buscar</button></div>
+        </form>
+        <ul class="e404-acc">{accesos.map((a) => <li><a href={a.u}>{a.t}<Icon name="arrow" size="20" /></a></li>)}</ul>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .e404-ilu { padding-block: 24px 8px; }
+  .e404-ilu :global(.e404-svg) { display: block; width: 100%; max-width: 860px; height: auto; margin-inline: auto; }
+  .e404-ilu :global(.e404-svg .s) { animation: e404-b 3s ease-in-out infinite; }
+  .e404-ilu :global(.e404-svg .s1) { animation-delay: .6s; }
+  .e404-ilu :global(.e404-svg .s2) { animation-delay: 1.2s; }
+  .e404-ilu :global(.e404-svg .s3) { animation-delay: 1.8s; }
+  .e404-ilu :global(.e404-svg .n text) { font-family: var(--mk-font, 'Montserrat', sans-serif); font-size: 270px; font-weight: 800; fill: var(--n-amarillo); }
+  .e404-ilu :global(.e404-svg .pl) { animation: e404-f 6s ease-in-out infinite; transform-origin: center; }
+  .e404-ilu :global(.e404-svg .co) { animation: e404-f 4s ease-in-out infinite reverse; }
+  @keyframes e404-b { 50% { opacity: .25; } }
+  @keyframes e404-f { 50% { transform: translateY(-8px); } }
+  @media (prefers-reduced-motion: reduce) { .e404-ilu :global(.e404-svg .s), .e404-ilu :global(.e404-svg .pl), .e404-ilu :global(.e404-svg .co) { animation: none; } }
+  .e404-in { display: grid; gap: 14px; width: min(680px, 100% - 32px); margin-inline: auto; }
+  .e404-h1 { margin: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; }
+  .e404-x { font-size: 18px; line-height: 1.55; color: var(--n-texto2); }
+  .e404-form { display: grid; gap: 8px; margin-top: 8px; }
+  .e404-form label { font-size: 15px; font-weight: 700; }
+  .e404-campo { display: flex; height: 56px; border: 2px solid var(--n-noche); background: #fff; }
+  .e404-campo input { flex: 1; min-width: 0; padding: 0 16px; border: 0; background: transparent; font: inherit; font-size: 17px; outline: none; }
+  .e404-campo:focus-within { box-shadow: 0 0 0 3px var(--n-lavanda); }
+  .e404-campo button { padding: 0 24px; border: 0; border-left: 2px solid var(--n-noche); background: var(--n-amarillo); font: inherit; font-weight: 700; cursor: pointer; }
+  .e404-acc { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; margin-top: 16px; }
+  .e404-acc a { display: flex; align-items: center; justify-content: space-between; min-height: 56px; border-top: 2px solid var(--n-noche); font-size: 17px; font-weight: 700; color: var(--n-noche); }
+  .e404-acc a:hover { color: var(--n-lavanda-osc); }
+  @media (max-width: 767px) { .e404-acc { grid-template-columns: 1fr; } .e404-x { font-size: 16px; } }
+</style>

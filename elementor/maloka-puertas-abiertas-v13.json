@@ -3341,17 +3341,37 @@
           {
            "id": "26406ea1",
            "elType": "widget",
-           "widgetType": "heading",
+           "widgetType": "icon-list",
            "isInner": false,
            "settings": {
-            "title": "✉ gratuidad@maloka.org",
-            "header_size": "div",
-            "title_color": "#231B2B",
-            "link": {
-             "url": "mailto:gratuidad@maloka.org",
-             "is_external": "",
-             "nofollow": "",
-             "custom_attributes": ""
+            "icon_list": [
+             {
+              "_id": "e214531",
+              "text": "gratuidad@maloka.org",
+              "selected_icon": {
+               "value": "far fa-envelope",
+               "library": "fa-regular"
+              },
+              "link": {
+               "url": "mailto:gratuidad@maloka.org",
+               "is_external": "",
+               "nofollow": "",
+               "custom_attributes": ""
+              }
+             }
+            ],
+            "view": "traditional",
+            "icon_color": "#231B2B",
+            "text_color": "#231B2B",
+            "icon_size": {
+             "unit": "px",
+             "size": 18,
+             "sizes": []
+            },
+            "text_indent": {
+             "unit": "px",
+             "size": 10,
+             "sizes": []
             },
             "_element_width": "auto",
             "_padding": {
@@ -3372,19 +3392,19 @@
              "isLinked": false
             },
             "_border_color": "#231B2B",
-            "typography_typography": "custom",
-            "typography_font_size": {
+            "icon_typography_typography": "custom",
+            "icon_typography_font_size": {
              "unit": "px",
              "size": 16,
              "sizes": []
             },
-            "typography_font_weight": "700",
-            "typography_line_height": {
+            "icon_typography_font_weight": "700",
+            "icon_typography_line_height": {
              "unit": "em",
              "size": 1.3,
              "sizes": []
             },
-            "typography_font_family": "Montserrat"
+            "icon_typography_font_family": "Montserrat"
            },
            "elements": []
           },
@@ -4125,31 +4145,51 @@
         {
          "id": "8438ade5",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉  Escríbenos a gratuidad@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:gratuidad@maloka.org",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "26f122a",
+            "text": "Escríbenos a gratuidad@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:gratuidad@maloka.org",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }

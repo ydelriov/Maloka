@@ -3222,62 +3222,102 @@
         {
          "id": "fb637a0b",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "✉  info@maloka.org",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "mailto:info@maloka.org?subject=Crea%20con%20Maloka%3A%20un%20proyecto%20como%20Aprende%20en%20casa%20con%20Maloka",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "ae0ad82",
+            "text": "info@maloka.org",
+            "selected_icon": {
+             "value": "far fa-envelope",
+             "library": "fa-regular"
+            },
+            "link": {
+             "url": "mailto:info@maloka.org?subject=Crea%20con%20Maloka%3A%20un%20proyecto%20como%20Aprende%20en%20casa%20con%20Maloka",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         },
         {
          "id": "ed38ae71",
          "elType": "widget",
-         "widgetType": "heading",
+         "widgetType": "icon-list",
          "isInner": false,
          "settings": {
-          "title": "☎  (+57) 601 427 2707",
-          "header_size": "div",
-          "title_color": "#231B2B",
-          "link": {
-           "url": "tel:+576014272707",
-           "is_external": "",
-           "nofollow": "",
-           "custom_attributes": ""
-          },
-          "typography_typography": "custom",
-          "typography_font_size": {
+          "icon_list": [
+           {
+            "_id": "f8a917a",
+            "text": "(+57) 601 427 2707",
+            "selected_icon": {
+             "value": "fas fa-phone",
+             "library": "fa-solid"
+            },
+            "link": {
+             "url": "tel:+576014272707",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#231B2B",
+          "text_color": "#231B2B",
+          "icon_size": {
            "unit": "px",
            "size": 18,
            "sizes": []
           },
-          "typography_font_weight": "600",
-          "typography_line_height": {
+          "text_indent": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "icon_typography_typography": "custom",
+          "icon_typography_font_size": {
+           "unit": "px",
+           "size": 18,
+           "sizes": []
+          },
+          "icon_typography_font_weight": "600",
+          "icon_typography_line_height": {
            "unit": "em",
            "size": 1.4,
            "sizes": []
           },
-          "typography_font_family": "Montserrat"
+          "icon_typography_font_family": "Montserrat"
          },
          "elements": []
         }
