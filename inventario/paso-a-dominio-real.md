@@ -33,6 +33,7 @@ Dejarán de funcionar si la página no existe en el sitio nuevo:
 
 - Noticias: Trivia de la semana.
 - Revisar de nuevo los enlaces a `maloka.org` el día del traslado (el pie, Ven en grupo y Recursos educativos ya van a páginas internas desde el 30 de diciembre de 2026).
+- Recursos educativos y el buscador dependen del fragmento «Recursos y buscador de Maloka» de Code Snippets (copia en `elementor/buscador-snippet.php`): comprobar que siga activo tras el traslado. Los enlaces que arma usan el dominio del sitio, no hay que cambiarlos.
 
 ## 4. Contenido por validar
 
