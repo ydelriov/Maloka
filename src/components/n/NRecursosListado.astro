@@ -1,0 +1,135 @@
+---
+/* Plantilla de las páginas internas de Recursos educativos (por tipo y por público):
+   1. Cabecera del color del tipo/público, migas y foto o ícono · 2. Filtros + materiales (colecciones con su foto)
+   3. Explora otros tipos / otros públicos · 4. ¿Eres docente? (lavanda; nunca noche antes del footer).
+   En WordPress: una plantilla de archivo (Theme Builder) con Loop Grid + Filtro de taxonomía. */
+import Base from '../../layouts/Base.astro';
+import NHeader from './NHeader.astro';
+import NFooter from './NFooter.astro';
+import NFiltros from './NFiltros.astro';
+import NRecurso from './NRecurso.astro';
+import NRecursoTipo from './NRecursoTipo.astro';
+import Icon from '../ui/Icon.astro';
+import agenda from '../../data/n/agenda.json';
+import { BASE, tipos, publicosConN } from '../../lib/recursos.js';
+import { rutaPara } from '../../lib/rutas.js';
+import { url } from '../../lib/url.js';
+import '../../styles/noche.css';
+import '../../styles/descubre.css';
+import '../../styles/recursos.css';
+const { G = 'seleccion', titulo, ante, lead, color, imagen, icono, n, filtros, filtroK, grupos, otrosTipos = [], otrosPublicos = [], seo } = Astro.props;
+const ruta = rutaPara(G);
+const nt = { target: '_blank', rel: 'noopener' };
+const pag = (s) => url(`${G}/${BASE}/${s}/`);
+const enlace = (u) => (u.startsWith('/') ? url(`${G}${u}`) : u);
+---
+<Base variante="descubre" grupo={G} title={`${titulo} · Recursos educativos · Maloka`} description={seo} clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="rl-hero" style={`--c:var(--n-${color})`} aria-labelledby="rl-h1">
+      <div class="mk-w rl-hero-in">
+        <div class="rl-hero-t">
+          <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><a href={pag('').replace(/\/\/$/, '/')}>Recursos educativos</a><span aria-hidden="true">/</span><span aria-current="page">{titulo}</span></nav>
+          <span class="rl-tag">{ante}</span>
+          <h1 class="rl-h1" id="rl-h1">{titulo}</h1>
+          <p class="rl-lead">{lead}</p>
+          <p class="rl-n"><b class="t-num">{n}</b> {n === 1 ? 'material gratis' : 'materiales gratis'}</p>
+        </div>
+        {imagen
+          ? <span class="rl-foto"><img src={imagen} alt="" width="800" height="600" loading="eager" decoding="async" /></span>
+          : <span class="rl-ic" aria-hidden="true"><Icon name={icono} size="48" /></span>}
+      </div>
+    </section>
+
+    <section class="n-sec n-hueso" aria-labelledby="rl-ma">
+      <div class="mk-w">
+        <h2 class="sr-only" id="rl-ma">Materiales</h2>
+        {filtros.length > 1 && (
+          <div class="re-filtros"><span class="re-filtros-k">{filtroK}</span><NFiltros filtros={[{ id: 'todo', label: 'Todos' }, ...filtros]} objetivo="rl-lista" etiqueta={filtroK} unidad="materiales" /></div>
+        )}
+        <div class="re-lista" id="rl-lista">
+          {grupos.map((g) => (
+            <section class="re-grupo" data-filtro={g.filtro} style={`--c:var(--n-${g.color})`} aria-labelledby={g.id && `rl-g-${g.id}`}>
+              {g.titulo && <h3 class="re-grupo-t" id={`rl-g-${g.id}`}><span class="re-grupo-n t-num">{g.n}</span><a href={g.href}>{g.titulo}</a></h3>}
+              {g.colecciones.map((col) => (
+                <div class="re-col" data-filtro={col.filtro}>
+                  {col.titulo && (
+                    <a class="re-col-h" href={enlace(col.url)}>
+                      {col.imagen && <span class="re-col-f"><img src={col.imagen} alt="" width="480" height="360" loading="lazy" decoding="async" /></span>}
+                      <span class="re-col-t"><span class="re-col-k">Colección · {col.items.length} materiales</span><b>{col.titulo.split(' · ')[0]}</b><span>{col.texto}</span><span class="re-col-l">Conoce el proyecto<Icon name="arrow" size="18" /></span></span>
+                    </a>
+                  )}
+                  <ul class="re-cards">{col.items.map((r) => <NRecurso r={r} corto={!!col.titulo} filtro={r._filtro} />)}</ul>
+                </div>
+              ))}
+            </section>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    {otrosTipos.length > 0 && (
+      <section class="n-sec n-blanco" aria-labelledby="rl-ot">
+        <div class="mk-w">
+          <div class="n-head"><div><p class="n-ante">Sigue explorando</p><h2 class="n-titulo" id="rl-ot">Otros tipos de material.</h2></div></div>
+          <ul class:list={['re-tipos-g', `re-tipos-g--${otrosTipos.length}`]}>{otrosTipos.map((t) => <NRecursoTipo t={t} grupo={G} />)}</ul>
+        </div>
+      </section>
+    )}
+    {otrosPublicos.length > 0 && (
+      <section class="n-sec n-blanco" aria-labelledby="rl-op">
+        <div class="mk-w">
+          <div class="n-head"><div><p class="n-ante">Sigue explorando</p><h2 class="n-titulo" id="rl-op">Materiales para otros públicos.</h2></div></div>
+          <ul class="re-pub re-pub--4">
+            {otrosPublicos.map((p) => (
+              <li style={`--c:var(--n-${p.color})`}><a href={pag(`para/${p.slug}`)}>
+                <span class="re-pub-c"><Icon name={p.icono} size="48" /></span><b>{p.label}</b><span>{p.texto}</span><i class="t-num">{p.n} materiales →</i>
+              </a></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <section class="n-sec re-cierre" aria-labelledby="rl-ci">
+      <div class="mk-w re-cierre-in">
+        <div class="re-cierre-t"><p class="n-ante">¿Eres docente?</p><h2 class="n-display" id="rl-ci">Lleva a tu grupo a vivir la ciencia.</h2></div>
+        <div class="re-cierre-acc">
+          <a class="n-b" href={ruta('Ven en grupo')}>Planea la visita de tu colegio<Icon name="arrow" /></a>
+          <a class="n-a" href={pag('').replace(/\/\/$/, '/')}>Volver a Recursos educativos<Icon name="arrow" size="18" /></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .rl-hero { padding-block: 32px 56px; background: var(--c); color: var(--n-noche); }
+  .rl-hero-in { display: grid; grid-template-columns: 7fr 5fr; gap: 32px 64px; align-items: center; }
+  .rl-hero-t { display: grid; gap: 14px; justify-items: start; }
+  .rl-hero :global(.de-migas), .rl-hero :global(.de-migas a) { color: var(--n-noche); }
+  .rl-tag { margin-top: 12px; padding: 4px 12px; background: var(--n-noche); color: var(--c); font-size: 14px; font-weight: 700; }
+  .rl-h1 { margin: 0; font-size: clamp(44px, 5.6vw, 80px); line-height: 1; font-weight: 700; letter-spacing: -0.03em; }
+  .rl-lead { max-width: 52ch; font-size: 19px; line-height: 1.55; }
+  .rl-n { font-size: 16px; font-weight: 600; }
+  .rl-n b { font-size: 22px; }
+  .rl-foto { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--n-noche); box-shadow: 12px 12px 0 var(--n-noche); }
+  .rl-foto img { width: 100%; height: 100%; object-fit: cover; }
+  .rl-ic { justify-self: center; display: grid; place-items: center; width: 240px; height: 240px; border-radius: 50%; background: var(--n-noche); color: var(--c); }
+  .rl-ic :global(.mk-ic) { width: 96px; height: 96px; }
+  .re-pub--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 1024px) {
+    .rl-hero-in { grid-template-columns: 1fr; }
+    .rl-foto { max-width: 560px; }
+    .rl-ic { justify-self: start; width: 160px; height: 160px; }
+    .rl-ic :global(.mk-ic) { width: 64px; height: 64px; }
+    .re-pub--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 767px) {
+    .rl-hero { padding-block: 24px 40px; }
+    .rl-lead { font-size: 17px; }
+    .rl-foto { box-shadow: 8px 8px 0 var(--n-noche); }
+    .rl-ic { display: none; }
+  }
+</style>

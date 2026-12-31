@@ -1,0 +1,23 @@
+---
+/* Recursos educativos · página por tipo (/seleccion/descubre/recursos-educativos/<tipo>/): los materiales de un tipo,
+   con filtro por público. Plantilla: src/components/n/NRecursosListado.astro. */
+import NRecursosListado from '../../../../components/n/NRecursosListado.astro';
+import { re, tipos, publicos, publicosDe } from '../../../../lib/recursos.js';
+
+export function getStaticPaths() {
+  return tipos.map((t) => ({ params: { tipo: t.slug }, props: { t } }));
+}
+const { t } = Astro.props;
+const cols = re.colecciones.filter((c) => c.id === t.id).map((c) => {
+  const items = c.items.map((r) => ({ ...r, _filtro: publicosDe(r).join(' ') }));
+  return { ...c, items, filtro: [...new Set(items.flatMap((r) => r._filtro.split(' ')))].join(' ') };
+});
+const presentes = new Set(cols.flatMap((c) => c.filtro.split(' ')));
+const filtros = publicos.filter((p) => presentes.has(p.id)).map((p) => ({ id: p.id, label: p.label }));
+---
+<NRecursosListado
+  titulo={t.label} ante="Recursos educativos" lead={t.texto} color={t.color} imagen={t.imagen} n={t.n}
+  seo={`${t.label}: ${t.texto} Material gratuito de Maloka para descargar.`}
+  filtros={filtros} filtroK="¿Para quién?"
+  grupos={[{ color: t.color, filtro: 'todo ' + [...presentes].join(' '), colecciones: cols }]}
+  otrosTipos={tipos.filter((x) => x.id !== t.id)} />

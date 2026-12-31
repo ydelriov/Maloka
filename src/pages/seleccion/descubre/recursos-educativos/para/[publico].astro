@@ -1,0 +1,26 @@
+---
+/* Recursos educativos · página por público (/seleccion/descubre/recursos-educativos/para/<público>/): los materiales para
+   ese público agrupados por tipo, con filtro por tipo. Plantilla: src/components/n/NRecursosListado.astro. */
+import NRecursosListado from '../../../../../components/n/NRecursosListado.astro';
+import { re, BASE, tipos, publicosConN, publicosDe } from '../../../../../lib/recursos.js';
+import { url } from '../../../../../lib/url.js';
+
+export function getStaticPaths() {
+  return publicosConN.map((p) => ({ params: { publico: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const G = 'seleccion';
+const grupos = tipos.map((t) => {
+  const colecciones = re.colecciones.filter((c) => c.id === t.id)
+    .map((c) => ({ ...c, items: c.items.filter((r) => publicosDe(r).includes(p.id)).map((r) => ({ ...r, imagen: undefined })) }))
+    .filter((c) => c.items.length);
+  const n = colecciones.reduce((s, c) => s + c.items.length, 0);
+  return { id: t.id, titulo: t.label, href: url(`${G}/${BASE}/${t.slug}/`), color: t.color, n, filtro: t.id, colecciones };
+}).filter((g) => g.n);
+---
+<NRecursosListado
+  titulo={`Para ${p.label.toLowerCase()}`} ante="Recursos educativos" lead={p.texto} color={p.color} icono={p.icono} n={p.n}
+  seo={`Recursos educativos de Maloka para ${p.label.toLowerCase()}: ${p.texto}`}
+  filtros={grupos.map((g) => ({ id: g.id, label: g.titulo }))} filtroK="Tipo de material"
+  grupos={grupos}
+  otrosPublicos={publicosConN.filter((x) => x.id !== p.id)} />

@@ -1,0 +1,29 @@
+---
+/* Tarjeta de un recurso educativo (descargable). Con «imagen» se muestra destacada, del doble de ancho y con su portada.
+   «filtro»: ids que usan los filtros de la página (público o tipo). En Elementor: Loop Item del tipo de contenido «recursos». */
+import Icon from '../ui/Icon.astro';
+import { accion, icono } from '../../lib/recursos.js';
+const { r, corto = false, filtro, color } = Astro.props;
+const nt = { target: '_blank', rel: 'noopener' };
+const st = color ? `--c:var(--n-${color})` : undefined;
+---
+{r.imagen ? (
+  <li class="re-card-li--img" data-filtro={filtro} style={st}><a class="re-card re-card--img" href={r.url} {...nt}>
+    <span class="re-card-f"><img src={r.imagen} alt={r.alt} width="768" height="768" loading="lazy" decoding="async" /></span>
+    <span class="re-card-c">
+      <span class="re-card-top"><span class="re-fmt">{r.formato}</span><Icon name={icono(r)} size="22" /></span>
+      <b>{r.titulo}</b>
+      <span class="re-card-x">{r.texto}</span>
+      <span class="re-card-p">{r.publico}</span>
+      <span class="re-card-l">{accion(r)}<span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
+    </span>
+  </a></li>
+) : (
+  <li data-filtro={filtro} style={st}><a class="re-card" href={r.url} {...nt}>
+    <span class="re-card-top"><span class="re-fmt">{r.formato}</span><Icon name={icono(r)} size="22" /></span>
+    <b>{r.titulo}</b>
+    {!corto && <span class="re-card-x">{r.texto}</span>}
+    <span class="re-card-p">{r.publico}</span>
+    <span class="re-card-l">{accion(r)}<span class="sr-only"> {r.titulo} (abre en una pestaña nueva)</span></span>
+  </a></li>
+)}

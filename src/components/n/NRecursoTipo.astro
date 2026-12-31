@@ -1,0 +1,13 @@
+---
+/* Tarjeta de un tipo de recurso: foto, número de materiales, nombre, una línea y enlace a su página. */
+import Icon from '../ui/Icon.astro';
+import { url } from '../../lib/url.js';
+import { BASE } from '../../lib/recursos.js';
+const { t, grupo = 'seleccion', h = 'h3' } = Astro.props;
+const H = h;
+---
+<li><a class="re-tipo" href={url(`${grupo}/${BASE}/${t.slug}/`)} style={`--c:var(--n-${t.color})`}>
+  <span class="re-tipo-f"><img src={t.imagen} alt="" width="800" height="500" loading="lazy" decoding="async" /><span class="re-tipo-n t-num">{t.n} {t.n === 1 ? 'material' : 'materiales'}</span></span>
+  <span class="re-tipo-c"><H class="re-tipo-t"><b>{t.label}</b></H><span>{t.texto}</span><span class="re-tipo-l">Ver {t.n === 1 ? 'el material' : 'todos'}<Icon name="arrow" size="20" /></span></span>
+</a></li>
+<style>.re-tipo-t { margin: 0; font: inherit; }</style>

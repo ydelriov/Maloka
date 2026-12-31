@@ -1,0 +1,209 @@
+---
+/* Recursos educativos · página principal (publicada en /seleccion/descubre/recursos-educativos/). Es la puerta de entrada:
+   resume el contenido y cada bloque lleva a su página (referencia: maguared.gov.co).
+   1. Cabecera hueso: título, buscador (resultados en vivo) y carrusel de destacados (libro 25 años, Del museo al aula, pódcast)
+   2. Explora por tipo: 5 tarjetas con foto que llevan a /recursos-educativos/<tipo>/
+   3. ¿Para quién es? (noche): círculos por público que llevan a /recursos-educativos/para/<público>/
+   4. Para empezar: 4 materiales recomendados
+   5. ¿Eres docente? (lavanda; nunca noche antes del footer)
+   En WordPress: widgets fijos + Formulario de búsqueda (tipo de contenido «recursos») y Slides. JSON: elementor/descubre-recursos-educativos-v13.json. */
+import Base from '../../../../layouts/Base.astro';
+import NHeader from '../../../../components/n/NHeader.astro';
+import NFooter from '../../../../components/n/NFooter.astro';
+import NRecurso from '../../../../components/n/NRecurso.astro';
+import NRecursoTipo from '../../../../components/n/NRecursoTipo.astro';
+import Icon from '../../../../components/ui/Icon.astro';
+import agenda from '../../../../data/n/agenda.json';
+import { re, BASE, todos, tipos, tipo, publicosConN } from '../../../../lib/recursos.js';
+import { rutaPara } from '../../../../lib/rutas.js';
+import { url } from '../../../../lib/url.js';
+import '../../../../styles/noche.css';
+import '../../../../styles/descubre.css';
+import '../../../../styles/recursos.css';
+const G = 'seleccion';
+const ruta = rutaPara(G);
+const nt = { target: '_blank', rel: 'noopener' };
+const pag = (s) => url(`${G}/${BASE}/${s}/`);
+const total = todos.length;
+const libro = todos.find((r) => r.formato === 'Libro');
+const podcast = todos.find((r) => r.categoria === 'escucha');
+const delMuseo = re.colecciones.find((c) => c.titulo && c.titulo.startsWith('Del museo'));
+const slides = [
+  { k: 'Publicación', titulo: libro.titulo, texto: 'Un libro interactivo sobre cómo Maloka aporta a los Objetivos de Desarrollo Sostenible.', imagen: libro.imagen, href: libro.url, ext: true, boton: 'Leer el libro', color: 'amarillo' },
+  { k: 'Para docentes de primaria', titulo: 'Del museo al aula', texto: 'Diez guías de ciencia creadas por docentes para docentes, a partir de una pregunta investigable.', imagen: delMuseo.imagen, href: pag(tipo.aula.slug), boton: 'Ver las guías', color: 'menta' },
+  { k: 'Para escuchar', titulo: 'La Maloka, el pódcast', texto: podcast.texto, imagen: podcast.imagen, href: podcast.url, ext: true, boton: 'Escuchar en Spotify', color: 'salmon' }
+];
+const recomendados = ['Bitácora Primaria', 'Tips para tu visita a Maloka', 'Aprende en casa con Maloka', 'Informe Chicas STEAM'].map((t) => todos.find((r) => r.titulo === t)).filter(Boolean);
+---
+<Base variante="descubre" grupo={G} title="Recursos educativos · Maloka" description="Descarga gratis guías, bitácoras, informes y publicaciones de Maloka para el aula y la casa: busca por tipo de material o por público." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <!-- 1 · Cabecera: buscador y destacados -->
+    <section class="rh-hero n-hueso" aria-labelledby="rh-h1">
+      <div class="mk-w rh-hero-in">
+        <div class="rh-hero-t">
+          <nav class="de-migas" aria-label="Ruta"><a href={url(`${G}/`)}>Inicio</a><span aria-hidden="true">/</span><a href={url(`${G}/descubre/`)}>Descubre</a><span aria-hidden="true">/</span><span aria-current="page">Recursos educativos</span></nav>
+          <h1 class="rh-h1" id="rh-h1">Recursos <span>educativos.</span></h1>
+          <p class="rh-lead">{re.titulo} <b class="t-num">{total}</b> guías, bitácoras, informes y publicaciones, gratis para descargar.</p>
+          <form class="rh-buscar" role="search" action={pag('buscar')} onsubmit="return false" data-rh-buscar>
+            <label for="rh-q">¿Qué estás buscando?</label>
+            <div class="rh-buscar-c"><Icon name="search" size="22" /><input id="rh-q" type="search" placeholder="Ej.: bitácora, aeronáutica, informe…" autocomplete="off" aria-describedby="rh-msg" /></div>
+            <p class="rh-buscar-m" id="rh-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="rh-car" aria-roledescription="carrusel" aria-label="Destacados">
+          <ul class="rh-car-l" data-rh-car>
+            {slides.map((s, i) => (
+              <li class="rh-slide" aria-roledescription="diapositiva" aria-label={`${i + 1} de ${slides.length}`} style={`--c:var(--n-${s.color})`}>
+                <span class="rh-slide-f"><img src={s.imagen} alt="" width="800" height="800" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" /></span>
+                <span class="rh-slide-c">
+                  <span class="rh-slide-k">{s.k}</span>
+                  <b>{s.titulo}</b>
+                  <span class="rh-slide-x">{s.texto}</span>
+                  <a class="rh-slide-a" href={s.href} {...(s.ext ? nt : {})}>{s.boton}<Icon name={s.ext ? 'ext' : 'arrow'} size="20" />{s.ext && <span class="sr-only"> (abre en una pestaña nueva)</span>}</a>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <div class="rh-car-n">
+            <button type="button" class="rh-car-b" data-rh-prev aria-label="Destacado anterior"><Icon name="arrowl" size="20" /></button>
+            <span class="rh-car-d">{slides.map((_, i) => <button type="button" aria-label={`Ir al destacado ${i + 1}`} aria-current={i === 0 ? 'true' : 'false'} data-rh-dot={i}></button>)}</span>
+            <button type="button" class="rh-car-b" data-rh-next aria-label="Destacado siguiente"><Icon name="arrow" size="20" /></button>
+          </div>
+        </div>
+      </div>
+      <div class="mk-w rh-res" data-rh-res hidden>
+        <ul class="re-cards">
+          {re.colecciones.flatMap((c) => c.items.map((r) => ({ ...r, _col: c.titulo || '' }))).map((r) => <NRecurso r={{ ...r, imagen: undefined }} color={tipo[r.categoria].color} filtro={`${r.titulo} ${r.texto} ${r.publico} ${r._col} ${tipo[r.categoria].label}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')} />)}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2 · Explora por tipo -->
+    <section class="n-sec n-blanco" aria-labelledby="rh-ti">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Explora por tipo</p><h2 class="n-titulo" id="rh-ti">¿Qué material necesitas?</h2></div></div>
+        <ul class="re-tipos-g re-tipos-g--1">
+          {[tipo.aula, tipo.visita, tipo.programas, tipo.publicaciones, tipo.escucha].map((t) => <NRecursoTipo t={t} grupo={G} />)}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 · ¿Para quién es? -->
+    <section class="n-sec n-noche" aria-labelledby="rh-pu">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Explora por público</p><h2 class="n-titulo" id="rh-pu">¿Para quién es?</h2></div></div>
+        <ul class="re-pub">
+          {publicosConN.map((p) => (
+            <li style={`--c:var(--n-${p.color})`}><a href={pag(`para/${p.slug}`)}>
+              <span class="re-pub-c"><Icon name={p.icono} size="48" /></span>
+              <b>{p.label}</b>
+              <span>{p.texto}</span>
+              <i class="t-num">{p.n} materiales →</i>
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 · Para empezar -->
+    <section class="n-sec n-hueso" aria-labelledby="rh-em">
+      <div class="mk-w">
+        <div class="n-head"><div><p class="n-ante">Para empezar</p><h2 class="n-titulo" id="rh-em">Los más útiles para tu visita.</h2></div></div>
+        <ul class="re-cards">
+          {recomendados.map((r) => <NRecurso r={r} color={tipo[r.categoria].color} />)}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5 · Cierre (lavanda) -->
+    <section class="n-sec re-cierre" aria-labelledby="rh-ci">
+      <div class="mk-w re-cierre-in">
+        <div class="re-cierre-t">
+          <p class="n-ante">¿Eres docente?</p>
+          <h2 class="n-display" id="rh-ci">Lleva a tu grupo a vivir la ciencia.</h2>
+        </div>
+        <div class="re-cierre-acc">
+          <a class="n-b" href={ruta('Ven en grupo')}>Planea la visita de tu colegio<Icon name="arrow" /></a>
+          <a class="n-a" href={agenda.boletin.url} {...nt}>Recibe nuevos recursos en el boletín<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .rh-hero { padding-block: 32px 64px; overflow: hidden; }
+  .rh-hero-in { display: grid; grid-template-columns: 6fr 5fr; gap: 40px 64px; align-items: center; }
+  .rh-hero-t { display: grid; gap: 18px; justify-items: start; }
+  .rh-h1 { margin: 24px 0 0; font-size: clamp(48px, 6.4vw, 96px); line-height: .95; font-weight: 700; letter-spacing: -0.035em; }
+  .rh-h1 span { display: block; color: var(--n-lavanda-osc); }
+  .rh-lead { max-width: 46ch; font-size: 19px; line-height: 1.55; color: var(--n-texto2); }
+  .rh-lead b { color: var(--n-noche); }
+  .rh-buscar { display: grid; gap: 8px; width: 100%; max-width: 560px; margin-top: 8px; }
+  .rh-buscar label { font-size: 15px; font-weight: 700; }
+  .rh-buscar-c { display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 18px; background: #fff; border: 2px solid var(--n-noche); box-shadow: 6px 6px 0 var(--n-amarillo); }
+  .rh-buscar-c:focus-within { box-shadow: 6px 6px 0 var(--n-lavanda-osc); }
+  .rh-buscar-c input { flex: 1; min-width: 0; height: 100%; border: 0; background: transparent; font: inherit; font-size: 17px; outline: none; }
+  .rh-buscar-m { min-height: 1.4em; font-size: 14px; color: var(--n-texto2); }
+  .rh-res { margin-top: 32px; }
+  .rh-res[hidden] { display: none; }
+
+  .rh-car { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; }
+  .rh-car-l { position: relative; min-width: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .rh-car-l::-webkit-scrollbar { display: none; }
+  .rh-slide { position: relative; display: grid; grid-template-rows: auto 1fr; scroll-snap-align: start; background: var(--c); }
+  .rh-slide-f { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: var(--n-noche); }
+  .rh-slide-f img { width: 100%; height: 100%; object-fit: cover; }
+  .rh-slide-c { display: grid; gap: 10px; justify-items: start; padding: 24px 28px 28px; }
+  .rh-slide-k { font-size: 14px; font-weight: 700; }
+  .rh-slide-c b { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.1; letter-spacing: -0.015em; }
+  .rh-slide-x { font-size: 16px; line-height: 1.5; }
+  .rh-slide-a { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; padding: 12px 18px; background: var(--n-noche); color: var(--c); font-weight: 700; transition: transform var(--mk-t-rapida) var(--mk-ease); }
+  .rh-slide-a:hover { transform: translateY(-3px); }
+  .rh-car-n { display: flex; align-items: center; justify-content: space-between; }
+  .rh-car-b { display: grid; place-items: center; width: 44px; height: 44px; border: 2px solid var(--n-noche); background: transparent; color: var(--n-noche); cursor: pointer; }
+  .rh-car-b:hover { background: var(--n-noche); color: var(--n-amarillo); }
+  .rh-car-d { display: flex; gap: 10px; }
+  .rh-car-d button { width: 12px; height: 12px; padding: 0; border: 2px solid var(--n-noche); border-radius: 50%; background: transparent; cursor: pointer; }
+  .rh-car-d button[aria-current="true"] { background: var(--n-noche); width: 32px; border-radius: 6px; }
+
+  @media (max-width: 1024px) { .rh-hero-in { grid-template-columns: 1fr; } }
+  @media (max-width: 767px) {
+    .rh-hero { padding-block: 24px 48px; }
+    .rh-h1 { margin-top: 12px; }
+    .rh-lead { font-size: 17px; }
+    .rh-slide-c { padding: 20px; }
+  }
+</style>
+
+<script>
+  // Carrusel de destacados (desplazamiento con scroll-snap) y buscador en vivo.
+  const l = document.querySelector('[data-rh-car]');
+  if (l) {
+    const dots = [...document.querySelectorAll('[data-rh-dot]')];
+    const ir = (i) => l.scrollTo({ left: l.clientWidth * ((i + dots.length) % dots.length), behavior: 'smooth' });
+    const act = () => Math.round(l.scrollLeft / l.clientWidth);
+    l.addEventListener('scroll', () => dots.forEach((d, i) => d.setAttribute('aria-current', String(i === act()))), { passive: true });
+    dots.forEach((d, i) => d.addEventListener('click', () => ir(i)));
+    document.querySelector('[data-rh-prev]')?.addEventListener('click', () => ir(act() - 1));
+    document.querySelector('[data-rh-next]')?.addEventListener('click', () => ir(act() + 1));
+  }
+  const f = document.querySelector('[data-rh-buscar]');
+  if (f) {
+    const q = f.querySelector('input');
+    const m = f.querySelector('[role=status]');
+    const res = document.querySelector('[data-rh-res]');
+    const items = [...res.querySelectorAll('[data-filtro]')];
+    const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    q.addEventListener('input', () => {
+      const t = norm(q.value);
+      if (t.length < 2) { res.hidden = true; m.textContent = ''; return; }
+      let n = 0;
+      items.forEach((it) => { const ok = it.dataset.filtro.includes(t); it.hidden = !ok; if (ok) n++; });
+      res.hidden = n === 0;
+      m.textContent = n ? `${n} ${n === 1 ? 'material encontrado' : 'materiales encontrados'}` : 'No encontramos materiales con esa palabra. Prueba con otra o explora por tipo.';
+    });
+  }
+</script>
