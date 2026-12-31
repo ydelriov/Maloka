@@ -18,13 +18,13 @@ const corto = (s = '', n = 150) => { const t = String(s).replace(/<[^>]+>/g, ' '
 
 // Tipos de resultado, con la etiqueta y el color de su chip (igual que la búsqueda de pruebas.maloka.org).
 export const GRUPOS = [
-  { id: 'paginas', label: 'Página', color: 'menta', icono: 'file' },
-  { id: 'experiencias', label: 'Experiencia', color: 'amarillo', icono: 'compass' },
-  { id: 'agenda', label: 'Evento', color: 'cielo', icono: 'cal' },
-  { id: 'crea', label: 'Proyecto', color: 'salmon', icono: 'bulb' },
-  { id: 'recursos', label: 'Recurso educativo', color: 'menta', icono: 'download' },
-  { id: 'noticias', label: 'Noticia', color: 'lavanda', icono: 'news' },
-  { id: 'preguntas', label: 'Pregunta frecuente', color: 'amarillo', icono: 'help' }
+  { id: 'paginas', label: 'Página', plural: 'Páginas', color: 'menta', icono: 'file' },
+  { id: 'experiencias', label: 'Experiencia', plural: 'Experiencias', color: 'amarillo', icono: 'compass' },
+  { id: 'agenda', label: 'Evento', plural: 'Eventos', color: 'cielo', icono: 'cal' },
+  { id: 'crea', label: 'Proyecto', plural: 'Proyectos', color: 'salmon', icono: 'bulb' },
+  { id: 'recursos', label: 'Recurso educativo', plural: 'Recursos educativos', color: 'menta', icono: 'download' },
+  { id: 'noticias', label: 'Noticia', plural: 'Noticias', color: 'lavanda', icono: 'news' },
+  { id: 'preguntas', label: 'Pregunta frecuente', plural: 'Preguntas frecuentes', color: 'amarillo', icono: 'help' }
 ];
 
 export const SUGERENCIAS = ['Horarios', 'Tarifas', 'Cine Domo', 'Laboratorios', 'Colegios', 'Cumpleaños', 'Cómo llegar', 'Maloka Puertas Abiertas'];
@@ -64,7 +64,7 @@ export function indice() {
   tiposRec.forEach((t) => it.push({ g: 'recursos', i: t.imagen, t: t.label, u: u(`${BASE}/${t.slug}/`), d: t.texto, k: 'recursos educativos' }));
   publicosConN.forEach((p) => it.push({ g: 'recursos', t: `Recursos para ${p.label.toLowerCase()}`, u: u(`${BASE}/para/${p.slug}/`), d: p.texto, k: 'recursos educativos' }));
   recursos.forEach((r) => it.push({ g: 'recursos', i: r.imagen, t: r.titulo, u: r.url, ext: true, d: corto(r.texto), k: `${r.formato} ${r.publico}` }));
-  noticias.items.forEach((n) => it.push({ g: 'noticias', i: n.imagen, t: n.titulo, u: u(`noticias/${slugNoticia(n)}/`), d: corto(n.resumen), k: n.categoria || '' }));
+  noticias.items.forEach((n) => it.push({ g: 'noticias', i: n.imagen, f: n.fecha, t: n.titulo, u: u(`noticias/${slugNoticia(n)}/`), d: corto(n.resumen), k: n.categoria || '' }));
   faq.categorias.forEach((c) => c.preguntas.forEach((q) => it.push({ g: 'preguntas', t: q.p, u: u(`preguntas-frecuentes/#${c.id}`), d: corto(q.r), k: c.label })));
   return it;
 }

@@ -1,33 +1,74 @@
 ---
-/* Búsqueda (/seleccion/buscar/?s=…): mismo diseño y mismo parámetro «s» que la búsqueda nativa de WordPress que ya está
-   en pruebas.maloka.org/?s=. Sin palabra: «¿Qué estás buscando?» y las páginas del sitio. Con palabra: «Resultados para
-   «…»», lista con miniatura (o ícono), etiqueta de tipo y título, 10 por página con paginación.
-   Lee el índice /seleccion/buscar-indice.json (src/lib/buscador.js). En WordPress: plantilla de Resultados de búsqueda. */
+/* Búsqueda (/seleccion/buscar/?s=…&tipo=…): mismo diseño y mismo parámetro «s» que la búsqueda nativa de WordPress de
+   pruebas.maloka.org/?s=, con estas mejoras:
+   1. Sin palabra: «Lo más buscado» y 4 accesos directos (en vez de una lista larga)
+   2. Filtros por tipo con su número (en WordPress: &post_type=…)
+   3. La palabra buscada resaltada en amarillo · 4. Resumen corto en cada resultado
+   5. Respuesta rápida para horario, tarifas, cómo llegar y contacto (en WordPress: un fragmento de código o shortcode)
+   6. Sin resultados: sugerencias, accesos y WhatsApp · 7. Orden: primero páginas; noticias de la más reciente a la más
+      antigua; sinónimos («boletas» → Tarifas) desde las palabras clave del índice (en WordPress: plugin Relevanssi).
+   Índice: /seleccion/buscar-indice.json (src/lib/buscador.js). */
 import Base from '../../layouts/Base.astro';
 import NHeader from '../../components/n/NHeader.astro';
 import NFooter from '../../components/n/NFooter.astro';
 import Icon from '../../components/ui/Icon.astro';
-import { GRUPOS } from '../../lib/buscador.js';
+import { GRUPOS, SUGERENCIAS } from '../../lib/buscador.js';
+import { rutaPara } from '../../lib/rutas.js';
+import site from '../../data/site.json';
+import vi from '../../data/visitanos.json';
 import { url } from '../../lib/url.js';
 import '../../styles/noche.css';
 const G = 'seleccion';
+const ruta = rutaPara(G);
+const u = (p) => url(`${G}/${p}`);
+const WA = 'https://wa.me/573102237548';
+const entrada = vi.planes.grupos.find((g) => g.id === 'entradas').items[0];
+const accesos = [
+  { t: 'Visítanos', d: 'Horarios, tarifas y cómo llegar', u: u('visitanos/'), c: 'amarillo', i: 'ticket' },
+  { t: 'Agéndate', d: 'Eventos y programación', u: u('agendate/'), c: 'cielo', i: 'cal' },
+  { t: 'Ven en grupo', d: 'Colegios, cumpleaños y empresas', u: u('ven-en-grupo/'), c: 'salmon', i: 'users' },
+  { t: 'Preguntas frecuentes', d: 'Resolvemos tus dudas', u: u('preguntas-frecuentes/'), c: 'lavanda', i: 'help' }
+];
+// Respuestas rápidas: si la búsqueda coincide con «re», se muestra la tarjeta arriba de los resultados.
+const rapidas = [
+  { re: 'horari|hora|abre|abierto|cierra|cierran|abren', k: 'Horario', t: `${site.horarios.todos.dias}, ${site.horarios.todos.texto}`, d: `${site.horarios.ventaHasta} ${site.horarios.publico}`, b: 'Ver horarios', u: u('visitanos/#horarios'), c: 'amarillo', i: 'clock' },
+  { re: 'precio|tarifa|boleta|entrada|costo|valor|cuanto vale|cuanto cuesta', k: 'Tarifas', t: `${entrada.titulo}: ${entrada.precio}`, d: 'Laboratorios desde $28.000 y combos con descuento. Compra en línea en TuBoleta.', b: 'Ver tarifas y combos', u: u('visitanos/#tarifas'), c: 'menta', i: 'ticket' },
+  { re: 'direcc|llegar|ubicac|donde queda|mapa|parquead|transmilenio', k: 'Cómo llegar', t: site.direccion, d: 'Parque Metropolitano Simón Bolívar, sector Salitre. Parqueadero para carros, motos y bicicletas.', b: 'Ver cómo llegar', u: u('visitanos/#llegar'), c: 'cielo', i: 'pin' },
+  { re: 'contact|telefon|whatsapp|correo|llamar|pqrs', k: 'Contacto', t: site.telefono, d: 'También por WhatsApp y correo. Respondemos de lunes a viernes.', b: 'Ver todos los canales', u: ruta('Contacto'), c: 'lavanda', i: 'phone' }
+];
 ---
 <Base variante="buscar" grupo={G} title="Búsqueda · Maloka" description="Busca en todo el sitio de Maloka: horarios, tarifas, experiencias, eventos, proyectos, recursos educativos y noticias." clase="nn">
   <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
   <main id="contenido">
-    <section class="n-sec n-blanco bu" aria-labelledby="bu-h1" data-bu data-indice={url(`${G}/buscar-indice.json`)} data-grupos={JSON.stringify(GRUPOS)}>
+    <section class="n-sec n-blanco bu" aria-labelledby="bu-h1" data-bu data-indice={url(`${G}/buscar-indice.json`)} data-grupos={JSON.stringify(GRUPOS)} data-rapidas={JSON.stringify(rapidas)}>
       <div class="mk-w bu-in">
         <p class="n-ante">Búsqueda</p>
         <h1 class="bu-h1" id="bu-h1" data-bu-h1>¿Qué estás buscando?</h1>
         <form class="bu-form" role="search" action="" method="get">
           <label for="bu-q">Buscar en Maloka</label>
-          <div class="bu-campo"><input id="bu-q" name="s" type="search" placeholder="Ej.: cumpleaños" autocomplete="off" /><button type="submit">Buscar</button></div>
+          <div class="bu-campo"><Icon name="search" size="22" /><input id="bu-q" name="s" type="search" placeholder="Ej.: cumpleaños, horarios, Cine Domo" autocomplete="off" /><button type="submit">Buscar</button></div>
         </form>
-        <p class="bu-msg" role="status" aria-live="polite" data-bu-msg></p>
-        <ol class="bu-lista" data-bu-lista></ol>
-        <nav class="bu-pag" aria-label="Páginas de resultados" data-bu-pag></nav>
+
+        <!-- Sugerencias y accesos (sin palabra o sin resultados) -->
+        <div class="bu-ayuda" data-bu-ayuda>
+          <p class="bu-msg" role="status" aria-live="polite" data-bu-msg></p>
+          <div class="bu-sug"><p class="bu-k">Lo más buscado</p><ul>{SUGERENCIAS.map((s) => <li><a href={`?s=${encodeURIComponent(s)}`}>{s}</a></li>)}</ul></div>
+          <div><p class="bu-k">Accesos directos</p>
+            <ul class="bu-acc">{accesos.map((a) => <li><a href={a.u} style={`--c:var(--n-${a.c})`}><span class="bu-acc-i"><Icon name={a.i} size="28" /></span><b>{a.t}</b><span>{a.d}</span></a></li>)}</ul>
+          </div>
+          <p class="bu-wa" data-bu-wa hidden>¿No encuentras lo que buscas? <a href={WA} target="_blank" rel="noopener">Escríbenos por WhatsApp<Icon name="ext" size="18" /><span class="sr-only"> (abre en una pestaña nueva)</span></a></p>
+        </div>
+
+        <!-- Resultados -->
+        <div class="bu-res" data-bu-res hidden>
+          <div class="bu-rap" data-bu-rap hidden></div>
+          <p class="bu-n" data-bu-n></p>
+          <nav class="bu-fil" aria-label="Filtrar por tipo" data-bu-fil></nav>
+          <ol class="bu-lista" data-bu-lista></ol>
+          <nav class="bu-pag" aria-label="Páginas de resultados" data-bu-pag></nav>
+        </div>
       </div>
-      <template data-bu-ic>{GRUPOS.map((g) => <span data-g={g.id}><Icon name={g.icono} size="28" /></span>)}</template>
+      <template data-bu-ic>{[...GRUPOS.map((g) => ({ id: g.id, i: g.icono })), ...rapidas.map((r) => ({ id: `r-${r.k}`, i: r.i }))].map((g) => <span data-g={g.id}><Icon name={g.i} size="28" /></span>)}</template>
     </section>
   </main>
   <NFooter grupo={G} />
@@ -38,74 +79,157 @@ const G = 'seleccion';
   .bu-h1 { margin: 0 0 10px; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; }
   .bu-form { display: grid; gap: 8px; }
   .bu-form label { font-size: 15px; font-weight: 600; }
-  .bu-campo { display: flex; height: 56px; border: 2px solid var(--n-noche); }
-  .bu-campo input { flex: 1; min-width: 0; padding: 0 16px; border: 0; background: #fff; font: inherit; font-size: 17px; outline: none; }
+  .bu-campo { display: flex; align-items: center; height: 60px; padding-left: 16px; border: 2px solid var(--n-noche); background: #fff; }
+  .bu-campo input { flex: 1; min-width: 0; height: 100%; padding: 0 14px; border: 0; background: transparent; font: inherit; font-size: 18px; outline: none; }
   .bu-campo:focus-within { box-shadow: 0 0 0 3px var(--n-lavanda); }
-  .bu-campo button { padding: 0 24px; border: 0; border-left: 2px solid var(--n-noche); background: var(--n-amarillo); color: var(--n-noche); font: inherit; font-weight: 700; cursor: pointer; }
+  .bu-campo button { align-self: stretch; padding: 0 28px; border: 0; border-left: 2px solid var(--n-noche); background: var(--n-amarillo); color: var(--n-noche); font: inherit; font-weight: 700; cursor: pointer; }
   .bu-campo button:hover { background: var(--n-noche); color: var(--n-amarillo); }
-  .bu-msg { min-height: 1.2em; margin-top: 12px; font-size: 15px; color: var(--n-texto2); }
+  .bu-k { margin-bottom: 12px; font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+  .bu-msg { min-height: 1.2em; font-size: 17px; }
+  .bu-msg:empty { display: none; }
+
+  .bu-ayuda { display: grid; gap: 32px; margin-top: 20px; }
+  .bu-ayuda[hidden], .bu-res[hidden] { display: none; }
+  .bu-sug ul { display: flex; flex-wrap: wrap; gap: 8px; }
+  .bu-sug a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--n-noche); color: var(--n-noche); font-weight: 600; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida); }
+  .bu-sug a:hover { background: var(--n-noche); color: var(--n-amarillo); }
+  .bu-acc { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .bu-acc a { display: grid; gap: 8px; align-content: start; height: 100%; padding: 24px; background: var(--c); color: var(--n-noche); transition: transform var(--mk-t-rapida) var(--mk-ease), box-shadow var(--mk-t-rapida); }
+  .bu-acc a:hover { transform: translateY(-4px); box-shadow: 0 8px 0 var(--n-noche); }
+  .bu-acc-i { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 6px; background: var(--n-noche); color: var(--c); }
+  .bu-acc b { font-size: 20px; line-height: 1.2; }
+  .bu-acc span:not(.bu-acc-i) { font-size: 15px; }
+  .bu-wa { font-size: 17px; }
+  .bu-wa a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--n-noche); text-decoration: underline; text-underline-offset: 4px; }
+
+  .bu-res { display: grid; gap: 16px; margin-top: 16px; }
+  .bu-rap { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 24px 28px; background: var(--c); color: var(--n-noche); }
+  .bu-rap[hidden] { display: none; }
+  .bu-rap :global(.bu-rap-i) { display: grid; place-items: center; width: 64px; height: 64px; background: var(--n-noche); color: var(--c); }
+  .bu-rap :global(.bu-rap-k) { font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+  .bu-rap :global(.bu-rap-t) { display: block; margin: 2px 0 4px; font-size: 24px; line-height: 1.2; font-weight: 700; }
+  .bu-rap :global(.bu-rap-d) { font-size: 15px; line-height: 1.5; }
+  .bu-rap :global(.bu-rap-b) { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; background: var(--n-noche); color: var(--c); font-weight: 700; white-space: nowrap; }
+  .bu-n { font-size: 15px; color: var(--n-texto2); }
+  .bu-fil { display: flex; flex-wrap: wrap; gap: 8px; }
+  .bu-fil:empty { display: none; }
+  .bu-fil :global(a) { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 2px solid var(--n-noche); color: var(--n-noche); font-size: 15px; font-weight: 600; }
+  .bu-fil :global(a[aria-current]) { background: var(--n-noche); color: var(--n-amarillo); }
+  .bu-fil :global(a:hover:not([aria-current])) { background: var(--mk-hueso); }
   .bu-lista { display: grid; border-top: 1px solid rgba(35, 27, 43, .16); }
   .bu-lista :global(a) { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid rgba(35, 27, 43, .16); color: var(--n-noche); }
   .bu-lista :global(a:hover b) { text-decoration: underline; text-underline-offset: 4px; }
-  .bu-lista :global(.bu-f) { display: grid; place-items: center; width: 120px; height: 120px; overflow: hidden; background: var(--n-lavanda); }
+  .bu-lista :global(.bu-f) { display: grid; place-items: center; width: 120px; height: 120px; overflow: hidden; background: var(--c); }
   .bu-lista :global(.bu-f img) { width: 100%; height: 100%; object-fit: cover; }
+  .bu-lista :global(.bu-f .mk-ic) { width: 36px; height: 36px; }
   .bu-lista :global(.bu-t) { display: grid; gap: 8px; justify-items: start; }
-  .bu-lista :global(.bu-chip) { padding: 4px 10px; font-size: 13px; font-weight: 700; background: var(--c); }
+  .bu-lista :global(.bu-meta) { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: var(--n-texto2); }
+  .bu-lista :global(.bu-chip) { padding: 4px 10px; font-size: 13px; font-weight: 700; color: var(--n-noche); background: var(--c); }
   .bu-lista :global(b) { font-size: 22px; line-height: 1.25; }
-  .bu-lista :global(.bu-d) { font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
-  .bu-pag { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .bu-lista :global(.bu-d) { max-width: 80ch; font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
+  .bu-lista :global(mark), .bu-rap :global(mark) { background: var(--n-amarillo); color: inherit; padding: 0 2px; }
+  .bu-pag { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
   .bu-pag :global(a), .bu-pag :global(span) { display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 12px; border: 2px solid var(--n-noche); color: var(--n-noche); font-weight: 700; }
   .bu-pag :global(span[aria-current]) { background: var(--n-noche); color: #fff; }
   .bu-pag :global(span.bu-pt) { border: 0; }
+  @media (max-width: 1024px) { .bu-acc { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 767px) {
+    .bu-campo { padding-left: 12px; height: 56px; }
+    .bu-campo input { font-size: 16px; padding: 0 10px; }
+    .bu-campo button { padding: 0 16px; }
+    .bu-acc { gap: 10px; }
+    .bu-acc a { padding: 18px; }
+    .bu-acc b { font-size: 17px; }
+    .bu-acc span:not(.bu-acc-i) { display: none; }
+    .bu-rap { grid-template-columns: 48px minmax(0, 1fr); padding: 20px; }
+    .bu-rap :global(.bu-rap-i) { width: 48px; height: 48px; }
+    .bu-rap :global(.bu-rap-t) { font-size: 20px; }
+    .bu-rap :global(.bu-rap-b) { grid-column: 1 / -1; justify-self: start; }
     .bu-lista :global(a) { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; padding: 14px 0; }
     .bu-lista :global(.bu-f) { width: 72px; height: 72px; }
     .bu-lista :global(b) { font-size: 17px; }
-    .bu-lista :global(.bu-d) { display: none; }
-    .bu-campo button { padding: 0 16px; }
+    .bu-lista :global(.bu-d) { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   }
 </style>
 
 <script>
   const sec = document.querySelector('[data-bu]');
-  const lista = sec.querySelector('[data-bu-lista]');
-  const pag = sec.querySelector('[data-bu-pag]');
-  const msg = sec.querySelector('[data-bu-msg]');
-  const input = sec.querySelector('input');
+  const $ = (s) => sec.querySelector(s);
+  const input = $('input');
   const prm = new URLSearchParams(location.search);
   const q = (prm.get('s') || '').trim();
+  const tipoSel = prm.get('tipo') || 'todo';
   const pagina = Math.max(1, parseInt(prm.get('pagina') || '1', 10));
   const POR = 10;
   input.value = q;
-  const grupos = Object.fromEntries(JSON.parse(sec.dataset.grupos).map((g) => [g.id, g]));
-  const icono = Object.fromEntries([...sec.querySelector('[data-bu-ic]').content.querySelectorAll('[data-g]')].map((e) => [e.dataset.g, e.innerHTML]));
+  const GR = JSON.parse(sec.dataset.grupos);
+  const grupos = Object.fromEntries(GR.map((g) => [g.id, g]));
+  const orden = Object.fromEntries(GR.map((g, i) => [g.id, i]));
+  const icono = Object.fromEntries([...$('[data-bu-ic]').content.querySelectorAll('[data-g]')].map((e) => [e.dataset.g, e.innerHTML]));
   const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const enlace = (p) => { const u = new URLSearchParams(); if (q) u.set('s', q); if (p > 1) u.set('pagina', p); return `?${u}`; };
+  const ps = norm(q).split(/\s+/).filter((p) => p.length > 1);
+  // Resalta cada palabra buscada (sin importar tildes ni mayúsculas).
+  const resaltar = (s) => {
+    const t = String(s || ''); const n = norm(t); const marcas = [];
+    ps.forEach((p) => { let i = n.indexOf(p); while (i >= 0) { marcas.push([i, i + p.length]); i = n.indexOf(p, i + p.length); } });
+    if (!marcas.length) return esc(t);
+    marcas.sort((a, b) => a[0] - b[0]);
+    let h = '', c = 0;
+    marcas.forEach(([a, b]) => { if (a < c) return; h += esc(t.slice(c, a)) + `<mark>${esc(t.slice(a, b))}</mark>`; c = b; });
+    return h + esc(t.slice(c));
+  };
+  const enlace = (o) => { const u = new URLSearchParams(); u.set('s', q); const t = o.tipo ?? tipoSel; if (t !== 'todo') u.set('tipo', t); if ((o.p || 1) > 1) u.set('pagina', o.p); return `?${u}`; };
+
   (async () => {
+    if (ps.length === 0) { input.focus(); return; }
+    $('[data-bu-h1]').textContent = `Resultados para «${q}»`;
+    document.title = `Resultados para «${q}» · Maloka`;
     const d = await (await fetch(sec.dataset.indice)).json();
-    let r;
-    if (q.length < 2) { r = d.filter((x) => x.g === 'paginas'); input.focus(); }
-    else {
-      sec.querySelector('[data-bu-h1]').textContent = `Resultados para «${q}»`;
-      document.title = `Resultados para «${q}» · Maloka`;
-      const ps = norm(q).split(/\s+/);
-      r = d.filter((x) => ps.every((p) => norm(`${x.t} ${x.d} ${x.k}`).includes(p)))
-        .map((x) => ({ x, s: (norm(x.t).startsWith(ps[0]) ? 3 : 0) + (ps.every((p) => norm(x.t).includes(p)) ? 2 : 0) + (x.g === 'paginas' ? 1 : 0) }))
-        .sort((a, b) => b.s - a.s).map((y) => y.x);
-      msg.textContent = r.length ? `${r.length} ${r.length === 1 ? 'resultado' : 'resultados'}` : `No encontramos resultados para «${q}». Prueba con otra palabra.`;
+    const r = d.filter((x) => ps.every((p) => norm(`${x.t} ${x.d} ${x.k}`).includes(p)))
+      .map((x) => ({ ...x, s: (norm(x.t).startsWith(ps[0]) ? 4 : 0) + (ps.every((p) => norm(x.t).includes(p)) ? 3 : 0) }))
+      .sort((a, b) => (orden[a.g] - orden[b.g]) || (b.s - a.s) || String(b.f || '').localeCompare(String(a.f || '')));
+
+    // 5 · Respuesta rápida
+    const rap = JSON.parse(sec.dataset.rapidas).find((x) => new RegExp(x.re).test(norm(q)));
+    if (rap) {
+      const el = $('[data-bu-rap]');
+      el.hidden = false; el.style.setProperty('--c', `var(--n-${rap.c})`);
+      el.innerHTML = `<span class="bu-rap-i">${icono[`r-${rap.k}`]}</span><span><span class="bu-rap-k">${esc(rap.k)}</span><span class="bu-rap-t">${esc(rap.t)}</span><span class="bu-rap-d">${esc(rap.d)}</span></span><a class="bu-rap-b" href="${esc(rap.u)}">${esc(rap.b)} →</a>`;
     }
-    const total = Math.ceil(r.length / POR);
+
+    // 6 · Sin resultados
+    if (!r.length) {
+      $('[data-bu-msg]').textContent = `No encontramos resultados para «${q}». Revisa la ortografía o prueba con otra palabra.`;
+      $('[data-bu-wa]').hidden = false;
+      if (rap) { $('[data-bu-res]').hidden = false; $('[data-bu-n]').hidden = true; }
+      return;
+    }
+    $('[data-bu-ayuda]').hidden = true;
+    $('[data-bu-res]').hidden = false;
+
+    // 2 · Filtros por tipo con su número
+    const presentes = GR.filter((g) => r.some((x) => x.g === g.id));
+    if (presentes.length > 1) {
+      $('[data-bu-fil]').innerHTML = [{ id: 'todo', label: 'Todos', n: r.length }, ...presentes.map((g) => { const n = r.filter((x) => x.g === g.id).length; return { id: g.id, label: n === 1 ? g.label : g.plural, n }; })]
+        .map((g) => `<a href="${enlace({ tipo: g.id })}"${g.id === tipoSel ? ' aria-current="true"' : ''}>${g.label} <span>(${g.n})</span></a>`).join('');
+    }
+    const lista = tipoSel === 'todo' ? r : r.filter((x) => x.g === tipoSel);
+    $('[data-bu-n]').textContent = `${lista.length} ${lista.length === 1 ? 'resultado' : 'resultados'}`;
+    const total = Math.ceil(lista.length / POR);
     const p = Math.min(pagina, Math.max(1, total));
-    lista.innerHTML = r.slice((p - 1) * POR, p * POR).map((x) => {
+
+    // 3 y 4 · Resultados con resumen y la palabra resaltada
+    $('[data-bu-lista]').innerHTML = lista.slice((p - 1) * POR, p * POR).map((x) => {
       const g = grupos[x.g];
       const f = x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" decoding="async" />` : icono[x.g];
-      return `<li><a href="${esc(x.u)}"${x.ext ? ' target="_blank" rel="noopener"' : ''}><span class="bu-f">${f}</span><span class="bu-t"><span class="bu-chip" style="--c:var(--n-${g.color})">${g.label}</span><b>${esc(x.t)}${x.ext ? ' ↗' : ''}</b>${q.length >= 2 && x.d ? `<span class="bu-d">${esc(x.d)}</span>` : ''}</span></a></li>`;
+      const fecha = x.f ? `<span>${new Date(`${x.f}T12:00:00`).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' })}</span>` : '';
+      return `<li><a href="${esc(x.u)}"${x.ext ? ' target="_blank" rel="noopener"' : ''}><span class="bu-f" style="--c:var(--n-${g.color})">${f}</span><span class="bu-t"><span class="bu-meta"><span class="bu-chip" style="--c:var(--n-${g.color})">${g.label}</span>${fecha}</span><b>${resaltar(x.t)}${x.ext ? ' ↗' : ''}</b>${x.d ? `<span class="bu-d">${resaltar(x.d)}</span>` : ''}</span></a></li>`;
     }).join('');
     if (total > 1) {
       const n = [];
       for (let i = 1; i <= total; i++) if (i === 1 || i === total || Math.abs(i - p) <= 1) n.push(i); else if (n[n.length - 1] !== '…') n.push('…');
-      pag.innerHTML = n.map((i) => (i === '…' ? '<span class="bu-pt">…</span>' : i === p ? `<span aria-current="page">${i}</span>` : `<a href="${enlace(i)}">${i}</a>`)).join('') + (p < total ? `<a href="${enlace(p + 1)}">Siguiente →</a>` : '');
+      $('[data-bu-pag]').innerHTML = n.map((i) => (i === '…' ? '<span class="bu-pt">…</span>' : i === p ? `<span aria-current="page">${i}</span>` : `<a href="${enlace({ p: i })}">${i}</a>`)).join('') + (p < total ? `<a href="${enlace({ p: p + 1 })}">Siguiente →</a>` : '');
     }
   })();
 </script>
