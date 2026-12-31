@@ -1,0 +1,111 @@
+---
+/* Búsqueda (/seleccion/buscar/?s=…): mismo diseño y mismo parámetro «s» que la búsqueda nativa de WordPress que ya está
+   en pruebas.maloka.org/?s=. Sin palabra: «¿Qué estás buscando?» y las páginas del sitio. Con palabra: «Resultados para
+   «…»», lista con miniatura (o ícono), etiqueta de tipo y título, 10 por página con paginación.
+   Lee el índice /seleccion/buscar-indice.json (src/lib/buscador.js). En WordPress: plantilla de Resultados de búsqueda. */
+import Base from '../../layouts/Base.astro';
+import NHeader from '../../components/n/NHeader.astro';
+import NFooter from '../../components/n/NFooter.astro';
+import Icon from '../../components/ui/Icon.astro';
+import { GRUPOS } from '../../lib/buscador.js';
+import { url } from '../../lib/url.js';
+import '../../styles/noche.css';
+const G = 'seleccion';
+---
+<Base variante="buscar" grupo={G} title="Búsqueda · Maloka" description="Busca en todo el sitio de Maloka: horarios, tarifas, experiencias, eventos, proyectos, recursos educativos y noticias." clase="nn">
+  <NHeader variante="blanco" panel="hueso" grupo={G} inicio={url(`${G}/`)} />
+  <main id="contenido">
+    <section class="n-sec n-blanco bu" aria-labelledby="bu-h1" data-bu data-indice={url(`${G}/buscar-indice.json`)} data-grupos={JSON.stringify(GRUPOS)}>
+      <div class="mk-w bu-in">
+        <p class="n-ante">Búsqueda</p>
+        <h1 class="bu-h1" id="bu-h1" data-bu-h1>¿Qué estás buscando?</h1>
+        <form class="bu-form" role="search" action="" method="get">
+          <label for="bu-q">Buscar en Maloka</label>
+          <div class="bu-campo"><input id="bu-q" name="s" type="search" placeholder="Ej.: cumpleaños" autocomplete="off" /><button type="submit">Buscar</button></div>
+        </form>
+        <p class="bu-msg" role="status" aria-live="polite" data-bu-msg></p>
+        <ol class="bu-lista" data-bu-lista></ol>
+        <nav class="bu-pag" aria-label="Páginas de resultados" data-bu-pag></nav>
+      </div>
+      <template data-bu-ic>{GRUPOS.map((g) => <span data-g={g.id}><Icon name={g.icono} size="28" /></span>)}</template>
+    </section>
+  </main>
+  <NFooter grupo={G} />
+</Base>
+
+<style>
+  .bu-in { display: grid; gap: 14px; }
+  .bu-h1 { margin: 0 0 10px; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.05; font-weight: 700; letter-spacing: -0.025em; }
+  .bu-form { display: grid; gap: 8px; }
+  .bu-form label { font-size: 15px; font-weight: 600; }
+  .bu-campo { display: flex; height: 56px; border: 2px solid var(--n-noche); }
+  .bu-campo input { flex: 1; min-width: 0; padding: 0 16px; border: 0; background: #fff; font: inherit; font-size: 17px; outline: none; }
+  .bu-campo:focus-within { box-shadow: 0 0 0 3px var(--n-lavanda); }
+  .bu-campo button { padding: 0 24px; border: 0; border-left: 2px solid var(--n-noche); background: var(--n-amarillo); color: var(--n-noche); font: inherit; font-weight: 700; cursor: pointer; }
+  .bu-campo button:hover { background: var(--n-noche); color: var(--n-amarillo); }
+  .bu-msg { min-height: 1.2em; margin-top: 12px; font-size: 15px; color: var(--n-texto2); }
+  .bu-lista { display: grid; border-top: 1px solid rgba(35, 27, 43, .16); }
+  .bu-lista :global(a) { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid rgba(35, 27, 43, .16); color: var(--n-noche); }
+  .bu-lista :global(a:hover b) { text-decoration: underline; text-underline-offset: 4px; }
+  .bu-lista :global(.bu-f) { display: grid; place-items: center; width: 120px; height: 120px; overflow: hidden; background: var(--n-lavanda); }
+  .bu-lista :global(.bu-f img) { width: 100%; height: 100%; object-fit: cover; }
+  .bu-lista :global(.bu-t) { display: grid; gap: 8px; justify-items: start; }
+  .bu-lista :global(.bu-chip) { padding: 4px 10px; font-size: 13px; font-weight: 700; background: var(--c); }
+  .bu-lista :global(b) { font-size: 22px; line-height: 1.25; }
+  .bu-lista :global(.bu-d) { font-size: 15px; line-height: 1.5; color: var(--n-texto2); }
+  .bu-pag { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .bu-pag :global(a), .bu-pag :global(span) { display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 12px; border: 2px solid var(--n-noche); color: var(--n-noche); font-weight: 700; }
+  .bu-pag :global(span[aria-current]) { background: var(--n-noche); color: #fff; }
+  .bu-pag :global(span.bu-pt) { border: 0; }
+  @media (max-width: 767px) {
+    .bu-lista :global(a) { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; padding: 14px 0; }
+    .bu-lista :global(.bu-f) { width: 72px; height: 72px; }
+    .bu-lista :global(b) { font-size: 17px; }
+    .bu-lista :global(.bu-d) { display: none; }
+    .bu-campo button { padding: 0 16px; }
+  }
+</style>
+
+<script>
+  const sec = document.querySelector('[data-bu]');
+  const lista = sec.querySelector('[data-bu-lista]');
+  const pag = sec.querySelector('[data-bu-pag]');
+  const msg = sec.querySelector('[data-bu-msg]');
+  const input = sec.querySelector('input');
+  const prm = new URLSearchParams(location.search);
+  const q = (prm.get('s') || '').trim();
+  const pagina = Math.max(1, parseInt(prm.get('pagina') || '1', 10));
+  const POR = 10;
+  input.value = q;
+  const grupos = Object.fromEntries(JSON.parse(sec.dataset.grupos).map((g) => [g.id, g]));
+  const icono = Object.fromEntries([...sec.querySelector('[data-bu-ic]').content.querySelectorAll('[data-g]')].map((e) => [e.dataset.g, e.innerHTML]));
+  const norm = (s) => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const enlace = (p) => { const u = new URLSearchParams(); if (q) u.set('s', q); if (p > 1) u.set('pagina', p); return `?${u}`; };
+  (async () => {
+    const d = await (await fetch(sec.dataset.indice)).json();
+    let r;
+    if (q.length < 2) { r = d.filter((x) => x.g === 'paginas'); input.focus(); }
+    else {
+      sec.querySelector('[data-bu-h1]').textContent = `Resultados para «${q}»`;
+      document.title = `Resultados para «${q}» · Maloka`;
+      const ps = norm(q).split(/\s+/);
+      r = d.filter((x) => ps.every((p) => norm(`${x.t} ${x.d} ${x.k}`).includes(p)))
+        .map((x) => ({ x, s: (norm(x.t).startsWith(ps[0]) ? 3 : 0) + (ps.every((p) => norm(x.t).includes(p)) ? 2 : 0) + (x.g === 'paginas' ? 1 : 0) }))
+        .sort((a, b) => b.s - a.s).map((y) => y.x);
+      msg.textContent = r.length ? `${r.length} ${r.length === 1 ? 'resultado' : 'resultados'}` : `No encontramos resultados para «${q}». Prueba con otra palabra.`;
+    }
+    const total = Math.ceil(r.length / POR);
+    const p = Math.min(pagina, Math.max(1, total));
+    lista.innerHTML = r.slice((p - 1) * POR, p * POR).map((x) => {
+      const g = grupos[x.g];
+      const f = x.i ? `<img src="${esc(x.i)}" alt="" loading="lazy" decoding="async" />` : icono[x.g];
+      return `<li><a href="${esc(x.u)}"${x.ext ? ' target="_blank" rel="noopener"' : ''}><span class="bu-f">${f}</span><span class="bu-t"><span class="bu-chip" style="--c:var(--n-${g.color})">${g.label}</span><b>${esc(x.t)}${x.ext ? ' ↗' : ''}</b>${q.length >= 2 && x.d ? `<span class="bu-d">${esc(x.d)}</span>` : ''}</span></a></li>`;
+    }).join('');
+    if (total > 1) {
+      const n = [];
+      for (let i = 1; i <= total; i++) if (i === 1 || i === total || Math.abs(i - p) <= 1) n.push(i); else if (n[n.length - 1] !== '…') n.push('…');
+      pag.innerHTML = n.map((i) => (i === '…' ? '<span class="bu-pt">…</span>' : i === p ? `<span aria-current="page">${i}</span>` : `<a href="${enlace(i)}">${i}</a>`)).join('') + (p < total ? `<a href="${enlace(p + 1)}">Siguiente →</a>` : '');
+    }
+  })();
+</script>

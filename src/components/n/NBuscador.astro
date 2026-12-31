@@ -1,0 +1,12 @@
+---
+/* Lupa del header: enlace a la página de búsqueda (/seleccion/buscar/), igual que en pruebas.maloka.org, donde la lupa
+   lleva a /?s= (búsqueda nativa de WordPress). En Elementor: widget HTML o Ícono con enlace a /?s=. */
+import Icon from '../ui/Icon.astro';
+import { url } from '../../lib/url.js';
+---
+<a class="nb-lupa" href={url('seleccion/buscar/')} aria-label="Buscar"><Icon name="search" size="20" /></a>
+<style>
+  .nb-lupa { display: inline-grid; place-items: center; width: 44px; height: 44px; color: inherit; transition: background-color var(--mk-t-rapida), color var(--mk-t-rapida); }
+  .nb-lupa:hover, .nb-lupa:focus-visible { background: var(--n-amarillo); color: var(--n-noche); }
+  .nb-lupa :global(.mk-ic) { width: 22px; height: 22px; stroke-width: 2.4; }
+</style>
