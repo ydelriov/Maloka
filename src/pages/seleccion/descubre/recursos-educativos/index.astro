@@ -74,7 +74,7 @@ const recomendados = ['Bitácora Primaria', 'Tips para tu visita a Maloka', 'Apr
       </div>
       <div class="mk-w rh-res" data-rh-res hidden>
         <ul class="re-cards">
-          {re.colecciones.flatMap((c) => c.items.map((r) => ({ ...r, _col: c.titulo || '' }))).map((r) => <NRecurso r={{ ...r, imagen: undefined }} color={tipo[r.categoria].color} filtro={`${r.titulo} ${r.texto} ${r.publico} ${r._col} ${tipo[r.categoria].label}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')} />)}
+          {re.colecciones.flatMap((c) => c.items.map((r) => ({ ...r, _col: c.titulo || '' }))).map((r) => <NRecurso r={r} color={tipo[r.categoria].color} filtro={`${r.titulo} ${r.texto} ${r.publico} ${r._col} ${tipo[r.categoria].label}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')} />)}
         </ul>
       </div>
     </section>

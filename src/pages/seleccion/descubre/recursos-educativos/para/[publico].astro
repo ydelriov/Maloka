@@ -12,7 +12,7 @@ const { p } = Astro.props;
 const G = 'seleccion';
 const grupos = tipos.map((t) => {
   const colecciones = re.colecciones.filter((c) => c.id === t.id)
-    .map((c) => ({ ...c, items: c.items.filter((r) => publicosDe(r).includes(p.id)).map((r) => ({ ...r, imagen: undefined })) }))
+    .map((c) => ({ ...c, items: c.items.filter((r) => publicosDe(r).includes(p.id)) }))
     .filter((c) => c.items.length);
   const n = colecciones.reduce((s, c) => s + c.items.length, 0);
   return { id: t.id, titulo: t.label, href: url(`${G}/${BASE}/${t.slug}/`), color: t.color, n, filtro: t.id, colecciones };
